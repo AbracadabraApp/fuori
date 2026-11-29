@@ -1099,3 +1099,21 @@ Arm A: production (`live`, 35a8e48: the old Close note after the 10th reply, "�
 - **What a look showed** (`tests/experiments/church-candles.mts`, openings, level 1 only, both countries): candles in church openings nearly gone (from about 46–48%); "do you like" in Italy non-church places 11 → 3 of 33; turns about 12 words longer. New stock habits: "Today is…" from the header's day line; "first time here?" in Mexico.
 - **Not run:** levels 3 and 6; a whole visit by a Beginner who follows longer turns; Josh's play.
 - **Not decided:** Josh plays (not yet).
+
+### B67 work: names (2026-11-29). Prompts and test prompts are kept apart
+
+**Prompts** (what the game could use)
+- **Production** (the Character prompt): "You are Padre Augusto…", the shapes, the setup notes and the mix. The baseline, not a test arm.
+- **App prompt** (Josh's idea; the one under test): a fixed prompt, "you are the voice of a character in a language-learning app", with the learner learning about the country (not a tourist), six beginner levels and what a level asks of the learner. Each call is fed the here header and the level (the here header, and the level, are separate pieces). Current text: `tests/experiments/levels-visit3.mts` (`SYSTEM`). Versions are the sentences added to it; each one is marked as Josh's or mine.
+  - **Q-OneWord**: adds Josh's "Avoid questions that could be answered with one word." Read on 2 places × 2 visits, level 3: "ti piace…" questions 2 → 0, questions tied to the place or culture 1 → 5; every visit still opens "come ti chiami?" and the learner's job, and "why do you study Italian?" came up in 5 of 8.
+  - **Focus sentence** (not yet run): "who they are and what they do" is ambiguous (the learner or the character). Proposed, from Josh's "They are curious and want to learn about you": "The learner is curious about the character: who they are and what they do."
+  - **Relationship line** (not yet run): feed in "first meeting" or "met before" (production does this) so introductions aren't in every visit.
+  - Other question ideas, not run, in Josh's order of interest: **Q-Answer** (imagine the answer first; "intriguing but may not work"), **Q-Character**, **Q-Follow**, **Q-Level**. Pick-the-best-of-three is dropped (Josh: liked least).
+- **Free character prompt**: Production with the frame paragraph in and the shapes out (`~/fuori-frame`, branch `frame-trial`). Josh stopped it 2026-11-29 ("Stop this direction"); discarded.
+
+**Test prompts** (only to run a look; none could ship)
+- **App visit**: "Write the whole conversation, 6 to 8 turns, the character's and the learner's" added to the App prompt so one call returns a whole conversation (`levels-visit3.mts`).
+- **Level asks**: plain questions to the model about what each level needs, and for an example conversation (`levels-ask`, `-teach`, `-simple`, `-example`). Findings only; the model's example conversations were generic tourist-guide scenes with an always-fluent learner.
+- Discarded: the simulated learner and its turn-by-turn visit (`levels-visit`, `levels-visit2`); its prompt was written by Claude and led the model to invent a tourist, so its results are not used.
+
+Rule (Josh, 2026-11-29): any change to Josh's wording, and any choice of character, learner or settings, is listed before a run and marked as Claude's.
