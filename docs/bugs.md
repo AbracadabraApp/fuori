@@ -234,6 +234,12 @@ Padre Augusto, Lucca Duomo (642218df, 2026-11-25, step 3). Wind-down: "Ora devo 
 
 ### B66. A Learn it card for a word that was only explained
 Matteo Fabbri (444edba9, 2026-11-25, step 4): card "Learn it: la facciata". Facciata is the word Josh asked about ("Che cosa significa facciata?"), not a phrase he'd use; the card has no line on why it matters, and its first row is his own question. Learn it is meant for a much-used phrase with its why; a word explained in passing belongs in Vocabulary. The other three cards that night were good (Sergio 9bb475b3, "When you order at the counter"; Alessio a36c2a36, "This or that: A piedi o in bici?"). **Status: open.**
+### B67. Church talk is candles, flowers and altars; art talk is colours; the closing question is "do you like X?"
+Josh, 2026-11-28: "The prompt has issues with candles, flowers and altars for churches. Colors for art. It generates "closed" questions like "do you like the color red?"" Related: B53 (Lupita), B65 (Padre Augusto); the colour question to Matteo (444edba9, 2026-11-25) is the same shape.
+
+**Counted 2026-11-25/26 on fresh Beginner step-1 openings at church places** (`tests/experiments/church-candles.mts`, a look, not a card; rough word matches; Italy's include hidden churches, only 6 of Italy's 36 are playable, all 14 of Mexico's are): candles in 46–48% of openings in both countries (Italy 13/27 and 26/56, Mexico 6/14 and 13/28); flowers in 4–12% (more where candles fall); the life of Christ, gospels and sacraments in none of the 41 first-run openings and none of four 7-turn plays. About three in four Italian church openings (82 of 110) and 13 of 28 Mexican ones close on "Le piace X? / ¿Le gusta X?" ("Do you like this church?", "the marble floor?"). Whole visits in the archive (42 at church places): candles in 54%, flowers 33%, the life of Christ 9%, sacraments 2%.
+What moved it: Lupita's job changed to catechist took her openings from candles in 6 of 7 to 2 of 10; "Catholic Church" before the place's name (with or without the square) took Italy's from 46% to 21–26% and did nothing in Mexico (one look at openings, English words only). Not tried: roles written to carry the place's own story; the question. Chamula's visit (Mariano, dbcd73fe) teaches entry rules (candles, no photos, tickets) in a visitor's voice.
+**Status: open.**
 
 ## Kept: what play says works
 
