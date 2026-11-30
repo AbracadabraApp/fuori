@@ -31,8 +31,10 @@ async function pool<T, R>(items: T[], n: number, fn: (t: T) => Promise<R>): Prom
 
 if (cmd === 'gen') {
   const N = Number(process.env.N ?? 10), STEP = Number(process.env.STEP ?? 3), SEED = process.env.SEED ?? '1';
-  // Every playable place's character, in a fixed shuffled order, so a run is repeatable and spread across cities
-  const all = cities.flatMap((c) => c.places.map((p) => ({ city: c, place: p, ch: characterForVisit(c.id, p.id) }))).filter((x) => x.ch && x.ch.origin === 'generated');
+  // Every character a learner can meet (shown city, shown place), in a fixed shuffled order, so a run is repeatable and
+  // spread across cities. Round 1 drew from hidden ones too: 8 of its 10 Italian characters were never shown (Josh: "Many
+  // characters are not active")
+  const all = cities.filter((c) => !c.hidden).flatMap((c) => c.places.filter((p) => !p.hidden).map((p) => ({ city: c, place: p, ch: characterForVisit(c.id, p.id) }))).filter((x) => x.ch && x.ch.origin === 'generated');
   const picked = all.sort((a, b) => seedOf(`${SEED}|${a.ch!.id}`) - seedOf(`${SEED}|${b.ch!.id}`)).slice(0, N);
   console.log(`${pack.id}: ${picked.length} of ${all.length} characters, step ${STEP}`);
   const trees = await pool(picked, 5, async ({ city, place, ch }) => {
