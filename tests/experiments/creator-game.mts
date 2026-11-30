@@ -1,14 +1,19 @@
 // What the creator loop holds fixed (tests/experiments/creator-loop.mts): the game as Josh set it, 2026-11-30, and the
 // ten characters every round's visits are written for.
 
-/** The six levels as Josh set them (2026-11-30: "Use it"; "Give it to QA and creator"): the creator gets them in the game
- *  facts, and QA checks each visit's turns, language and answers against its level's line */
-export const LEVELS = `  - Level 1: knows almost nothing. A turn is very short: one or two short sentences, then the question. Present tense, the most common words, one idea at a time. Their answers are a few words.
-  - Level 2: knows a little. Short turns; present tense, common words. Their answers are a short sentence.
-  - Level 3: follows simple talk. Short turns, one detail more; present, and what someone did. Their answers are a sentence.
-  - Level 4: follows familiar topics. Short to medium turns; the past comes in. Their answers are a sentence or two.
-  - Level 5: follows most everyday talk. Medium turns; how things were, and plans. Their answers are their own short sentences.
-  - Level 6: familiar with the language. Medium turns, never more than three sentences before their turn; normal everyday speech. Their answers are their own words.`;
+/** The six levels as Josh set them (2026-11-30: "Use it"; "Give it to QA and creator"; the sentence bands later the same
+ *  day): the creator gets them in the game facts; code counts each turn's sentences, QA checks the language and answers */
+export const LEVELS = `  A turn is everything the learner hears before they speak: the reply to their answer, what comes next, and the question. Its length is counted in sentences.
+  - Level 1: knows almost nothing. A turn is 2 to 3 sentences. Present tense, the most common words, one idea at a time. Their answers are a few words.
+  - Level 2: knows a little. A turn is 3 to 4 sentences; present tense, common words. Their answers are a short sentence.
+  - Level 3: follows simple talk. A turn is 4 to 5 sentences; present, and what someone did. Their answers are a sentence.
+  - Level 4: follows familiar topics. A turn is 5 to 6 sentences; the past comes in. Their answers are a sentence or two.
+  - Level 5: follows most everyday talk. A turn is 5 to 6 sentences; how things were, and plans. Their answers are their own short sentences.
+  - Level 6: familiar with the language. A turn is 5 to 6 sentences; normal everyday speech. Their answers are their own words.`;
+
+/** The most sentences a turn may hold at each level (Josh, 2026-11-30: "level 1=2-3 … 3=4-5. Level is ok +/- 1"; 4 to 6
+ *  at 5-6, Claude's numbers, "Use your numbers"): counted by code, the band's top plus one */
+export const MAX_SENTENCES: Record<number, number> = { 1: 4, 2: 5, 3: 6, 4: 7, 5: 7, 6: 7 };
 
 /** The game, which the genius can't change (the level table: Josh, 2026-11-30, "Use it"); also the opening of every visit's instructions, so the lock holds there
  *  ("the evil genius is creating the game. He can't decide just to play the character") */
@@ -31,7 +36,9 @@ export const CAST: [string, string, number][] = [
 /** Josh's goals for a visit, 2026-11-30 ("I'd set goals for length/level;< 3 yes/no; <2 personal questions, no drift on
  *  place; cultural themes"; then where, form and answers: "These are good"). QA checks each visit against them; a round passes when every visit meets every goal */
 export const GOALS = [
-  { id: 'length', goal: "Each turn fits its level: level 1 one or two short sentences before the question, short at 2 and 3, short to medium at 4, medium at 5 and 6, and never more than three sentences before the learner's turn; the language (tenses, words) and the answers fit the level too." },
+  // Length is counted by code (creator-loop.mts, MAX_SENTENCES), not judged: QA judged it unevenly in round 1
+  { id: 'length', goal: "Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.", counted: true },
+  { id: 'language', goal: "The language fits the level: tenses and words, and the answers the learner can say." },
   { id: 'yesno', goal: 'Fewer than 3 questions in the visit that yes or no could answer.' },
   { id: 'personal', goal: "Fewer than 2 questions in the visit about the learner's own life, tastes or habits." },
   { id: 'place', goal: "No drift from the place: the talk stays with this place and the character's world, not general facts about the country." },

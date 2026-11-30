@@ -15,7 +15,7 @@ import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { anthropic, CLAUDE_MODEL, logUsage, replyText } from '@/lib/claude';
 import type { TreeTurn, Sentence } from '@/lib/app-tree';
-import { GAME, GOALS, LEVELS } from './creator-game.mjs';
+import { GAME, GOALS, LEVELS, MAX_SENTENCES } from './creator-game.mjs';
 
 const [folder, roundsArg] = process.argv.slice(2);
 const ROUNDS = Number(roundsArg ?? 1);
@@ -23,6 +23,9 @@ const ROUNDS = Number(roundsArg ?? 1);
 const say = (ss: Sentence[]) => ss.map((s) => `${s.text} (${s.en})`).join(' ');
 const show = (t: { header: string; turns: TreeTurn[]; windDown: TreeTurn }) => [...t.turns, t.windDown].map((turn, i) => `${i === t.turns.length ? 'Goodbye' : `Turn ${i + 1}`}: ${say(turn.say)}${turn.answers.map((a, k) => `\n  The learner could say ${'AB'[k]}: ${a.text} (${a.en}) → ${say(a.reply)}`).join('')}`).join('\n');
 const r = (f: string) => readFileSync(f, 'utf8');
+// What the learner hears before each turn of theirs: the first turn's lines, then the reply to each answer and the next turn
+const heard = (t: { turns: TreeTurn[] }) => [t.turns[0].say, ...t.turns.slice(1).flatMap((turn, i) => t.turns[i].answers.map((a) => [...a.reply, ...turn.say]))].filter(Boolean);
+const judged = GOALS.filter((g) => !('counted' in g));
 const tag = (t: string, name: string) => t.match(new RegExp(`<${name}>([\\s\\S]*?)</${name}>`))?.[1].trim() ?? '';
 
 async function ask(label: string, content: string, maxTokens: number): Promise<string> {
@@ -60,10 +63,16 @@ Then, across all ten, what's good and what's wrong that comes up more than once.
 ${text}`, 32000);
   writeFileSync(join(dir, 'reader.md'), report);
   // QA: each visit against Josh's goals, met or not, with the line that shows it; the round passes when all are met
-  const qaSchema = { type: 'object', additionalProperties: false, required: ['visits'], properties: { visits: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['visit', 'checks'], properties: { visit: { type: 'string' }, checks: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['goal', 'met', 'count', 'quote'], properties: { goal: { type: 'string', enum: GOALS.map((g) => g.id) }, met: { type: 'boolean' }, count: { type: 'integer' }, quote: { type: 'string' } } } } } } } } };
-  const qaRes = await anthropic.messages.create({ model: CLAUDE_MODEL, max_tokens: 32000, messages: [{ role: 'user', content: `You check visits from a spoken game for learning a country's language and culture against the designer's goals. For every visit (named by its heading) and every goal, say whether the visit meets it; for the counting goals give the count; quote the line that shows it (for a goal not met, the worst line). Judge by the goal alone; for length, judge each visit by its level's line below.\n\n# Goals\n${GOALS.map((g) => `- ${g.id}: ${g.goal}`).join('\n')}\n\n# The levels\n${LEVELS}\n\n# The visits\n${text}` }], output_config: { format: { type: 'json_schema', schema: qaSchema } } } as Parameters<typeof anthropic.messages.create>[0], { timeout: 900_000 }) as Parameters<typeof logUsage>[1] & Parameters<typeof replyText>[0];
+  const qaSchema = { type: 'object', additionalProperties: false, required: ['visits'], properties: { visits: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['visit', 'checks'], properties: { visit: { type: 'string' }, checks: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['goal', 'met', 'count', 'quote'], properties: { goal: { type: 'string', enum: judged.map((g) => g.id) }, met: { type: 'boolean' }, count: { type: 'integer' }, quote: { type: 'string' } } } } } } } } };
+  const qaRes = await anthropic.messages.create({ model: CLAUDE_MODEL, max_tokens: 32000, messages: [{ role: 'user', content: `You check visits from a spoken game for learning a country's language and culture against the designer's goals. For every visit (named by its heading) and every goal, say whether the visit meets it; for the counting goals give the count; quote the line that shows it (for a goal not met, the worst line). Judge by the goal alone; for language, judge each visit by its level's line below.\n\n# Goals\n${judged.map((g) => `- ${g.id}: ${g.goal}`).join('\n')}\n\n# The levels\n${LEVELS}\n\n# The visits\n${text}` }], output_config: { format: { type: 'json_schema', schema: qaSchema } } } as Parameters<typeof anthropic.messages.create>[0], { timeout: 900_000 }) as Parameters<typeof logUsage>[1] & Parameters<typeof replyText>[0];
   logUsage('creator-loop-qa', qaRes);
   const qa = JSON.parse(replyText(qaRes)) as { visits: { visit: string; checks: { goal: string; met: boolean; count: number; quote: string }[] }[] };
+  // Length by code: the longest turn against the level's limit, the band's top plus one (MAX_SENTENCES)
+  if (qa.visits.length !== visits.length) throw new Error(`QA returned ${qa.visits.length} visits for ${visits.length}`);
+  qa.visits.forEach((q, i) => {
+    const v = visits[i], longest = heard(v.tree).sort((a, b) => b.length - a.length)[0] ?? [];
+    q.checks.unshift({ goal: 'length', met: longest.length <= MAX_SENTENCES[v.level], count: longest.length, quote: `${longest.length} sentences, limit ${MAX_SENTENCES[v.level]}: ${longest.map((x) => x.text).join(' ')}` });
+  });
   writeFileSync(join(dir, 'qa.json'), JSON.stringify(qa, null, 1));
   const missed = qa.visits.flatMap((v) => v.checks.filter((c) => !c.met).map((c) => `${v.visit}: ${c.goal}${c.count ? ` (${c.count})` : ''}: "${c.quote}"`));
   const qaText = `QA against the designer's goals: ${missed.length ? `${missed.length} goals missed` : 'every visit met every goal'}.\n${GOALS.map((g) => `- ${g.id} (${g.goal}): met in ${qa.visits.filter((v) => v.checks.find((c) => c.goal === g.id)?.met).length} of ${qa.visits.length}`).join('\n')}${missed.length ? `\nMissed:\n${missed.map((m) => `- ${m}`).join('\n')}` : ''}`;
