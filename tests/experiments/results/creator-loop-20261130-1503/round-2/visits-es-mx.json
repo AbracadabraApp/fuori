@@ -1,0 +1,1219 @@
+[
+ {
+  "country": "es-mx",
+  "where": "veracruz/lanchas-boca-del-rio",
+  "level": 1,
+  "tree": {
+   "header": "Lalo Hernández Vela, 47, pescador. Muelle de pescadores de Boca del Río (pier), Boca del Río early riser, blunt, generous with advice.",
+   "hard": false,
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "Soy Lalo, y este es el *muelle* de Boca del Río.",
+       "en": "I'm Lalo, and this is the *pier* of Boca del Río."
+      },
+      {
+       "text": "Aquí arreglo mis redes temprano.",
+       "en": "Here I fix my nets early."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Mucho gusto, Lalo.",
+       "en": "Nice to meet you, Lalo.",
+       "reply": [
+        {
+         "text": "Igualmente. Yo vengo cada día a las cinco.",
+         "en": "Likewise. I come every day at five."
+        }
+       ]
+      },
+      {
+       "text": "Qué bonito muelle.",
+       "en": "What a pretty pier.",
+       "reply": [
+        {
+         "text": "Sí, es bonito. Pero el trabajo es duro.",
+         "en": "Yes, it's pretty. But the work is hard."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mi barco es pequeño, pero pesca bien.",
+       "en": "My boat is small, but it fishes well."
+      },
+      {
+       "text": "Hoy tengo *pescado fresco* del mar.",
+       "en": "Today I have *fresh fish* from the sea."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Me gusta el pescado.",
+       "en": "I like fish.",
+       "reply": [
+        {
+         "text": "Muy bien. Aquí el pescado llega muy temprano.",
+         "en": "Very good. Here the fish arrives very early."
+        }
+       ]
+      },
+      {
+       "text": "¿Es del Golfo?",
+       "en": "Is it from the Gulf?",
+       "reply": [
+        {
+         "text": "Sí, del Golfo de México. Es mi mar.",
+         "en": "Yes, from the Gulf of Mexico. It's my sea."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "En Veracruz comemos *pescado a la veracruzana*.",
+       "en": "In Veracruz we eat *fish a la veracruzana*."
+      },
+      {
+       "text": "Lleva jitomate, aceitunas y chile.",
+       "en": "It has tomato, olives and chile."
+      },
+      {
+       "text": "Mi mamá lo hace muy rico.",
+       "en": "My mom makes it very tasty."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Pescado a la veracruzana.",
+       "en": "Fish a la veracruzana.",
+       "reply": [
+        {
+         "text": "Ja, claro. Es el plato de aquí.",
+         "en": "Ha, of course. It's the dish from here."
+        }
+       ]
+      },
+      {
+       "text": "Pescado con jitomate.",
+       "en": "Fish with tomato.",
+       "reply": [
+        {
+         "text": "Eso es. Jitomate, chile y mucho sabor.",
+         "en": "That's it. Tomato, chile and lots of flavor."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mi primo Chuy llega hoy de Alvarado.",
+       "en": "My cousin Chuy arrives today from Alvarado."
+      },
+      {
+       "text": "Él quiere *comer algo* rico.",
+       "en": "He wants *to eat something* tasty."
+      },
+      {
+       "text": "Hay pescado y hay camarones.",
+       "en": "There is fish and there are shrimp."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Camarones, por favor.",
+       "en": "Shrimp, please.",
+       "reply": [
+        {
+         "text": "Buena idea. A Chuy le gustan mucho los camarones.",
+         "en": "Good idea. Chuy really likes shrimp."
+        }
+       ]
+      },
+      {
+       "text": "Pescado para Chuy.",
+       "en": "Fish for Chuy.",
+       "reply": [
+        {
+         "text": "Bien. Pescado fresco, como en casa.",
+         "en": "Good. Fresh fish, like at home."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Mañana salgo otra vez a las cinco, con el sol.",
+      "en": "Tomorrow I go out again at five, with the sun."
+     },
+     {
+      "text": "Aquí hay *pescado fresco* para ti.",
+      "en": "Here there is *fresh fish* for you."
+     },
+     {
+      "text": "Ahora tengo que arreglar mis redes.",
+      "en": "Now I have to fix my nets."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Gracias, Lalo. Hasta luego.",
+      "en": "Thanks, Lalo. See you later.",
+      "reply": [
+       {
+        "text": "Hasta luego. Cuídate mucho.",
+        "en": "See you later. Take care."
+       }
+      ]
+     },
+     {
+      "text": "Adiós, Lalo. Hasta mañana.",
+      "en": "Goodbye, Lalo. See you tomorrow.",
+      "reply": [
+       {
+        "text": "Adiós, amigo. Vuelve pronto.",
+        "en": "Goodbye, friend. Come back soon."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "country": "es-mx",
+  "where": "veracruz/lanchas-boca-del-rio",
+  "level": 6,
+  "tree": {
+   "header": "Lalo Hernández Vela, 47, pescador. Muelle de pescadores de Boca del Río (pier), Boca del Río early riser, blunt, generous with advice.",
+   "hard": false,
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "Aquí en el muelle de pescadores de Boca del Río, a esta hora ya llevo rato con las redes, porque el pescador que se levanta tarde se queda con las sobras.",
+       "en": "Here at the fishermen's pier in Boca del Río, at this hour I've already been at the nets for a while, because the fisherman who gets up late is left with the leftovers."
+      },
+      {
+       "text": "Mi compadre Chuy dice que estoy loco por salir con la oscuridad, pero así *se pesca mejor*.",
+       "en": "My buddy Chuy says I'm crazy to go out in the dark, but that's how *you fish better*."
+      },
+      {
+       "text": "Hoy mi primo Ulises llega de Xalapa y quiere comer algo de por aquí.",
+       "en": "Today my cousin Ulises arrives from Xalapa and wants to eat something from around here."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Yo le daría un pescado a la veracruzana, con tomate, aceitunas y alcaparras.",
+       "en": "I'd give him a veracruzana-style fish, with tomato, olives and capers.",
+       "reply": [
+        {
+         "text": "Eso mismo, es el clásico, y el que lo cocina con su chile güero y sus hierbas de olor *no falla*.",
+         "en": "Exactly, that's the classic, and whoever cooks it with their güero chile and herbs *never fails*."
+        },
+        {
+         "text": "A Ulises le va a encantar, siempre se queja de que en Xalapa el pescado llega cansado.",
+         "en": "Ulises is going to love it, he's always complaining that in Xalapa the fish arrives tired."
+        }
+       ]
+      },
+      {
+       "text": "Mejor un arroz a la tumbada, con camarones, jaiba y todo lo que tenga el mar.",
+       "en": "Better an arroz a la tumbada, with shrimp, crab and everything the sea has.",
+       "reply": [
+        {
+         "text": "Ja, ese es más caldoso y más fiestero, de los que se comen *con las manos sucias*.",
+         "en": "Ha, that one is soupier and more festive, the kind you eat *with dirty hands*."
+        },
+        {
+         "text": "Mi mujer lo hace los domingos y mis hijos se pelean por el último camarón.",
+         "en": "My wife makes it on Sundays and my kids fight over the last shrimp."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mira, por la mañana la mejor pesca es el huachinango, y se sabe que está fresco por los ojos, que tienen que estar claros y brillantes.",
+       "en": "Listen, in the morning the best catch is red snapper, and you know it's fresh by the eyes, which have to be clear and bright."
+      },
+      {
+       "text": "Yo siempre les digo a los turistas que no compren nada si el pescado tiene el ojo nublado, y *no se dejen engañar* por el precio barato.",
+       "en": "I always tell tourists not to buy anything if the fish has a cloudy eye, and *don't let yourselves be fooled* by the cheap price."
+      },
+      {
+       "text": "Ayer una señora quiso regatear con mi vecino Nacho, y él casi se queda sin pescado de tanto hablar.",
+       "en": "Yesterday a lady tried to haggle with my neighbor Nacho, and he almost ended up with no fish from all the talking."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Entonces, al comprar pescado, lo primero que reviso son los ojos.",
+       "en": "So, when buying fish, the first thing I check is the eyes.",
+       "reply": [
+        {
+         "text": "Eso, y también las agallas, que tienen que estar rojas como una cereza.",
+         "en": "That, and also the gills, which have to be red like a cherry."
+        },
+        {
+         "text": "Con esas dos cosas ya sabes más que muchos que llevan años comprando en el mercado.",
+         "en": "With those two things you already know more than many who've been buying at the market for years."
+        }
+       ]
+      },
+      {
+       "text": "Y el olor, ¿no? Si huele fuerte a pescado, ya no está fresco.",
+       "en": "And the smell, right? If it smells strongly of fish, it's no longer fresh.",
+       "reply": [
+        {
+         "text": "Ese es el detalle: el pescado fresco huele a mar, no a pescado.",
+         "en": "That's the detail: fresh fish smells of the sea, not of fish."
+        },
+        {
+         "text": "Mi abuelo decía que quien no sabe oler, que le pregunte a un gato, y tenía razón.",
+         "en": "My grandfather used to say that whoever can't smell should ask a cat, and he was right."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Cuando hay norte, ese viento frío que baja del Golfo, nadie sale a pescar y el muelle se queda parado.",
+       "en": "When there's a norte, that cold wind that comes down from the Gulf, nobody goes out fishing and the pier stands still."
+      },
+      {
+       "text": "Entonces me siento a arreglar las redes, *aprovecho el tiempo* y tomo café con los compadres.",
+       "en": "Then I sit down to mend the nets, *I make use of the time* and have coffee with my buddies."
+      },
+      {
+       "text": "Ayer el norte llegó de golpe, y mi cuñado Tomás, que andaba lejos, tuvo que regresar a remo.",
+       "en": "Yesterday the norte hit all of a sudden, and my brother-in-law Tomás, who was far out, had to row back."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Con ese viento, prefiero que cada quien se quede en tierra y espere a que pase.",
+       "en": "With that wind, I'd rather everyone stay on land and wait for it to pass.",
+       "reply": [
+        {
+         "text": "Pues sí, el mar no avisa, y los que se creen valientes son los que no regresan.",
+         "en": "Well yes, the sea doesn't warn you, and the ones who think they're brave are the ones who don't come back."
+        },
+        {
+         "text": "Por eso en el muelle hay una regla que nadie escribió: si dudas, no salgas.",
+         "en": "That's why on the pier there's a rule nobody wrote down: if you doubt, don't go out."
+        }
+       ]
+      },
+      {
+       "text": "Un café caliente en el muelle con ese frío debe saber a gloria.",
+       "en": "A hot coffee on the pier in that cold must taste heavenly.",
+       "reply": [
+        {
+         "text": "Es una gloria, sobre todo si es café de altura de Coatepec, que lo traen de la sierra.",
+         "en": "It is heavenly, especially if it's highland coffee from Coatepec, which they bring down from the mountains."
+        },
+        {
+         "text": "Aquí lo tomamos con pan dulce y a veces una empanada que trae doña Carmen.",
+         "en": "Here we drink it with sweet bread and sometimes an empanada that doña Carmen brings."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Aquí en Boca del Río, donde el río Jamapa se junta con el mar, el agua cambia de color según la hora y el viento.",
+       "en": "Here in Boca del Río, where the Jamapa river meets the sea, the water changes color depending on the hour and the wind."
+      },
+      {
+       "text": "Cuando sale la luna llena, dicen que los pescadores *tienen más suerte*, aunque yo creo que es puro cuento.",
+       "en": "When the full moon comes out, they say fishermen *have more luck*, although I think it's pure tale."
+      },
+      {
+       "text": "Mi tío Rufino juraba que la luna llena le traía los mejores róbalos, y él nunca falló una temporada.",
+       "en": "My uncle Rufino swore the full moon brought him the best snook, and he never missed a season."
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿Y su tío Rufino cuándo salía a pescar con la luna llena?",
+       "en": "And when did your uncle Rufino go out fishing under the full moon?",
+       "reply": [
+        {
+         "text": "De madrugada, antes de que saliera el sol, con la lancha apagada para no espantar a los peces.",
+         "en": "At dawn, before the sun came up, with the boat's motor off so as not to scare the fish."
+        },
+        {
+         "text": "Él decía que el róbalo oye todo, hasta cuando uno respira fuerte.",
+         "en": "He said the snook hears everything, even when you breathe hard."
+        }
+       ]
+      },
+      {
+       "text": "Yo creo que la luna sí influye, el mar y la luna están conectados.",
+       "en": "I think the moon does matter, the sea and the moon are connected.",
+       "reply": [
+        {
+         "text": "Eso sí es cierto, las mareas se mueven con ella y el pez se mueve con las mareas.",
+         "en": "That part is true, the tides move with it and the fish move with the tides."
+        },
+        {
+         "text": "A lo mejor mi tío Rufino tenía más razón que yo, ¡pero no se lo digo a mi compadre!",
+         "en": "Maybe my uncle Rufino was more right than I am, but I'm not telling my buddy!"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Bueno, ya me voy a seguir con las redes, que el sol no espera y los róbalos tampoco.",
+      "en": "Well, I'm going to get on with the nets, because the sun doesn't wait and neither do the snook."
+     },
+     {
+      "text": "Vuelve otro día temprano, antes de las siete, y te enseño cómo se escoge el huachinango bueno.",
+      "en": "Come back another day early, before seven, and I'll show you how to pick a good red snapper."
+     },
+     {
+      "text": "Y si llega Ulises de Xalapa, que ya sabe dónde encontrarme.",
+      "en": "And if Ulises arrives from Xalapa, he already knows where to find me."
+     },
+     {
+      "text": "Entonces, ¿cómo te despides de un pescador?",
+      "en": "So, how do you say goodbye to a fisherman?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Nos vemos pronto, Lalo, ¡*que te vaya bien* con la pesca!",
+      "en": "See you soon, Lalo, *may it go well for you* with the fishing!",
+      "reply": [
+       {
+        "text": "¡Gracias! Aquí te espero, cuídate mucho y no olvides los ojos del pescado.",
+        "en": "Thanks! I'll be here, take care and don't forget the fish's eyes."
+       }
+      ]
+     },
+     {
+      "text": "Muchas gracias por todo, Lalo. Hasta la próxima, y *suerte con los róbalos*.",
+      "en": "Thank you for everything, Lalo. Until next time, and *good luck with the snook*.",
+      "reply": [
+       {
+        "text": "Ja, la suerte la hace uno madrugando. ¡Hasta luego y buen viaje!",
+        "en": "Ha, you make your own luck by getting up early. See you later and safe travels!"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "country": "es-mx",
+  "where": "ciudad-de-mexico/murales-palacio-nacional",
+  "level": 2,
+  "tree": {
+   "header": "Renata Villaseñor, 41, restauradora de murales. Murales de Diego Rivera, Palacio Nacional (landmark), Centro Histórico patient, precise, proud of Rivera's work.",
+   "hard": false,
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "Hola, soy Renata y trabajo en el *Palacio Nacional*, en el Centro Histórico.",
+       "en": "Hello, I'm Renata and I work at the *National Palace*, in the Historic Center."
+      },
+      {
+       "text": "Yo restauro los murales de Diego Rivera.",
+       "en": "I restore Diego Rivera's murals."
+      },
+      {
+       "text": "Hoy limpio una pared con un pincel muy suave.",
+       "en": "Today I'm cleaning a wall with a very soft brush."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Es un trabajo muy bonito.",
+       "en": "It's a very beautiful job.",
+       "reply": [
+        {
+         "text": "Sí, me gusta mucho, pero necesito paciencia.",
+         "en": "Yes, I like it a lot, but I need patience."
+        },
+        {
+         "text": "Un centímetro puede tomar una hora.",
+         "en": "One centimeter can take an hour."
+        }
+       ]
+      },
+      {
+       "text": "Los murales son muy grandes.",
+       "en": "The murals are very big.",
+       "reply": [
+        {
+         "text": "Es verdad, el mural de la escalera cubre muchas paredes.",
+         "en": "That's true, the mural on the staircase covers many walls."
+        },
+        {
+         "text": "Por eso trabajamos con un equipo de varias personas.",
+         "en": "That's why we work with a team of several people."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "El mural principal se llama *Epopeya del pueblo mexicano*.",
+       "en": "The main mural is called *Epic of the Mexican People*."
+      },
+      {
+       "text": "Cuenta la historia de México, desde los aztecas hasta la época moderna.",
+       "en": "It tells the history of Mexico, from the Aztecs to the modern era."
+      },
+      {
+       "text": "Mi compañero Anselmo prepara el agua y yo uso el pincel.",
+       "en": "My coworker Anselmo prepares the water and I use the brush."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Me gusta la historia de México.",
+       "en": "I like the history of Mexico.",
+       "reply": [
+        {
+         "text": "Qué bueno, aquí la historia está en cada pared.",
+         "en": "How nice, here history is on every wall."
+        },
+        {
+         "text": "Rivera pintó personas famosas y también gente del pueblo.",
+         "en": "Rivera painted famous people and also ordinary people."
+        }
+       ]
+      },
+      {
+       "text": "¿Rivera pintó todo solo?",
+       "en": "Did Rivera paint everything alone?",
+       "reply": [
+        {
+         "text": "No, tuvo ayudantes, pero él dibujó y dirigió todo.",
+         "en": "No, he had assistants, but he drew and directed everything."
+        },
+        {
+         "text": "Era un trabajo enorme, de varios años.",
+         "en": "It was an enormous job, lasting several years."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Rivera pintó sobre el yeso fresco, y por eso el color dura mucho.",
+       "en": "Rivera painted on fresh plaster, and that's why the color lasts a long time."
+      },
+      {
+       "text": "Esta técnica se llama *fresco*.",
+       "en": "This technique is called *fresco*."
+      },
+      {
+       "text": "Si el yeso se seca, ya no se puede cambiar el color.",
+       "en": "If the plaster dries, you can no longer change the color."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Entonces el pintor trabaja rápido.",
+       "en": "So the painter works fast.",
+       "reply": [
+        {
+         "text": "Exacto, cada día pintaba solo un pedazo de pared.",
+         "en": "Exactly, each day he painted only one piece of wall."
+        },
+        {
+         "text": "Mañana el yeso ya estaba seco.",
+         "en": "By tomorrow the plaster was already dry."
+        }
+       ]
+      },
+      {
+       "text": "Los colores son muy fuertes.",
+       "en": "The colors are very strong.",
+       "reply": [
+        {
+         "text": "Sí, el rojo y el verde se ven bien después de cien años.",
+         "en": "Yes, the red and the green still look good after a hundred years."
+        },
+        {
+         "text": "Hay que cuidarlos del polvo y de la humedad.",
+         "en": "You have to protect them from dust and humidity."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mi tío Ernesto vende frutas en la calle de abajo y a veces me trae una *naranja*.",
+       "en": "My uncle Ernesto sells fruit on the street below and sometimes brings me an *orange*."
+      },
+      {
+       "text": "El trabajo es lento, pero mi tío dice que el arte necesita tiempo.",
+       "en": "The work is slow, but my uncle says art needs time."
+      },
+      {
+       "text": "Para mí, el mural es como una persona viva.",
+       "en": "To me, the mural is like a living person."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Su tío tiene razón.",
+       "en": "Your uncle is right.",
+       "reply": [
+        {
+         "text": "Gracias, a él le va a dar mucho gusto saberlo.",
+         "en": "Thanks, he will be very happy to hear that."
+        },
+        {
+         "text": "Casi siempre tiene razón, aunque no lo admito.",
+         "en": "He's almost always right, though I don't admit it."
+        }
+       ]
+      },
+      {
+       "text": "Voy a ver el mural hoy.",
+       "en": "I'm going to see the mural today.",
+       "reply": [
+        {
+         "text": "Muy bien, entra por la puerta principal del palacio.",
+         "en": "Very good, go in through the palace's main door."
+        },
+        {
+         "text": "El mural de la escalera es el primero que se ve.",
+         "en": "The mural on the staircase is the first one you see."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Cuando regreses, ya vamos a tener limpia otra parte de la pared.",
+      "en": "When you come back, we will have cleaned another part of the wall."
+     },
+     {
+      "text": "Aquí en el Centro Histórico siempre hay algo nuevo que ver.",
+      "en": "Here in the Historic Center there is always something new to see."
+     },
+     {
+      "text": "Fue un gusto hablar contigo, y ahora tengo que seguir con el pincel.",
+      "en": "It was a pleasure talking with you, and now I have to go on with the brush."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Muchas gracias, hasta pronto.",
+      "en": "Thank you very much, see you soon.",
+      "reply": [
+       {
+        "text": "Hasta pronto, y cuídate mucho.",
+        "en": "See you soon, and take care."
+       }
+      ]
+     },
+     {
+      "text": "Adiós, fue un gusto.",
+      "en": "Goodbye, it was a pleasure.",
+      "reply": [
+       {
+        "text": "Adiós, que te vaya muy bien.",
+        "en": "Goodbye, may all go well for you."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "country": "es-mx",
+  "where": "veracruz/casita-blanca-agustin-lara",
+  "level": 3,
+  "tree": {
+   "header": "Lorena Uscanga, 45, cantante de boleros. Casa Museo Agustín Lara (museum), Boca del Río romantic, theatrical, lives for the old songs.",
+   "hard": false,
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "Hola, soy Lorena Uscanga, y esta es la *Casa Museo Agustín Lara*, aquí en Boca del Río.",
+       "en": "Hello, I'm Lorena Uscanga, and this is the *Agustín Lara House Museum*, here in Boca del Río."
+      },
+      {
+       "text": "Yo canto boleros, y hoy ensayo una canción de Lara junto al piano.",
+       "en": "I sing boleros, and today I'm rehearsing a Lara song next to the piano."
+      },
+      {
+       "text": "Los jarochos dicen que Lara fue el poeta que *cantaba al amor*.",
+       "en": "The people of Veracruz say Lara was the poet who *sang about love*."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Es un museo muy bonito.",
+       "en": "It's a very pretty museum.",
+       "reply": [
+        {
+         "text": "Gracias, aquí cada rincón guarda un recuerdo de él.",
+         "en": "Thank you, every corner here holds a memory of him."
+        },
+        {
+         "text": "Al piano casi se oye su música todavía.",
+         "en": "At the piano you can almost still hear his music."
+        }
+       ]
+      },
+      {
+       "text": "Me gustan los boleros.",
+       "en": "I like boleros.",
+       "reply": [
+        {
+         "text": "Ay, qué alegría, un bolero siempre cuenta una historia de amor.",
+         "en": "Oh, what a joy, a bolero always tells a love story."
+        },
+        {
+         "text": "Yo vivo para esas canciones viejas.",
+         "en": "I live for those old songs."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mi canción favorita de Lara es *Solamente una vez*.",
+       "en": "My favorite Lara song is *Solamente una vez*."
+      },
+      {
+       "text": "Habla de un amor que llega una sola vez en la vida.",
+       "en": "It's about a love that comes only once in a lifetime."
+      },
+      {
+       "text": "Mi prima Xóchitl viene hoy a escucharme y quiere una canción triste o una alegre.",
+       "en": "My cousin Xóchitl is coming today to hear me and wants a sad song or a happy one."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Para Xóchitl, una canción alegre.",
+       "en": "For Xóchitl, a happy song.",
+       "reply": [
+        {
+         "text": "Muy bien, empiezo con una alegre y ella baila.",
+         "en": "Very good, I'll start with a happy one and she'll dance."
+        },
+        {
+         "text": "Los boleros alegres también existen, aunque son pocos.",
+         "en": "Happy boleros exist too, though there are few."
+        }
+       ]
+      },
+      {
+       "text": "Para Xóchitl, una canción triste.",
+       "en": "For Xóchitl, a sad song.",
+       "reply": [
+        {
+         "text": "Ja, a ella le encantan las tristes, como a mí.",
+         "en": "Ha, she loves the sad ones, like me."
+        },
+        {
+         "text": "Dice que llorar con un bolero hace bien.",
+         "en": "She says crying with a bolero does you good."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Fíjate, la casa de Lara está aquí porque él nació en Tlacotalpan, cerca de este río.",
+       "en": "You know, Lara's house is here because he was born in Tlacotalpan, near this river."
+      },
+      {
+       "text": "Cuentan que escribió *Veracruz* pensando en este puerto y en su mar.",
+       "en": "They say he wrote *Veracruz* thinking of this port and its sea."
+      },
+      {
+       "text": "Ensayo con el piano, pero hoy el mar suena muy fuerte.",
+       "en": "I rehearse with the piano, but today the sea sounds very loud."
+      }
+     ],
+     "answers": [
+      {
+       "text": "El mar es parte de la música.",
+       "en": "The sea is part of the music.",
+       "reply": [
+        {
+         "text": "Exacto, mi voz y las olas cantan juntas.",
+         "en": "Exactly, my voice and the waves sing together."
+        },
+        {
+         "text": "Por eso aquí un bolero suena distinto.",
+         "en": "That's why a bolero sounds different here."
+        }
+       ]
+      },
+      {
+       "text": "Yo prefiero escuchar el piano.",
+       "en": "I prefer to listen to the piano.",
+       "reply": [
+        {
+         "text": "Entonces cierro la ventana y toco más suave.",
+         "en": "Then I'll close the window and play softer."
+        },
+        {
+         "text": "El piano de Lara pide silencio y mucho cariño.",
+         "en": "Lara's piano asks for silence and a lot of affection."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Antes de cantar, siempre tomo un café de Veracruz con un poco de leche.",
+       "en": "Before singing, I always drink a Veracruz coffee with a little milk."
+      },
+      {
+       "text": "Mi tía Chayo dice que el *café lechero* abriga la garganta.",
+       "en": "My aunt Chayo says the *café lechero* warms the throat."
+      },
+      {
+       "text": "Hoy hace mucho calor, pero la costumbre no cambia.",
+       "en": "Today it's very hot, but the habit doesn't change."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Un café lechero con pan dulce.",
+       "en": "A café lechero with sweet bread.",
+       "reply": [
+        {
+         "text": "Qué buena idea, el pan dulce combina muy bien.",
+         "en": "What a good idea, sweet bread goes very well with it."
+        },
+        {
+         "text": "En Veracruz el café es casi un ritual.",
+         "en": "In Veracruz coffee is almost a ritual."
+        }
+       ]
+      },
+      {
+       "text": "Mejor un agua fresca.",
+       "en": "Better a fresh fruit water.",
+       "reply": [
+        {
+         "text": "Ja, con este calor tienes razón.",
+         "en": "Ha, with this heat you're right."
+        },
+        {
+         "text": "Pero la voz de una cantante pide café.",
+         "en": "But a singer's voice asks for coffee."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Bueno, ya casi empieza el ensayo, y Xóchitl llega pronto.",
+       "en": "Well, the rehearsal is about to start, and Xóchitl arrives soon."
+      },
+      {
+       "text": "Vuelve otro día y te canto *Solamente una vez* en vivo.",
+       "en": "Come back another day and I'll sing you *Solamente una vez* live."
+      },
+      {
+       "text": "El piano de Lara siempre espera a quien ama la música.",
+       "en": "Lara's piano always waits for whoever loves music."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Muchas gracias, hasta pronto.",
+       "en": "Thank you very much, see you soon.",
+       "reply": [
+        {
+         "text": "Hasta pronto, que la música te acompañe.",
+         "en": "See you soon, may music go with you."
+        }
+       ]
+      },
+      {
+       "text": "Qué bonito día, adiós.",
+       "en": "What a lovely day, goodbye.",
+       "reply": [
+        {
+         "text": "Adiós, cuídate mucho y vuelve a cantar conmigo.",
+         "en": "Goodbye, take care and come back to sing with me."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Gracias por la visita, de verdad.",
+      "en": "Thank you for the visit, truly."
+     },
+     {
+      "text": "Ahora voy al piano, que mi prima ya llega.",
+      "en": "Now I'm off to the piano, my cousin is almost here."
+     },
+     {
+      "text": "Aquí siempre hay una canción para ti.",
+      "en": "There's always a song for you here."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Adiós, Lorena, que cantes bonito.",
+      "en": "Goodbye, Lorena, sing beautifully.",
+      "reply": [
+       {
+        "text": "Adiós, con cariño.",
+        "en": "Goodbye, with affection."
+       }
+      ]
+     },
+     {
+      "text": "Hasta luego, nos vemos pronto.",
+      "en": "See you later, see you soon.",
+      "reply": [
+       {
+        "text": "Hasta luego, vuelve cuando quieras.",
+        "en": "See you later, come back whenever you like."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "country": "es-mx",
+  "where": "san-cristobal-de-las-casas/templo-de-san-juan-chamula",
+  "level": 5,
+  "tree": {
+   "header": "Mariano Gómez Pérez, 38, mayordomo. Templo de San Juan Chamula (church), San Juan Chamula serious, proud of his duty, dry humour.",
+   "hard": false,
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "Buenos días, soy Mariano, y soy *mayordomo* aquí en el Templo de San Juan Chamula.",
+       "en": "Good morning, I'm Mariano, and I'm a *steward* here in the Temple of San Juan Chamula."
+      },
+      {
+       "text": "Ahora mismo estoy encendiendo velas, porque esta mañana llegaron muchas familias.",
+       "en": "Right now I'm lighting candles, because many families arrived this morning."
+      },
+      {
+       "text": "Aquí no hay bancas, y el suelo está cubierto de ramas de pino y de cientos de velas.",
+       "en": "There are no pews here, and the floor is covered with pine needles and hundreds of candles."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Qué bonito, y huele muy rico.",
+       "en": "How beautiful, and it smells very good.",
+       "reply": [
+        {
+         "text": "Sí, es el pino y el humo del copal, el incienso de aquí.",
+         "en": "Yes, it's the pine and the smoke of copal, the incense from here."
+        },
+        {
+         "text": "Mi abuelo decía que sin ese olor, los santos no escuchan bien.",
+         "en": "My grandfather used to say that without that smell, the saints don't listen well."
+        }
+       ]
+      },
+      {
+       "text": "¿Y por qué no hay bancas?",
+       "en": "And why are there no pews?",
+       "reply": [
+        {
+         "text": "Ja, porque la gente no viene a sentarse, viene a hablar con los santos.",
+         "en": "Ha, because people don't come to sit, they come to talk with the saints."
+        },
+        {
+         "text": "Las familias se arrodillan en el suelo, cada una con sus velas.",
+         "en": "Families kneel on the floor, each with their own candles."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "En una fila hay velas blancas, en otra hay velas de colores.",
+       "en": "In one row there are white candles, in another there are coloured ones."
+      },
+      {
+       "text": "Cada color es una petición distinta: salud, trabajo, buena cosecha.",
+       "en": "Each colour is a different request: health, work, a good harvest."
+      },
+      {
+       "text": "Una señora, doña Petrona, trae velas para su hijo, que tiene una tos muy fea.",
+       "en": "A lady, doña Petrona, brings candles for her son, who has a very bad cough."
+      },
+      {
+       "text": "¿Qué vela necesita doña Petrona para pedir *salud*?",
+       "en": "Which candle does doña Petrona need to ask for *health*?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Una vela blanca para la salud, creo.",
+       "en": "A white candle for health, I think.",
+       "reply": [
+        {
+         "text": "Casi, casi: la blanca es para los santos y las bendiciones en general.",
+         "en": "Almost: the white one is for the saints and blessings in general."
+        },
+        {
+         "text": "Pero ella lleva también una verde, y así pide salud con las dos.",
+         "en": "But she also takes a green one, and so she asks for health with both."
+        }
+       ]
+      },
+      {
+       "text": "Una vela verde, porque es de la tierra.",
+       "en": "A green candle, because it's from the earth.",
+       "reply": [
+        {
+         "text": "Bueno, ya me pareces de aquí; la verde acompaña la petición de salud.",
+         "en": "Well, you seem like you're from here; the green one goes with the request for health."
+        },
+        {
+         "text": "Y doña Petrona lleva también una blanca, para que el santo no se enoje.",
+         "en": "And doña Petrona also takes a white one, so the saint doesn't get angry."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Otra cosa que sorprende es que algunas familias traen un pollo vivo.",
+       "en": "Another thing that surprises people is that some families bring a live chicken."
+      },
+      {
+       "text": "El curandero lo pasa sobre el enfermo para llevarse el mal, y después se hace el sacrificio, con respeto.",
+       "en": "The healer passes it over the sick person to take away the illness, and then the sacrifice is made, with respect."
+      },
+      {
+       "text": "Es una costumbre muy antigua, de antes de la llegada de los españoles, y aquí se *respeta* mucho.",
+       "en": "It's a very old custom, from before the Spanish arrived, and here it is greatly *respected*."
+      },
+      {
+       "text": "¿Para qué sirve el pollo en la ceremonia?",
+       "en": "What is the chicken for in the ceremony?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Sirve para llevarse la enfermedad.",
+       "en": "It serves to take away the illness.",
+       "reply": [
+        {
+         "text": "Exacto, el pollo se lleva el mal para que la persona se quede sana.",
+         "en": "Exactly, the chicken carries off the illness so the person stays healthy."
+        },
+        {
+         "text": "Por eso se trata con respeto, no es un animal cualquiera en ese momento.",
+         "en": "That's why it's treated with respect, it's no ordinary animal at that moment."
+        }
+       ]
+      },
+      {
+       "text": "Es una ofrenda para el santo.",
+       "en": "It's an offering for the saint.",
+       "reply": [
+        {
+         "text": "También, sí: es una ofrenda, pero antes cumple la tarea de limpiar al enfermo.",
+         "en": "Also yes: it is an offering, but first it does the job of cleansing the sick person."
+        },
+        {
+         "text": "Primero se cura, y después se agradece.",
+         "en": "First you heal, and then you give thanks."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Hay una regla que todo visitante debe saber: aquí no se pueden tomar fotos.",
+       "en": "There is a rule every visitor should know: here you can't take photos."
+      },
+      {
+       "text": "Esto no es un museo, es nuestro lugar de oración, y la gente se ofende si alguien saca el teléfono.",
+       "en": "This is not a museum, it's our place of prayer, and people take offence if someone takes out a phone."
+      },
+      {
+       "text": "Hace unos años, un turista sacó la cámara y tuvo que *explicar* su error a las autoridades, con mucha paciencia.",
+       "en": "A few years ago a tourist took out his camera and had to *explain* his mistake to the authorities, very patiently."
+      },
+      {
+       "text": "¿Por qué no se puede tomar fotos en el templo?",
+       "en": "Why can't you take photos in the temple?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Porque es un lugar de oración, no un museo.",
+       "en": "Because it's a place of prayer, not a museum.",
+       "reply": [
+        {
+         "text": "Eso es, y lo dices mejor que algunos que llevan años viniendo.",
+         "en": "That's it, and you put it better than some who have been coming for years."
+        },
+        {
+         "text": "Un buen visitante guarda el teléfono y abre los ojos.",
+         "en": "A good visitor puts the phone away and opens their eyes."
+        }
+       ]
+      },
+      {
+       "text": "Porque la gente se ofende.",
+       "en": "Because people take offence.",
+       "reply": [
+        {
+         "text": "Sí, y con razón: imagina que alguien te apunta con una cámara mientras rezas.",
+         "en": "Yes, and rightly so: imagine someone pointing a camera at you while you pray."
+        },
+        {
+         "text": "Aquí lo que se queda en el templo, se queda en el templo.",
+         "en": "Here, what happens in the temple stays in the temple."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Bueno, ya van a llegar más familias y todavía me faltan muchas velas por encender.",
+       "en": "Well, more families are about to arrive and I still have many candles left to light."
+      },
+      {
+       "text": "Si vienes otro día, pregunta por mí, y te cuento cómo se organizan las fiestas del pueblo.",
+       "en": "If you come another day, ask for me, and I'll tell you how the town's festivals are organised."
+      },
+      {
+       "text": "Tengo mucho que contar, aunque yo hablo poco, ya lo ves.",
+       "en": "I have a lot to tell, although I speak little, as you can see."
+      },
+      {
+       "text": "Gracias por la visita, y que le vaya bien.",
+       "en": "Thank you for the visit, and may all go well for you."
+      }
+     ],
+     "answers": [
+      {
+       "text": "Muchas gracias, Mariano, hasta pronto.",
+       "en": "Thank you very much, Mariano, see you soon.",
+       "reply": [
+        {
+         "text": "Hasta pronto, y cuídate mucho en el camino.",
+         "en": "See you soon, and take good care on the road."
+        }
+       ]
+      },
+      {
+       "text": "Gracias por todo, que tenga buen día.",
+       "en": "Thanks for everything, have a good day.",
+       "reply": [
+        {
+         "text": "Igualmente, y vuelve cuando quieras.",
+         "en": "Likewise, and come back whenever you like."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Ya me voy a seguir con las velas, que no se encienden solas.",
+      "en": "I'm going back to the candles, they don't light themselves."
+     },
+     {
+      "text": "Vuelve otro día y te cuento más, ¿sí?",
+      "en": "Come back another day and I'll tell you more."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Claro que sí, hasta la próxima.",
+      "en": "Of course, until next time.",
+      "reply": [
+       {
+        "text": "Hasta la próxima, con cuidado.",
+        "en": "Until next time, take care."
+       }
+      ]
+     },
+     {
+      "text": "Adiós, Mariano, que le vaya muy bien.",
+      "en": "Goodbye, Mariano, all the best.",
+      "reply": [
+       {
+        "text": "Adiós, y buen camino.",
+        "en": "Goodbye, and safe travels."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+]

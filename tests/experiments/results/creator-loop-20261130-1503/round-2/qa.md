@@ -1,0 +1,22 @@
+QA against the designer's goals: 11 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 9 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 5 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 9 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 10 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 9 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 10 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 9 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 8 of 10
+Missed:
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): language: "Muy bien. Aquí el pescado llega muy temprano."
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): language: "Mañana el yeso ya estaba seco."
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): answers: "Es un trabajo muy bonito."
+- Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5): form: "¿Para qué sirve el pollo en la ceremonia?"
+- Isabella Galli, 61, botanica (Italy, level 1): culture: "Siamo all'*Orto Botanico* di San Martino."
+- Isabella Galli, 61, botanica (Italy, level 1): answers: "Che bello questo orto!"
+- Diego Quispe, 27, tranviere (Italy, level 3): language: "Esatto, ogni strato ha il suo sapore, dal caffè alla crema."
+- Diego Quispe, 27, tranviere (Italy, level 3): personal (2): "Quando secondo te è più bella la piazza: di mattina o di sera?"
+- Sergio Di Simo, 66, proprietario (Italy, level 2): length (6): "6 sentences, limit 5: Bene, un *caffè* al banco, come lo beve lei da sempre. Qui si beve in piedi, in due minuti, e si paga alla cassa. Il mio vicino, Alfredo, entra ogni giorno alle otto. Lui dice sempre: *un caffè, per favore*, e non si siede mai. Al banco il caffè costa meno che al tavolo. Perché, secondo lei, costa meno al banco?"
+- Sergio Di Simo, 66, proprietario (Italy, level 2): language: "Alfredo e Fiorella saranno qui, e le presento volentieri."
+- Ardit Hoxha, 44, cameriere (Italy, level 4): language: "Dicono che l'abbiano inventato i pastori, che portavano pecorino e pepe nei lunghi viaggi."
