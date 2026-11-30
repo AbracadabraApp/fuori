@@ -8,6 +8,8 @@
 //   npx tsx --env-file=.env.local tests/experiments/creator-loop.mts <folder> [rounds]
 // <folder>/round-0/instructions.txt is the start (the first creator draft); each round writes round-N/ and the next
 // round's instructions. Visits are written per country in child processes (COUNTRY selects the content).
+// Length (Josh, 2026-11-30: "I'd add the nudge and then cap if it doesn't hold"): the genius is told why short
+// instructions matter here and to take out what QA no longer needs, and sees each round's word count; no cap yet.
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -71,7 +73,7 @@ ${text}`, 32000);
   // The genius: everything so far, free to rewrite as much as it likes
   const history = Array.from({ length: n + 1 }, (_, k) => {
     const d = join(folder, `round-${k}`);
-    return `## Round ${k}\n### Your instructions\n${r(join(d, 'instructions.txt'))}${existsSync(join(d, 'why.md')) ? `\n### What you changed and why\n${r(join(d, 'why.md'))}` : ''}${existsSync(join(d, 'reader.md')) ? `\n### The reader's report on its visits\n${r(join(d, 'reader.md'))}` : ''}${existsSync(join(d, 'qa.md')) ? `\n### QA\n${r(join(d, 'qa.md'))}` : ''}`;
+    return `## Round ${k}\n### Your instructions (${r(join(d, 'instructions.txt')).split(/\s+/).filter(Boolean).length} words)\n${r(join(d, 'instructions.txt'))}${existsSync(join(d, 'why.md')) ? `\n### What you changed and why\n${r(join(d, 'why.md'))}` : ''}${existsSync(join(d, 'reader.md')) ? `\n### The reader's report on its visits\n${r(join(d, 'reader.md'))}` : ''}${existsSync(join(d, 'qa.md')) ? `\n### QA\n${r(join(d, 'qa.md'))}` : ''}`;
   }).join('\n\n');
   const out = await ask('creator-loop-genius', `${GAME}
 
@@ -79,6 +81,8 @@ The designer's goals for every visit, which QA checks each round (the loop ends 
 ${GOALS.map((g) => `- ${g.goal}`).join('\n')}
 
 Below is how you've been making visits, round by round: your instructions, what you changed and why, what a reader, who never sees your instructions, said about the visits, and QA's check against the goals. This round's ten visits follow.
+
+Your instructions are read in full before every visit, and whatever they say shows up in every visit: each added rule tends to become a habit. Keep them as short as the game allows. When you add something, take out something QA shows is no longer needed.
 
 Rewrite your instructions for the next round. Change as much or as little as you think the game needs: rewrite them whole, try a different shape, or go back to something from an earlier round. They must keep what the game is, above. Return them between <instructions> and </instructions>, then between <why> and </why> a few sentences: what you changed, and what you expect the visits to do differently.
 

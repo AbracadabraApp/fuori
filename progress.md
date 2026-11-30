@@ -19,7 +19,7 @@ Rounds so far: round 0 (Josh's first creator draft; first five goals): personal 
 
 **How Josh wants the work done (saved as memories):** advice is not a decision; wait for an explicit go; never generate content at scale unasked (show samples, ask the source); moderate costs (~$1–3 a direction run, Batch API only over $5); the character never changes form; check before stating, and don't present thin evidence as findings; Claude runs the loop, doesn't edit the genius's instructions or decide.
 
-**To restart:** in a new session say "read progress.md, the 2026-11-30 late handoff". Next round: `npx tsx --env-file=.env.local tests/experiments/creator-loop.mts tests/experiments/results/creator-loop-20261130-1503 1` (about $1.50, ~10 min; each round's `qa.md`, `reader.md`, `why.md` in its folder). Open for Josh: run more rounds; traits in the sketch or not; the 30b release; B73's source; B70's voice.
+**To restart:** in a new session say "read progress.md, the 2026-11-30 late handoff". Next round: `npx tsx --env-file=.env.local tests/experiments/creator-loop.mts tests/experiments/results/creator-loop-20261130-1503 1` (about $1.50, ~10 min; each round's `qa.md`, `reader.md`, `why.md` in its folder). Since the handoff: the genius is now nudged on length (told its instructions are read before every visit and each added rule tends to become a habit; keep them short; take out what QA no longer needs; it sees each round's word count). Josh: "I'd add the nudge and then cap if it doesn't hold": if the next rounds keep growing past round 2's 1,130 words, add a word cap. Open for Josh: run more rounds; traits in the sketch or not; the 30b release; B73's source; B70's voice.
 
 ## 2026-11-30 (laptop): App Tree built behind the hidden switch, released
 
