@@ -1,5 +1,14 @@
 # Fuori Development Progress
 
+## 2026-11-29 (laptop), evening: the mini's work recovered; App vs App QA; App Tree; dialogue catalogue
+
+- **The mini's session left 12 commits unpushed** (archived session, `~/fuori` on the mini). Replayed onto `main` from the laptop in a worktree; its progress entry below is the record of 11-28/29 (my earlier entry for those days, written without it, is gone). **The mini's `~/fuori` main still holds the old copies:** a session there should `git fetch` and move to `origin/main` before working; its modified `next-env.d.ts` and `~/fuori-frame` (the discarded free prompt) are left for Josh's go.
+- **App vs App QA** (Josh: the comparison he wanted, reviewed before the run): both write a whole visit, six Mexico plazas, level 3. App QA finished 2 of 6 (thinking left on; one stopped to wait for the learner); more yes/no and "your country" questions. Josh: the App's free learner is a bad design (about 90% of Beginners read an answer), and "im not even sure we really have a test".
+- **App Tree** (Josh's trunk-and-fork idea, my wording he approved): against three of his played Beginner visits (Abel, Padre Augusto, Matteo): yes/no 11 of 17 → 3 of 19, offers 3 → 0, no candles; questions about the learner's own country, city or home 1 → 7. Pages: https://claude.ai/artifact/7QCDVbNct1RxtVWtDYfV6c (App Tree), https://claude.ai/artifact/CPsdrvKRqda8JZ53hxcCeR (App vs App QA). Entries in `docs/prompt-trials.md`; B67 updated.
+- **`docs/dialogue-catalogue.md`** (new, Josh: "the agents dialogue items should get catalogued to be referenced"): 52 known dialogue problems with production's fix, status and whether the App covers it, cited by id (DC1…). Found in the code: the Beginner help-in-English line never reaches an ordinary turn, and the said-back notes run only in the welcome and lessons; B13's "Always there" corrected.
+- **My view, asked:** the tree is the better direction, built beside production (its turn machinery, the mix, memory and goodbyes kept; the live call for learners off the tree). Risks: home questions (a known fix, DC31/DC32), the wait while a tree is written (not timed).
+- **Next:** build and run the genius loop as designed (`docs/prompt-trials.md` → Genius loop): levels and asking about the learner; then time one tree visit; then App Tree beside production in the Version panel for Josh to play.
+
 ## 2026-11-28 → 29 (Mac mini): B67 and the App prompt (Josh, long session; handed off clean)
 
 Nothing shipped, nothing released. Production prompts and app code unchanged. All of it is tests in `tests/experiments/` and notes in `docs/prompt-trials.md`; I read every run myself, small samples, direction only.
