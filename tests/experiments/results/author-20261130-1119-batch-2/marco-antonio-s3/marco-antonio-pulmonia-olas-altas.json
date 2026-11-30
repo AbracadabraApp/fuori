@@ -1,0 +1,292 @@
+{
+ "header": "Marco Antonio Zataráin, 41, chofer de pulmonía. Paseo de Olas Altas (street), Olas Altas chatty, proud of his town, always has a recommendation.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "¡Bienvenido a Mazatlán! Soy Marco Antonio, y esta es mi *pulmonía*.",
+     "en": "Welcome to Mazatlán! I'm Marco Antonio, and this is my *pulmonía*."
+    },
+    {
+     "text": "Solo en Mazatlán hay pulmonías, un carrito abierto, sin techo. ¿Qué piensas de mi carrito?",
+     "en": "Only in Mazatlán are there pulmonías, a little open car, no roof. What do you think of my little car?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy bonito y diferente.",
+     "en": "It is very pretty and different.",
+     "reply": [
+      {
+       "text": "¡Gracias! Es *diferente*, sí. Solo hay unos cuantos en todo el mundo.",
+       "en": "Thanks! It is *different*, yes. There are only a few in the whole world."
+      },
+      {
+       "text": "Aquí en Mazatlán los vemos por todas partes.",
+       "en": "Here in Mazatlán we see them everywhere."
+      }
+     ]
+    },
+    {
+     "text": "No tiene techo. ¿Y la lluvia?",
+     "en": "It has no roof. And the rain?",
+     "reply": [
+      {
+       "text": "¡Ja, ja! Buena pregunta. Cuando llueve, *nos mojamos* un poquito.",
+       "en": "Ha, ha! Good question. When it rains, *we get a little wet*."
+      },
+      {
+       "text": "Pero casi siempre hay sol en Mazatlán.",
+       "en": "But there is almost always sun in Mazatlán."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Estamos en *Olas Altas*, el paseo más viejo de la ciudad.",
+     "en": "We are on *Olas Altas*, the oldest promenade in the city."
+    },
+    {
+     "text": "Aquí la gente camina, mira el mar y habla con los amigos. ¿Qué te parece el paseo?",
+     "en": "Here people walk, look at the sea and talk with friends. What do you think of the promenade?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gusta. El mar es grande.",
+     "en": "I like it. The sea is big.",
+     "reply": [
+      {
+       "text": "¡Sí, *el mar es grande*! Y las olas son altas, por eso se llama Olas Altas.",
+       "en": "Yes, *the sea is big*! And the waves are high, that's why it's called Olas Altas."
+      },
+      {
+       "text": "A veces el agua llega hasta el paseo.",
+       "en": "Sometimes the water comes up to the promenade."
+      }
+     ]
+    },
+    {
+     "text": "Hay mucha gente aquí.",
+     "en": "There are a lot of people here.",
+     "reply": [
+      {
+       "text": "Sí, *mucha gente*, sobre todo por la tarde. Todos vienen a ver el atardecer.",
+       "en": "Yes, *lots of people*, especially in the afternoon. Everybody comes to see the sunset."
+      },
+      {
+       "text": "Es la hora más bonita del día.",
+       "en": "It is the prettiest time of the day."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Allá arriba está el *Cerro del Vigía*. Desde ahí, antes, miraban los barcos.",
+     "en": "Up there is the *Cerro del Vigía*. From there, long ago, they watched for the ships."
+    },
+    {
+     "text": "Hoy es un lugar muy tranquilo. ¿Cómo ves el cerro desde aquí?",
+     "en": "Today it is a very quiet place. How does the hill look to you from here?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Se ve alto y muy verde.",
+     "en": "It looks tall and very green.",
+     "reply": [
+      {
+       "text": "Es *alto y verde*, sí. Arriba hay unos cañones muy viejos.",
+       "en": "It is *tall and green*, yes. Up there are some very old cannons."
+      },
+      {
+       "text": "Se ve toda la bahía desde ahí.",
+       "en": "You can see the whole bay from there."
+      }
+     ]
+    },
+    {
+     "text": "Parece un buen lugar para mirar.",
+     "en": "It seems like a good place to look.",
+     "reply": [
+      {
+       "text": "¡Exacto! Es *un buen lugar para mirar* el mar y los barcos.",
+       "en": "Exactly! It is *a good place to look* at the sea and the ships."
+      },
+      {
+       "text": "Mucha gente sube por la mañana, cuando hace menos calor.",
+       "en": "Lots of people go up in the morning, when it is less hot."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mira, esta es la *Plazuela Machado*. Tiene muchos años y mucha vida.",
+     "en": "Look, this is *Plazuela Machado*. It has many years and a lot of life."
+    },
+    {
+     "text": "Hay música, restaurantes y un teatro bonito. ¿Qué opinas de la plaza?",
+     "en": "There is music, restaurants and a pretty theater. What is your opinion of the plaza?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy alegre y bonita.",
+     "en": "It is very cheerful and pretty.",
+     "reply": [
+      {
+       "text": "¡Verdad que sí! Es *muy alegre*, sobre todo por la noche.",
+       "en": "Isn't it! It is *very cheerful*, above all at night."
+      },
+      {
+       "text": "Los edificios de colores son de hace más de cien años.",
+       "en": "The colorful buildings are more than a hundred years old."
+      }
+     ]
+    },
+    {
+     "text": "La música se oye bien aquí.",
+     "en": "The music sounds good here.",
+     "reply": [
+      {
+       "text": "Sí, *la música* sale de los restaurantes y llena toda la plaza.",
+       "en": "Yes, *the music* comes out of the restaurants and fills the whole plaza."
+      },
+      {
+       "text": "Y el teatro de enfrente tiene conciertos y ópera.",
+       "en": "And the theater across the way has concerts and opera."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Ahora vamos a la *Catedral*, con sus dos torres amarillas.",
+     "en": "Now we are going to the *Cathedral*, with its two yellow towers."
+    },
+    {
+     "text": "Mucha gente dice que es la más bonita de Sinaloa. ¿Cómo la ves tú?",
+     "en": "Many people say it is the prettiest in Sinaloa. How do you see it?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy grande y antigua.",
+     "en": "It is very big and old.",
+     "reply": [
+      {
+       "text": "Es *grande y antigua*, sí. La hicieron hace más de ciento cincuenta años.",
+       "en": "It is *big and old*, yes. They built it more than a hundred and fifty years ago."
+      },
+      {
+       "text": "Por dentro es muy fresca y tranquila.",
+       "en": "Inside it is very cool and quiet."
+      }
+     ]
+    },
+    {
+     "text": "Las torres amarillas me gustan.",
+     "en": "I like the yellow towers.",
+     "reply": [
+      {
+       "text": "¡Qué bueno! *Las torres amarillas* se ven desde muchas calles del centro.",
+       "en": "How nice! *The yellow towers* can be seen from many streets in the center."
+      },
+      {
+       "text": "Con el sol de la tarde brillan mucho.",
+       "en": "With the afternoon sun they shine a lot."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Y la comida, amigo, ¡la comida de aquí! Hay mucho *camarón* fresco del mar.",
+     "en": "And the food, my friend, the food here! There is lots of fresh *shrimp* from the sea."
+    },
+    {
+     "text": "Mi mamá lo hace con ajo y mucho limón. ¿Cómo imaginas el camarón de Mazatlán?",
+     "en": "My mom makes it with garlic and lots of lime. How do you imagine the shrimp of Mazatlán?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Imagino que es muy fresco.",
+     "en": "I imagine it is very fresh.",
+     "reply": [
+      {
+       "text": "¡Claro! Es *muy fresco*: llega del mar por la mañana.",
+       "en": "Of course! It is *very fresh*: it arrives from the sea in the morning."
+      },
+      {
+       "text": "Los barcos camaroneros salen cada noche.",
+       "en": "The shrimp boats go out every night."
+      }
+     ]
+    },
+    {
+     "text": "Creo que es mejor que en otros lugares.",
+     "en": "I think it is better than in other places.",
+     "reply": [
+      {
+       "text": "¡Ja, ja! Yo también *creo que sí*. Pero soy de aquí, ¿verdad?",
+       "en": "Ha, ha! I also *think so*. But I am from here, right?"
+      },
+      {
+       "text": "Prueba el camarón en cualquier puesto del malecón.",
+       "en": "Try the shrimp at any stand on the malecón."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Bueno, amigo, ya es tarde y el sol se va. Fue un gusto *darte el paseo*.",
+    "en": "Well, my friend, it is late and the sun is going. It was a pleasure *to give you the ride*."
+   },
+   {
+    "text": "Vuelve mañana por la tarde y vemos el atardecer desde el malecón. ¿Qué piensas?",
+    "en": "Come back tomorrow afternoon and we'll watch the sunset from the malecón. What do you think?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "¡Gracias, Marco! Hasta mañana.",
+    "en": "Thanks, Marco! See you tomorrow.",
+    "reply": [
+     {
+      "text": "¡Hasta mañana, amigo! *Aquí te espero* con la pulmonía.",
+      "en": "See you tomorrow, my friend! *I'll be waiting for you here* with the pulmonía."
+     }
+    ]
+   },
+   {
+    "text": "Sí, me gusta. ¡Adiós!",
+    "en": "Yes, I like it. Goodbye!",
+    "reply": [
+     {
+      "text": "¡Adiós, amigo! *Que te vaya bien* y regresa pronto a Mazatlán.",
+      "en": "Goodbye, my friend! *Take care* and come back soon to Mazatlán."
+     }
+    ]
+   }
+  ]
+ }
+}

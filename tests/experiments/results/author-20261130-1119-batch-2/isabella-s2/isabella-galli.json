@@ -1,0 +1,316 @@
+{
+ "header": "Isabella Galli, 61, botanica. Orto Botanico (park), San Martino nurturing.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Benvenuto all'Orto Botanico, io sono Isabella, la botanica.",
+     "en": "Welcome to the Botanical Garden, I am Isabella, the *botanist*."
+    },
+    {
+     "text": "Qui, a San Martino, curiamo le piante da tanti anni.",
+     "en": "Here, in San Martino, we *look after the plants* for many years."
+    },
+    {
+     "text": "Questo giardino cosa ti sembra?",
+     "en": "What does this garden seem like to you?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi sembra molto bello.",
+     "en": "It seems very beautiful to me.",
+     "reply": [
+      {
+       "text": "Grazie, il giardino è *molto verde* anche d'inverno.",
+       "en": "Thank you, the garden is *very green* even in winter."
+      },
+      {
+       "text": "Ci sono alberi vecchi di cento anni.",
+       "en": "There are trees a hundred years old."
+      }
+     ]
+    },
+    {
+     "text": "Mi sembra molto tranquillo.",
+     "en": "It seems very quiet to me.",
+     "reply": [
+      {
+       "text": "Sì, qui c'è *tanta pace*, la gente viene per questo.",
+       "en": "Yes, here there is *so much peace*, people come for that."
+      },
+      {
+       "text": "Si sente solo il vento tra le foglie.",
+       "en": "You only hear the wind in the leaves."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Guarda, questo è un albero di limone, ha *tanti frutti* gialli.",
+     "en": "Look, this is a lemon tree, it has *many fruits*, yellow ones."
+    },
+    {
+     "text": "Ogni mattina li controllo con molta attenzione.",
+     "en": "Every morning I check them with great care."
+    },
+    {
+     "text": "Questo albero cosa ti fa pensare?",
+     "en": "What does this tree make you think of?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi fa pensare all'estate.",
+     "en": "It makes me think of summer.",
+     "reply": [
+      {
+       "text": "Giusto, il limone ama il sole e il *caldo del Sud*.",
+       "en": "Right, the lemon loves the sun and the *warmth of the South*."
+      },
+      {
+       "text": "In inverno lo copriamo con un telo.",
+       "en": "In winter we cover it with a sheet."
+      }
+     ]
+    },
+    {
+     "text": "Mi fa pensare alla Sicilia.",
+     "en": "It makes me think of Sicily.",
+     "reply": [
+      {
+       "text": "Brava idea, i limoni siciliani sono *famosi nel mondo*.",
+       "en": "Good thought, Sicilian lemons are *famous in the world*."
+      },
+      {
+       "text": "Il nostro viene da lì, tanti anni fa.",
+       "en": "Ours comes from there, many years ago."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Qui nell'orto abbiamo anche le *erbe aromatiche*: basilico, salvia, rosmarino.",
+     "en": "Here in the garden we also have *aromatic herbs*: basil, sage, rosemary."
+    },
+    {
+     "text": "Gli studenti vengono a toccarle e a sentire il profumo.",
+     "en": "Students come to touch them and smell the scent."
+    },
+    {
+     "text": "Queste erbe cosa ti sembrano?",
+     "en": "What do these herbs seem like to you?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi sembrano molto utili.",
+     "en": "They seem very useful to me.",
+     "reply": [
+      {
+       "text": "Sì, in cucina sono *sempre importanti* per un buon piatto.",
+       "en": "Yes, in the kitchen they are *always important* for a good dish."
+      },
+      {
+       "text": "La salvia, per esempio, va con il burro.",
+       "en": "Sage, for example, goes with butter."
+      }
+     ]
+    },
+    {
+     "text": "Mi sembrano molto profumate.",
+     "en": "They seem very fragrant to me.",
+     "reply": [
+      {
+       "text": "Hai ragione, il profumo del rosmarino *resta sulle mani*.",
+       "en": "You're right, the scent of rosemary *stays on your hands*."
+      },
+      {
+       "text": "I bambini adorano toccare le foglie.",
+       "en": "Children love touching the leaves."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Ora siamo vicino al *laghetto*, con le ninfee e i pesci rossi.",
+     "en": "Now we are near the *little pond*, with the water lilies and the goldfish."
+    },
+    {
+     "text": "La mattina presto qui è un angolo magico.",
+     "en": "Early in the morning this is a magical corner."
+    },
+    {
+     "text": "Questo laghetto cosa ti dice?",
+     "en": "What does this pond say to you?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi dice che è un posto calmo.",
+     "en": "It tells me it is a calm place.",
+     "reply": [
+      {
+       "text": "Infatti, molte persone vengono qui a *leggere un libro*.",
+       "en": "Indeed, many people come here to *read a book*."
+      },
+      {
+       "text": "L'acqua dà fresco anche in estate.",
+       "en": "The water gives coolness even in summer."
+      }
+     ]
+    },
+    {
+     "text": "Mi dice che la natura è bella.",
+     "en": "It tells me nature is beautiful.",
+     "reply": [
+      {
+       "text": "È vero, e la natura *ha bisogno di cura*, ogni giorno.",
+       "en": "It's true, and nature *needs care*, every day."
+      },
+      {
+       "text": "Noi togliamo le foglie secche dall'acqua.",
+       "en": "We remove the dry leaves from the water."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Là c'è la serra, dove le piante piccole *crescono al caldo*.",
+     "en": "There is the greenhouse, where the small plants *grow in the warmth*."
+    },
+    {
+     "text": "Alcune sono semi che ho messo io in primavera.",
+     "en": "Some are seeds that I planted myself in spring."
+    },
+    {
+     "text": "Questa serra cosa ti sembra?",
+     "en": "What does this greenhouse seem like to you?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi sembra un posto speciale.",
+     "en": "It seems a special place to me.",
+     "reply": [
+      {
+       "text": "Sì, qui le piante *crescono con calma*, come i bambini.",
+       "en": "Yes, here the plants *grow calmly*, like children."
+      },
+      {
+       "text": "Dopo qualche mese vanno nel giardino.",
+       "en": "After a few months they go into the garden."
+      }
+     ]
+    },
+    {
+     "text": "Mi sembra un lavoro difficile.",
+     "en": "It seems like difficult work to me.",
+     "reply": [
+      {
+       "text": "È vero, serve *molta pazienza*, ma io amo questo lavoro.",
+       "en": "It's true, it takes *a lot of patience*, but I love this work."
+      },
+      {
+       "text": "Una pianta non ha fretta, mai.",
+       "en": "A plant is never in a hurry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Questo è il mio angolo preferito, con i *fiori di campo*.",
+     "en": "This is my favorite corner, with the *wildflowers*."
+    },
+    {
+     "text": "In primavera diventa tutto giallo, rosso e viola.",
+     "en": "In spring everything becomes yellow, red and purple."
+    },
+    {
+     "text": "Questi fiori cosa ti ricordano?",
+     "en": "What do these flowers remind you of?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi ricordano la primavera.",
+     "en": "They remind me of spring.",
+     "reply": [
+      {
+       "text": "Giusto, aprile qui è *il mese più bello*, vieni a vedere.",
+       "en": "Right, April here is *the most beautiful month*, come and see."
+      },
+      {
+       "text": "Arrivano anche le api e le farfalle.",
+       "en": "Bees and butterflies come too."
+      }
+     ]
+    },
+    {
+     "text": "Mi ricordano un grande prato.",
+     "en": "They remind me of a big meadow.",
+     "reply": [
+      {
+       "text": "Sì, è un piccolo prato *dentro la città*, una sorpresa.",
+       "en": "Yes, it's a little meadow *inside the city*, a surprise."
+      },
+      {
+       "text": "Molti non sanno che esiste.",
+       "en": "Many do not know it exists."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Grazie della visita, è stato un piacere parlare con te.",
+    "en": "Thank you for the visit, it was a pleasure talking with you."
+   },
+   {
+    "text": "Torna in primavera, i fiori ti aspettano e anch'io!",
+    "en": "*Come back in spring*, the flowers are waiting for you and so am I!"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Grazie, a presto!",
+    "en": "Thank you, see you soon!",
+    "reply": [
+     {
+      "text": "A presto, e buona giornata!",
+      "en": "See you soon, and have a good day!"
+     }
+    ]
+   },
+   {
+    "text": "Torno in primavera, arrivederci!",
+    "en": "I'll come back in spring, goodbye!",
+    "reply": [
+     {
+      "text": "Arrivederci, ti aspetto con i fiori!",
+      "en": "Goodbye, I'll wait for you with the flowers!"
+     }
+    ]
+   }
+  ]
+ }
+}

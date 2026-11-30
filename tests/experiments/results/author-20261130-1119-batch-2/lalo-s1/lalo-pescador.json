@@ -1,0 +1,264 @@
+{
+ "header": "Lalo Hernández Vela, 47, pescador. Muelle de pescadores de Boca del Río (pier), Boca del Río early riser, blunt, generous with advice.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "¡Buenos días! Soy Lalo, soy *pescador*.",
+     "en": "Good morning! I'm Lalo, I'm a *fisherman*."
+    },
+    {
+     "text": "Hoy hay mucho *pescado* aquí en el muelle.",
+     "en": "Today there's a lot of *fish* here on the pier."
+    }
+   ],
+   "answers": [
+    {
+     "text": "¡Mucho pescado!",
+     "en": "A lot of fish!",
+     "reply": [
+      {
+       "text": "Sí, *muy fresco*. Llego a las cuatro de la mañana.",
+       "en": "Yes, *very fresh*. I get here at four in the morning."
+      }
+     ]
+    },
+    {
+     "text": "Qué bonito, Lalo.",
+     "en": "How nice, Lalo.",
+     "reply": [
+      {
+       "text": "Gracias. Aquí el mar es mi *casa*.",
+       "en": "Thanks. Here the sea is my *home*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mira, tengo *huachinango* y *jaiba*.",
+     "en": "Look, I have *red snapper* and *crab*."
+    },
+    {
+     "text": "El huachinango es muy famoso en Veracruz.",
+     "en": "Red snapper is very famous in Veracruz."
+    },
+    {
+     "text": "¿Qué te parece el huachinango?",
+     "en": "What do you think of the red snapper?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy grande.",
+     "en": "It's very big.",
+     "reply": [
+      {
+       "text": "Sí, es grande y *rico*. Es pescado de aquí.",
+       "en": "Yes, it's big and *tasty*. It's fish from here."
+      }
+     ]
+    },
+    {
+     "text": "Es bonito.",
+     "en": "It's pretty.",
+     "reply": [
+      {
+       "text": "Sí, es *rojo* y bonito. Así se ve cuando está fresco.",
+       "en": "Yes, it's *red* and pretty. That's how it looks when it's fresh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "En Veracruz hacemos *pescado a la veracruzana*.",
+     "en": "In Veracruz we make *fish a la veracruzana*."
+    },
+    {
+     "text": "Lleva tomate, aceitunas y chile.",
+     "en": "It has tomato, olives and chili."
+    },
+    {
+     "text": "¿Qué te parece?",
+     "en": "What do you think?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Suena muy rico.",
+     "en": "It sounds very tasty.",
+     "reply": [
+      {
+       "text": "Es *muy rico*, de verdad. Mi mamá lo hace los domingos.",
+       "en": "It's *very tasty*, really. My mom makes it on Sundays."
+      }
+     ]
+    },
+    {
+     "text": "Es diferente.",
+     "en": "It's different.",
+     "reply": [
+      {
+       "text": "Sí, es *diferente*. Es de aquí, de Veracruz, no hay otro igual.",
+       "en": "Yes, it's *different*. It's from here, from Veracruz, there's no other like it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mi barco se llama *La Gaviota*.",
+     "en": "My boat is called *La Gaviota*."
+    },
+    {
+     "text": "Salgo al mar muy temprano, con el sol.",
+     "en": "I go out to sea very early, with the sun."
+    },
+    {
+     "text": "¿Qué te parece el mar de Veracruz?",
+     "en": "What do you think of the sea in Veracruz?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy bonito.",
+     "en": "It's very pretty.",
+     "reply": [
+      {
+       "text": "Sí, y *tiene mucho pescado*. El mar de aquí es generoso.",
+       "en": "Yes, and *it has a lot of fish*. The sea here is generous."
+      }
+     ]
+    },
+    {
+     "text": "Es muy grande.",
+     "en": "It's very big.",
+     "reply": [
+      {
+       "text": "Muy grande, sí. Por eso salgo *temprano*, antes del calor.",
+       "en": "Very big, yes. That's why I go out *early*, before the heat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Aquí en el muelle todos nos conocemos.",
+     "en": "Here on the pier we all know each other."
+    },
+    {
+     "text": "Doña Chela vende *ostiones* frescos, allá.",
+     "en": "Doña Chela sells fresh *oysters*, over there."
+    },
+    {
+     "text": "¿Qué te parece el muelle?",
+     "en": "What do you think of the pier?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy bonito.",
+     "en": "It's very pretty.",
+     "reply": [
+      {
+       "text": "Gracias. Es *chiquito*, pero hay mucha vida aquí.",
+       "en": "Thanks. It's *small*, but there's a lot of life here."
+      }
+     ]
+    },
+    {
+     "text": "Hay mucha gente.",
+     "en": "There are a lot of people.",
+     "reply": [
+      {
+       "text": "Sí, *mucha gente* viene por pescado. Todos quieren lo fresco.",
+       "en": "Yes, *lots of people* come for fish. Everyone wants it fresh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Un consejo: el pescado bueno tiene *ojos claros*.",
+     "en": "A piece of advice: good fish has *clear eyes*."
+    },
+    {
+     "text": "Si tiene ojos opacos, no lo compres.",
+     "en": "If it has dull eyes, don't buy it."
+    },
+    {
+     "text": "¿Qué te parece mi consejo?",
+     "en": "What do you think of my advice?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy bueno.",
+     "en": "It's very good.",
+     "reply": [
+      {
+       "text": "Claro que sí. Yo pesco desde niño, *sé de pescado*.",
+       "en": "Of course. I've fished since I was a boy, *I know fish*."
+      }
+     ]
+    },
+    {
+     "text": "Es muy útil.",
+     "en": "It's very useful.",
+     "reply": [
+      {
+       "text": "Qué bueno. Con *ojos claros* nunca te equivocas.",
+       "en": "Good. With *clear eyes* you're never wrong."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Ya es tarde, y el sol está fuerte.",
+    "en": "It's late now, and the sun is strong."
+   },
+   {
+    "text": "Ven mañana temprano, y *te enseño mi barco*.",
+    "en": "Come tomorrow early, and *I'll show you my boat*."
+   }
+  ],
+  "answers": [
+   {
+    "text": "Hasta mañana, Lalo.",
+    "en": "See you tomorrow, Lalo.",
+    "reply": [
+     {
+      "text": "¡Hasta mañana! *Buen día* y gracias por venir.",
+      "en": "See you tomorrow! *Have a good day* and thanks for coming."
+     }
+    ]
+   },
+   {
+    "text": "Adiós, muchas gracias.",
+    "en": "Goodbye, thank you very much.",
+    "reply": [
+     {
+      "text": "¡Adiós! *Aquí te espero* con mucho pescado.",
+      "en": "Goodbye! *I'll be here waiting* with plenty of fish."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "header": "Mariano Gómez Pérez, 38, mayordomo. Templo de San Juan Chamula (church), San Juan Chamula serious, proud of his duty, dry humour.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Soy Mariano, *mayordomo* de este templo.",
+     "en": "I am Mariano, *steward* of this church."
+    },
+    {
+     "text": "Hoy hay *muchas velas* en el suelo.",
+     "en": "Today there are *many candles* on the floor."
+    },
+    {
+     "text": "¿Qué te parece el templo?",
+     "en": "What do you think of the church?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy grande y bonito.",
+     "en": "It is very big and pretty.",
+     "reply": [
+      {
+       "text": "Sí, y adentro *no hay bancas*.",
+       "en": "Yes, and inside *there are no pews*."
+      },
+      {
+       "text": "La gente se sienta en el suelo.",
+       "en": "The people sit on the floor."
+      }
+     ]
+    },
+    {
+     "text": "Hay mucho humo aquí.",
+     "en": "There is a lot of smoke here.",
+     "reply": [
+      {
+       "text": "Sí, es el humo del *copal*.",
+       "en": "Yes, it is the smoke of the *copal*."
+      },
+      {
+       "text": "Es incienso, y es para los santos.",
+       "en": "It is incense, and it is for the saints."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "El suelo tiene *hojas de pino*.",
+     "en": "The floor has *pine needles*."
+    },
+    {
+     "text": "Las familias ponen velas de muchos colores.",
+     "en": "The families put candles of many colors."
+    },
+    {
+     "text": "¿Qué piensas de las velas?",
+     "en": "What do you think of the candles?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Hay muchas velas.",
+     "en": "There are many candles.",
+     "reply": [
+      {
+       "text": "Sí, *muchas velas*, cada una con su color.",
+       "en": "Yes, *many candles*, each one with its color."
+      },
+      {
+       "text": "Cada color tiene un significado.",
+       "en": "Each color has a meaning."
+      }
+     ]
+    },
+    {
+     "text": "Es una cosa muy bonita.",
+     "en": "It is a very pretty thing.",
+     "reply": [
+      {
+       "text": "Es bonita, sí, pero es *serio*.",
+       "en": "It is pretty, yes, but it is *serious*."
+      },
+      {
+       "text": "Es una oración, no un adorno.",
+       "en": "It is a prayer, not a decoration."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Cada santo tiene *su lugar* en las paredes.",
+     "en": "Each saint has *its place* on the walls."
+    },
+    {
+     "text": "Yo cuido que todo esté en orden.",
+     "en": "I take care that everything is in order."
+    },
+    {
+     "text": "¿Qué te parecen los santos?",
+     "en": "What do you think of the saints?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Son muy antiguos.",
+     "en": "They are very old.",
+     "reply": [
+      {
+       "text": "Sí, algunos son *muy antiguos*.",
+       "en": "Yes, some are *very old*."
+      },
+      {
+       "text": "Las familias los visten con ropa nueva.",
+       "en": "The families dress them in new clothes."
+      }
+     ]
+    },
+    {
+     "text": "Hay muchos santos.",
+     "en": "There are many saints.",
+     "reply": [
+      {
+       "text": "Hay *muchos*, y cada uno es importante.",
+       "en": "There are *many*, and each one is important."
+      },
+      {
+       "text": "Para nosotros, San Juan es el más grande.",
+       "en": "For us, San Juan is the greatest."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Aquí no se toman *fotos*, ¿sabes?",
+     "en": "Here we do not take *photos*, you know?"
+    },
+    {
+     "text": "Es una regla de nuestro pueblo.",
+     "en": "It is a rule of our town."
+    },
+    {
+     "text": "¿Qué piensas de esa regla?",
+     "en": "What do you think of that rule?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es una buena regla.",
+     "en": "It is a good rule.",
+     "reply": [
+      {
+       "text": "Gracias. *Es una regla* muy importante.",
+       "en": "Thank you. *It is a rule* that matters a lot."
+      },
+      {
+       "text": "El templo es sagrado, no es un museo.",
+       "en": "The church is sacred, it is not a museum."
+      }
+     ]
+    },
+    {
+     "text": "Es difícil, pero entiendo.",
+     "en": "It is hard, but I understand.",
+     "reply": [
+      {
+       "text": "Muchos dicen eso, pero *respetan*.",
+       "en": "Many say that, but they *respect* it."
+      },
+      {
+       "text": "Mirar con los ojos también es bueno.",
+       "en": "Looking with your eyes is good too."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Aquí se habla *tsotsil* y también español.",
+     "en": "Here people speak *Tsotsil* and also Spanish."
+    },
+    {
+     "text": "Mi abuela solo hablaba tsotsil.",
+     "en": "My grandmother only spoke Tsotsil."
+    },
+    {
+     "text": "¿Qué te parece el tsotsil?",
+     "en": "What do you think of Tsotsil?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy interesante.",
+     "en": "It is very interesting.",
+     "reply": [
+      {
+       "text": "Sí, es una lengua *muy antigua*.",
+       "en": "Yes, it is a *very old* language."
+      },
+      {
+       "text": "Los niños la aprenden en casa.",
+       "en": "The children learn it at home."
+      }
+     ]
+    },
+    {
+     "text": "Suena muy diferente.",
+     "en": "It sounds very different.",
+     "reply": [
+      {
+       "text": "Sí, *suena diferente*, es de los mayas.",
+       "en": "Yes, it *sounds different*, it comes from the Maya."
+      },
+      {
+       "text": "Para mí suena como mi casa.",
+       "en": "To me it sounds like home."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "En la fiesta de San Juan *hay mucha música*.",
+     "en": "At the fiesta of San Juan *there is a lot of music*."
+    },
+    {
+     "text": "Mi trabajo es cuidar que todo salga bien.",
+     "en": "My job is to see that everything goes well."
+    },
+    {
+     "text": "¿Qué piensas de una fiesta así?",
+     "en": "What do you think of a fiesta like that?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Debe ser muy bonita.",
+     "en": "It must be very pretty.",
+     "reply": [
+      {
+       "text": "Lo es, pero *es mucho trabajo*.",
+       "en": "It is, but *it is a lot of work*."
+      },
+      {
+       "text": "Yo no duermo mucho esos días.",
+       "en": "I do not sleep much those days."
+      }
+     ]
+    },
+    {
+     "text": "Debe ser muy seria.",
+     "en": "It must be very serious.",
+     "reply": [
+      {
+       "text": "Sí, *es seria*, pero también hay alegría.",
+       "en": "Yes, *it is serious*, but there is also joy."
+      },
+      {
+       "text": "La música y la comida son parte del rezo.",
+       "en": "The music and the food are part of the prayer."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Ya es hora, tengo que *cuidar el templo*.",
+    "en": "It is time, I have to *look after the church*."
+   },
+   {
+    "text": "Vuelve en la fiesta, y verás todo.",
+    "en": "Come back for the fiesta, and you will see everything."
+   }
+  ],
+  "answers": [
+   {
+    "text": "Gracias, hasta pronto.",
+    "en": "Thank you, see you soon.",
+    "reply": [
+     {
+      "text": "Hasta pronto. *Que te vaya bien*.",
+      "en": "See you soon. *May it go well for you*."
+     }
+    ]
+   },
+   {
+    "text": "Sí, voy a volver. Adiós.",
+    "en": "Yes, I will come back. Goodbye.",
+    "reply": [
+     {
+      "text": "Adiós. Aquí *te esperamos*.",
+      "en": "Goodbye. We *will be expecting you* here."
+     }
+    ]
+   }
+  ]
+ }
+}

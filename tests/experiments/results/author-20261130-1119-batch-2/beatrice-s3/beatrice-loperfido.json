@@ -1,0 +1,320 @@
+{
+ "header": "Beatrice Loperfido, 36, libraia. Libreria Matera (bookshop), Piano literary, recommends books, thoughtful.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Benvenuto! Io sono Beatrice, e questa è la mia *libreria*.",
+     "en": "Welcome! I'm Beatrice, and this is my *bookshop*."
+    },
+    {
+     "text": "Qui a Matera molti libri parlano dei *Sassi*, le case di pietra.",
+     "en": "Here in Matera many books are about the *Sassi*, the stone houses."
+    },
+    {
+     "text": "Per te, cosa è speciale in questa città?",
+     "en": "For you, what is special about this city?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Le case sono molto antiche.",
+     "en": "The houses are very old.",
+     "reply": [
+      {
+       "text": "Sì, e *antiche* davvero: la gente vive nei Sassi da migliaia di anni.",
+       "en": "Yes, and truly *ancient*: people have lived in the Sassi for thousands of years."
+      },
+      {
+       "text": "Per questo gli scrittori tornano sempre qui.",
+       "en": "That's why writers always come back here."
+      }
+     ]
+    },
+    {
+     "text": "La pietra ha un colore bellissimo.",
+     "en": "The stone has a beautiful color.",
+     "reply": [
+      {
+       "text": "È vero, la pietra cambia *colore* con la luce del giorno.",
+       "en": "True, the stone changes *color* with the light of the day."
+      },
+      {
+       "text": "Al tramonto diventa quasi dorata.",
+       "en": "At sunset it becomes almost golden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Un libro molto famoso qui è *Cristo si è fermato a Eboli*, di Carlo Levi.",
+     "en": "A very famous book here is *Christ Stopped at Eboli*, by Carlo Levi."
+    },
+    {
+     "text": "Levi racconta la vita dei contadini del Sud.",
+     "en": "Levi tells of the life of the peasants of the South."
+    },
+    {
+     "text": "Perché, secondo te, un libro così è ancora importante?",
+     "en": "Why, in your opinion, is a book like that still important?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Racconta una storia vera.",
+     "en": "It tells a true story.",
+     "reply": [
+      {
+       "text": "Sì, una *storia vera* che molti italiani non conoscevano.",
+       "en": "Yes, a *true story* that many Italians did not know."
+      },
+      {
+       "text": "Dopo quel libro, il Sud non è stato più invisibile.",
+       "en": "After that book, the South was no longer invisible."
+      }
+     ]
+    },
+    {
+     "text": "Aiuta a capire il passato.",
+     "en": "It helps understand the past.",
+     "reply": [
+      {
+       "text": "Giusto: per *capire* Matera di oggi, serve guardare a ieri.",
+       "en": "Right: to *understand* today's Matera, you need to look at yesterday."
+      },
+      {
+       "text": "Una volta i Sassi erano un posto di vergogna, oggi no.",
+       "en": "Once the Sassi were a place of shame, today they are not."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Vedi questo scaffale? Qui ci sono i libri di poesia *lucana*.",
+     "en": "Do you see this shelf? Here are the books of *Lucanian* poetry."
+    },
+    {
+     "text": "Rocco Scotellaro era un poeta e sindaco di un paese vicino.",
+     "en": "Rocco Scotellaro was a poet and mayor of a nearby town."
+    },
+    {
+     "text": "Cosa pensi, può una poesia cambiare un posto?",
+     "en": "What do you think, can a poem change a place?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Forse, se la gente la legge.",
+     "en": "Maybe, if people read it.",
+     "reply": [
+      {
+       "text": "Hai ragione, una poesia vive solo se la gente la *legge*.",
+       "en": "You're right, a poem lives only if people *read* it."
+      },
+      {
+       "text": "Qui molti ragazzi leggono Scotellaro a scuola.",
+       "en": "Here many kids read Scotellaro at school."
+      }
+     ]
+    },
+    {
+     "text": "Una poesia dà voce alle persone.",
+     "en": "A poem gives voice to people.",
+     "reply": [
+      {
+       "text": "Sì, dà *voce* a chi di solito non parla.",
+       "en": "Yes, it gives *voice* to those who usually do not speak."
+      },
+      {
+       "text": "Scotellaro scriveva proprio dei contadini, i suoi amici.",
+       "en": "Scotellaro wrote exactly about the peasants, his friends."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Nel retro ho una piccola sezione sul *pane* di Matera, con le ricette.",
+     "en": "In the back I have a small section on the *bread* of Matera, with recipes."
+    },
+    {
+     "text": "Il pane qui è una tradizione, con la crosta scura e il sapore forte.",
+     "en": "Bread here is a tradition, with a dark crust and a strong flavor."
+    },
+    {
+     "text": "Perché, secondo te, una città tiene così tanto al suo pane?",
+     "en": "Why, in your opinion, does a city care so much about its bread?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Il pane è parte della storia.",
+     "en": "Bread is part of history.",
+     "reply": [
+      {
+       "text": "Vero, il pane è *storia*: le famiglie lo facevano insieme.",
+       "en": "True, bread is *history*: families made it together."
+      },
+      {
+       "text": "Una volta lo cuocevano nel forno comune del quartiere.",
+       "en": "Once they baked it in the neighborhood's shared oven."
+      }
+     ]
+    },
+    {
+     "text": "Il pane unisce le persone.",
+     "en": "Bread brings people together.",
+     "reply": [
+      {
+       "text": "Sì, il pane *unisce*: si mangia sempre a tavola, insieme.",
+       "en": "Yes, bread *unites*: you always eat it at the table, together."
+      },
+      {
+       "text": "A Matera si dice che il pane non si butta mai.",
+       "en": "In Matera they say bread is never thrown away."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Vedi la scritta sopra la porta? Dice: *Il tempo è lento qui*.",
+     "en": "Do you see the sign above the door? It says: *Time is slow here*."
+    },
+    {
+     "text": "I clienti entrano, e restano a leggere per ore.",
+     "en": "Customers come in, and stay to read for hours."
+    },
+    {
+     "text": "Secondo te, un posto lento fa bene a chi legge?",
+     "en": "In your opinion, does a slow place do good to those who read?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sì, si legge meglio con calma.",
+     "en": "Yes, one reads better calmly.",
+     "reply": [
+      {
+       "text": "Esatto, con *calma* le parole entrano meglio nella testa.",
+       "en": "Exactly, calmly the words sink in better."
+      },
+      {
+       "text": "Per questo ho messo due poltrone vicino alla finestra.",
+       "en": "That's why I put two armchairs near the window."
+      }
+     ]
+    },
+    {
+     "text": "Un posto lento è bello e raro.",
+     "en": "A slow place is beautiful and rare.",
+     "reply": [
+      {
+       "text": "È vero, oggi un posto *raro* così non si trova facilmente.",
+       "en": "It's true, today a *rare* place like this is not easy to find."
+      },
+      {
+       "text": "Qui nessuno ha fretta, nemmeno io.",
+       "en": "Here nobody is in a hurry, not even me."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Ogni sera, dopo la chiusura, io *leggo* un po' ad alta voce in vetrina.",
+     "en": "Every evening, after closing, I *read* a little out loud in the window."
+    },
+    {
+     "text": "A volte si ferma qualcuno in strada ad ascoltare.",
+     "en": "Sometimes someone stops in the street to listen."
+    },
+    {
+     "text": "Cosa ti sembra, ascoltare un libro invece di leggerlo?",
+     "en": "What does it seem like to you, listening to a book instead of reading it?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Ascoltare è più semplice.",
+     "en": "Listening is simpler.",
+     "reply": [
+      {
+       "text": "Sì, è più *semplice*, e puoi chiudere gli occhi.",
+       "en": "Yes, it's *simpler*, and you can close your eyes."
+      },
+      {
+       "text": "I bambini, specialmente, amano molto le storie ascoltate.",
+       "en": "Children especially love listened-to stories."
+      }
+     ]
+    },
+    {
+     "text": "Una voce rende la storia viva.",
+     "en": "A voice makes the story alive.",
+     "reply": [
+      {
+       "text": "Bella idea, la voce rende tutto più *vivo*.",
+       "en": "Nice idea, the voice makes everything more *alive*."
+      },
+      {
+       "text": "Per questo ogni venerdì faccio una lettura per tutti.",
+       "en": "That's why every Friday I do a reading for everyone."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Grazie della visita! Il venerdì sera leggo qui, vieni *quando vuoi*.",
+    "en": "Thanks for the visit! On Friday evenings I read here, come *whenever you like*."
+   },
+   {
+    "text": "Ti faccio vedere un libro nuovo sui Sassi.",
+    "en": "I'll show you a new book about the Sassi."
+   },
+   {
+    "text": "Torni a trovarmi presto?",
+    "en": "Will you come see me again soon?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sì, torno presto. Grazie!",
+    "en": "Yes, I'll come back soon. Thanks!",
+    "reply": [
+     {
+      "text": "Benissimo, ti aspetto! *A presto*!",
+      "en": "Great, I'll be waiting for you! *See you soon*!"
+     }
+    ]
+   },
+   {
+    "text": "Grazie, arrivederci Beatrice!",
+    "en": "Thanks, goodbye Beatrice!",
+    "reply": [
+     {
+      "text": "Arrivederci, e *buona lettura*!",
+      "en": "Goodbye, and *happy reading*!"
+     }
+    ]
+   }
+  ]
+ }
+}

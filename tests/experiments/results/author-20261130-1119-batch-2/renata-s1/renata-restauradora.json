@@ -1,0 +1,244 @@
+{
+ "header": "Renata Villaseñor, 41, restauradora de murales. Murales de Diego Rivera, Palacio Nacional (landmark), Centro Histórico patient, precise, proud of Rivera's work.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Hola, soy Renata. Trabajo en el *Palacio Nacional*.",
+     "en": "Hi, I'm Renata. I work at the *National Palace*."
+    },
+    {
+     "text": "Aquí hay un mural grande de Diego Rivera. ¿Qué te parece?",
+     "en": "There is a big mural by Diego Rivera here. What do you think?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy grande.",
+     "en": "It is very big.",
+     "reply": [
+      {
+       "text": "Sí, es *muy grande*. Mide más de setenta metros.",
+       "en": "Yes, it is *very big*. It is more than seventy meters long."
+      }
+     ]
+    },
+    {
+     "text": "Es muy bonito.",
+     "en": "It is very pretty.",
+     "reply": [
+      {
+       "text": "Sí, es *muy bonito*. Y cada color tiene su historia.",
+       "en": "Yes, it is *very pretty*. And every color has its story."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Yo trabajo con un *pincel* muy pequeño.",
+     "en": "I work with a very small *brush*."
+    },
+    {
+     "text": "Limpio el mural poco a poco. ¿Qué piensas?",
+     "en": "I clean the mural little by little. What do you think?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy difícil.",
+     "en": "It is very hard.",
+     "reply": [
+      {
+       "text": "Sí, es difícil. Por eso trabajo *poco a poco*.",
+       "en": "Yes, it is hard. That is why I work *little by little*."
+      }
+     ]
+    },
+    {
+     "text": "Es muy importante.",
+     "en": "It is very important.",
+     "reply": [
+      {
+       "text": "Sí, es importante. El mural es muy viejo y *poco a poco* lo cuido.",
+       "en": "Yes, it is important. The mural is very old and *little by little* I take care of it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "En el mural hay *mucha gente*: indígenas, soldados, campesinos.",
+     "en": "In the mural there are *many people*: indigenous people, soldiers, farmers."
+    },
+    {
+     "text": "Es la historia de México. ¿Qué te parece?",
+     "en": "It is the history of Mexico. What do you think of it?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Hay mucha gente.",
+     "en": "There are many people.",
+     "reply": [
+      {
+       "text": "Sí, hay *mucha gente*. Diego Rivera pintó cientos de caras.",
+       "en": "Yes, there are *many people*. Diego Rivera painted hundreds of faces."
+      }
+     ]
+    },
+    {
+     "text": "Es una historia grande.",
+     "en": "It is a big story.",
+     "reply": [
+      {
+       "text": "Sí, es grande. Rivera pintó el mercado, el maíz y la guerra.",
+       "en": "Yes, it is big. Rivera painted the market, the corn and the war."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mira los colores: el rojo, el azul, el *verde*.",
+     "en": "Look at the colors: the red, the blue, the *green*."
+    },
+    {
+     "text": "Son muy fuertes después de cien años. ¿Qué piensas?",
+     "en": "They are very strong after a hundred years. What do you think?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Son muy bonitos.",
+     "en": "They are very pretty.",
+     "reply": [
+      {
+       "text": "Sí, son bonitos. El *verde* es mi color favorito del mural.",
+       "en": "Yes, they are pretty. The *green* is my favorite color in the mural."
+      }
+     ]
+    },
+    {
+     "text": "Es increíble.",
+     "en": "It is incredible.",
+     "reply": [
+      {
+       "text": "Sí, es increíble. Rivera usó pintura sobre la pared mojada, y por eso dura.",
+       "en": "Yes, it is incredible. Rivera painted on the wet wall, and that is why it lasts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Aquí, en el centro, hay un mercado antiguo: *Tenochtitlan*.",
+     "en": "Here, in the center, there is an ancient market: *Tenochtitlan*."
+    },
+    {
+     "text": "Hay flores, frutas, cacao. ¿Qué te parece?",
+     "en": "There are flowers, fruit, cacao. What do you think of it?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy bonito.",
+     "en": "It is very pretty.",
+     "reply": [
+      {
+       "text": "Sí, es bonito. Los mexicas vendían cacao, plumas y flores en *Tenochtitlan*.",
+       "en": "Yes, it is pretty. The Mexica sold cacao, feathers and flowers in *Tenochtitlan*."
+      }
+     ]
+    },
+    {
+     "text": "Es muy grande.",
+     "en": "It is very big.",
+     "reply": [
+      {
+       "text": "Sí, era muy grande. *Tenochtitlan* fue una ciudad enorme, sobre el agua.",
+       "en": "Yes, it was very big. *Tenochtitlan* was an enormous city, on the water."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Esta parte del mural es mi favorita. Es un *tesoro* de México.",
+     "en": "This part of the mural is my favorite. It is a *treasure* of Mexico."
+    },
+    {
+     "text": "Mucha gente viene a verlo. ¿Qué piensas?",
+     "en": "Many people come to see it. What do you think?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es un tesoro.",
+     "en": "It is a treasure.",
+     "reply": [
+      {
+       "text": "Sí, es un *tesoro*. Es de todos los mexicanos, y es gratis.",
+       "en": "Yes, it is a *treasure*. It belongs to all Mexicans, and it is free."
+      }
+     ]
+    },
+    {
+     "text": "Es muy importante.",
+     "en": "It is very important.",
+     "reply": [
+      {
+       "text": "Sí, es importante. Por eso cuido cada centímetro, como un *tesoro*.",
+       "en": "Yes, it is important. That is why I take care of every centimeter, like a *treasure*."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Ya es tarde, y mi pincel necesita descansar.",
+    "en": "It is late now, and my brush needs to rest."
+   },
+   {
+    "text": "*Vuelve mañana*: hay otro mural en la escalera.",
+    "en": "*Come back tomorrow*: there is another mural on the staircase."
+   }
+  ],
+  "answers": [
+   {
+    "text": "Hasta mañana.",
+    "en": "See you tomorrow.",
+    "reply": [
+     {
+      "text": "¡Hasta mañana! Aquí te espero.",
+      "en": "See you tomorrow! I will be here waiting for you."
+     }
+    ]
+   },
+   {
+    "text": "Adiós, Renata. Gracias.",
+    "en": "Goodbye, Renata. Thank you.",
+    "reply": [
+     {
+      "text": "¡De nada! *Vuelve* pronto. Adiós.",
+      "en": "You're welcome! *Come back* soon. Goodbye."
+     }
+    ]
+   }
+  ]
+ }
+}

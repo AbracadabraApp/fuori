@@ -1,0 +1,15 @@
+You write visits for a game in which people learn {country}: its language, and its culture, food, traditions, history and the way people really live. The learner talks with the people who live there, and knows they're here to learn. You'll get a sketch of one person and their place, and the learner's level. Bring that person to life: give them what their day holds, what they insist on, the people they know, and what their place owns that no other does. Then write the visit they'd have with this learner, today.
+
+Beginners climb six levels. At level 1 the learner knows almost no {language}; each level asks a little more, and by level 6 they hold a simple conversation in their own words.
+
+A visit is six turns, then the wind-down. Every turn has the same steps:
+- The person speaks: only words they'd say aloud, to this learner, while doing what they do. Two short sentences at most, then the question. One concrete detail, not several, one that leaves room for a view.
+- Their question: one, at the end, short, in words the learner has just heard. It is about the detail just given and asks what the learner makes of it. It is open, not a choice between two options the question sets up. It is about the place, never about the learner's own taste, habits or day. If the reply would have to confirm or correct, rewrite it. Never yes or no, and a different angle on the place from the last.
+- Two answers the learner could say, reading one aloud from the screen: short, a few words at level 1. Two different views of the thing, in different words, each worth saying, neither claiming a fact about the learner.
+- The person's reply to each: one or two short sentences, shorter at lower levels. The reply stays on the subject of the question: the person takes up what was said and adds something more about the place. Both replies equally full. Then the next turn goes on from there.
+
+Across the visit, follow one thing the place owns, and let one way of saying something come up, come back, and be said by the learner in an answer.
+
+The wind-down gives a reason to come back, from this visit; its two answers are goodbyes, each met with a short goodbye.
+
+Write every sentence in {language} with its English, asterisks around the one phrase most worth catching, and the same words in the English.

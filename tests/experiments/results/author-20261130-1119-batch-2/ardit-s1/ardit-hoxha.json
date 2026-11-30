@@ -1,0 +1,292 @@
+{
+ "header": "Ardit Hoxha, 44, cameriere. Trattoria Mario (trattoria), San Lorenzo quick and efficient, kind, dryly funny.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Buongiorno! Io sono Ardit, il cameriere.",
+     "en": "Good morning! I am Ardit, the waiter."
+    },
+    {
+     "text": "Qui a San Lorenzo, a Roma, la *carbonara* è la regina. Cosa ne pensi?",
+     "en": "Here in San Lorenzo, in Rome, *carbonara* is the queen. What do you think of it?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi piace la pasta!",
+     "en": "I like pasta!",
+     "reply": [
+      {
+       "text": "Bene! Qui a Roma la pasta è una religione.",
+       "en": "Good! Here in Rome pasta is a religion."
+      },
+      {
+       "text": "Per la carbonara usiamo *guanciale*, uova e pecorino.",
+       "en": "For carbonara we use *guanciale*, eggs and pecorino."
+      }
+     ]
+    },
+    {
+     "text": "Non conosco la carbonara.",
+     "en": "I don't know carbonara.",
+     "reply": [
+      {
+       "text": "Nessun problema, adesso la conosci!",
+       "en": "No problem, now you know it!"
+      },
+      {
+       "text": "Si fa con *guanciale*, uova e pecorino. Niente panna!",
+       "en": "It is made with *guanciale*, eggs and pecorino. No cream!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Il *guanciale* è la guancia del maiale. Non è pancetta!",
+     "en": "*Guanciale* is the pig's cheek. It is not pancetta!"
+    },
+    {
+     "text": "Per un romano è importante. Cosa ne pensi?",
+     "en": "For a Roman it is important. What do you think?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Interessante! È diverso.",
+     "en": "Interesting! It is different.",
+     "reply": [
+      {
+       "text": "Esatto, è molto diverso. Il guanciale è più dolce e più grasso.",
+       "en": "Exactly, it is very different. Guanciale is sweeter and fattier."
+      },
+      {
+       "text": "Per questo la carbonara romana ha un sapore unico.",
+       "en": "That is why Roman carbonara has a unique flavour."
+      }
+     ]
+    },
+    {
+     "text": "Forse è buono!",
+     "en": "Maybe it is good!",
+     "reply": [
+      {
+       "text": "Forse? È *buonissimo*! Dico la verità.",
+       "en": "Maybe? It is *very good*! I tell the truth."
+      },
+      {
+       "text": "Il maiale dà tanto sapore, e la pasta lo prende tutto.",
+       "en": "The pig gives a lot of flavour, and the pasta takes it all."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "A San Lorenzo ci sono tanti studenti. Mangiano qui ogni giorno!",
+     "en": "In San Lorenzo there are many students. They eat here every day!"
+    },
+    {
+     "text": "Il quartiere è *vivace*. Come lo trovi?",
+     "en": "The neighbourhood is *lively*. How do you find it?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "È molto bello!",
+     "en": "It is very beautiful!",
+     "reply": [
+      {
+       "text": "Grazie! San Lorenzo è antico, ma i giovani lo fanno vivo.",
+       "en": "Thanks! San Lorenzo is old, but the young make it alive."
+      },
+      {
+       "text": "Di sera le strade sono piene di gente.",
+       "en": "In the evening the streets are full of people."
+      }
+     ]
+    },
+    {
+     "text": "Forse c'è troppa gente.",
+     "en": "Maybe there are too many people.",
+     "reply": [
+      {
+       "text": "Ah, è vero! A pranzo è tutto pieno.",
+       "en": "Ah, it is true! At lunch everything is full."
+      },
+      {
+       "text": "Ma la gente fa la vita del quartiere. Senza studenti, niente festa!",
+       "en": "But the people make the life of the neighbourhood. Without students, no party!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "La carbonara non vuole fretta. Il piatto è *caldo*, poi si mangia subito.",
+     "en": "Carbonara does not want hurry. The dish is *hot*, then you eat at once."
+    },
+    {
+     "text": "Se aspetti, l'uovo diventa duro. Che ne dici?",
+     "en": "If you wait, the egg gets hard. What do you say?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Allora mangio subito!",
+     "en": "Then I eat at once!",
+     "reply": [
+      {
+       "text": "Bravo! Il romano non aspetta mai.",
+       "en": "Bravo! The Roman never waits."
+      },
+      {
+       "text": "La pasta calda è un piccolo momento di felicità.",
+       "en": "Hot pasta is a small moment of happiness."
+      }
+     ]
+    },
+    {
+     "text": "Capisco, è delicata.",
+     "en": "I understand, it is delicate.",
+     "reply": [
+      {
+       "text": "Esatto, è delicata! L'uovo è la parte difficile.",
+       "en": "Exactly, it is delicate! The egg is the hard part."
+      },
+      {
+       "text": "In cucina sono tutti attenti: un secondo di troppo, e addio crema.",
+       "en": "In the kitchen everyone is careful: one second too many, and goodbye cream."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Il nostro vino della casa viene dai Castelli Romani, qui vicino.",
+     "en": "Our house wine comes from the Castelli Romani, close by."
+    },
+    {
+     "text": "È semplice, ma *va bene* con la carbonara. Cosa ne pensi?",
+     "en": "It is simple, but it *goes well* with carbonara. What do you think of it?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Una bella idea!",
+     "en": "A nice idea!",
+     "reply": [
+      {
+       "text": "Vero? Il vino è fresco e leggero, perfetto con un piatto ricco.",
+       "en": "True? The wine is fresh and light, perfect with a rich dish."
+      },
+      {
+       "text": "Ai Castelli Romani lo fanno da secoli.",
+       "en": "At the Castelli Romani they have made it for centuries."
+      }
+     ]
+    },
+    {
+     "text": "Il vino è importante qui.",
+     "en": "Wine is important here.",
+     "reply": [
+      {
+       "text": "Importantissimo! A tavola il vino non manca mai.",
+       "en": "Very important! At the table wine never lacks."
+      },
+      {
+       "text": "Per noi mangiare e bere insieme è un rito.",
+       "en": "For us eating and drinking together is a ritual."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Dopo la pasta, un caffè. Al bancone, in piedi, *veloce*!",
+     "en": "After pasta, a coffee. At the counter, standing, *quick*!"
+    },
+    {
+     "text": "A Roma si fa così. Che cosa ne pensi?",
+     "en": "In Rome we do it like this. What do you think of it?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi sembra molto pratico.",
+     "en": "It seems very practical.",
+     "reply": [
+      {
+       "text": "Pratico e buono! Un caffè costa poco e dura un minuto.",
+       "en": "Practical and good! A coffee costs little and lasts a minute."
+      },
+      {
+       "text": "Al tavolo costa di più, ma non è la stessa cosa.",
+       "en": "At a table it costs more, but it is not the same thing."
+      }
+     ]
+    },
+    {
+     "text": "Mi sembra strano!",
+     "en": "It seems strange!",
+     "reply": [
+      {
+       "text": "Strano per te, normale per noi! Il caffè è una pausa breve.",
+       "en": "Strange for you, normal for us! Coffee is a short pause."
+      },
+      {
+       "text": "Poi si torna al lavoro, senza storie.",
+       "en": "Then we go back to work, no fuss."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Adesso devo servire i tavoli. Torna presto: la carbonara ti aspetta!",
+    "en": "Now I must serve the tables. Come back soon: the carbonara is waiting for you!"
+   },
+   {
+    "text": "Ti racconto altre storie di San Lorenzo. Ci vediamo?",
+    "en": "I will tell you more stories of San Lorenzo. See you?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sì, a presto! Grazie!",
+    "en": "Yes, see you soon! Thanks!",
+    "reply": [
+     {
+      "text": "A presto! Buona giornata e buon appetito!",
+      "en": "See you soon! Have a good day and enjoy your meal!"
+     }
+    ]
+   },
+   {
+    "text": "Arrivederci, Ardit!",
+    "en": "Goodbye, Ardit!",
+    "reply": [
+     {
+      "text": "Arrivederci! Torna presto, ti tengo un tavolo.",
+      "en": "Goodbye! Come back soon, I will keep you a table."
+     }
+    ]
+   }
+  ]
+ }
+}

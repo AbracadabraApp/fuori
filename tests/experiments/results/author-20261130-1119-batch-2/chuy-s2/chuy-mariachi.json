@@ -1,0 +1,320 @@
+{
+ "header": "Chuy Arellano, 45, violinista de mariachi. Plaza de los Mariachis (plaza), Centro proud, joking, loves the old songs.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "¡Hola, amigo! Soy Chuy, el violinista.",
+     "en": "Hello, friend! I'm Chuy, the violinist."
+    },
+    {
+     "text": "Aquí en la plaza, *los mariachis esperan* con sus trajes negros.",
+     "en": "Here in the plaza, *the mariachis wait* in their black suits."
+    },
+    {
+     "text": "¿Qué te parece la plaza?",
+     "en": "What do you think of the plaza?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy bonita.",
+     "en": "It's very pretty.",
+     "reply": [
+      {
+       "text": "¡Gracias! Es bonita, sí, pero *la música* es el corazón.",
+       "en": "Thanks! It's pretty, yes, but *the music* is the heart."
+      },
+      {
+       "text": "Los trajes brillan con el sol.",
+       "en": "The suits shine in the sun."
+      }
+     ]
+    },
+    {
+     "text": "Hay mucha gente.",
+     "en": "There are a lot of people.",
+     "reply": [
+      {
+       "text": "¡Sí! Hay turistas, familias y *mucha música*.",
+       "en": "Yes! There are tourists, families and *lots of music*."
+      },
+      {
+       "text": "Todos quieren una canción.",
+       "en": "Everyone wants a song."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mira, mi violín es muy viejo. *Tiene cuarenta años.*",
+     "en": "Look, my violin is very old. *It is forty years old.*"
+    },
+    {
+     "text": "Mi papá tocó aquí también.",
+     "en": "My dad played here too."
+    },
+    {
+     "text": "¿Qué piensas de un violín tan viejo?",
+     "en": "What do you think of such an old violin?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy especial.",
+     "en": "It's very special.",
+     "reply": [
+      {
+       "text": "¡Claro que sí! *Los instrumentos viejos* suenan mejor.",
+       "en": "Of course! *Old instruments* sound better."
+      },
+      {
+       "text": "Tienen historia en la madera.",
+       "en": "They have history in the wood."
+      }
+     ]
+    },
+    {
+     "text": "Suena bonito.",
+     "en": "It sounds nice.",
+     "reply": [
+      {
+       "text": "¡Gracias, amigo! Cada día *toco con cariño*.",
+       "en": "Thanks, friend! Every day *I play with love*."
+      },
+      {
+       "text": "Un violín triste canta mejor.",
+       "en": "A sad violin sings better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "En la plaza, la gente *pide una canción* y nosotros tocamos.",
+     "en": "In the plaza, people *ask for a song* and we play."
+    },
+    {
+     "text": "Hoy toco *Cielito lindo*, una canción muy vieja.",
+     "en": "Today I play *Cielito lindo*, a very old song."
+    },
+    {
+     "text": "¿Qué piensas de las canciones viejas?",
+     "en": "What do you think of old songs?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Son muy alegres.",
+     "en": "They are very cheerful.",
+     "reply": [
+      {
+       "text": "¡Sí! Con *una canción alegre*, todos cantan.",
+       "en": "Yes! With *a cheerful song*, everyone sings."
+      },
+      {
+       "text": "Hasta los turistas dicen \"¡ay, ay, ay!\"",
+       "en": "Even the tourists say \"ay, ay, ay!\""
+      }
+     ]
+    },
+    {
+     "text": "Son muy mexicanas.",
+     "en": "They are very Mexican.",
+     "reply": [
+      {
+       "text": "¡Exacto! Son *música de mi gente*, de mi país.",
+       "en": "Exactly! They are *music of my people*, of my country."
+      },
+      {
+       "text": "Mi abuelo cantaba esas canciones.",
+       "en": "My grandfather used to sing those songs."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Aquí en la plaza, *tocamos todo el día* y también de noche.",
+     "en": "Here in the plaza, *we play all day* and also at night."
+    },
+    {
+     "text": "Mis amigos llegan con trompetas y guitarras.",
+     "en": "My friends arrive with trumpets and guitars."
+    },
+    {
+     "text": "¿Qué piensas de tocar todo el día?",
+     "en": "What do you think of playing all day?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es mucho trabajo.",
+     "en": "It's a lot of work.",
+     "reply": [
+      {
+       "text": "¡Ja, ja! Sí, pero *es mi vida*, amigo.",
+       "en": "Ha ha! Yes, but *it's my life*, friend."
+      },
+      {
+       "text": "El trabajo es bonito cuando hay música.",
+       "en": "Work is nice when there is music."
+      }
+     ]
+    },
+    {
+     "text": "Es muy divertido.",
+     "en": "It's very fun.",
+     "reply": [
+      {
+       "text": "¡Claro! *Con amigos* todo es más divertido.",
+       "en": "Of course! *With friends* everything is more fun."
+      },
+      {
+       "text": "Chistes, canciones y mucho café.",
+       "en": "Jokes, songs and lots of coffee."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Cuando hay una fiesta, la familia *contrata un mariachi*.",
+     "en": "When there is a party, the family *hires a mariachi*."
+    },
+    {
+     "text": "Para cumpleaños, bodas, ¡hasta para novias!",
+     "en": "For birthdays, weddings, even for sweethearts!"
+    },
+    {
+     "text": "¿Qué piensas de un mariachi en una fiesta?",
+     "en": "What do you think of a mariachi at a party?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es una buena idea.",
+     "en": "It's a good idea.",
+     "reply": [
+      {
+       "text": "¡Claro! *Sin mariachi*, la fiesta está triste.",
+       "en": "Of course! *Without a mariachi*, the party is sad."
+      },
+      {
+       "text": "Con música, todos bailan.",
+       "en": "With music, everyone dances."
+      }
+     ]
+    },
+    {
+     "text": "Es muy romántico.",
+     "en": "It's very romantic.",
+     "reply": [
+      {
+       "text": "¡Ay, sí! Muchos hombres vienen *a cantar a su novia*.",
+       "en": "Oh yes! Many men come *to sing to their girlfriend*."
+      },
+      {
+       "text": "Yo toco el violín y ellos lloran.",
+       "en": "I play the violin and they cry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "En la plaza hay un viejo *Tenampa, un restaurante famoso*.",
+     "en": "In the plaza there is an old *Tenampa, a famous restaurant*."
+    },
+    {
+     "text": "Allí cantan los mariachis desde hace muchos años.",
+     "en": "The mariachis have sung there for many years."
+    },
+    {
+     "text": "¿Qué piensas de un lugar tan viejo?",
+     "en": "What do you think of such an old place?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gusta mucho.",
+     "en": "I like it a lot.",
+     "reply": [
+      {
+       "text": "¡Qué bueno! *Es un lugar con historia*, amigo.",
+       "en": "How nice! *It's a place with history*, friend."
+      },
+      {
+       "text": "Las paredes conocen todas las canciones.",
+       "en": "The walls know all the songs."
+      }
+     ]
+    },
+    {
+     "text": "Parece muy famoso.",
+     "en": "It seems very famous.",
+     "reply": [
+      {
+       "text": "¡Es famoso! Aquí vienen *artistas y turistas*.",
+       "en": "It is famous! Artists and tourists come here."
+      },
+      {
+       "text": "Y todos piden la misma canción.",
+       "en": "And everyone asks for the same song."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Bueno, amigo, ya es tarde y *la plaza se llena*.",
+    "en": "Well, friend, it's getting late and *the plaza is filling up*."
+   },
+   {
+    "text": "Vuelve mañana y toco *Cielito lindo* para ti.",
+    "en": "Come back tomorrow and I'll play *Cielito lindo* for you."
+   },
+   {
+    "text": "¿Vienes otro día a la plaza?",
+    "en": "Will you come to the plaza another day?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sí, hasta mañana.",
+    "en": "Yes, see you tomorrow.",
+    "reply": [
+     {
+      "text": "¡Hasta mañana, amigo! *Que te vaya bien*.",
+      "en": "See you tomorrow, friend! *Take care*."
+     }
+    ]
+   },
+   {
+    "text": "Adiós, Chuy. Gracias.",
+    "en": "Goodbye, Chuy. Thank you.",
+    "reply": [
+     {
+      "text": "¡De nada, amigo! *Adiós y vuelve pronto*.",
+      "en": "You're welcome, friend! *Goodbye and come back soon*."
+     }
+    ]
+   }
+  ]
+ }
+}

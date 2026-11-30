@@ -1,0 +1,320 @@
+{
+ "header": "Diego Quispe, 27, tranviere. Piazza Castello (piazza), Centro artistic, romantic, free-spirited.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Ciao! Io sono Diego, e guido il *tram* in centro.",
+     "en": "Hi! I'm Diego, and I drive the *tram* downtown."
+    },
+    {
+     "text": "Oggi sono qui in Piazza Castello, e il palazzo è tutto d'oro con il sole.",
+     "en": "Today I'm here in Piazza Castello, and the palace is all gold in the sun."
+    },
+    {
+     "text": "Che cosa vedi in questa piazza?",
+     "en": "What do you see in this square?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Vedo un palazzo grande.",
+     "en": "I see a big palace.",
+     "reply": [
+      {
+       "text": "Sì, è Palazzo Madama, con la sua *facciata* di pietra chiara.",
+       "en": "Yes, it's Palazzo Madama, with its pale stone *facade*."
+      },
+      {
+       "text": "Dietro quella facciata c'è un castello medievale.",
+       "en": "Behind that facade there's a medieval castle."
+      }
+     ]
+    },
+    {
+     "text": "Vedo tante persone e tanta luce.",
+     "en": "I see many people and lots of light.",
+     "reply": [
+      {
+       "text": "Eh sì, la gente si ferma sempre qui a guardare, e la luce è bellissima.",
+       "en": "Oh yes, people always stop here to look, and the light is beautiful."
+      },
+      {
+       "text": "Il *centro* di Torino è fatto per camminare piano.",
+       "en": "The *center* of Turin is made for walking slowly."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Il mio tram, il numero 15, passa proprio qui, e le rotaie *cantano* sulla pietra.",
+     "en": "My tram, the number 15, passes right here, and the rails *sing* on the stone."
+    },
+    {
+     "text": "I tram di Torino sono vecchi, di legno, arancioni e verdi.",
+     "en": "Turin's trams are old, made of wood, orange and green."
+    },
+    {
+     "text": "Come ti sembrano questi tram?",
+     "en": "How do these trams seem to you?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sono belli e molto antichi.",
+     "en": "They are beautiful and very old.",
+     "reply": [
+      {
+       "text": "Hai ragione, alcuni hanno quasi cento anni e *funzionano* ancora!",
+       "en": "You're right, some are almost a hundred years old and still *work*!"
+      },
+      {
+       "text": "Torino li tiene con orgoglio, come un museo che si muove.",
+       "en": "Turin keeps them with pride, like a museum that moves."
+      }
+     ]
+    },
+    {
+     "text": "Sono un po' lenti, ma romantici.",
+     "en": "They are a little slow, but romantic.",
+     "reply": [
+      {
+       "text": "Ah, *romantici*, bravo, è la parola giusta!",
+       "en": "Ah, *romantic*, well done, that's the right word!"
+      },
+      {
+       "text": "Qui nessuno ha fretta: il tram va piano e la città si guarda meglio.",
+       "en": "Here nobody is in a hurry: the tram goes slowly and you see the city better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Dalla piazza parte Via Po, con i suoi lunghi *portici*.",
+     "en": "From the square starts Via Po, with its long *arcades*."
+    },
+    {
+     "text": "Quando piove, a Torino puoi camminare per chilometri senza ombrello.",
+     "en": "When it rains, in Turin you can walk for kilometers without an umbrella."
+    },
+    {
+     "text": "Che cosa ne pensi, dei portici?",
+     "en": "What do you think of the arcades?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sono utili e anche eleganti.",
+     "en": "They are useful and also elegant.",
+     "reply": [
+      {
+       "text": "Esatto, sono tutte e due le cose, *utili* ed eleganti.",
+       "en": "Exactly, they are both, *useful* and elegant."
+      },
+      {
+       "text": "Sotto i portici ci sono caffè storici e librerie piene di vecchi libri.",
+       "en": "Under the arcades there are historic cafes and bookshops full of old books."
+      }
+     ]
+    },
+    {
+     "text": "Mi piace camminare lì quando piove.",
+     "en": "I like walking there when it rains.",
+     "reply": [
+      {
+       "text": "Anche a me, è il posto ideale per *passeggiare* con la pioggia.",
+       "en": "Me too, it's the ideal place to *stroll* in the rain."
+      },
+      {
+       "text": "I torinesi si incontrano sotto i portici, anche per un saluto veloce.",
+       "en": "People from Turin meet under the arcades, even for a quick hello."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "La sera, dopo il lavoro, vado al *bar* sotto i portici.",
+     "en": "In the evening, after work, I go to the *bar* under the arcades."
+    },
+    {
+     "text": "Qui a Torino si beve il bicerin: caffè, cioccolata e crema di latte.",
+     "en": "Here in Turin people drink bicerin: coffee, chocolate and cream."
+    },
+    {
+     "text": "Secondo te, perché a Torino piace tanto il cioccolato?",
+     "en": "In your opinion, why do people in Turin like chocolate so much?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Forse perché fa freddo d'inverno.",
+     "en": "Maybe because it's cold in winter.",
+     "reply": [
+      {
+       "text": "Bella idea! Il bicerin è *caldo* e dolce, perfetto per l'inverno.",
+       "en": "Nice idea! Bicerin is *hot* and sweet, perfect for winter."
+      },
+      {
+       "text": "Ma a Torino il cioccolato ha una storia lunga, di secoli.",
+       "en": "But in Turin chocolate has a long history, centuries long."
+      }
+     ]
+    },
+    {
+     "text": "Perché è buonissimo!",
+     "en": "Because it's delicious!",
+     "reply": [
+      {
+       "text": "Ah, sì, *buonissimo*, non c'è altra risposta!",
+       "en": "Ah, yes, *delicious*, there's no other answer!"
+      },
+      {
+       "text": "I torinesi lo mangiano da secoli, e fanno anche il gianduiotto.",
+       "en": "People in Turin have eaten it for centuries, and they make the gianduiotto too."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Il gianduiotto è un cioccolatino con le nocciole, e ha la forma di una piccola *barca*.",
+     "en": "The gianduiotto is a chocolate with hazelnuts, and it has the shape of a little *boat*."
+    },
+    {
+     "text": "Le nocciole vengono dalle colline del Piemonte, qui vicino.",
+     "en": "The hazelnuts come from the hills of Piedmont, close by."
+    },
+    {
+     "text": "Come ti sembra questo cioccolatino?",
+     "en": "How does this chocolate seem to you?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sembra semplice, ma speciale.",
+     "en": "It seems simple, but special.",
+     "reply": [
+      {
+       "text": "Giusto! Poche cose, ma di qualità: è questo che lo rende *speciale*.",
+       "en": "Right! Few things, but quality: that's what makes it *special*."
+      },
+      {
+       "text": "A Torino il gianduiotto è nato nel 1800, quasi come una piccola tradizione di famiglia.",
+       "en": "In Turin the gianduiotto was born in the 1800s, almost like a little family tradition."
+      }
+     ]
+    },
+    {
+     "text": "Mi piace la forma di barca.",
+     "en": "I like the boat shape.",
+     "reply": [
+      {
+       "text": "Anche a me! Ha una *forma* allegra, unica, e lo incarti con la carta dorata.",
+       "en": "Me too! It has a cheerful, unique *shape*, and you wrap it in gold paper."
+      },
+      {
+       "text": "Per i torinesi è un piccolo regalo, da dare a un amico.",
+       "en": "For people in Turin it's a little gift, to give to a friend."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Il sabato i musicisti suonano in piazza, e io ascolto prima di *partire* con il tram.",
+     "en": "On Saturday musicians play in the square, and I listen before *leaving* with the tram."
+    },
+    {
+     "text": "Torino è una città di artisti, di teatri e di cinema.",
+     "en": "Turin is a city of artists, theaters and cinema."
+    },
+    {
+     "text": "Perché, secondo te, Torino piace agli artisti?",
+     "en": "Why, in your opinion, do artists like Turin?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Perché è bella e tranquilla.",
+     "en": "Because it is beautiful and quiet.",
+     "reply": [
+      {
+       "text": "Sì, la *tranquillità* aiuta a pensare e a creare.",
+       "en": "Yes, the *quiet* helps you think and create."
+      },
+      {
+       "text": "Qui ci sono tante piazze dove un pittore può fermarsi e disegnare.",
+       "en": "Here there are many squares where a painter can stop and draw."
+      }
+     ]
+    },
+    {
+     "text": "Perché ci sono tanti teatri e musei.",
+     "en": "Because there are many theaters and museums.",
+     "reply": [
+      {
+       "text": "Giusto! Torino ha un famoso *museo* del cinema, dentro la Mole Antonelliana.",
+       "en": "Right! Turin has a famous cinema *museum*, inside the Mole Antonelliana."
+      },
+      {
+       "text": "Da lassù si vede tutta la città, e anche le Alpi.",
+       "en": "From up there you can see the whole city, and even the Alps."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Adesso devo andare: il mio tram *parte* tra poco.",
+    "en": "Now I have to go: my tram *leaves* soon."
+   },
+   {
+    "text": "Torna a Piazza Castello, io sono qui ogni giorno, e ti racconto altre storie di Torino.",
+    "en": "Come back to Piazza Castello, I'm here every day, and I'll tell you more stories of Turin."
+   },
+   {
+    "text": "Ci vediamo presto?",
+    "en": "Shall we see each other soon?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sì, a presto, Diego!",
+    "en": "Yes, see you soon, Diego!",
+    "reply": [
+     {
+      "text": "A presto! Buona giornata, e *buon viaggio*!",
+      "en": "See you soon! Have a nice day, and *safe travels*!"
+     }
+    ]
+   },
+   {
+    "text": "Grazie, Diego, arrivederci!",
+    "en": "Thanks, Diego, goodbye!",
+    "reply": [
+     {
+      "text": "Arrivederci! *Ciao ciao*, e torna presto!",
+      "en": "Goodbye! *Bye bye*, and come back soon!"
+     }
+    ]
+   }
+  ]
+ }
+}
