@@ -1,5 +1,12 @@
 # Fuori Development Progress
 
+## 2026-11-30 (laptop), early: the genius loop run
+
+- **Josh: "do it all"**, then "im going to rely on your read". Built and ran the loop as designed (`docs/prompt-trials.md` → Genius loop): five rounds on nine App Tree visits each (Padre Augusto, Matteo, Abel × levels 1, 3, 6). Page: https://claude.ai/artifact/BsvUi6YHy5guECb459UUFf
+- **My read:** round 1 did the work, mostly by pulling production's proven sentences in from the catalogue: questions about the learner 13 → 0, yes/no 8 → 0, level fit held, content better. It traded one habit for another: choice questions ("¿Qué prefieres: X o Y?") 8 → 21+, and formulaic answers ("Creo que…"). My counts didn't treat either/or as a fault. It also dropped Josh's "interesting background… curious" and "The character is the character". A counter bug (accented "perché") made round 3 look like a gain; fixed, it ties round 1.
+- **Timing answered:** a whole tree with thinking off takes about 10–13 s (longest 19 s).
+- **Next:** Josh's read of the page; if the loop runs again, choice questions and repeated answer openings count as faults. App Tree beside production in the Version panel needs a design Josh has seen first (server and app work), not started.
+
 ## 2026-11-29 (laptop), evening: the mini's work recovered; App vs App QA; App Tree; dialogue catalogue
 
 - **The mini's session left 12 commits unpushed** (archived session, `~/fuori` on the mini). Replayed onto `main` from the laptop in a worktree; its progress entry below is the record of 11-28/29 (my earlier entry for those days, written without it, is gone). **The mini's `~/fuori` main still holds the old copies:** a session there should `git fetch` and move to `origin/main` before working; its modified `next-env.d.ts` and `~/fuori-frame` (the discarded free prompt) are left for Josh's go.
