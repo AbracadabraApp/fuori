@@ -18,7 +18,7 @@ import type { TreeTurn, Sentence } from '@/lib/app-tree';
 import { GAME, GOALS, LEVELS, MAX_SENTENCES } from './creator-game.mjs';
 
 const [folder, roundsArg] = process.argv.slice(2);
-const ROUNDS = Number(roundsArg ?? 1);
+const ROUNDS = roundsArg === 'bar' ? 0 : Number(roundsArg ?? 1);
 
 const say = (ss: Sentence[]) => ss.map((s) => `${s.text} (${s.en})`).join(' ');
 const show = (t: { header: string; turns: TreeTurn[]; windDown: TreeTurn }) => [...t.turns, t.windDown].map((turn, i) => `${i === t.turns.length ? 'Goodbye' : `Turn ${i + 1}`}: ${say(turn.say)}${turn.answers.map((a, k) => `\n  The learner could say ${'AB'[k]}: ${a.text} (${a.en}) → ${say(a.reply)}`).join('')}`).join('\n');
@@ -41,14 +41,12 @@ async function ask(label: string, content: string, maxTokens: number): Promise<s
   }
 }
 
-const start = Number(readdirSync(folder).filter((f) => /^round-\d+$/.test(f)).map((f) => f.slice(6)).sort((a, b) => Number(b) - Number(a))[0] ?? 0);
-for (let n = start; n < start + ROUNDS; n++) {
-  const dir = join(folder, `round-${n}`);
-  if (!existsSync(join(dir, 'instructions.txt'))) throw new Error(`no ${dir}/instructions.txt`);
-  console.log(`round ${n}: writing ten visits`);
-  // The visits, one child process per country (the content pack is chosen at start-up)
-  for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
-  const visits = JSON.parse(r(join(dir, 'visits-es-mx.json'))).concat(JSON.parse(r(join(dir, 'visits-it.json')))) as { country: string; where: string; level: number; tree: { header: string; turns: TreeTurn[]; windDown: TreeTurn } }[];
+/** Reader, QA and the length count on the visits in `dir` (visits-<country>.json); writes reader.md, qa.json, qa.md */
+async function judge(dir: string) {
+  const all = JSON.parse(r(join(dir, 'visits-es-mx.json'))).concat(JSON.parse(r(join(dir, 'visits-it.json')))) as { country: string; where: string; level: number; tree: { header: string; turns: TreeTurn[]; windDown: TreeTurn }; problems?: string[] }[];
+  // A visit still broken after its rewrites is an engine fault, not the instructions': left out of the reader, QA and
+  // the genius, and named in qa.md (round 2: Isabella's one-turn visit read as "cut off for length")
+  const broken = all.filter((v) => v.problems), visits = all.filter((v) => !v.problems);
   const text = visits.map((v) => `# ${v.tree.header.split('.')[0]} (${v.country === 'it' ? 'Italy' : 'Mexico'}, level ${v.level})\n${show(v.tree)}`).join('\n\n');
   // The reader: no instructions, the game as a learner meets it, plain words with quotes, no fixes
   const report = await ask('creator-loop-reader', `You read visits from a spoken game for learning a country's language and culture. A learner visits a character at their place; the character speaks, and at each turn the learner says one of two offered answers aloud, and the character replies. Beginners climb six levels: level 1 is a total beginner, level 6 is someone familiar with the language. The English in brackets is there to help; the character speaks the language.
@@ -58,7 +56,7 @@ Read each visit as the learner would hear it. Say in plain words, with short quo
 - what they'd find dull, confusing, odd or off-putting, or that would make them not want to come back;
 - whether the character sounds like a real person in that place;
 - whether it can be followed by ear at its level.
-Then, across all ten, what's good and what's wrong that comes up more than once. Don't propose fixes and don't score.
+Then, across all of them, what's good and what's wrong that comes up more than once. Don't propose fixes and don't score.
 
 ${text}`, 32000);
   writeFileSync(join(dir, 'reader.md'), report);
@@ -75,9 +73,32 @@ ${text}`, 32000);
   });
   writeFileSync(join(dir, 'qa.json'), JSON.stringify(qa, null, 1));
   const missed = qa.visits.flatMap((v) => v.checks.filter((c) => !c.met).map((c) => `${v.visit}: ${c.goal}${c.count ? ` (${c.count})` : ''}: "${c.quote}"`));
-  const qaText = `QA against the designer's goals: ${missed.length ? `${missed.length} goals missed` : 'every visit met every goal'}.\n${GOALS.map((g) => `- ${g.id} (${g.goal}): met in ${qa.visits.filter((v) => v.checks.find((c) => c.goal === g.id)?.met).length} of ${qa.visits.length}`).join('\n')}${missed.length ? `\nMissed:\n${missed.map((m) => `- ${m}`).join('\n')}` : ''}`;
+  const qaText = `QA against the designer's goals: ${missed.length ? `${missed.length} goals missed` : 'every visit met every goal'}.\n${GOALS.map((g) => `- ${g.id} (${g.goal}): met in ${qa.visits.filter((v) => v.checks.find((c) => c.goal === g.id)?.met).length} of ${qa.visits.length}`).join('\n')}${broken.length ? `\nLeft out, broken after rewrites (not the instructions' fault): ${broken.map((v) => `${v.where} level ${v.level}`).join(', ')}` : ''}${missed.length ? `\nMissed:\n${missed.map((m) => `- ${m}`).join('\n')}` : ''}`;
   writeFileSync(join(dir, 'qa.md'), `${qaText}\n`);
   console.log(qaText.split('\n').slice(0, GOALS.length + 1).join('\n'));
+  return { text, missed };
+}
+
+// The bar (Josh, 2026-11-30: "When I say production I mean app tree"; "30a"; "We can do both"): App Tree's own visits for
+// the same cast, judged the same way, once, beside the rounds; the genius doesn't see them.
+//   npx tsx --env-file=.env.local tests/experiments/creator-loop.mts <folder> bar 30a|30b
+if (roundsArg === 'bar') {
+  const version = process.argv[4];
+  const dir = join(folder, `bar-${version}`);
+  mkdirSync(dir, { recursive: true });
+  for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-bar.mts', dir, version], { env: { ...process.env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
+  await judge(dir);
+  process.exit(0);
+}
+
+const start = Number(readdirSync(folder).filter((f) => /^round-\d+$/.test(f)).map((f) => f.slice(6)).sort((a, b) => Number(b) - Number(a))[0] ?? 0);
+for (let n = start; n < start + ROUNDS; n++) {
+  const dir = join(folder, `round-${n}`);
+  if (!existsSync(join(dir, 'instructions.txt'))) throw new Error(`no ${dir}/instructions.txt`);
+  console.log(`round ${n}: writing ten visits`);
+  // The visits, one child process per country (the content pack is chosen at start-up)
+  for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
+  const { text, missed } = await judge(dir);
   if (!missed.length) { console.log(`round ${n} passes QA: stopping`); break; }
   // The genius: everything so far, free to rewrite as much as it likes
   const history = Array.from({ length: n + 1 }, (_, k) => {
