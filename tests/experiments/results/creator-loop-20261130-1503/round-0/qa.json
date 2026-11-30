@@ -1,0 +1,354 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí, en el muelle de Boca del Río, trabajo desde muy temprano."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": "¿Qué le parece este consejo, es fácil?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "Entonces, ¿qué le gustó más del pescado de hoy?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí en Veracruz comemos mucho pescado."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Mi favorito es el pescado *a la veracruzana*."
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Yo me levanto a las cuatro de la mañana, porque *el pescado fresco no espera*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "¿Quiere venir a verme salir al mar?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "¿Cuál de estos le gustaría llevarse para comer hoy, y cómo lo prepararía?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Mire, hoy salió buena la lancha: huachinango, robalo y unos camarones."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Yo me levanto a las cuatro de la mañana, porque *el pescado fresco no espera*."
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Hoy limpio una parte pequeña con un pincel *muy suave*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "¿Quieres volver otro día a ver el mural?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "¿Qué cosas del pasado te gustaría cuidar?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Estoy en el Palacio Nacional, en el Centro Histórico."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Diego Rivera pintó todo esto sobre la pared mojada."
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Mmm, mmm... este piano es suyo, el piano del Flaco de Oro."
+    },
+    {
+     "goal": "yesno",
+     "met": false,
+     "count": 3,
+     "quote": "¿Crees que las palabras *valen más* que la cara?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 4,
+     "quote": "¿Qué haces tú cuando una canción *te llega al corazón*?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Por la noche, aquí en Boca del Río, la gente baila *danzón* en la plaza."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí en Veracruz decimos que Agustín era *jarocho*, de aquí."
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Mire el piso: no hay bancas, y está cubierto de ramas de pino y de cientos de velas encendidas."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "¿Le gustaría volver para conocer la fiesta de San Juan?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "¿Qué le gustaría ver o escuchar si usted viniera a una fiesta de San Juan?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Otra cosa: no se pueden tomar fotos dentro del templo, ni con el celular."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Cada color de vela tiene su razón: la blanca es para pedir salud y la negra es para quitar un mal."
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Oggi sistemo le piante piccole nella serra."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "Vuoi tornare a vedere il giardino in autunno?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "Quale posto è una casa per te?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Questo giardino è nato tanto tempo fa, a Padova."
+    },
+    {
+     "goal": "culture",
+     "met": false,
+     "count": 0,
+     "quote": "Questa pianta ha bisogno di *acqua* ogni giorno."
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Il bicerin è nato qui, in una bottega storica, tanti anni fa."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "Allora, ci vediamo *presto*?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "Per te, cosa è meglio fare *sotto* la pioggia?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Qui in piazza c'è il Palazzo *Madama*, con il suo castello e la sua storia."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Torino ha una cosa speciale: il bicerin, un caffè con *cioccolato* e crema di latte."
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Qui a Matera i libri sono quasi tutti sul tavolo vicino alla vetrina, perché la gente passa e si ferma a guardarli."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Secondo te, perché una storia ambientata in una città così antica sa toccare anche chi non c'è mai stato?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "Secondo te, perché una storia ambientata in una città così antica sa toccare anche chi non c'è mai stato?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Oggi ho messo in primo piano un romanzo sui Sassi, scritto da un autore di qui."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Oggi ho messo in primo piano un romanzo sui Sassi, scritto da un autore di qui."
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Qui il caffè si beve *al banco*, in piedi, in due minuti."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "Verrai a trovarmi un'altra volta?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "Che cosa mangeresti tu con il caffè, la mattina?"
+    },
+    {
+     "goal": "place",
+     "met": false,
+     "count": 0,
+     "quote": "Perché secondo te il bar è così importante per gli italiani?"
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Lo chiamiamo semplicemente *un caffè*, non espresso."
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Siediti pure, ti porto subito il menù: oggi abbiamo *la carbonara*, e a Roma la facciamo solo con il guanciale."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Dimmi, che cosa pensi che ci sia dentro una vera carbonara?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "Dimmi, che cosa pensi che ci sia dentro una vera carbonara?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Buonasera, io sono Ardit, il cameriere della Trattoria Mario, qui a San Lorenzo."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "oggi abbiamo *la carbonara*, e a Roma la facciamo solo con il guanciale."
+    }
+   ]
+  }
+ ]
+}

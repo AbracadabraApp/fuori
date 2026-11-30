@@ -1,0 +1,96 @@
+// The creator loop (Josh, 2026-11-30: a loop, not an assembly line; "the evil genius is creating the game. He can't
+// decide just to play the character"; "There's just one genius"; "It's a learning game that teaches language and
+// culture"; no fault list, or only faults that recur across passes; the game facts: spoken, multilingual, levels, short
+// for a total beginner to medium for someone familiar; "Set up one trial run").
+// One round: the genius's current way of making visits → ten visits (the same characters every round, both countries,
+// a mix of levels) → a reader, who doesn't see the instructions, says in plain words what a learner would notice → the
+// genius sees everything so far and rewrites its way of working as freely as it likes. The game facts are fixed.
+//   npx tsx --env-file=.env.local tests/experiments/creator-loop.mts <folder> [rounds]
+// <folder>/round-0/instructions.txt is the start (the first creator draft); each round writes round-N/ and the next
+// round's instructions. Visits are written per country in child processes (COUNTRY selects the content).
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { anthropic, CLAUDE_MODEL, logUsage, replyText } from '@/lib/claude';
+import type { TreeTurn, Sentence } from '@/lib/app-tree';
+import { GAME, GOALS } from './creator-game.mjs';
+
+const [folder, roundsArg] = process.argv.slice(2);
+const ROUNDS = Number(roundsArg ?? 1);
+
+const say = (ss: Sentence[]) => ss.map((s) => `${s.text} (${s.en})`).join(' ');
+const show = (t: { header: string; turns: TreeTurn[]; windDown: TreeTurn }) => [...t.turns, t.windDown].map((turn, i) => `${i === t.turns.length ? 'Goodbye' : `Turn ${i + 1}`}: ${say(turn.say)}${turn.answers.map((a, k) => `\n  The learner could say ${'AB'[k]}: ${a.text} (${a.en}) → ${say(a.reply)}`).join('')}`).join('\n');
+const r = (f: string) => readFileSync(f, 'utf8');
+const tag = (t: string, name: string) => t.match(new RegExp(`<${name}>([\\s\\S]*?)</${name}>`))?.[1].trim() ?? '';
+
+async function ask(label: string, content: string, maxTokens: number): Promise<string> {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const res = await anthropic.messages.create({ model: CLAUDE_MODEL, max_tokens: maxTokens, messages: [{ role: 'user', content }] }, { timeout: 900_000 });
+      logUsage(label, res);
+      return replyText(res);
+    } catch (err) {
+      if (attempt >= 2) throw err;
+      console.error(`${label}: retry after ${(err as Error).message}`);
+    }
+  }
+}
+
+const start = Number(readdirSync(folder).filter((f) => /^round-\d+$/.test(f)).map((f) => f.slice(6)).sort((a, b) => Number(b) - Number(a))[0] ?? 0);
+for (let n = start; n < start + ROUNDS; n++) {
+  const dir = join(folder, `round-${n}`);
+  if (!existsSync(join(dir, 'instructions.txt'))) throw new Error(`no ${dir}/instructions.txt`);
+  console.log(`round ${n}: writing ten visits`);
+  // The visits, one child process per country (the content pack is chosen at start-up)
+  for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
+  const visits = JSON.parse(r(join(dir, 'visits-es-mx.json'))).concat(JSON.parse(r(join(dir, 'visits-it.json')))) as { country: string; where: string; level: number; tree: { header: string; turns: TreeTurn[]; windDown: TreeTurn } }[];
+  const text = visits.map((v) => `# ${v.tree.header.split('.')[0]} (${v.country === 'it' ? 'Italy' : 'Mexico'}, level ${v.level})\n${show(v.tree)}`).join('\n\n');
+  // The reader: no instructions, the game as a learner meets it, plain words with quotes, no fixes
+  const report = await ask('creator-loop-reader', `You read visits from a spoken game for learning a country's language and culture. A learner visits a character at their place; the character speaks, and at each turn the learner says one of two offered answers aloud, and the character replies. Beginners climb six levels: level 1 is a total beginner, level 6 is someone familiar with the language. The English in brackets is there to help; the character speaks the language.
+
+Read each visit as the learner would hear it. Say in plain words, with short quotes:
+- what a learner would enjoy, remember or learn from;
+- what they'd find dull, confusing, odd or off-putting, or that would make them not want to come back;
+- whether the character sounds like a real person in that place;
+- whether it can be followed by ear at its level.
+Then, across all ten, what's good and what's wrong that comes up more than once. Don't propose fixes and don't score.
+
+${text}`, 10000);
+  writeFileSync(join(dir, 'reader.md'), report);
+  // QA: each visit against Josh's goals, met or not, with the line that shows it; the round passes when all are met
+  const qaSchema = { type: 'object', additionalProperties: false, required: ['visits'], properties: { visits: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['visit', 'checks'], properties: { visit: { type: 'string' }, checks: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['goal', 'met', 'count', 'quote'], properties: { goal: { type: 'string', enum: GOALS.map((g) => g.id) }, met: { type: 'boolean' }, count: { type: 'integer' }, quote: { type: 'string' } } } } } } } } };
+  const qaRes = await anthropic.messages.create({ model: CLAUDE_MODEL, max_tokens: 12000, messages: [{ role: 'user', content: `You check visits from a spoken game for learning a country's language and culture against the designer's goals. For every visit (named by its heading) and every goal, say whether the visit meets it; for the counting goals give the count; quote the line that shows it (for a goal not met, the worst line). Judge by the goal alone.\n\n# Goals\n${GOALS.map((g) => `- ${g.id}: ${g.goal}`).join('\n')}\n\n# The visits\n${text}` }], output_config: { format: { type: 'json_schema', schema: qaSchema } } } as Parameters<typeof anthropic.messages.create>[0], { timeout: 900_000 }) as Parameters<typeof logUsage>[1] & Parameters<typeof replyText>[0];
+  logUsage('creator-loop-qa', qaRes);
+  const qa = JSON.parse(replyText(qaRes)) as { visits: { visit: string; checks: { goal: string; met: boolean; count: number; quote: string }[] }[] };
+  writeFileSync(join(dir, 'qa.json'), JSON.stringify(qa, null, 1));
+  const missed = qa.visits.flatMap((v) => v.checks.filter((c) => !c.met).map((c) => `${v.visit}: ${c.goal}${c.count ? ` (${c.count})` : ''}: "${c.quote}"`));
+  const qaText = `QA against the designer's goals: ${missed.length ? `${missed.length} goals missed` : 'every visit met every goal'}.\n${GOALS.map((g) => `- ${g.id} (${g.goal}): met in ${qa.visits.filter((v) => v.checks.find((c) => c.goal === g.id)?.met).length} of ${qa.visits.length}`).join('\n')}${missed.length ? `\nMissed:\n${missed.map((m) => `- ${m}`).join('\n')}` : ''}`;
+  writeFileSync(join(dir, 'qa.md'), `${qaText}\n`);
+  console.log(qaText.split('\n').slice(0, GOALS.length + 1).join('\n'));
+  if (!missed.length) { console.log(`round ${n} passes QA: stopping`); break; }
+  // The genius: everything so far, free to rewrite as much as it likes
+  const history = Array.from({ length: n + 1 }, (_, k) => {
+    const d = join(folder, `round-${k}`);
+    return `## Round ${k}\n### Your instructions\n${r(join(d, 'instructions.txt'))}${existsSync(join(d, 'why.md')) ? `\n### What you changed and why\n${r(join(d, 'why.md'))}` : ''}${existsSync(join(d, 'reader.md')) ? `\n### The reader's report on its visits\n${r(join(d, 'reader.md'))}` : ''}${existsSync(join(d, 'qa.md')) ? `\n### QA\n${r(join(d, 'qa.md'))}` : ''}`;
+  }).join('\n\n');
+  const out = await ask('creator-loop-genius', `${GAME}
+
+The designer's goals for every visit, which QA checks each round (the loop ends when every visit meets every one):
+${GOALS.map((g) => `- ${g.goal}`).join('\n')}
+
+Below is how you've been making visits, round by round: your instructions, what you changed and why, what a reader, who never sees your instructions, said about the visits, and QA's check against the goals. This round's ten visits follow.
+
+Rewrite your instructions for the next round. Change as much or as little as you think the game needs: rewrite them whole, try a different shape, or go back to something from an earlier round. They must keep what the game is, above. Return them between <instructions> and </instructions>, then between <why> and </why> a few sentences: what you changed, and what you expect the visits to do differently.
+
+${history}
+
+## This round's visits
+${text}`, 16000);
+  const next = tag(out, 'instructions');
+  if (!next) throw new Error(`round ${n}: no <instructions>:\n${out.slice(0, 500)}`);
+  const nd = join(folder, `round-${n + 1}`);
+  mkdirSync(nd, { recursive: true });
+  writeFileSync(join(nd, 'instructions.txt'), `${next}\n`);
+  writeFileSync(join(nd, 'why.md'), `${tag(out, 'why')}\n`);
+  console.log(`round ${n} done → ${nd}/instructions.txt (${next.split(/\s+/).length} words)`);
+}

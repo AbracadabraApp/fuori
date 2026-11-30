@@ -189,8 +189,9 @@ export function appTreeVersion(step: number): string {
 
 /** The first message: who the character is, what they know of the learner (production's lines), the level. No traits
  *  (B72, 2026-11-30: "hums while she talks" was voiced as "mmm" all visit; production never sends them either) */
-function opening(character: CharacterSheet, memory: RememberedLearner | undefined, addressedAs: Gender | undefined, step: number, now: Date): string {
-  const header = `${character.name}, ${character.age}, ${character.role}. ${character.appearance?.setting ?? ''}`;
+function opening(character: CharacterSheet, memory: RememberedLearner | undefined, addressedAs: Gender | undefined, step: number, now: Date, traits = false): string {
+  // Traits only for experiments that ask for them (the creator loop's sketch); the engine never sends them (B72)
+  const header = `${character.name}, ${character.age}, ${character.role}. ${character.appearance?.setting ?? ''}${traits && character.personality.traits.length ? ` ${character.personality.traits.join(', ')}.` : ''}`;
   return [header, relationshipLine(loadTemplate(), memory, now), personLine(addressedAs), `Level ${step}.`].filter(Boolean).join('\n\n');
 }
 
@@ -257,8 +258,8 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
 
 /** A whole visit's tree in one call, as the engine writes an opening (same system unless one is given, first message and schema), for
  * experiments that read what a header or a prompt produces without playing it (tests/experiments/genius-headers.mts) */
-export async function writeWholeTree(character: CharacterSheet, step: number, memory?: RememberedLearner, now = new Date(), system = systemPrompt()): Promise<{ header: string; turns: TreeTurn[]; windDown: TreeTurn }> {
-  const user = opening(character, memory, undefined, step, now);
+export async function writeWholeTree(character: CharacterSheet, step: number, memory?: RememberedLearner, now = new Date(), system = systemPrompt(), traits = false): Promise<{ header: string; turns: TreeTurn[]; windDown: TreeTurn }> {
+  const user = opening(character, memory, undefined, step, now, traits);
   const res = await anthropic.messages.create({
     model: TURN_MODEL,
     max_tokens: 8000,
