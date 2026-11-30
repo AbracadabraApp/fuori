@@ -269,6 +269,9 @@ Josh, 2026-11-30, Lorena (138b76e0): "Never explained where we were." She opens 
 ### B74. The character takes the learner's offhand line for a saying
 Josh, 2026-11-30, Lalo (1a3460de), rated bug: "Weird idiom?". Josh said "La vida es la vida" instead of an offered answer; the rewrite answered "Ja, así es, amigo, la vida es la vida, life is life", glossed like a saying, then went on. One instance. **Status: watching.**
 
+### B75. The character marks the learner's answers (App Tree)
+Seen in both of Josh's App Tree visits, 2026-11-30: Lalo (1a3460de) "Casi, amigo", "Más o menos", "Correcto", "la pregunta era fácil"; Lorena (138b76e0) "¡Casi!". In the trial trees it comes with guessing questions that have a right answer. Josh, 2026-11-30: "This is low priority". **Status: open, low priority.**
+
 ## Kept: what play says works
 
 Not bugs; recorded so a fix doesn't undo them.
