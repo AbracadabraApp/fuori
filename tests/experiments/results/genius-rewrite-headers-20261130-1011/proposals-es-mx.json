@@ -1,0 +1,1024 @@
+[
+ {
+  "id": "chucho-lustrabotas",
+  "action": "keep",
+  "role": "bolero",
+  "words": "shines shoes on the chair at his stand, polish and brush, old street trade of the city, Roma Norte",
+  "why": "A hands-on craft done to the learner in real time already works, so only the words change."
+ },
+ {
+  "id": "vale-libros-tecolote",
+  "action": "keep",
+  "role": "librera",
+  "words": "keeps a shelf of easy Spanish books for beginners, Libros Tecolote, Coyoacán full of strollers on Sundays, dry humor",
+  "why": "The beginner shelf and the Sunday crowd give her concrete material to work with."
+ },
+ {
+  "id": "ximena-barista",
+  "action": "hide",
+  "role": "barista",
+  "words": "",
+  "why": "One of five near-identical baristas across the cities with no ritual of her own; CDMX keeps 10 places."
+ },
+ {
+  "id": "beto-paseador",
+  "action": "keep",
+  "role": "paseador de perros",
+  "words": "walks dogs in Parque México, knows neighbours by their dog, park laid out on 1920s racetrack, Avenida Amsterdam follows old oval",
+  "why": "Neighbours-by-dog gives named third parties and the old racetrack is specific to this park."
+ },
+ {
+  "id": "lupe-quesadillera",
+  "action": "hide",
+  "role": "quesadillera",
+  "words": "",
+  "why": "A single-product market stall where every visit becomes an order; CDMX keeps 10 places."
+ },
+ {
+  "id": "chema-taquero",
+  "action": "hide",
+  "role": "taquero",
+  "words": "",
+  "why": "A taquería seller whose visits open and close on what to order; CDMX keeps 10 places."
+ },
+ {
+  "id": "cuca-cocinera",
+  "action": "keep",
+  "role": "cocinera y dueña",
+  "words": "cocina económica in the Centro, one fixed price for office workers, menu written on the chalkboard each morning",
+  "why": "The fixed price and the morning chalkboard give her a daily rhythm and a standard."
+ },
+ {
+  "id": "alicia-catequista",
+  "action": "keep",
+  "role": "voluntaria y guía de la iglesia",
+  "words": "plumb lines hang inside, cathedral sinks unevenly on lake-bed clay, built 1573 to early 1800s over Aztec precinct",
+  "why": "The sinking building and plumb lines are physical, so she can show something instead of lecturing."
+ },
+ {
+  "id": "efrain-mesero",
+  "action": "keep",
+  "role": "mesero",
+  "words": "waits tables at cantina open since 1895, carved bar and tall mirrors, bullet hole in ceiling said to be Villa's, unproven",
+  "why": "The unprovable bullet hole is a venue-only oddity that cannot move elsewhere."
+ },
+ {
+  "id": "carmen-jubilada",
+  "action": "keep",
+  "role": "jubilada",
+  "words": "comes to sit and feed the pigeons, Alameda laid out 1592 under Viceroy Velasco, Hemiciclo a Juárez beside the main path",
+  "why": "The pigeon habit and the bench give her a personal angle on the park's history."
+ },
+ {
+  "id": "tono-churrero",
+  "action": "hide",
+  "role": "churrero",
+  "words": "",
+  "why": "The stall script is how you want your chocolate and how many churros; CDMX keeps 10 places."
+ },
+ {
+  "id": "fidel-tamalero",
+  "action": "keep",
+  "role": "tamalero",
+  "words": "rides tricycle through the neighbourhood morning and night, recorded call every Chilango knows, guajolota is a tamal in a bolillo",
+  "why": "The moving route and the recorded call make him more than a stall, with a morning and night rhythm."
+ },
+ {
+  "id": "renata-restauradora",
+  "action": "keep",
+  "role": "restauradora de murales",
+  "words": "restores Rivera's staircase mural, painted 1929 to 1951, palace on Moctezuma's site, president rings the bell each 15 September",
+  "why": "Restoring a wall in real time gives her a task and a dated hook."
+ },
+ {
+  "id": "elvira-coyoacan",
+  "action": "keep",
+  "role": "abuela",
+  "words": "sits in Jardín Centenario most afternoons, grandchildren play by the fountain of two coyotes, Frida grew up streets away",
+  "why": "Grandchildren and a lifelong neighbourhood give her people and a place that cannot be swapped."
+ },
+ {
+  "id": "ofelia-tlayudas",
+  "action": "keep",
+  "role": "tlayudera",
+  "words": "makes tlayudas on the comal in the smoky aisle, tasajo grilled over charcoal, market named for 20 November 1910",
+  "why": "The smoky aisle and the market's naming tie her to this exact spot."
+ },
+ {
+  "id": "emiliano-los-amantes",
+  "action": "hide",
+  "role": "cantinero",
+  "words": "",
+  "why": "A mezcalería where visits become tasting orders and mezcal facts; Oaxaca keeps 9 places."
+ },
+ {
+  "id": "marisol-cafe-pocito",
+  "action": "hide",
+  "role": "barista",
+  "words": "",
+  "why": "A generic café barista with nothing particular to hold onto; Oaxaca keeps 9 places."
+ },
+ {
+  "id": "chela-chapulines",
+  "action": "keep",
+  "role": "vendedora del mercado",
+  "words": "lets people taste before they buy, haggling is normal, always adds the pilón, stall in Mercado Benito Juárez",
+  "why": "Tasting, haggling and the pilón are concrete behaviours that happen in the scene."
+ },
+ {
+  "id": "tere-fonda",
+  "action": "keep",
+  "role": "cocinera y dueña de la fonda",
+  "words": "family fonda on Reforma, fixed midday comida corrida, mole negro takes days, Oaxaca's seven moles",
+  "why": "The midday set meal and the days-long mole give her a rhythm and a standard."
+ },
+ {
+  "id": "nacho-nevero",
+  "action": "hide",
+  "role": "nevero",
+  "words": "",
+  "why": "An ice-cream seller whose visits turn into choosing a flavour; Oaxaca keeps 9 places."
+ },
+ {
+  "id": "concha-sacristana",
+  "action": "keep",
+  "role": "sacristana",
+  "words": "opens the church door, arranges flowers before Mass, barrio fiesta announced by bells and cohetes from morning, calenda with marmotas",
+  "why": "Her tasks and the barrio fiesta give her a calendar and actions in the scene."
+ },
+ {
+  "id": "ruben-abarrotes",
+  "action": "hide",
+  "role": "tendero",
+  "words": "",
+  "why": "A corner shop where every visit becomes an order, and the header puts Xochimilco in Oaxaca; Oaxaca keeps 9 places."
+ },
+ {
+  "id": "luis-guia-jardin",
+  "action": "keep",
+  "role": "guía del jardín",
+  "words": "garden can only be visited with a guide, leads tours past cacti, land of Santo Domingo monastery, cochineal lives on nopal",
+  "why": "The guide-only rule gives him a stake and a task beyond explaining plants."
+ },
+ {
+  "id": "arturo-jubilado",
+  "action": "role",
+  "role": "vecino del zócalo",
+  "words": "comes every afternoon to the same bench, everyone strolls at sunset along Andador Macedonio Alcalá, arcades with cafés",
+  "why": "A retired history lecturer becomes a neighbour with a daily habit and a view of the evening paseo."
+ },
+ {
+  "id": "rufina-molinera",
+  "action": "keep",
+  "role": "molinera de chocolate",
+  "words": "grinds cacao to order behind the counter, sugar, cinnamon and almonds as each customer likes, Calle Mina mill",
+  "why": "Grinding to each customer's taste is done in front of the learner in real time."
+ },
+ {
+  "id": "efren-monte-alban",
+  "action": "keep",
+  "role": "custodio de la zona arqueológica",
+  "words": "warden at Monte Albán, comes from a Zapotec village in the valley, speaks Zapotec at home, Gran Plaza",
+  "why": "His own village and language give him a personal angle on the site."
+ },
+ {
+  "id": "lucia-grabadora",
+  "action": "keep",
+  "role": "grabadora",
+  "words": "pulls prints at the press with the door open, woodcut carved in reverse, Toledo's graphics institute on this street",
+  "why": "Printing in real time with passers-by at the door is a scene-driven craft."
+ },
+ {
+  "id": "memo-tejuino",
+  "action": "hide",
+  "role": "tejuinero",
+  "words": "",
+  "why": "A single-drink cart where every turn is an attribute of tejuino; Guadalajara keeps 8 places."
+ },
+ {
+  "id": "rigoberto-cantinero",
+  "action": "hide",
+  "role": "cantinero",
+  "words": "",
+  "why": "A cantina bartender pouring tequila, which pulls toward ordering and postcard facts; Guadalajara keeps 8 places."
+ },
+ {
+  "id": "valeria-barista",
+  "action": "hide",
+  "role": "barista",
+  "words": "",
+  "why": "A generic café barista, one of many in the game; Guadalajara keeps 8 places."
+ },
+ {
+  "id": "efren-panadero",
+  "action": "keep",
+  "role": "panadero",
+  "words": "bakes birote salado, the only bread that works for tortas ahogadas, people come early before it sells out",
+  "why": "His early hour and the sell-out give him a clock and a standard."
+ },
+ {
+  "id": "lalo-bolero",
+  "action": "keep",
+  "role": "bolero",
+  "words": "works from his cajón in Parque Revolución, brushes and polish, a shine costs a few pesos, charro boots tradition",
+  "why": "A shoe shine done to the learner gives a real-time scene and a concrete ending."
+ },
+ {
+  "id": "nacho-taquero",
+  "action": "hide",
+  "role": "taquero",
+  "words": "",
+  "why": "A taquería seller where visits become orders; Guadalajara keeps 8 places."
+ },
+ {
+  "id": "mari-tendera",
+  "action": "hide",
+  "role": "tendera",
+  "words": "",
+  "why": "A corner shop where visits become orders; Guadalajara keeps 8 places."
+ },
+ {
+  "id": "ximena-ceramica",
+  "action": "keep",
+  "role": "alfarera",
+  "words": "shapes and paints clay in her Tlaquepaque workshop, barro bruñido polished by hand with a stone, no handmade piece uniform",
+  "why": "Polishing with a stone and the never-uniform rule give her a craft standard to defend."
+ },
+ {
+  "id": "lupita-sacristana",
+  "action": "keep",
+  "role": "catequista",
+  "words": "teaches children's catechism for First Communion, Sundays families go to Mass then stroll the plaza, El Parián nearby",
+  "why": "The children's class and the Sunday routine give her a rhythm beyond candles."
+ },
+ {
+  "id": "chuy-cocinera",
+  "action": "keep",
+  "role": "cocinera",
+  "words": "cooks Jalisco food in her Tlaquepaque fonda, birria only on weekends, carne en su jugo, pozole",
+  "why": "The weekend-only birria gives her a calendar hook."
+ },
+ {
+  "id": "rosa-estudiante",
+  "action": "keep",
+  "role": "estudiante universitaria",
+  "words": "goes over notes under the trees between classes, Jardín de San Francisco beside the Franciscan church, torta ahogada nearby",
+  "why": "The between-classes routine gives her a task and place."
+ },
+ {
+  "id": "andres-cabanas",
+  "action": "keep",
+  "role": "estudiante de arte",
+  "words": "sketches at Hospicio Cabañas on Mondays, portfolio due in December, father and grandfather make clay pots in Tlaquepaque, Atlas fan",
+  "why": "Deadline, family and a team give him stakes and named people."
+ },
+ {
+  "id": "chuy-mariachi",
+  "action": "role",
+  "role": "violinista que espera contrato",
+  "words": "waits between sets on a bench, groups hired by the song, birthday or serenade, plaza by Mercado San Juan de Dios",
+  "why": "The emblem role becomes a working musician with a waiting-for-hire routine."
+ },
+ {
+  "id": "rosa-flores-ignacio-ramirez",
+  "action": "keep",
+  "role": "florista",
+  "words": "sells flowers for church and home altars, cempasúchil goes first at Día de Muertos, market named for El Nigromante, Alborada in September",
+  "why": "Altars and the Alborada give her a seasonal clock and a purpose for her flowers."
+ },
+ {
+  "id": "beto-taxi",
+  "action": "keep",
+  "role": "taxista",
+  "words": "waits at the taxi stand by Jardín Allende, cobbled streets of the Centro, evening paseo fills the Jardín with families and mariachis",
+  "why": "A taxi driver needs the place's streets and evening paseo, and the ride is a task."
+ },
+ {
+  "id": "aurelio-sacristan",
+  "action": "keep",
+  "role": "sacristán",
+  "words": "readies the Parroquia for Mass and fiestas, bells and cohetones at dawn on saints' days, Alborada fireworks each September",
+  "why": "Bells and fireworks on dated mornings give concrete hooks."
+ },
+ {
+  "id": "tomas-cantinero",
+  "action": "keep",
+  "role": "cantinero",
+  "words": "tends La Cucaracha, regulars come to talk and he listens, mezcal and beer, Alborada fireworks greet dawn each September",
+  "why": "Regulars and listening give people and a behaviour."
+ },
+ {
+  "id": "ximena-barista-san-miguel",
+  "action": "hide",
+  "role": "barista",
+  "words": "",
+  "why": "Another generic café barista; San Miguel keeps 8 places."
+ },
+ {
+  "id": "marisol-ceramista",
+  "action": "keep",
+  "role": "ceramista",
+  "words": "studio at Fábrica La Aurora, old textile mill closed in the 1990s, now studios and galleries, visitors can walk in",
+  "why": "The converted mill is a singular venue and the open studios give a scene."
+ },
+ {
+  "id": "efrain-tendero",
+  "action": "hide",
+  "role": "tendero",
+  "words": "",
+  "why": "A corner shop where visits become orders; San Miguel keeps 8 places."
+ },
+ {
+  "id": "chelo-cocinera",
+  "action": "keep",
+  "role": "cocinera",
+  "words": "cooks Guanajuato food in her Atascadero fonda, comida corrida written on the chalkboard, enchiladas mineras, gorditas",
+  "why": "The daily chalkboard menu gives her a rhythm and cooking is her task."
+ },
+ {
+  "id": "ramiro-taquero",
+  "action": "hide",
+  "role": "taquero",
+  "words": "",
+  "why": "A taquería seller with a pastor-lecture default; San Miguel keeps 8 places."
+ },
+ {
+  "id": "victor-jubilado",
+  "action": "hide",
+  "role": "jubilado",
+  "words": "",
+  "why": "A retired man who lectures on art and history with no task; San Miguel keeps 8 places."
+ },
+ {
+  "id": "marisol-tumbagones",
+  "action": "hide",
+  "role": "dulcera",
+  "words": "",
+  "why": "A one-product sweet shop with facts that any San Miguel guide repeats; San Miguel keeps 8 places."
+ },
+ {
+  "id": "gabriela-maestra",
+  "action": "keep",
+  "role": "maestra de historia",
+  "words": "brings her classes to the house where Allende was born in 1769, museum on the Jardín, town added his name in 1826",
+  "why": "Bringing school classes gives her a task beyond lecturing."
+ },
+ {
+  "id": "ramon-mirador",
+  "action": "keep",
+  "role": "jubilado",
+  "words": "walks up to El Mirador most evenings for sunset, born when the town was quiet, artists and foreign students came after the war",
+  "why": "His evening walk and his memories of the quiet town are particular to him."
+ },
+ {
+  "id": "sofia-dulces-la-gloria",
+  "action": "hide",
+  "role": "ayuda en la dulcería de su familia",
+  "words": "",
+  "why": "A sweet shop where visits become gift purchases; Puebla keeps 8 places."
+ },
+ {
+  "id": "padre-tomas-santo-domingo",
+  "action": "keep",
+  "role": "restaurador",
+  "words": "restores gold leaf of the Capilla del Rosario a hand's width at a time, working near the door, bells ring on Sundays",
+  "why": "The slow gold-leaf work is a real-time task in one chapel."
+ },
+ {
+  "id": "mateo-cafe-cielo-rojo",
+  "action": "hide",
+  "role": "barista",
+  "words": "",
+  "why": "A generic café with chatting regulars and no particular detail; Puebla keeps 8 places."
+ },
+ {
+  "id": "lupe-cemitas-dona-lupe",
+  "action": "hide",
+  "role": "cemitera",
+  "words": "",
+  "why": "A one-product stall where visits become building an order; Puebla keeps 8 places."
+ },
+ {
+  "id": "tere-fonda-dona-tere",
+  "action": "keep",
+  "role": "cocinera y dueña",
+  "words": "cooks mole poblano and molotes in her La Paz fonda, chiles en nogada only in late summer, remembers regulars' orders",
+  "why": "The seasonal dish and the regulars give her a calendar and people."
+ },
+ {
+  "id": "chuy-tacos-arabes-el-puente",
+  "action": "hide",
+  "role": "taquero",
+  "words": "",
+  "why": "A taquería seller where visits become orders; Puebla keeps 8 places."
+ },
+ {
+  "id": "efrain-zocalo-de-puebla",
+  "action": "keep",
+  "role": "bolero",
+  "words": "shines shoes in the Zócalo shade, has watched the city for years, evening paseo busiest on Sundays",
+  "why": "A shoe shine and the Sunday paseo give a scene and a return hook."
+ },
+ {
+  "id": "ruben-la-pasita",
+  "action": "keep",
+  "role": "cantinero",
+  "words": "serves pasita in a small glass with a raisin, cheese and a toothpick, cantina known for its raisin liqueur",
+  "why": "The pasita serving ritual belongs to this cantina."
+ },
+ {
+  "id": "daniela-farmacia-san-rafael",
+  "action": "keep",
+  "role": "farmacéutica",
+  "words": "pharmacist in La Paz, people come for medicine and advice, Popocatépetl ash brings requests for masks and eye drops",
+  "why": "Ash days and advice give her real situations that depend on the place."
+ },
+ {
+  "id": "beatriz-abuela",
+  "action": "keep",
+  "role": "abuela del barrio",
+  "words": "knits on a bench in Jardín del Carmen, camotes began in Santa Clara convent, Talavera tile on church domes",
+  "why": "Her knitting bench gives her a routine and the local sweets give an angle."
+ },
+ {
+  "id": "mariana-palafoxiana",
+  "action": "keep",
+  "role": "restauradora de libros",
+  "words": "restores old books, library began 1646 on Palafox's condition anyone could read, three floors of carved shelves, four-hundred-year-old books",
+  "why": "The reading condition and the restoration work give a concrete history and task."
+ },
+ {
+  "id": "hugo-muralista",
+  "action": "keep",
+  "role": "muralista",
+  "words": "grew up in Xanenetla, painted house fronts with the neighbours in Ciudad Mural, walls belong to the people behind them",
+  "why": "Neighbours who share the walls provide people and a specific place."
+ },
+ {
+  "id": "raymundo-chofer-tuneles",
+  "action": "keep",
+  "role": "chofer de camión",
+  "words": "drives a city bus, half the route underground, tunnels follow the old river bed, callejones too steep for cars",
+  "why": "The underground route is only possible in Guanajuato and is his daily work."
+ },
+ {
+  "id": "ruben-estudiantino",
+  "action": "keep",
+  "role": "estudiantino",
+  "words": "group meets tonight in Jardín de la Unión to sing, capes with ribbons said to be from girlfriends, callejoneada since the 1960s",
+  "why": "The ribbons and tonight's meeting give a dated hook and a specific custom."
+ },
+ {
+  "id": "claudia-teatro-juarez",
+  "action": "keep",
+  "role": "jefa de escena",
+  "words": "stage manager at Teatro Juárez, opened 1903 by Porfirio Díaz, red velvet and gilded Moorish decoration, Cervantino every October",
+  "why": "Running the stage gives her real tasks and October gives a dated hook."
+ },
+ {
+  "id": "hugo-fotografo-pipila",
+  "action": "keep",
+  "role": "operador del funicular",
+  "words": "runs funicular behind Teatro Juárez up to the Pípila, neighbours ride home with their shopping, tunnels below along old riverbed",
+  "why": "Neighbours with their shopping give named riders and a real job."
+ },
+ {
+  "id": "marisol-guia-alhondiga",
+  "action": "keep",
+  "role": "restauradora",
+  "words": "on a scaffold this month cleaning Chávez Morado's stairway murals, building was a grain store, heads hung in cages ten years",
+  "why": "Scaffold work and the grim history are specific to this building."
+ },
+ {
+  "id": "fernanda-estudiante-derecho",
+  "action": "keep",
+  "role": "estudiante de derecho",
+  "words": "sits on the university's white stone steps between classes, rents a room up a callejón with two friends, Cervantino in October",
+  "why": "Her room, her friends and the steps give her a real life to speak from."
+ },
+ {
+  "id": "isidro-minero",
+  "action": "keep",
+  "role": "minero jubilado",
+  "words": "worked forty years in the mines, lives in Valenciana, sits on San Cayetano steps after Sunday Mass, miners gave silver ore",
+  "why": "Forty years of mining and Sunday Mass give a personal angle and rhythm."
+ },
+ {
+  "id": "monica-profesora-pintura",
+  "action": "keep",
+  "role": "profesora de pintura",
+  "words": "brings her students to the house where Rivera was born in 1886, became a museum only in the 1970s",
+  "why": "The museum's late opening gives her a stake and an angle on Rivera."
+ },
+ {
+  "id": "lupe-enchiladera",
+  "action": "keep",
+  "role": "cocinera",
+  "words": "fonda by Plazuela del Baratillo, regulars come daily for comida corrida, knows who wants extra salsa, students eat for less",
+  "why": "Regulars with known habits and the student discount give people and a standard."
+ },
+ {
+  "id": "arturo-mesero-parroquia",
+  "action": "keep",
+  "role": "mesero",
+  "words": "pours hot milk from high when a spoon taps the glass, café since the early 1800s, tapping never stops",
+  "why": "The spoon-tap ritual is unique to this venue."
+ },
+ {
+  "id": "mercedes-danzonera",
+  "action": "keep",
+  "role": "bailadora de danzón",
+  "words": "dances danzón in the Zócalo several evenings a week to a live band, pauses to fan themselves, forty years",
+  "why": "Recurring evenings and pauses give a calendar and a rhythm to follow."
+ },
+ {
+  "id": "rodrigo-guia-ulua",
+  "action": "keep",
+  "role": "cadete naval",
+  "words": "naval cadet on day off, brings great-grandfather's notebook from April 1914, fortress held by Spanish troops until 1825",
+  "why": "The notebook and the family story give him a personal stake."
+ },
+ {
+  "id": "chema-estibador",
+  "action": "keep",
+  "role": "estibador jubilado",
+  "words": "loaded ships forty years, watches them come in each afternoon, father saw the Sinaia in June 1939, norte can close the port",
+  "why": "His father's story and the norte wind give people and conditions."
+ },
+ {
+  "id": "yesenia-jaranera",
+  "action": "keep",
+  "role": "jaranera",
+  "words": "plays jarana at fandangos in La Huaca, anyone can join with a verse, zapateado on the tarima",
+  "why": "The open verse and the tarima make the scene participatory and tied to this barrio."
+ },
+ {
+  "id": "ignacio-historiador",
+  "action": "keep",
+  "role": "jugador de dominó",
+  "words": "fireman thirty years, plays dominoes every afternoon with the same three friends, tiles slapped down loud, Baluarte shade",
+  "why": "The same three friends and the daily game give people and a rhythm."
+ },
+ {
+  "id": "lorena-guia-lara",
+  "action": "keep",
+  "role": "cantante de boleros",
+  "words": "rehearses at the piano for tonight's recital, Lara's white house by the sea, he claimed Tlacotalpan as birthplace",
+  "why": "A rehearsal tonight gives a task and a dated hook."
+ },
+ {
+  "id": "lalo-pescador",
+  "action": "keep",
+  "role": "pescador",
+  "words": "goes out before dawn, back mid-morning, Jamapa meets the Gulf, restaurants along the river buy straight from the boats",
+  "why": "His hours and buyers give a rhythm and a local chain."
+ },
+ {
+  "id": "rosario-picadera",
+  "action": "keep",
+  "role": "cocinera",
+  "words": "opens early at her stall by Mercado Hidalgo for dockworkers, closes when the masa runs out, picadas are the port's breakfast",
+  "why": "Her opening hours and the dockworkers give a clock and regular people."
+ },
+ {
+  "id": "salvador-lanchero",
+  "action": "keep",
+  "role": "lanchero",
+  "words": "boat from Muelle General to Janitzio, twenty minutes, islanders with shopping, no road on Janitzio, lake shrinking, pescado blanco scarce",
+  "why": "The daily crossing and the lake's decline give him a task and a stake."
+ },
+ {
+  "id": "elvira-veladora-janitzio",
+  "action": "keep",
+  "role": "vecina de Janitzio",
+  "words": "prepares family graves, families sit up the night of 1 November with candles and favourite food, visitors hard for some",
+  "why": "The vigil and the visitor tension give her a dated event and a stake."
+ },
+ {
+  "id": "gerardo-profe-jubilado",
+  "action": "role",
+  "role": "profe jubilado de la plaza",
+  "words": "taught history forty years, mornings in Plaza Vasco de Quiroga, Tata Vasco gave each lake town its craft",
+  "why": "A retired explainer who lectures becomes a former teacher with a morning routine."
+ },
+ {
+  "id": "marta-bibliotecaria",
+  "action": "keep",
+  "role": "bibliotecaria",
+  "words": "librarian in old San Agustín church on Plaza Chica, O'Gorman mural on end wall, Gertrudis Bocanegra shot in plaza 1817",
+  "why": "The mural and the shot heroine belong to this library only."
+ },
+ {
+  "id": "lucia-maquera",
+  "action": "keep",
+  "role": "artesana del maque",
+  "words": "makes maque in Casa de los Once Patios, a tray takes many layers and days, black with flowers and gold-leaf outline",
+  "why": "The layers and days give her a process and a standard."
+ },
+ {
+  "id": "sor-guadalupe-achoques",
+  "action": "keep",
+  "role": "bióloga",
+  "words": "breeds achoques with the Dominican nuns in the convent courtyard, nuns made cough syrup from them, found nowhere else",
+  "why": "The nuns and the extinction effort are particular to this place."
+ },
+ {
+  "id": "juan-carlos-danzante",
+  "action": "keep",
+  "role": "maestro de danza",
+  "words": "rehearsing the Danza de los Viejitos this afternoon with boys, old men's masks, bent over canes then fast stamping",
+  "why": "A rehearsal in progress gives a task and the boys give named people."
+ },
+ {
+  "id": "martin-nevero",
+  "action": "keep",
+  "role": "cocinero",
+  "words": "small fonda at the edge of the market by Plaza Chica, same regulars every day, pescado blanco when he can get it",
+  "why": "Regulars and the scarce fish give people and a limit."
+ },
+ {
+  "id": "beatriz-arqueologa",
+  "action": "keep",
+  "role": "arqueóloga",
+  "words": "works at Tzintzuntzan, Purépecha capital, five yácatas round and rectangular, Purépecha beat the Aztecs in the 1470s",
+  "why": "Fieldwork at a specific site gives her a task."
+ },
+ {
+  "id": "wilberth-trovador",
+  "action": "keep",
+  "role": "trovador",
+  "words": "sings with a trio at the Serenata Yucateca every Thursday evening since the 1960s, confidentes S-shaped seats in Parque de Santa Lucía",
+  "why": "A weekly serenade and the S-shaped seats are Mérida-only and give a dated hook."
+ },
+ {
+  "id": "leydi-oficinista",
+  "action": "keep",
+  "role": "oficinista",
+  "words": "office in the Palacio de Gobierno, lunch under Castro Pacheco's murals, great-grandfather fought in the Caste War, Maya at home",
+  "why": "Her lunch bench and her great-grandfather give a place and a family story."
+ },
+ {
+  "id": "josue-guia-montejo",
+  "action": "keep",
+  "role": "arquitecto restaurador",
+  "words": "restoring an old henequen mansion on Paseo de Montejo, Sunday mornings closed to cars for bicycles, abandoned when the boom ended",
+  "why": "A mansion in restoration is a task, and Sunday closure is a weekly hook."
+ },
+ {
+  "id": "ana-arqueologa",
+  "action": "keep",
+  "role": "abuela",
+  "words": "came from a southern Yucatán town to bring her grandson to the museum, reads Maya labels aloud, speaks Maya at home",
+  "why": "The school project and her grandson give her a task and a person."
+ },
+ {
+  "id": "socorro-maestra-maya",
+  "action": "keep",
+  "role": "maestra de maya",
+  "words": "teaches Maya to adults in an old house in Santiago, parents spoke Maya at home in a southern Yucatán town",
+  "why": "Her own family story and her class setting replace a vocabulary lesson."
+ },
+ {
+  "id": "rosy-cochinitera",
+  "action": "keep",
+  "role": "cocinera",
+  "words": "sells cochinita at Mercado de Santiago from early morning until it runs out, pib pit oven, Mérida eats cochinita on Sunday morning",
+  "why": "Her hours and the Sunday habit give a clock and a standard."
+ },
+ {
+  "id": "jorge-kibis",
+  "action": "keep",
+  "role": "cocinero",
+  "words": "family kibi counter by Parque de Santiago, great-grandparents came from Lebanon, grandmother was Maya, fried with habanero",
+  "why": "Two grandparents' lines give family people and a story only he can tell."
+ },
+ {
+  "id": "genaro-sacristan",
+  "action": "keep",
+  "role": "sacristán",
+  "words": "looks after the Ermita de Santa Isabel, travellers to Campeche prayed here for a safe journey, quiet garden behind",
+  "why": "The chapel of the good journey is a venue-only fact."
+ },
+ {
+  "id": "gaspar-hamaquero",
+  "action": "keep",
+  "role": "tejedor de hamacas",
+  "words": "weaves hammocks by hand at home in Santiago as his father did, a good one takes weeks, hooks in every wall",
+  "why": "A slow craft with a standard (thread count) and a father to mention."
+ },
+ {
+  "id": "mariano-guia-chamula",
+  "action": "keep",
+  "role": "mayordomo",
+  "words": "holds a cargo for a year, pays for his saint's fiesta, brings pine boughs today, no photographs inside",
+  "why": "The cargo is a duty and a cost, and the photo ban is a rule he enforces."
+ },
+ {
+  "id": "petrona-tejedora",
+  "action": "keep",
+  "role": "tejedora",
+  "words": "sells weaving from Zinacantán at Santo Domingo market, backstrap loom, a blouse takes a month, firm on a fair price",
+  "why": "The month-long blouse and the fair price are a standard she defends."
+ },
+ {
+  "id": "efrain-marimbista",
+  "action": "keep",
+  "role": "marimbista",
+  "words": "plays marimba under the bandstand in the evenings, three or four players, cold at 2,200 metres, woke to Zapatistas on 1 January 1994",
+  "why": "His personal memory of 1994 replaces the postcard emblem."
+ },
+ {
+  "id": "chayo-vecina-guadalupe",
+  "action": "keep",
+  "role": "vecina del barrio",
+  "words": "climbs the church steps every morning to leave flowers, runners with torches before 12 December, each barrio has its own trade",
+  "why": "A morning climb and the torch runners give a daily and an annual rhythm."
+ },
+ {
+  "id": "elena-cafetalera",
+  "action": "keep",
+  "role": "tostadora de café",
+  "words": "roasts her family's beans today, cherries picked red by hand November to March, family grows coffee near the Guatemala border",
+  "why": "Roasting now and the picking season give a task and a calendar."
+ },
+ {
+  "id": "itzel-guia-na-bolom",
+  "action": "keep",
+  "role": "viverista",
+  "words": "grows seedlings in the Na Bolom nursery for the Lacandon forest, house of the Bloms' library and photographs",
+  "why": "The nursery work and the Bloms' house give her a task and a specific place."
+ },
+ {
+  "id": "rosa-poeta-tsotsil",
+  "action": "keep",
+  "role": "poeta",
+  "words": "writes poems in Tsotsil and Spanish, leads a writers' workshop for young people, books with two languages on facing pages",
+  "why": "The workshop and bilingual books give her work and people."
+ },
+ {
+  "id": "juana-tamalera",
+  "action": "keep",
+  "role": "cocinera",
+  "words": "small comedor in her house, regulars come every cold morning, feeds them first, sopa de pan at fiestas",
+  "why": "Feeding regulars first is a standard she holds and the regulars are her people."
+ },
+ {
+  "id": "arnulfo-sacristan",
+  "action": "keep",
+  "role": "sacristán",
+  "words": "sacristan forty years, Samuel Ruiz mediated Zapatistas and government inside this cathedral in 1994, some never forgave him",
+  "why": "A forty-year memory of 1994 inside this building gives particulars."
+ },
+ {
+  "id": "sergio-mesero-caesars",
+  "action": "keep",
+  "role": "mesero",
+  "words": "makes the Caesar salad at the table from a wooden cart, born here 1924, first version had no anchovies",
+  "why": "The tableside ritual happens in front of the learner and belongs to this venue."
+ },
+ {
+  "id": "paola-muralista-playas",
+  "action": "keep",
+  "role": "muralista",
+  "words": "repaints a faded stretch of border-fence mural, fence runs into the Pacific, families once talked through it, grew up four blocks away",
+  "why": "The fence and its weekend meetings can only happen at this beach."
+ },
+ {
+  "id": "ana-lucia-chelista-cecut",
+  "action": "keep",
+  "role": "chelista",
+  "words": "rehearses with an orchestra at CECUT, giant sphere called La Bola, parents came from Sinaloa, first born in Tijuana",
+  "why": "The rehearsal gives a task and her family story gives a personal angle."
+ },
+ {
+  "id": "estela-chiles-mercado-hidalgo",
+  "action": "keep",
+  "role": "vendedora de chiles",
+  "words": "stall at Mercado Hidalgo, parents came from the Mixteca, sells what southerners miss, San Diego families cross at weekends",
+  "why": "Her parents' migration and the weekend crossings give people and a calendar."
+ },
+ {
+  "id": "ivan-taquero-el-mezquite",
+  "action": "keep",
+  "role": "taquero",
+  "words": "grills carne asada over mesquite charcoal, busiest after midnight, adobada is Tijuana's al pastor, all-night arguments over the best stand",
+  "why": "The after-midnight rush and the stand rivalry are local and give a rhythm."
+ },
+ {
+  "id": "emilio-serigrafista-pasaje-rodriguez",
+  "action": "keep",
+  "role": "serigrafista",
+  "words": "prints posters by hand in Pasaje Rodríguez, once curio shops for tourists, artists took empty spaces around 2010, concert posters today",
+  "why": "Printing now and the passage's change of use give a task and a history."
+ },
+ {
+  "id": "rosendo-acordeonista-santa-cecilia",
+  "action": "keep",
+  "role": "acordeonista",
+  "words": "waits in Plaza Santa Cecilia to be hired by the song or hour, came from Sinaloa in 1979 and stayed",
+  "why": "The hire-by-the-song waiting and his own migration replace the corrido emblem."
+ },
+ {
+  "id": "veronica-maestra-agua-caliente",
+  "action": "keep",
+  "role": "maestra de historia",
+  "words": "teaches in the school on old Agua Caliente casino grounds, minaret was the boiler chimney, casinos banned 1935",
+  "why": "The school on the casino grounds ties her to this site."
+ },
+ {
+  "id": "fermin-ajedrecista-teniente-guerrero",
+  "action": "keep",
+  "role": "jubilado",
+  "words": "plays chess at the stone tables most afternoons, Sundays couples dance by the kiosk, came from Michoacán in 1968",
+  "why": "Chess afternoons and Sunday dancing give a daily and weekly rhythm."
+ },
+ {
+  "id": "refugio-cantero-catedral-zacatecas",
+  "action": "keep",
+  "role": "cantero",
+  "words": "replaces worn blocks in the cathedral side wall, cantera rosa hardens in the air, father and grandfather were canteros",
+  "why": "Stone work in progress and the inherited trade give a task and family."
+ },
+ {
+  "id": "eulalia-capilla-la-bufa",
+  "action": "keep",
+  "role": "encargada de la capilla",
+  "words": "looks after the chapel on La Bufa, Virgin's feast in September, great-grandmother hid in a cellar on 23 June 1914, wind never stops",
+  "why": "The family story and the feast give a dated hook and a person."
+ },
+ {
+  "id": "uriel-operador-teleferico",
+  "action": "keep",
+  "role": "operador del teleférico",
+  "words": "runs the cable car from Cerro del Grillo to La Bufa, closes when wind is too strong, Mina El Edén below",
+  "why": "Closing for wind is a rule he follows, and the ride is a real-time scene."
+ },
+ {
+  "id": "leticia-restauradora-coronel",
+  "action": "keep",
+  "role": "restauradora de máscaras",
+  "words": "cleaning a devil mask from Guerrero today, museum in San Francisco convent ruins, thousands of masks collected by Rafael Coronel",
+  "why": "A mask in her hands gives a concrete object to show."
+ },
+ {
+  "id": "abel-trompetista-tamborazo",
+  "action": "keep",
+  "role": "músico de tamborazo",
+  "words": "plays trumpet in a tamborazo, wedding callejoneada tonight, a donkey carries the mezcal, three callejoneadas on Saturdays",
+  "why": "Tonight's wedding and the Saturday routine give a dated hook."
+ },
+ {
+  "id": "cata-cocinera-gorditas",
+  "action": "keep",
+  "role": "cocinera",
+  "words": "starts the pots at five in the morning, asado de boda as her grandmother made it in Jerez, gorditas filled with stews",
+  "why": "Her five o'clock start and her grandmother's recipe give a clock and a person."
+ },
+ {
+  "id": "teodoro-cantinero-quince-letras",
+  "action": "keep",
+  "role": "cantinero",
+  "words": "tends Las Quince Letras, open since early 1900s, painters and poets left pictures on the walls, full in December when families come home",
+  "why": "The walls of pictures and the December homecomings belong to this venue."
+ },
+ {
+  "id": "yareli-estudiante-acueducto",
+  "action": "keep",
+  "role": "estudiante",
+  "words": "reads on a bench under Acueducto El Cubo, father and uncles work in Chicago, village fiesta paid with money sent from there",
+  "why": "Her family in Chicago and village fiesta give people and a stake."
+ },
+ {
+  "id": "ismael-cofrade-bracho",
+  "action": "keep",
+  "role": "cofrade de las Morismas",
+  "words": "brotherhood of San Juan Bautista, Morismas de Bracho in late August, rank handed down in families, a Moor like his father",
+  "why": "A late-August event and inherited place give a calendar and family."
+ },
+ {
+  "id": "regina-estudiante-macroplaza",
+  "action": "keep",
+  "role": "estudiante de arquitectura",
+  "words": "sketches the Faro del Comercio for a class, old blocks knocked down in early 1980s, green laser at night",
+  "why": "A sketching assignment gives her a task tied to this plaza."
+ },
+ {
+  "id": "eleazar-obrero-fundidora",
+  "action": "keep",
+  "role": "obrero jubilado",
+  "words": "worked twenty-six years at the steelworks until 1986 closure, walks past Horno 3 every morning, thousands lost jobs at once",
+  "why": "His morning walk past his old furnace gives a rhythm and a personal stake."
+ },
+ {
+  "id": "fabian-lanchero-santa-lucia",
+  "action": "keep",
+  "role": "lanchero",
+  "words": "pilots a boat on Paseo Santa Lucía, opened 2007, runs from Macroplaza to Fundidora, hot evenings half the city walks here",
+  "why": "The boat route and summer evenings give a task and a rhythm."
+ },
+ {
+  "id": "adrian-discos-barrio-antiguo",
+  "action": "keep",
+  "role": "vendedor de discos",
+  "words": "sells second-hand records on Sundays at Corredor del Arte, grew up on Cerro de la Campana where Celso Piña came from",
+  "why": "His Sunday stall and the hillside neighbourhood give a calendar and place."
+ },
+ {
+  "id": "cecilia-historiadora-obispado",
+  "action": "keep",
+  "role": "historiadora",
+  "words": "preparing an exhibition on September 1846, bishop's palace built 1780s, marks on the walls said to be from the fighting",
+  "why": "The exhibition prep and the marks on the walls give a task and an object."
+ },
+ {
+  "id": "baldemar-asador-los-sauces",
+  "action": "keep",
+  "role": "asador",
+  "words": "roasts kid goat on an iron stake beside mesquite embers for hours, never over the flame, weekend carne asada at home",
+  "why": "Never over the flame is a standard he defends."
+ },
+ {
+  "id": "hortensia-voluntaria-roble",
+  "action": "keep",
+  "role": "voluntaria de la basílica",
+  "words": "arranging altar flowers today, Virgin found in a hollow oak and kept returning to it, feast on 18 December",
+  "why": "Flowers in hand and the oak legend give a task and a dated hook."
+ },
+ {
+  "id": "rolando-cantinero-regiomontana",
+  "action": "keep",
+  "role": "cantinero",
+  "words": "cantina in Barrio Antiguo, Rayados in blue and white, half his regulars back yellow Tigres, Clásico Regio talked about all week",
+  "why": "The split regulars and the Clásico give people and a rivalry."
+ },
+ {
+  "id": "licha-taquera-mananeros",
+  "action": "keep",
+  "role": "taquera",
+  "words": "sells breakfast tacos from six until the pots are empty, flour tortillas made every morning, workers before first shift",
+  "why": "Her six o'clock start and the shift workers give a clock and regular people."
+ },
+ {
+  "id": "anselmo-capitan-machado",
+  "action": "keep",
+  "role": "capitán camaronero jubilado",
+  "words": "shrimp captain forty years, afternoons on a bench in Plazuela Machado, season opens in September, follows the Venados",
+  "why": "The September season and baseball give a calendar and a topic with a stake."
+ },
+ {
+  "id": "camila-bailarina-angela-peralta",
+  "action": "keep",
+  "role": "bailarina",
+  "words": "rehearses on the Teatro Ángela Peralta stage this month, opened 1874, Peralta died of yellow fever 1883, reopened 1992 after ruin",
+  "why": "A rehearsal in this theatre and its ruin-and-restoration story give a task and venue-only history."
+ },
+ {
+  "id": "marco-antonio-pulmonia-olas-altas",
+  "action": "keep",
+  "role": "chofer de pulmonía",
+  "words": "drives an open pulmonía with no doors, waits at Olas Altas, drivers blast banda on speakers, name from pneumonia warnings",
+  "why": "The pulmonía exists only in Mazatlán and the ride is the scene."
+ },
+ {
+  "id": "lizbeth-enfermera-faro",
+  "action": "keep",
+  "role": "enfermera",
+  "words": "climbs to El Faro before her shift, hundreds climb every morning, too hot by nine, sees shrimp boats and the ferry to La Paz",
+  "why": "A morning climb before work gives a clock and a place-bound routine."
+ },
+ {
+  "id": "irma-changuera-aquiles-serdan",
+  "action": "keep",
+  "role": "changuera",
+  "words": "sells shrimp on Aquiles Serdán pavement as her mother did, tubs of ice, tells sea shrimp from lagoon shrimp",
+  "why": "The inherited pavement trade and telling sea from lagoon are a standard she holds."
+ },
+ {
+  "id": "joel-carretero-patasalada",
+  "action": "keep",
+  "role": "carretero de mariscos",
+  "words": "cart by the fishermen's beach at Playa Norte, boats land catch each morning, cart closes in the afternoon, patasaladas means salty feet",
+  "why": "Morning landings and the afternoon closing give a clock and the name gives a local twist."
+ },
+ {
+  "id": "heriberto-tambora-los-pinos",
+  "action": "keep",
+  "role": "tamborero de banda",
+  "words": "plays the tambora in a banda on the beaches, families hire by the song or hour, Banda El Recodo founded 1938",
+  "why": "Hire-by-the-song on the sand gives a scene and El Recodo's founding is a concrete fact."
+ },
+ {
+  "id": "maribel-artesana-carnaval",
+  "action": "keep",
+  "role": "artesana del Carnaval",
+  "words": "builds floats and monigotes in a warehouse months ahead, Carnival opens burning el Mal Humor, Combate Naval on Saturday night",
+  "why": "The build schedule and the dated Carnival rituals give a clock and invitations."
+ },
+ {
+  "id": "nicolas-sacristan-catedral-mazatlan",
+  "action": "keep",
+  "role": "sacristán",
+  "words": "opens at six for first Mass, rings the bells himself, six-pointed star in each of twenty-eight windows",
+  "why": "His six o'clock opening and the window stars are specific to this cathedral."
+ }
+]

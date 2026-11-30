@@ -1,0 +1,1010 @@
+[
+ {
+  "id": "luisa-cocco-nuova",
+  "action": "hide",
+  "role": "barista",
+  "words": "",
+  "why": "A second corner bar in Roma next to Sandro, and every visit would end in a coffee order; Roma keeps 13."
+ },
+ {
+  "id": "nino-garbatella",
+  "action": "keep",
+  "role": "oste",
+  "words": "opened osteria in 1970s, son Marco runs kitchen, kitchen closed until half past seven, gnocchi on Thursdays",
+  "why": "The closed-kitchen hour already stops the ordering, and the here text gives a clock and a family."
+ },
+ {
+  "id": "matteo-rinaldi",
+  "action": "keep",
+  "role": "studente di storia antica e guida turistica",
+  "words": "studies ancient history at La Sapienza, sketches the portico on fountain steps, Pentecost rose petals fall through the oculus",
+  "why": "The sketching and the Pentecost petals give him a scene and a date instead of a lecture."
+ },
+ {
+  "id": "franca-mattei",
+  "action": "role",
+  "role": "volontaria all'accoglienza",
+  "words": "volunteer at the Jesuits' mother church, Baciccio ceiling spills out of its frame, Saint Ignatius's tomb, entry free",
+  "why": "A welcoming volunteer has a task, while a church-and-curiosity role drifts into candles and lecture."
+ },
+ {
+  "id": "ettore-gentili-nuova",
+  "action": "keep",
+  "role": "pensionato",
+  "words": "same lakeside bench every morning since retiring, reads Rome's history, Pasquino where anonymous satire was pinned against popes",
+  "why": "The daily bench and the satire against popes give him a routine and a story."
+ },
+ {
+  "id": "sandro-bar-angolo",
+  "action": "keep",
+  "role": "barista",
+  "words": "zinc counter thirty years, knows each regular's coffee, caffè macchiato or al vetro, no cappuccino after lunch",
+  "why": "The standard he defends about cappuccino after lunch gives him dry, concrete lines."
+ },
+ {
+  "id": "dario-fornaio",
+  "action": "keep",
+  "role": "fornaio",
+  "words": "bakes before dawn in wood oven, pizza bianca cut with scissors and sold by weight, mortadella filling",
+  "why": "The pre-dawn rhythm and the scissors give physical detail beyond an order."
+ },
+ {
+  "id": "tommaso-pittore",
+  "action": "keep",
+  "role": "pittore di strada",
+  "words": "easel on Piazza Navona's oval, Four Rivers fountain facing Sant'Agnese, other painters' stalls, Befana market at Christmas",
+  "why": "The square's real features and the Christmas market anchor him in place."
+ },
+ {
+  "id": "nonna-gina",
+  "action": "keep",
+  "role": "nonna del quartiere",
+  "words": "born in Trastevere, fountain steps most afternoons, Festa de' Noantri every July, Madonna del Carmine carried through streets",
+  "why": "A dated festa and a lifelong local give her a return hook."
+ },
+ {
+  "id": "don-paolo",
+  "action": "keep",
+  "role": "parroco",
+  "words": "parish priest, gold apse mosaics, fons olei marked near altar where an oil spring was said to flow",
+  "why": "The fons olei oddity belongs to this church only and keeps the talk off candles."
+ },
+ {
+  "id": "serena-archeologa",
+  "action": "keep",
+  "role": "archeologa",
+  "words": "Colosseum park archaeologist, lunch on a wall at Colle Oppio facing arches, Metro C digging keeps finding remains",
+  "why": "The lunch wall and the Metro C finds give a personal angle instead of gladiator talk."
+ },
+ {
+  "id": "giorgia-ferri",
+  "action": "keep",
+  "role": "studentessa",
+  "words": "steps of the Rettorato between lectures, slice of pizza, San Lorenzo bombed July 1943, plaques still on walls",
+  "why": "The plaques tie her to this neighbourhood and its history."
+ },
+ {
+  "id": "claudio-salumiere",
+  "action": "keep",
+  "role": "salumiere",
+  "words": "Volpetti counter on Via Marmorata since 1973, quinto quarto of slaughterhouse workers, carbonara never cream, porchetta sliced to order",
+  "why": "The quinto quarto history is Testaccio's own and gives him a standard to defend."
+ },
+ {
+  "id": "mirella-grattachecca",
+  "action": "hide",
+  "role": "grattacheccara",
+  "words": "",
+  "why": "A kiosk where every visit becomes a flavour order; Roma keeps 13."
+ },
+ {
+  "id": "antonio-russo",
+  "action": "keep",
+  "role": "proprietario",
+  "words": "bar carved into the tufa of the Sassi, coffee drunk standing at the counter, outside tables over the ravine",
+  "why": "The cave bar and the standing-counter habit are concrete and could not be moved elsewhere."
+ },
+ {
+  "id": "carmela-gentile",
+  "action": "hide",
+  "role": "venditrice",
+  "words": "",
+  "why": "A stall seller pushing peppers and greens turns every visit into a purchase; Matera keeps 9."
+ },
+ {
+  "id": "francesca-clemente",
+  "action": "keep",
+  "role": "chef proprietaria",
+  "words": "cave restaurant in the Civita, crapiata of grains and pulses, pane di Matera with IGP, peperoni cruschi fried briefly",
+  "why": "The cave setting and the crapiata give specifics beyond a menu."
+ },
+ {
+  "id": "giovanni-montemurro",
+  "action": "role",
+  "role": "ex abitante dei Sassi",
+  "words": "born in the Sassi, left as a boy when families were moved out, comes to the Belvedere most afternoons",
+  "why": "His own memory of being moved out replaces the local-historian lecture."
+ },
+ {
+  "id": "teresa-morelli",
+  "action": "keep",
+  "role": "custode della Casa Grotta",
+  "words": "grandparents born in the Sassi, moved out in the 1950s, cave house with bed, loom, corner for animals",
+  "why": "The grandparents and the kept objects give her named relatives and things to show."
+ },
+ {
+  "id": "saverio-gattini",
+  "action": "keep",
+  "role": "guardiaparco",
+  "words": "ranger on the Murgia plateau across the ravine from the Sassi, cave churches with old frescoes",
+  "why": "The plateau and the cave churches are a specific patch of ground he looks after."
+ },
+ {
+  "id": "elena-laterza",
+  "action": "keep",
+  "role": "liceale",
+  "words": "evening after school in the main square, passeggiata up and down, meets friends there",
+  "why": "The evening passeggiata is a clock and a place the whole town shares."
+ },
+ {
+  "id": "alberto-rizzi",
+  "action": "keep",
+  "role": "pensionato",
+  "words": "mornings by the cathedral in the Civita, Madonna della Bruna festa on 2 July, papier-mâché carriage torn apart by crowd",
+  "why": "A dated festa with an odd ending gives a concrete return hook."
+ },
+ {
+  "id": "beatrice-loperfido",
+  "action": "keep",
+  "role": "libraia",
+  "words": "shelf on the Sassi and Basilicata, UNESCO listing in 1993, town once called a shame",
+  "why": "The shelf and the shame-to-UNESCO turn give her a local stake."
+ },
+ {
+  "id": "maurizio-stigliano",
+  "action": "role",
+  "role": "vasaio",
+  "words": "shapes terracotta in his Sassi workshop, cucù rooster whistle given for good luck",
+  "why": "Calling him a potter keeps the craft and drops the national emblem role."
+ },
+ {
+  "id": "matteo-orafo",
+  "action": "keep",
+  "role": "gioielliere",
+  "words": "family workshop on the Ponte Vecchio, resizing a ring at the bench, bridge of the goldsmiths",
+  "why": "The ring on the bench is a task that unfolds in the scene."
+ },
+ {
+  "id": "giuseppe-giardiniere",
+  "action": "keep",
+  "role": "capo giardiniere",
+  "words": "head gardener at Boboli, Medici garden behind Palazzo Pitti, laid out in the 1500s",
+  "why": "A working head gardener with a 1500s garden has real chores to talk about."
+ },
+ {
+  "id": "carlo-guida",
+  "action": "keep",
+  "role": "custode della Loggia dei Lanzi",
+  "words": "guards the Loggia, Cellini's Perseus since 1554, Rape of the Sabine Women, two stone lions, free to enter",
+  "why": "The statues she fusses over like difficult relatives give her specific things to point at."
+ },
+ {
+  "id": "tommaso-bini",
+  "action": "keep",
+  "role": "barista",
+  "words": "single-origin light roast, slow espresso or filter, near Sant'Ambrogio market where he shops for vegetables",
+  "why": "The brewing standard sets him apart from the usual bar coffee."
+ },
+ {
+  "id": "andrea-becattini",
+  "action": "keep",
+  "role": "tassista",
+  "words": "stops taxi at lampredotto stall near Sant'Ambrogio, roll dipped in broth, green sauce, quick lunch",
+  "why": "A taxi driver's lunch stop gives a scene and a habit."
+ },
+ {
+  "id": "ardit-hoxha",
+  "action": "keep",
+  "role": "cameriere",
+  "words": "lunch-only trattoria by San Lorenzo market, strangers share tables, bistecca rare or not at all, from Durrës",
+  "why": "Shared tables and the rare-or-nothing rule are this venue's own."
+ },
+ {
+  "id": "chiara-russo",
+  "action": "keep",
+  "role": "studentessa",
+  "words": "steps of Santo Spirito, Brunelleschi's plain pale facade, sketches the square, market set up there",
+  "why": "The sketching and the church facade give her something to do on the spot."
+ },
+ {
+  "id": "lorenzo-marchi",
+  "action": "keep",
+  "role": "pensionato",
+  "words": "walks dog across Santa Croce daily, past Dante's statue, Calcio Storico every June on sand",
+  "why": "The dog walk and the June match give him a routine and a dated event."
+ },
+ {
+  "id": "rosa-quispe",
+  "action": "keep",
+  "role": "cuoca",
+  "words": "brings her son to run on the grass after school, Tuesday morning open-air market at the Cascine",
+  "why": "A Tuesday market and an after-school routine give her a real week."
+ },
+ {
+  "id": "ioana-popescu",
+  "action": "keep",
+  "role": "infermiera",
+  "words": "waits at Alamanni stop for the T1 to hospital shift, packs lunch, hardly time for a bar",
+  "why": "The shift and the packed lunch make her tight on time, which is a stake."
+ },
+ {
+  "id": "giulia-neri",
+  "action": "keep",
+  "role": "barista",
+  "words": "bar hung with Palio flags and contrada banners, Palio on 2 July and 16 August, gives her view on next race",
+  "why": "Her opinions on the Palio give a comic, dated voice."
+ },
+ {
+  "id": "lucia-bini",
+  "action": "hide",
+  "role": "pasticciera",
+  "words": "",
+  "why": "A pastry counter where every visit becomes a biscuit or box order; Siena keeps 9."
+ },
+ {
+  "id": "paolo-rossi",
+  "action": "keep",
+  "role": "venditrice",
+  "words": "stall of cavolo nero, beans, tomatoes, Sienese cooks know what they want, from Tirana, here 22 years",
+  "why": "Customers who know exactly what they want give her a standard to answer to."
+ },
+ {
+  "id": "chiara-castellani",
+  "action": "keep",
+  "role": "chef",
+  "words": "hand-rolled pici without egg, aglione garlic from Val di Chiana, ribollita means reboiled, short walk from the Campo",
+  "why": "Her local ingredients and the near-Campo location are specific."
+ },
+ {
+  "id": "leonardo-conti",
+  "action": "keep",
+  "role": "guida turistica",
+  "words": "Campo paved in nine sections, Palio run on earth laid over paving, ten of seventeen contrade, Moroccan parents",
+  "why": "The earth over the paving and his own background keep him from reciting facts."
+ },
+ {
+  "id": "beatrice-salvi",
+  "action": "keep",
+  "role": "studentessa",
+  "words": "reads on a bench facing Palazzo Salimbeni, Monte dei Paschi bank seat, studies at university founded 1240",
+  "why": "The bench and the bank palace give her a scene to stand in."
+ },
+ {
+  "id": "matteo-torre",
+  "action": "keep",
+  "role": "custode",
+  "words": "climbs the tower's four hundred or so steps every day, Palazzo Pubblico, Piazza del Campo",
+  "why": "A daily climb is a physical routine that gives him something to say."
+ },
+ {
+  "id": "carla-nesti",
+  "action": "keep",
+  "role": "mamma",
+  "words": "brings two children to Orto de' Pecci most afternoons, valley below the Campo, same contrada for generations",
+  "why": "Her contrada family and afternoon routine give her named relations."
+ },
+ {
+  "id": "giovanni-bacci",
+  "action": "keep",
+  "role": "artigiano",
+  "words": "silk scarves in contrada colours, drappellone painted anew each race, Eagle and Snail, shop on the Campo for decades",
+  "why": "The drappellone and contrada emblems give specific objects and dates."
+ },
+ {
+  "id": "duccio-pizzicagnolo",
+  "action": "keep",
+  "role": "pizzicagnolo",
+  "words": "boar's head over the door on Via di Città, cinta senese salami, fills porchetta panini for people waiting in street",
+  "why": "The boar's head sign and the street queue are concrete to this shop."
+ },
+ {
+  "id": "marco-timon",
+  "action": "hide",
+  "role": "proprietaria del bar",
+  "words": "",
+  "why": "A second Venice bar built on cicchetti orders; Venezia keeps 8."
+ },
+ {
+  "id": "antonio-florian",
+  "action": "keep",
+  "role": "cameriera",
+  "words": "open since 1720, table coffee costs more than standing at the bar, orchestra adds a music charge, born in Venice to Bangladeshi parents",
+  "why": "The table-versus-bar price and the music charge are particular to this café."
+ },
+ {
+  "id": "sergio-rialto",
+  "action": "keep",
+  "role": "pescivendola",
+  "words": "fish market closed Mondays, early shoppers buy sarde and seppie, moleche crabs only in season, from Constanța",
+  "why": "The closed Monday and the moleche season give the role a clock."
+ },
+ {
+  "id": "lorenzo-carampane",
+  "action": "keep",
+  "role": "chef e proprietario",
+  "words": "hidden trattoria near Rialto, no pizza, street named from Ca' Rampani, once where the Republic confined prostitutes",
+  "why": "The street's history and the no-pizza rule are his place's own."
+ },
+ {
+  "id": "carlo-gondoliere",
+  "action": "keep",
+  "role": "gondoliere del traghetto",
+  "words": "rows the traghetto at Riva del Carbon, seventy cents with Venezia Unica card, two euros otherwise, gondolier like father and grandfather",
+  "why": "The fares and the family trade give him prices, rules and relatives."
+ },
+ {
+  "id": "giovanna-campo",
+  "action": "keep",
+  "role": "studentessa",
+  "words": "students' square in Dorsoduro, evening spritz in hand outside, university nearby",
+  "why": "The evening ritual in the square is a place-bound routine."
+ },
+ {
+  "id": "dante-mori",
+  "action": "keep",
+  "role": "storico locale",
+  "words": "quiet Cannaregio square, Mastelli brothers' statues, Sior Rioba's iron nose, Tintoretto's house by Fondamenta dei Mori",
+  "why": "The iron-nosed statue is an odd fact that could not be moved elsewhere."
+ },
+ {
+  "id": "luigi-libri",
+  "action": "keep",
+  "role": "libraio",
+  "words": "books stacked in a gondola and bathtubs against high water, shop cats asleep among the shelves",
+  "why": "The bathtubs, the gondola and the cats are this shop's own oddities."
+ },
+ {
+  "id": "andrea-gondola",
+  "action": "keep",
+  "role": "maestro squerarolo",
+  "words": "boatyard like a mountain chalet on the canal, gondolas built and repaired by hand from several woods",
+  "why": "A boatyard with real work in progress and a distinctive look."
+ },
+ {
+  "id": "sofia-esposito",
+  "action": "keep",
+  "role": "cameriera",
+  "words": "open since 1860 on Piazza Trieste e Trento, near Teatro San Carlo, caffè sospeso paid in advance for a stranger",
+  "why": "The caffè sospeso and the theatre neighbours give her specifics beyond the menu."
+ },
+ {
+  "id": "ciro-poppella",
+  "action": "keep",
+  "role": "pasticciere",
+  "words": "Rione Sanità pastry shop, queue for fiocchi di neve, sfogliatelle filled by hand, knows which come out warm",
+  "why": "The queue and the warm-batch knowledge give a particular detail."
+ },
+ {
+  "id": "marco-chen",
+  "action": "keep",
+  "role": "fruttivendolo",
+  "words": "stall his parents opened after leaving Wenzhou, prices called in Neapolitan, regulars tease and he teases back",
+  "why": "His parents' story and the teasing regulars give him people and a comic voice."
+ },
+ {
+  "id": "marco-ferri",
+  "action": "keep",
+  "role": "pescatore",
+  "words": "grew up in Borgo Marinari fishermen's harbour below Castel dell'Ovo, mends nets on the quay",
+  "why": "Mending nets on this quay is a task tied to the place."
+ },
+ {
+  "id": "giulia-martino",
+  "action": "keep",
+  "role": "giardiniera",
+  "words": "gardener at Villa Floridiana, Vomero",
+  "why": "Nothing more is given, so the role stays and the words are kept plain."
+ },
+ {
+  "id": "nonna-assunta",
+  "action": "keep",
+  "role": "abitante del quartiere",
+  "words": "window on Spaccanapoli, calls down to neighbors, lowers basket for the bread, Madonna shrine on balcony",
+  "why": "The basket and the neighbours give her people and a physical routine."
+ },
+ {
+  "id": "maestro-ferrigno",
+  "action": "keep",
+  "role": "artigiano del presepe",
+  "words": "workshop on Via San Gregorio Armeno, nativity figures made by hand, painting a shepherd at the bench",
+  "why": "The shepherd on the bench is a task that unfolds in the scene."
+ },
+ {
+  "id": "rosaria-mozzarella",
+  "action": "keep",
+  "role": "lattaia",
+  "words": "mozzarella di bufala sold in its own whey, best very fresh, shop on Spaccanapoli, treccia and smoked provola",
+  "why": "Her freshness standard gives her things to refuse or correct."
+ },
+ {
+  "id": "gennaro-pizzaiolo",
+  "action": "hide",
+  "role": "pizzaiolo",
+  "words": "",
+  "why": "A street window where every visit becomes a pizza or cuoppo order; Napoli keeps 8."
+ },
+ {
+  "id": "marco-terzi",
+  "action": "keep",
+  "role": "torrefattore",
+  "words": "roasts coffee at Caffè Terzi, quick espresso drunk standing at the bar, the Bolognese way",
+  "why": "His roasting craft and the standing habit give him a trade, not just a drink."
+ },
+ {
+  "id": "professor-alberti",
+  "action": "role",
+  "role": "ingegnere che controlla la Garisenda",
+  "words": "retired engineer, studies Asinelli and leaning Garisenda built in the 1100s, comes by most mornings",
+  "why": "Giving him a daily watch on the leaning tower replaces the retired-lecturer role."
+ },
+ {
+  "id": "don-giuseppe",
+  "action": "role",
+  "role": "custode dei chiostri",
+  "words": "linked churches called Sette Chiese, Pilate basin in the courtyard, oldest parts over a thousand years old",
+  "why": "The cloisters and the Pilate basin replace a church role that drifts into candles."
+ },
+ {
+  "id": "street-musician-franco",
+  "action": "keep",
+  "role": "restauratore",
+  "words": "restores stone of San Petronio façade and Neptune fountain, Sunday passeggiata, steps of the basilica",
+  "why": "Active restoration work on this square gives him a task."
+ },
+ {
+  "id": "bruno-simoni",
+  "action": "hide",
+  "role": "salumiere",
+  "words": "",
+  "why": "A deli selling by weight and age makes every visit an order; Bologna keeps 8."
+ },
+ {
+  "id": "sara-sorbetteria",
+  "action": "keep",
+  "role": "gelataia",
+  "words": "twenty years behind the counter, house flavours Dolce Emma and Michelangelo, nocciola judges a gelateria, taste on a little spoon",
+  "why": "Her nocciola standard and the spoon taste give a concrete hands-on scene."
+ },
+ {
+  "id": "pilgrim-angela",
+  "action": "keep",
+  "role": "guida dei pellegrini",
+  "words": "walks the portico most mornings, 666 arches almost four kilometres, Porta Saragozza up to San Luca, UNESCO 2021",
+  "why": "The long portico walk gives a route and a morning rhythm."
+ },
+ {
+  "id": "nonna-rina",
+  "action": "keep",
+  "role": "sfoglina",
+  "words": "rolls sfoglia by hand in the shop window, one egg per hundred grams, rolled until you can see through it",
+  "why": "The rolling happens in real time and her egg ratio is a standard she holds."
+ },
+ {
+  "id": "librarian-dottore-bianchi",
+  "action": "keep",
+  "role": "bibliotecario",
+  "words": "works in the Archiginnasio library, old university seat, walls covered with students' coats of arms",
+  "why": "The coats of arms on the walls make the place specific."
+ },
+ {
+  "id": "salvatore-russo",
+  "action": "keep",
+  "role": "barista",
+  "words": "pastry bar in Libertà, arancine feminine unlike Catania, brioche col tuppo with gelato, grew up in the Vucciria",
+  "why": "The arancine naming quarrel and her Vucciria roots give her an opinion and a past."
+ },
+ {
+  "id": "vito-abbate",
+  "action": "hide",
+  "role": "fruttivendolo",
+  "words": "",
+  "why": "A stall seller pushing vegetables turns every visit into an order; Palermo keeps 9."
+ },
+ {
+  "id": "carmela-todaro",
+  "action": "keep",
+  "role": "cuoca e proprietaria",
+  "words": "home cooking, pasta con le sarde with wild fennel, anelletti al forno, swordfish only in spring and summer",
+  "why": "The seasonal swordfish rule gives her something to withhold."
+ },
+ {
+  "id": "elena-bianchi",
+  "action": "keep",
+  "role": "sarta del teatro",
+  "words": "sews costumes in Teatro Massimo workshop, largest opera house in Italy, opened 1897",
+  "why": "Sewing costumes is a task of her own inside the theatre."
+ },
+ {
+  "id": "nunzio-palmeri",
+  "action": "keep",
+  "role": "giardiniere",
+  "words": "Giardino Garibaldi in Piazza Marina, giant ficus aerial roots like a cave, old men play cards on benches",
+  "why": "The ficus roots and the card players are specific to this garden."
+ },
+ {
+  "id": "grazia-salamone",
+  "action": "keep",
+  "role": "professoressa in pensione",
+  "words": "reads on steps of Piazza Pretoria fountain, called fountain of shame for its nude statues, born to Tunisian parents",
+  "why": "The nickname and her own background give a personal angle."
+ },
+ {
+  "id": "alberto-marino",
+  "action": "keep",
+  "role": "fotografo",
+  "words": "photographs Palermo, Quattro Canti crossroads, corner facades of four seasons, four Spanish kings, four patron saints",
+  "why": "The four-fold facades give him something to frame and photograph."
+ },
+ {
+  "id": "beatrice-amato",
+  "action": "keep",
+  "role": "libraia",
+  "words": "bookshop of sea and Sicily books near the old harbour of the Cala, own shelf for Sicilian writers",
+  "why": "The harbour location and the Sicilian shelf are particular to this shop."
+ },
+ {
+  "id": "dottor-giuseppe-randazzo",
+  "action": "keep",
+  "role": "restauratore di mosaici",
+  "words": "restores Cappella Palatina mosaics, gold Byzantine tesserae, painted wooden ceiling by Arab craftsmen, Norman kings' chapel",
+  "why": "Restoring real mosaics gives him a task and a trade standard."
+ },
+ {
+  "id": "toto-meusaro",
+  "action": "keep",
+  "role": "meusaro",
+  "words": "spleen simmering in lard at Ballarò, asks schietta or maritata, lemon or ricotta and caciocavallo, also panelle",
+  "why": "His shouted question and his father's method are particular, not postcard."
+ },
+ {
+  "id": "giulia-marchesi",
+  "action": "keep",
+  "role": "pasticciera",
+  "words": "old Milanese pasticceria, panettone, morning cappuccino with brioche served at the counter",
+  "why": "Milano has only 8 places, so she stays; the morning counter gives her a clock."
+ },
+ {
+  "id": "roberto-costa",
+  "action": "keep",
+  "role": "barista",
+  "words": "bar on Naviglio Grande, canal that carried Duomo marble, aperitivo fills at six, Negroni sbagliato invented in Milan",
+  "why": "The canal history and the six o'clock rush give him a place and a time."
+ },
+ {
+  "id": "mario-esposito",
+  "action": "keep",
+  "role": "venditore",
+  "words": "stall at Porta Romana market, gate on road to Rome, from Naples, in Milan since 1980s, gorgonzola taleggio salame milano",
+  "why": "His Naples-to-Milan story gives him a personal angle beyond the stall."
+ },
+ {
+  "id": "anna-masuelli",
+  "action": "keep",
+  "role": "proprietaria",
+  "words": "family's old trattoria, risotto alla milanese with saffron, cotoletta, ossobuco, cassoeula only in winter",
+  "why": "The family trattoria and the winter-only cassoeula give a standard and a season."
+ },
+ {
+  "id": "lorenzo-peck",
+  "action": "keep",
+  "role": "responsabile di reparto",
+  "words": "manages a counter at Peck, cured meats and cheeses, prepared dishes, panettone at Christmas",
+  "why": "Running a counter in a named shop gives him a task and a Christmas date."
+ },
+ {
+  "id": "padre-stefano",
+  "action": "keep",
+  "role": "sacerdote",
+  "words": "priest at the Duomo, watched restorers all his life, Veneranda Fabbrica caring for the cathedral since 1387",
+  "why": "The restorers' work gives him a specific angle away from candles."
+ },
+ {
+  "id": "giovanna-sartori",
+  "action": "keep",
+  "role": "fioraia",
+  "words": "sells flowers in Piazza Santo Stefano, bouquets for Sunday lunches and birthdays, cafés around the square",
+  "why": "Making bouquets for Sunday lunches gives her a weekly rhythm."
+ },
+ {
+  "id": "emanuele-rossini",
+  "action": "keep",
+  "role": "sarto",
+  "words": "tailor walks through the Galleria every morning to his workshop, iron-and-glass arcade called il salotto",
+  "why": "His daily walk through the Galleria gives him a route and a nickname."
+ },
+ {
+  "id": "marco-villa",
+  "action": "keep",
+  "role": "proprietario",
+  "words": "café on Piazza Vecchia under the portico, Campanone rings one hundred strokes at ten each night, torta Donizetti",
+  "why": "The nightly hundred strokes belong to this square only."
+ },
+ {
+  "id": "giovanni-rota",
+  "action": "keep",
+  "role": "fruttivendolo",
+  "words": "market in Città Alta over forty years, knows every regular by name, polenta e osei sweet with a bird on top",
+  "why": "Forty years of regulars give him named people."
+ },
+ {
+  "id": "vittorio-cerea",
+  "action": "role",
+  "role": "responsabile di sala",
+  "words": "family restaurant near Bergamo, works front of house, casoncelli with butter sage pancetta, polenta taragna with Branzi cheese",
+  "why": "The here text puts him front of house, so the role matches what he does."
+ },
+ {
+  "id": "leonardo-marchesi",
+  "action": "keep",
+  "role": "guida turistica",
+  "words": "Piazza Vecchia, Palazzo della Ragione, old fountain, Venetian walls, funicolare between Città Alta and Città Bassa",
+  "why": "Routes between the square, the walls and the funicular give him a walk rather than a lecture."
+ },
+ {
+  "id": "anna-santoro",
+  "action": "keep",
+  "role": "restauratrice",
+  "words": "restores coloured marble of Cappella Colleoni, chapel built by the condottiero for his own tomb, Tiepolo paintings",
+  "why": "Restoring marble is a task, and the tomb chapel is a particular story."
+ },
+ {
+  "id": "giulia-mazzoleni",
+  "action": "keep",
+  "role": "giardiniera comunale",
+  "words": "paths and flower beds of Parco della Trucca, pond and lawns, Città Alta on its hill in view",
+  "why": "Maintaining paths and beds is her daily job in a specific park."
+ },
+ {
+  "id": "beatrice-castelli",
+  "action": "keep",
+  "role": "libraia",
+  "words": "independent bookshop in Città Bassa, Festival Donizetti in autumn, composer born in this city",
+  "why": "The autumn festival gives her a seasonal date."
+ },
+ {
+  "id": "michele-pezzotta",
+  "action": "keep",
+  "role": "macchinista della funicolare",
+  "words": "drives the funicular since 1887 between lower town and Bergamo Alta, up through the Venetian walls",
+  "why": "Driving a line with a fixed route gives him a timetable."
+ },
+ {
+  "id": "maestro-grassi",
+  "action": "keep",
+  "role": "direttore d'orchestra",
+  "words": "conducts at Teatro Donizetti, Donizetti Opera festival fills it every autumn, composer born in Bergamo",
+  "why": "The autumn festival gives him a season and rehearsal work."
+ },
+ {
+  "id": "michele-barista",
+  "action": "hide",
+  "role": "barista",
+  "words": "",
+  "why": "A second historic Turin café sharing the bicerin story; Torino keeps 8."
+ },
+ {
+  "id": "franca-proprietaria",
+  "action": "keep",
+  "role": "proprietaria",
+  "words": "tiny café with marble tables, bicerin since 1763, layers never stirred, served in a small glass",
+  "why": "The never-stirred rule is a standard she can defend."
+ },
+ {
+  "id": "anna-fruttivendola",
+  "action": "keep",
+  "role": "fruttivendola",
+  "words": "Porta Palazzo, one of Europe's biggest open-air markets, peppers cardoons herbs for bagna cauda and acciughe al verde",
+  "why": "The market's scale and the dishes the produce goes into give her context."
+ },
+ {
+  "id": "stefano-maitre",
+  "action": "keep",
+  "role": "maître",
+  "words": "Del Cambio open since 1757 across from Palazzo Carignano, Cavour had his table, agnolotti del plin, vitello tonnato, bunet",
+  "why": "Cavour's table gives a particular piece of venue history."
+ },
+ {
+  "id": "elena-guida",
+  "action": "keep",
+  "role": "addetta del Museo del Cinema",
+  "words": "works at the cinema museum inside the Mole Antonelliana, the tower that is Turin's symbol",
+  "why": "Working inside the tower gives her a workplace to describe."
+ },
+ {
+  "id": "giacomo-giardiniere",
+  "action": "keep",
+  "role": "giardiniere",
+  "words": "gardener at Parco del Valentino along the Po, Castello del Valentino, Borgo Medievale",
+  "why": "A gardener with a defined park and its landmarks has real work to describe."
+ },
+ {
+  "id": "luca-musicista",
+  "action": "keep",
+  "role": "tranviere",
+  "words": "drives trams across Piazza Castello, Palazzo Madama and Palazzo Reale, Sunday stroll, Peruvian parents",
+  "why": "Driving a tram line across the square gives him a route and a day."
+ },
+ {
+  "id": "teresa-libraio",
+  "action": "keep",
+  "role": "libraia",
+  "words": "Libreria Luxemburg, points to Primo Levi, Cesare Pavese and Natalia Ginzburg, bicerin afterwards",
+  "why": "Named Turin writers make her recommendations concrete."
+ },
+ {
+  "id": "marco-cioccolataio",
+  "action": "hide",
+  "role": "cioccolatiera",
+  "words": "",
+  "why": "A chocolate shop where every visit becomes a tasting and purchase; Torino keeps 8."
+ },
+ {
+  "id": "antonio-esperto",
+  "action": "keep",
+  "role": "esperto di vermut",
+  "words": "guides tastings at Casa del Vermouth, wine flavoured with herbs and spices, heart of the aperitivo hour",
+  "why": "The aperitivo hour gives the vermouth a clock and a custom."
+ },
+ {
+  "id": "giorgio-bar",
+  "action": "keep",
+  "role": "proprietaria",
+  "words": "café near Piazza delle Erbe, morning coffee then aperitivo, sbrisolona broken by hand never cut, old-town family",
+  "why": "The break-by-hand rule is a custom she can hold to."
+ },
+ {
+  "id": "stefano-ortolano",
+  "action": "keep",
+  "role": "venditore",
+  "words": "stall at the Thursday market in the old centre, autumn pumpkin for tortelli di zucca",
+  "why": "The Thursday market and the autumn pumpkin give a day and a season."
+ },
+ {
+  "id": "alberto-chef",
+  "action": "keep",
+  "role": "chef",
+  "words": "tortelli di zucca with mostarda and amaretti, risotto alla pilota, sbrisolona to finish",
+  "why": "Mantuan dishes with specific fillings keep him tied to the city."
+ },
+ {
+  "id": "federico-salumiere",
+  "action": "keep",
+  "role": "salumiera",
+  "words": "salame mantovano, grana padano, mostarda mantovana, cotechino in winter, from Bucharest, here 15 years",
+  "why": "Her own move from Bucharest gives her a story beyond the counter."
+ },
+ {
+  "id": "marcello-guida",
+  "action": "keep",
+  "role": "custode",
+  "words": "opens the Palazzo Ducale rooms each morning, Gonzaga palace of hundreds of rooms, Mantegna's Camera degli Sposi",
+  "why": "Opening the rooms each morning is a daily task with a route."
+ },
+ {
+  "id": "beatrice-storica",
+  "action": "keep",
+  "role": "insegnante e volontaria del Festivaletteratura",
+  "words": "teaches at a school, volunteers at Festivaletteratura every September, sits in the Palazzo Te courtyard",
+  "why": "The September festival gives her a dated event."
+ },
+ {
+  "id": "andrea-giardiniere",
+  "action": "keep",
+  "role": "giardiniere",
+  "words": "gardener in the park beside Palazzo Te",
+  "why": "No further detail is given, so the role stays and the words are kept plain."
+ },
+ {
+  "id": "vincenzo-musicista",
+  "action": "keep",
+  "role": "musicista",
+  "words": "plays violin in Piazza Sordello for the evening stroll, facing Palazzo Ducale and cathedral, Monteverdi at Gonzaga court",
+  "why": "The evening playing is a scene, and Monteverdi's court is local history."
+ },
+ {
+  "id": "antonio-gelataio",
+  "action": "hide",
+  "role": "gelataia",
+  "words": "",
+  "why": "A gelato counter where every visit becomes a flavour order; Mantova keeps 8."
+ },
+ {
+  "id": "sergio-di-simo",
+  "action": "keep",
+  "role": "proprietario",
+  "words": "café on Via Fillungo open since 1846, Art Nouveau interior, buccellato with raisins and anise",
+  "why": "The 1846 interior and the buccellato are particular to this café."
+ },
+ {
+  "id": "tommaso-venturi",
+  "action": "keep",
+  "role": "venditore",
+  "words": "Mercato del Carmine busiest on Saturday morning, prosciutto bazzone and biroldo, tastes before people buy",
+  "why": "The Saturday peak and the taste-first habit give him a day and a custom."
+ },
+ {
+  "id": "claudia-stefani",
+  "action": "keep",
+  "role": "chef",
+  "words": "zuppa di farro, tordelli lucchesi with ragù, buccellato for dessert",
+  "why": "A traditional-recipe standard gives her something to correct or refuse."
+ },
+ {
+  "id": "beatrice-angeli",
+  "action": "hide",
+  "role": "proprietaria",
+  "words": "",
+  "why": "A shop where she helps people choose what to take home makes every visit an order; Lucca keeps 8."
+ },
+ {
+  "id": "padre-augusto",
+  "action": "keep",
+  "role": "parroco",
+  "words": "Volto Santo wooden crucifix at San Martino, carried through the streets every 13 September",
+  "why": "The 13 September procession gives a dated return hook."
+ },
+ {
+  "id": "alessio-martinelli",
+  "action": "keep",
+  "role": "custode della torre",
+  "words": "medieval tower with holm oaks on its roof, climbs its steps every morning",
+  "why": "The oaks on the roof and the daily climb are concrete and place-bound."
+ },
+ {
+  "id": "isabella-galli",
+  "action": "keep",
+  "role": "botanica",
+  "words": "botanical garden from the 1800s against the city walls, looks after the plants",
+  "why": "The garden against the walls gives her a bounded place and a job."
+ },
+ {
+  "id": "matteo-fabbri",
+  "action": "keep",
+  "role": "imbianchino",
+  "words": "paints and repairs house fronts on oval Piazza Anfiteatro, built on Roman amphitheatre walls, antique-market days",
+  "why": "Painting these facades is a task, and the antique-market days give a date."
+ },
+ {
+  "id": "carla-innocenti",
+  "action": "keep",
+  "role": "insegnante di pianoforte",
+  "words": "teaches piano in Puccini's town, his birth house steps from Piazza San Michele, old Roman forum",
+  "why": "Puccini's house nearby gives her a local angle beyond music in general."
+ },
+ {
+  "id": "paolo-montanucci",
+  "action": "keep",
+  "role": "barista",
+  "words": "café in the old town, espresso before the sunset passeggiata on Corso Cavour, pastries, Moroccan parents",
+  "why": "The sunset passeggiata gives her a clock and a street."
+ },
+ {
+  "id": "mario-benedetti",
+  "action": "hide",
+  "role": "fruttivendolo",
+  "words": "",
+  "why": "A produce stall where every visit becomes a what-to-buy question; Orvieto keeps 8."
+ },
+ {
+  "id": "alberto-santini",
+  "action": "keep",
+  "role": "chef",
+  "words": "restaurant carved into the tufa under Orvieto, umbrichelli hand-rolled, wild boar, porchetta",
+  "why": "The tufa cellar setting and hand-rolled pasta give him specifics."
+ },
+ {
+  "id": "don-michele-volpi",
+  "action": "keep",
+  "role": "sacerdote",
+  "words": "Duomo's golden façade, Cappella di San Brizio with Signorelli's frescoes of the end of the world",
+  "why": "The Signorelli frescoes give him a concrete subject beyond candles."
+ },
+ {
+  "id": "matteo-galeotti",
+  "action": "keep",
+  "role": "custode del pozzo",
+  "words": "born in Orvieto, Pozzo di San Patrizio dug for a pope in the 1500s, two spiral staircases that never meet",
+  "why": "The two staircases that never meet are an oddity of this well alone."
+ },
+ {
+  "id": "gino-marziani",
+  "action": "keep",
+  "role": "giardiniere",
+  "words": "gardens at the edge of the tufa cliff, view over the valley, knows every tree and bench",
+  "why": "Knowing each tree and bench is a habit and a place."
+ },
+ {
+  "id": "giuseppe-roscini",
+  "action": "keep",
+  "role": "macchinista della funicolare",
+  "words": "drives the Orvieto funicular, Porta Maggiore",
+  "why": "Nothing more is given, so the role stays and the words are kept plain."
+ },
+ {
+  "id": "pietro-michelangeli",
+  "action": "keep",
+  "role": "maestra ceramista",
+  "words": "hand-painted ceramics workshop near the Duomo, Orvieto pottery since the Middle Ages, family of ceramists",
+  "why": "The family trade and the working workshop give her relatives and a task."
+ },
+ {
+  "id": "irene-vitali",
+  "action": "keep",
+  "role": "regista teatrale",
+  "words": "directs plays at Teatro Mancinelli, nineteenth-century theatre named after the conductor born in town",
+  "why": "Directing rehearsals in a named theatre gives her work and a local namesake."
+ },
+ {
+  "id": "salvatore-bar",
+  "action": "keep",
+  "role": "proprietaria",
+  "words": "family corner bar in Ortigia, marble counter, summer breakfast of granita with soft brioche, took over her father's bar",
+  "why": "The granita breakfast and her father's bar give a season and a family."
+ },
+ {
+  "id": "pietro-mercato",
+  "action": "keep",
+  "role": "venditore",
+  "words": "morning market in Ortigia, swordfish and tuna, blood oranges, Siracusa lemons, capers, prices shouted over the crowd",
+  "why": "The early market hour and the shouted prices give him a rhythm."
+ },
+ {
+  "id": "lorenzo-dioniso",
+  "action": "keep",
+  "role": "chef",
+  "words": "near the Greek theatre, spaghetti with sea urchin, swordfish, pasta with sardines, Siracusa lemons in everything",
+  "why": "The Greek theatre location and the lemons keep him tied to the city."
+ },
+ {
+  "id": "elena-guide",
+  "action": "keep",
+  "role": "ragazza di Ortigia",
+  "words": "grew up on Ortigia in a fisherman's family, Fonte Aretusa spring by the sea with papyrus, nymph legend",
+  "why": "Her fishing family and the spring give her people and a place."
+ },
+ {
+  "id": "marco-archeologo",
+  "action": "keep",
+  "role": "archeologo",
+  "words": "archaeologist at Neapolis park, Greek theatre cut into the rock, cave called the Ear of Dionysius",
+  "why": "Working at the site gives him a task at the actual spot."
+ },
+ {
+  "id": "alberto-piazza",
+  "action": "keep",
+  "role": "pensionato",
+  "words": "mornings in Piazza Archimede reading the paper by the fountain of Artemis, back for aperitivo and passeggiata",
+  "why": "His morning and evening returns are a clear daily rhythm."
+ },
+ {
+  "id": "davide-storia",
+  "action": "keep",
+  "role": "pensionato",
+  "words": "grew up in the Giudecca, Ortigia's old Jewish quarter, ritual bath under a palazzo, walks the narrow streets each morning",
+  "why": "The ritual bath is a fact of this quarter alone."
+ },
+ {
+  "id": "arturo-papiro",
+  "action": "keep",
+  "role": "artigiana",
+  "words": "papyrus workshop in Ortigia, stalks cut pressed and dried, scenes painted on sheets, papyrus grows at Fonte Aretusa",
+  "why": "The steps of making the paper happen in front of the learner."
+ },
+ {
+  "id": "andrea-casaro",
+  "action": "hide",
+  "role": "casaro",
+  "words": "",
+  "why": "He builds sandwiches to order and asks what people like, so every visit is an order; Siracusa keeps 8."
+ }
+]
