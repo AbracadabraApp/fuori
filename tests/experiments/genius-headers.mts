@@ -86,7 +86,7 @@ Judge the header through its visit: name the header's feature, and show it in th
 
   const t0 = Date.now();
   console.log(`${trees.length} headers; ID with ${CLAUDE_MODEL}`);
-  const d = await ask<Discovery>('genius-headers-id', `${BRIEF}\n\n# The characters\n\n${trees.map(show).join('\n\n')}`, discoverySchema, 16000);
+  const d = await ask<Discovery>('genius-headers-id', `${BRIEF}\n\n# The characters\n\n${trees.map(show).join('\n\n')}`, discoverySchema, 32000);
   writeFileSync(join(folder, 'discovery.json'), JSON.stringify(d, null, 1));
   console.log(`ID: ${d.faults.length} faults, ${d.gold.length} gold`);
   const defs = [...d.faults, ...d.gold].map((e) => `${e.id} ${e.name}: ${e.definition}`).join('\n');

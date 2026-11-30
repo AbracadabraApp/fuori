@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "teodoro-cantinero-quince-letras",
+  "checks": [
+   {
+    "id": "F1",
+    "has": true,
+    "quote": "Aquí servimos tequila, mezcal y cerveza fría. ¿Qué le sirvo para empezar?"
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "courtly, well-read, a listener"
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": true,
+    "quote": "Los botaneros de esta calle son famosos."
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": true,
+    "quote": "Aquí servimos tequila, mezcal y cerveza fría."
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "El próximo domingo viene el trío a tocar boleros."
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "rosendo-acordeonista-santa-cecilia",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "patient, courteous, knows a corrido for everything — yet the visit never shows a corrido for a given topic; he only talks about corridos and tamales, and the 'patient' trait appears only in a line like 'Con paciencia se aprende todo, joven.'"
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": true,
+    "quote": "Toco aquí en la Plaza Santa Cecilia, en el centro."
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": true,
+    "quote": "patient, courteous, knows a corrido for everything"
+   },
+   {
+    "id": "F7",
+    "has": true,
+    "quote": "Un corrido cuenta una *historia verdadera*, con personas y lugares... Era el *periódico* cantado del pueblo."
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "marisol-ceramista",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "Ay, perdón, creo que dejé un horno prendido... ¡no me acuerdo!"
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "Los sábados viene mucha gente con sus niños a ver los talleres."
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "gerardo-profe-jubilado",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F3",
+    "has": true,
+    "quote": "Fue un obispo que llegó hace casi quinientos años y *ayudó a los pueblos purépechas*."
+   },
+   {
+    "id": "F4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "mercedes-danzonera",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "elegant, witty, strict about the steps — the visit has almost no witty lines beyond 'Aquí nadie baila danzón en tenis'"
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": true,
+    "quote": "Bailar antes de tiempo es de mala educación."
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": true,
+    "quote": "Se golpea el vaso con la cuchara para pedir más leche."
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "Vuelve el jueves y te enseño *el paso básico* del danzón."
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "ramiro-taquero",
+  "checks": [
+   {
+    "id": "F1",
+    "has": true,
+    "quote": "¿Cuántos tacos quieres para empezar?"
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "Atascadero joker, fast with the knife, remembers every customer."
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": true,
+    "quote": "Aquí en *Atascadero* la gente llega tarde, después del trabajo."
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": true,
+    "quote": "Don Chuy siempre pide cinco con todo y sin cebolla, y se queja igual."
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "Vuelve el sábado, que preparo una salsa de chile de árbol nueva."
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "victor-jubilado",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F3",
+    "has": true,
+    "quote": "Los murales de Diego Rivera cuentan la historia de México en las paredes."
+   },
+   {
+    "id": "F4",
+    "has": true,
+    "quote": "Este parque lleva el nombre de Benito Juárez, un presidente muy importante."
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": true,
+    "quote": "peaceful, philosophical, loves talking about art and history."
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "nacho-taquero",
+  "checks": [
+   {
+    "id": "F1",
+    "has": true,
+    "quote": "¿Qué *quieres comer*? (What do you *want to eat*?)"
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "quick, joking, a perfectionist about his salsa"
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": true,
+    "quote": "Aquí en la Ciudad de México, el taco es *comida de todos*."
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": true,
+    "quote": "Lo comen el albañil, el doctor y el abogado, parados en la calle."
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "Vuelve mañana y te hago una salsa nueva para probar."
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "efrain-zocalo-de-puebla",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "Yo no digo nada, pero lo escucho todo, porque el bolero sabe los chismes de la ciudad."
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": true,
+    "quote": "Mi abuelo también fue bolero y me enseñó el oficio de niño."
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": true,
+    "quote": "Primero le pongo la grasa y después le saco brillo con el trapo."
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "estela-chiles-mercado-hidalgo",
+  "checks": [
+   {
+    "id": "F1",
+    "has": true,
+    "quote": "¿Qué quiere probar primero, un chile o un mole? ... WIND-DOWN: ¿Qué le gustaría llevarse para su casa?"
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "curious about where you are from"
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F5",
+    "has": true,
+    "quote": "Los chiles secos se guardan en un lugar fresco y *sin luz*."
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": true,
+    "quote": "Mi vecino vende queso y mi comadre vende tortillas hechas a mano."
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "Vuelva el sábado, que hago *mole fresco* y se lo dejo probar."
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "simone-pieri",
+  "checks": [
+   {
+    "id": "F1",
+    "has": true,
+    "quote": "Che cosa vuoi *assaggiare* per primo, un rosso o un bianco?"
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "wine enthusiast, raconteur"
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "vittorio-brunelli",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": true,
+    "quote": "Terzo di San Martino sophisticated, attentive, cultivated."
+   },
+   {
+    "id": "F5",
+    "has": true,
+    "quote": "Con la carne servo un vino rosso più strutturato."
+   },
+   {
+    "id": "F6",
+    "has": true,
+    "quote": "sophisticated, attentive, cultivated."
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "beatrice-storica",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "Te enthusiastic, detail-oriented."
+   },
+   {
+    "id": "F3",
+    "has": true,
+    "quote": "Palazzo Te fu costruito da *Giulio Romano* per la famiglia Gonzaga, nel Cinquecento. (Palazzo Te was built by *Giulio Romano* for the Gonzaga family, in the sixteenth century.)"
+   },
+   {
+    "id": "F4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "A settembre torna il festival: vieni a *Mantova* e ti faccio vedere gli incontri più belli."
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "sofia-libraia",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "Torna *sabato* per la presentazione: ti consiglio un libro perfetto!"
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "Torna *sabato* per la presentazione: ti consiglio un libro perfetto!"
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "francesca-vitale",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "detail-oriented ... Un dettaglio che amo: la tazzina deve essere sempre *calda*."
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": true,
+    "quote": "Il cannolo si riempie solo quando il cliente lo *ordina*."
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "Tornate presto: a luglio facciamo le granite con i gelsi neri appena colti."
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "rosaria-mozzarella",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "warm, strict about freshness, funny."
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F5",
+    "has": true,
+    "quote": "Il freddo la rende dura e le toglie il sapore."
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": true,
+    "quote": "la pizza margherita, con pomodoro, basilico e mozzarella: *i colori della bandiera*!"
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": true,
+    "quote": "Se è secca e dura, io non la vendo. Mai!"
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "Torna domani mattina: domani faccio la *treccia*, e ti insegno come si fa!"
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "lucia-greco",
+  "checks": [
+   {
+    "id": "F1",
+    "has": true,
+    "quote": "Quale piatto d'autunno vorreste *assaggiare* per primo?"
+   },
+   {
+    "id": "F2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": true,
+    "quote": "qui a Palermo scegliamo spesso un *bianco* siciliano"
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": true,
+    "quote": "Bella idea, il *limone* e l'olio fanno risaltare il mare."
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "Tornate presto al Metastasio, perché in autunno cambio tutto il *menù* con funghi e zucca."
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "francesca-verdura",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": true,
+    "quote": "Acradina è una zona antica di Siracusa, con tanta storia. Qui vicino c'è anche una vecchia chiesa del quartiere."
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": true,
+    "quote": "Acradina local, friendly."
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "Torni domani: arrivano le prime fragole e le ciliegie di stagione."
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "marcello-artigiano",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": true,
+    "quote": "Quando vuoi, torna alla *Scuola del Cuoio*: il giovedì i ragazzi tagliano il cuoio nuovo."
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ },
+ {
+  "id": "marietta-pellegrino",
+  "checks": [
+   {
+    "id": "F1",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F2",
+    "has": true,
+    "quote": "materna, testarda, affettuosa ... Ma capisco, anche il cucchiaio aiuta!"
+   },
+   {
+    "id": "F3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F4",
+    "has": true,
+    "quote": "A Lecce il sole è forte, e aiuta tanto!"
+   },
+   {
+    "id": "F5",
+    "has": true,
+    "quote": "Oggi preparo le *orecchiette*, la pasta tipica della Puglia."
+   },
+   {
+    "id": "F6",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "F7",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G1",
+    "has": false,
+    "quote": "Mia nonna faceva così, e la nonna di mia nonna."
+   },
+   {
+    "id": "G2",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G3",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G4",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G5",
+    "has": false,
+    "quote": ""
+   },
+   {
+    "id": "G6",
+    "has": false,
+    "quote": ""
+   }
+  ]
+ }
+]

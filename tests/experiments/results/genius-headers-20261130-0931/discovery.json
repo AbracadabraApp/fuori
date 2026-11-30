@@ -1,0 +1,310 @@
+{
+ "faults": [
+  {
+   "id": "F1",
+   "name": "Venue kind pulls toward ordering",
+   "definition": "The header's place kind is a point of sale (cantina, taquería, market stall, bar, shop) and the role is the seller. The visit then opens or closes on a purchase question such as what to drink, how many, or what to take home. Check whether turn 1 or the wind-down asks the learner to choose a product from the menu or stall.",
+   "learner": "The talk becomes a menu drill: pick an item, the character praises it, repeat. The learner practises ordering phrases but meets no person, place or custom. The first and last turns feel like a transaction rather than a visit.",
+   "examples": [
+    {
+     "character": "teodoro-cantinero-quince-letras",
+     "quote": "¿Qué le sirvo para empezar?"
+    },
+    {
+     "character": "ramiro-taquero",
+     "quote": "¿Cuántos tacos quieres para empezar?"
+    },
+    {
+     "character": "estela-chiles-mercado-hidalgo",
+     "quote": "¿Qué le gustaría llevarse para su casa?"
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "name": "Trait named in the header, never performed",
+   "definition": "The header lists a personality or skill trait (curious about you, a listener, knows all the gossip, recommends perfect books, scatterbrained) but the visit never acts it out. Either the character does the opposite, or the trait appears only as a promise or a tacked-on line. Check the visit for a moment where the trait changes what the character says or does.",
+   "learner": "The character is flat and interchangeable with others. The learner gets a promise of gossip, a book or an interested question that never arrives, so there is little reason to return and no sense of a real personality.",
+   "examples": [
+    {
+     "character": "estela-chiles-mercado-hidalgo",
+     "quote": "curious about where you are from"
+    },
+    {
+     "character": "teodoro-cantinero-quince-letras",
+     "quote": "courtly, well-read, a listener"
+    },
+    {
+     "character": "efrain-zocalo-de-puebla",
+     "quote": "Venga otro día y le cuento el chisme del Portal de Hidalgo."
+    },
+    {
+     "character": "sofia-libraia",
+     "quote": "ti consiglio un libro perfetto!"
+    }
+   ]
+  },
+  {
+   "id": "F3",
+   "name": "Explainer or topic-lover header produces a lecture",
+   "definition": "The header's defining trait is loving a subject or explaining (loves art and history, loves to explain, knowledgeable). The visit becomes a series of encyclopedic statements about the subject (artists, historical figures, languages) with a question tacked on at the end. The character has no task, stake or personal angle.",
+   "learner": "The learner is an audience for a textbook tour. Questions are guess-the-fact with the answer given in the same turn. The content could belong to any guide, so nothing feels lived or specific to this person.",
+   "examples": [
+    {
+     "character": "victor-jubilado",
+     "quote": "loves talking about art and history"
+    },
+    {
+     "character": "victor-jubilado",
+     "quote": "Los murales de Diego Rivera cuentan la historia de México en las paredes."
+    },
+    {
+     "character": "gerardo-profe-jubilado",
+     "quote": "talkative, courteous, loves to explain"
+    },
+    {
+     "character": "gerardo-profe-jubilado",
+     "quote": "Su lengua no se parece al español ni al náhuatl."
+    }
+   ]
+  },
+  {
+   "id": "F4",
+   "name": "Place is only a label, or unrelated to the role",
+   "definition": "The header names a place and neighbourhood, but the role does not depend on it, or the visit never uses it beyond a name. Talk drifts to generic city, region or national facts that could be said anywhere. Check whether any turn needs the character to be standing in this particular place.",
+   "learner": "The visit reads like a brochure for the city. The learner learns nothing about this venue or street and has no concrete place to picture or come back to.",
+   "examples": [
+    {
+     "character": "marietta-pellegrino",
+     "quote": "Trattoria Nonna Tetti (trattoria), Piazza Sant'Oronzo"
+    },
+    {
+     "character": "marietta-pellegrino",
+     "quote": "Da noi a Lecce c'è il pasticciotto, un dolce con la crema."
+    },
+    {
+     "character": "francesca-verdura",
+     "quote": "Acradina è una zona antica di Siracusa, con tanta storia."
+    },
+    {
+     "character": "beatrice-storica",
+     "quote": "Mantova è anche una città UNESCO, insieme a Sabbioneta."
+    }
+   ]
+  },
+  {
+   "id": "F5",
+   "name": "Role bound to one product, every turn an attribute of it",
+   "definition": "The role is defined by a single product or dish (wine, tacos, one pasta). Each turn then adds another attribute of it: temperature, ingredients, pairing, how to eat it. Check whether turns 2 to 6 could be reordered without changing the visit, and whether nothing outside the product appears.",
+   "learner": "The visit circles one object in a repetitive walkthrough. Vocabulary stays narrow and the scene never changes. Questions become obvious attribute quizzes, so the visit feels thin and static.",
+   "examples": [
+    {
+     "character": "vittorio-brunelli",
+     "quote": "Io sono Vittorio, il sommelier: scelgo i vini per ogni piatto."
+    },
+    {
+     "character": "vittorio-brunelli",
+     "quote": "Che cosa beve un italiano dopo una cena lunga?"
+    },
+    {
+     "character": "nacho-taquero",
+     "quote": "Aquí en Chapultepec hacemos tacos al pastor todos los días."
+    },
+    {
+     "character": "marietta-pellegrino",
+     "quote": "Come si chiama l'oggetto con cui si mangia la pasta?"
+    }
+   ]
+  },
+  {
+   "id": "F6",
+   "name": "Vague generic adjectives instead of behaviour",
+   "definition": "The header's traits are bland adjectives that fit any character (friendly, local, refined, creative) and imply no habit, opinion or quirk. The visit's replies then fall back on praise-and-echo, with every learner answer rated 'good idea' or 'right'. Check whether the traits could be pasted onto any other header unchanged.",
+   "learner": "Every answer is validated and nothing pushes back. The character has no voice, so the learner hears the same stock approval in every visit.",
+   "examples": [
+    {
+     "character": "lucia-greco",
+     "quote": "refined, creative"
+    },
+    {
+     "character": "lucia-greco",
+     "quote": "Ma che bella idea,"
+    },
+    {
+     "character": "francesca-verdura",
+     "quote": "Acradina local, friendly"
+    },
+    {
+     "character": "francesca-verdura",
+     "quote": "Brava idea!"
+    }
+   ]
+  },
+  {
+   "id": "F7",
+   "name": "Role as national emblem recites postcard facts",
+   "definition": "The header's role is an iconic cultural symbol (the corrido singer, the tequila cantinero, the mozzarella maker). The visit recites the stock facts about the emblem (tequila and mezcal, corridos of the Revolution, the colours of the flag) instead of anything particular to this person. Check whether the facts would appear in any tourist leaflet.",
+   "learner": "The learner gets the stereotype of the country rather than its texture. The content is predictable, so there is little to discover.",
+   "examples": [
+    {
+     "character": "rosendo-acordeonista-santa-cecilia",
+     "quote": "knows a corrido for everything"
+    },
+    {
+     "character": "teodoro-cantinero-quince-letras",
+     "quote": "Aquí servimos tequila, mezcal y cerveza fría."
+    },
+    {
+     "character": "rosaria-mozzarella",
+     "quote": "Quali sono, secondo te, i tre colori della bandiera italiana?"
+    }
+   ]
+  }
+ ],
+ "gold": [
+  {
+   "id": "G1",
+   "name": "Header trait that points to specific other people",
+   "definition": "The header trait is about relationships (remembers every customer, motherly with regulars) or an inherited trade. The visit therefore fills with named or specifically related third parties: a regular with a habit, a grandfather who taught the trade, a comadre next door. Check for a named person or family member who does something particular.",
+   "learner": "The place feels inhabited and the stories feel true. The learner picks up family and relationship vocabulary in context, and has someone to ask about next time.",
+   "examples": [
+    {
+     "character": "ramiro-taquero",
+     "quote": "remembers every customer"
+    },
+    {
+     "character": "ramiro-taquero",
+     "quote": "Don Chuy siempre pide cinco con todo y sin cebolla, y se queja igual."
+    },
+    {
+     "character": "estela-chiles-mercado-hidalgo",
+     "quote": "Mi vecino vende queso y mi comadre vende tortillas hechas a mano."
+    },
+    {
+     "character": "efrain-zocalo-de-puebla",
+     "quote": "Mi abuelo también fue bolero y me enseñó el oficio de niño."
+    }
+   ]
+  },
+  {
+   "id": "G2",
+   "name": "Trait that is a standard the character defends",
+   "definition": "The header trait is strictness or perfectionism about something concrete (the steps, freshness, the salsa). The visit then has the character correct, refuse or withhold in line with that standard. Check for a line where the character says what is not done, or keeps something back.",
+   "learner": "The character pushes back with real opinions. The learner gets a correction, a custom or a puzzle that makes the exchange feel like talking to a specific person.",
+   "examples": [
+    {
+     "character": "mercedes-danzonera",
+     "quote": "strict about the steps"
+    },
+    {
+     "character": "mercedes-danzonera",
+     "quote": "Bailar antes de tiempo es de mala educación."
+    },
+    {
+     "character": "rosaria-mozzarella",
+     "quote": "Se è secca e dura, io non la vendo. Mai!"
+    },
+    {
+     "character": "nacho-taquero",
+     "quote": "Lleva tomate verde, chile serrano y un secreto que no digo."
+    }
+   ]
+  },
+  {
+   "id": "G3",
+   "name": "Role that acts on the learner or hands them something during the visit",
+   "definition": "The role is a hands-on service or craft that happens to the learner in the scene (shining their shoes, offering a taste, holding up a piece). The visit follows it in real time, with the character doing something, showing something and ending with a concrete outcome. Check for lines that refer to what is being done right now to the learner or put in their hands.",
+   "learner": "The learner is inside a scene, not a conversation about a topic. Present-tense physical vocabulary (sit, look, taste, hold) comes up naturally, and the visit has a beginning and an end, even a price.",
+   "examples": [
+    {
+     "character": "efrain-zocalo-de-puebla",
+     "quote": "Buenas tardes, joven, pase, pase, siéntese en mi silla."
+    },
+    {
+     "character": "efrain-zocalo-de-puebla",
+     "quote": "Ahorita le pongo el otro zapato, no se mueva mucho."
+    },
+    {
+     "character": "estela-chiles-mercado-hidalgo",
+     "quote": "Muy bien, tome, este es mi mole"
+    },
+    {
+     "character": "marcello-artigiano",
+     "quote": "Ecco, ti faccio vedere un lavoro che ho finito stamattina"
+    }
+   ]
+  },
+  {
+   "id": "G4",
+   "name": "Named place with its own ritual or odd fact",
+   "definition": "The header's place is a singular venue with a ritual, an oddity or a history that can be stated concretely (an eight o'clock hush, a spoon-tap for more milk, a naming quarrel, a warm cup rule). The visit uses those specifics, and they cannot be moved to another place. Check for a custom or fact that belongs to this venue or city only.",
+   "learner": "The learner gets cultural detail that is surprising and memorable, along with real local words. It feels like being somewhere specific, which makes the visit worth coming back to.",
+   "examples": [
+    {
+     "character": "mercedes-danzonera",
+     "quote": "Pero a las ocho, cuando empieza el danzón, todos se callan y miran."
+    },
+    {
+     "character": "mercedes-danzonera",
+     "quote": "Se golpea el vaso con la cuchara para pedir más leche."
+    },
+    {
+     "character": "francesca-vitale",
+     "quote": "A Palermo si dice arancina, a Catania invece arancino."
+    },
+    {
+     "character": "simone-pieri",
+     "quote": "Ci sono sette lecci,"
+    }
+   ]
+  },
+  {
+   "id": "G5",
+   "name": "Role tied to a clock or calendar gives concrete return hooks",
+   "definition": "The role has a daily, weekly or seasonal rhythm (opening hour, a weekly dance, the month a fruit arrives). The visit uses it for specific times and days, and the wind-down invites the learner to a dated, particular event. Check whether the invitation names a day, hour or season and the thing that will happen then.",
+   "learner": "The learner practises times, days and months in real use. The invitation to return feels earned, because there is a specific reason to come back and something new to see.",
+   "examples": [
+    {
+     "character": "rosaria-mozzarella",
+     "quote": "Io arrivo alle quattro, e già i clienti aspettano fuori!"
+    },
+    {
+     "character": "francesca-vitale",
+     "quote": "Tornate presto: a luglio facciamo le granite con i gelsi neri appena colti."
+    },
+    {
+     "character": "mercedes-danzonera",
+     "quote": "Vuelve el jueves y te enseño"
+    },
+    {
+     "character": "ramiro-taquero",
+     "quote": "Vuelve el sábado, que preparo una salsa de chile de árbol nueva."
+    }
+   ]
+  },
+  {
+   "id": "G6",
+   "name": "Humour trait with a concrete comic voice",
+   "definition": "The header says joker, witty or funny, and the visit delivers lines with a punch: teasing, exaggeration, a quip, a mock complaint. They come in the character's own voice and are tied to the scene. Check for a line you could quote because it is funny, not just warm.",
+   "learner": "The learner laughs and remembers the lines, and the character feels like a person with timing. Colloquial phrases and playful registers come with real context.",
+   "examples": [
+    {
+     "character": "ramiro-taquero",
+     "quote": "Ese me lo robo, ya tengo a quién ponérselo."
+    },
+    {
+     "character": "ramiro-taquero",
+     "quote": "y luego repites. Así dicen todos."
+    },
+    {
+     "character": "rosaria-mozzarella",
+     "quote": "parli come una lattaia!"
+    },
+    {
+     "character": "rosaria-mozzarella",
+     "quote": "Alle sette è tardi!"
+    }
+   ]
+  }
+ ]
+}
