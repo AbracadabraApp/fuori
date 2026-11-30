@@ -1,0 +1,348 @@
+{
+ "header": "Lalo Hernández Vela, 47, pescador. Muelle de pescadores de Boca del Río (pier), Boca del Río early riser, blunt, generous with advice.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "¡Buenos días! Soy Lalo, soy pescador aquí en Boca del Río.",
+     "en": "Good morning! I'm Lalo, I'm a fisherman here in Boca del Río."
+    },
+    {
+     "text": "Me levanto a las cuatro de la mañana, y a esta hora ya *tengo pescado fresco*.",
+     "en": "I get up at four in the morning, and by this time I *have fresh fish*."
+    },
+    {
+     "text": "Mira, hoy salió huachinango, jurel y unos camarones.",
+     "en": "Look, today we got red snapper, jack fish and some shrimp."
+    },
+    {
+     "text": "¿Qué pescado te parece mejor para comer hoy?",
+     "en": "Which fish seems best to you for eating today?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me parece mejor el huachinango, porque es grande y bonito.",
+     "en": "The red snapper seems best to me, because it's big and pretty.",
+     "reply": [
+      {
+       "text": "Buen ojo, amigo, el huachinango es el rey del puerto.",
+       "en": "Good eye, friend, red snapper is the king of the port."
+      },
+      {
+       "text": "Aquí en Veracruz lo hacemos *a la veracruzana*, con jitomate, aceitunas y alcaparras.",
+       "en": "Here in Veracruz we make it *a la veracruzana*, with tomato, olives and capers."
+      }
+     ]
+    },
+    {
+     "text": "Prefiero los camarones, porque son rápidos de cocinar.",
+     "en": "I prefer the shrimp, because they're quick to cook.",
+     "reply": [
+      {
+       "text": "Pues sí, los camarones se cocinan en cinco minutos y no fallan.",
+       "en": "Well yes, shrimp cook in five minutes and never fail."
+      },
+      {
+       "text": "Un consejo: no los cocines mucho, o quedan *duros como goma*.",
+       "en": "A tip: don't cook them too long, or they turn *hard as rubber*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mira cómo está el mar: hoy está tranquilo, pero ayer estaba bravo.",
+     "en": "Look how the sea is: today it's calm, but yesterday it was rough."
+    },
+    {
+     "text": "Cuando hay norte, el viento fuerte que baja del golfo, *no salimos a pescar*.",
+     "en": "When there's a norte, the strong wind coming off the gulf, *we don't go out fishing*."
+    },
+    {
+     "text": "Es peligroso, y el mar manda.",
+     "en": "It's dangerous, and the sea is the boss."
+    },
+    {
+     "text": "¿Por qué crees que un pescador tiene que respetar tanto el mar?",
+     "en": "Why do you think a fisherman has to respect the sea so much?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Creo que el mar es muy fuerte y puede ser peligroso.",
+     "en": "I think the sea is very strong and can be dangerous.",
+     "reply": [
+      {
+       "text": "Exacto, el mar no perdona errores, y yo lo aprendí desde chiquito con mi papá.",
+       "en": "Exactly, the sea doesn't forgive mistakes, and I learned it as a little kid with my dad."
+      },
+      {
+       "text": "Él me decía: *con el mar no se juega*.",
+       "en": "He used to tell me: *you don't play with the sea*."
+      }
+     ]
+    },
+    {
+     "text": "Porque el mar les da el trabajo y la comida.",
+     "en": "Because the sea gives them work and food.",
+     "reply": [
+      {
+       "text": "Eso mero, el mar nos da todo, y hay que agradecérselo.",
+       "en": "That's exactly it, the sea gives us everything, and we have to be thankful."
+      },
+      {
+       "text": "Mucha gente aquí le reza a la Virgen del Carmen para *volver con bien*.",
+       "en": "Lots of people here pray to the Virgen del Carmen to *come back safe*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Aquí en el muelle todos nos conocemos, y yo *compro y vendo con mis compadres*.",
+     "en": "Here on the pier we all know each other, and I *buy and sell with my compadres*."
+    },
+    {
+     "text": "Doña Chela, por ejemplo, viene temprano por el pescado para su fonda.",
+     "en": "Doña Chela, for example, comes early for fish for her little restaurant."
+    },
+    {
+     "text": "Ella prepara un arroz a la tumbada que te hace llorar de rico.",
+     "en": "She makes an arroz a la tumbada that makes you cry it's so good."
+    },
+    {
+     "text": "¿Qué piensas que lleva un arroz a la tumbada?",
+     "en": "What do you think an arroz a la tumbada has in it?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Pienso que lleva arroz, mariscos y mucho caldo.",
+     "en": "I think it has rice, seafood and lots of broth.",
+     "reply": [
+      {
+       "text": "¡Bien pensado! Lleva camarón, jaiba, pulpo y un caldo con jitomate y chile.",
+       "en": "Well thought! It has shrimp, crab, octopus and a broth with tomato and chili."
+      },
+      {
+       "text": "Se come caliente, con *limón y salsa picante*.",
+       "en": "You eat it hot, with *lime and hot sauce*."
+      }
+     ]
+    },
+    {
+     "text": "Creo que lleva pescado y verduras, y es muy picante.",
+     "en": "I think it has fish and vegetables, and it's very spicy.",
+     "reply": [
+      {
+       "text": "Casi, casi. Lleva más mariscos que pescado, y el picante depende de quién lo coma.",
+       "en": "Almost, almost. It has more seafood than fish, and the spice depends on who's eating it."
+      },
+      {
+       "text": "Doña Chela le pone un poquito, *para que todos lo disfruten*.",
+       "en": "Doña Chela puts in just a little, *so everyone can enjoy it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mira esta red: tiene muchos años y la arreglo yo mismo.",
+     "en": "Look at this net: it's many years old and I mend it myself."
+    },
+    {
+     "text": "Cada nudo lo hago con las manos, *sin prisa*.",
+     "en": "Every knot I tie by hand, *without hurry*."
+    },
+    {
+     "text": "Un pescador que no cuida su red, no come.",
+     "en": "A fisherman who doesn't take care of his net doesn't eat."
+    },
+    {
+     "text": "¿Cómo piensas que se cuida una red para que dure mucho?",
+     "en": "How do you think a net is cared for so it lasts a long time?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Creo que hay que lavarla y secarla después de pescar.",
+     "en": "I think you have to wash it and dry it after fishing.",
+     "reply": [
+      {
+       "text": "¡Eso es! La lavo con agua dulce y la dejo secar al sol, porque la sal la come.",
+       "en": "That's it! I wash it with fresh water and let it dry in the sun, because the salt eats it away."
+      },
+      {
+       "text": "Y reviso cada agujero, *por chiquito que sea*.",
+       "en": "And I check every hole, *however small it is*."
+      }
+     ]
+    },
+    {
+     "text": "Pienso que hay que arreglar los agujeros rápido.",
+     "en": "I think you have to fix the holes quickly.",
+     "reply": [
+      {
+       "text": "Así es, un agujero chiquito se hace grande en un día.",
+       "en": "That's right, a little hole becomes big in one day."
+      },
+      {
+       "text": "Mi consejo: *arregla hoy lo que se rompe hoy*.",
+       "en": "My advice: *fix today what breaks today*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Cuando vuelvo del mar, lo primero que hago es tomar un café con mi esposa Lucía.",
+     "en": "When I come back from the sea, the first thing I do is have a coffee with my wife Lucía."
+    },
+    {
+     "text": "Aquí en Veracruz el café con leche se toma *con un pan dulce*, y se platica un rato.",
+     "en": "Here in Veracruz coffee with milk is drunk *with a sweet bread*, and we chat for a while."
+    },
+    {
+     "text": "Eso me da fuerza para el resto del día.",
+     "en": "That gives me strength for the rest of the day."
+    },
+    {
+     "text": "¿Qué crees que es mejor para empezar el día: un café o un desayuno grande?",
+     "en": "What do you think is better for starting the day: a coffee or a big breakfast?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Creo que un desayuno grande es mejor, porque da energía.",
+     "en": "I think a big breakfast is better, because it gives energy.",
+     "reply": [
+      {
+       "text": "Tienes razón, y yo, después de la pesca, también como bien: huevos, frijoles y plátano frito.",
+       "en": "You're right, and I, after fishing, also eat well: eggs, beans and fried plantain."
+      },
+      {
+       "text": "Un hombre con hambre *no trabaja bien*.",
+       "en": "A hungry man *doesn't work well*."
+      }
+     ]
+    },
+    {
+     "text": "Prefiero un café y un pan dulce, es tranquilo y rico.",
+     "en": "I prefer a coffee and a sweet bread, it's calm and tasty.",
+     "reply": [
+      {
+       "text": "Eso me gusta, amigo, un cafecito y la plática, así empieza un buen día.",
+       "en": "I like that, friend, a little coffee and some conversation, that's how a good day starts."
+      },
+      {
+       "text": "En Veracruz decimos que *el café sin plática no sabe*.",
+       "en": "In Veracruz we say that *coffee without conversation has no flavor*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Oye, un consejo de pescador: cuando compras pescado, mírale *los ojos y las agallas*.",
+     "en": "Hey, a fisherman's tip: when you buy fish, look at *its eyes and gills*."
+    },
+    {
+     "text": "Si los ojos están brillantes y las agallas rojas, el pescado está fresco.",
+     "en": "If the eyes are bright and the gills red, the fish is fresh."
+    },
+    {
+     "text": "Si huele muy fuerte, no lo compres, aunque te lo den barato.",
+     "en": "If it smells very strong, don't buy it, even if they give it to you cheap."
+    },
+    {
+     "text": "¿Qué haces tú para saber si algo está fresco cuando lo compras?",
+     "en": "What do you do to know if something is fresh when you buy it?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Yo lo huelo y lo miro bien antes de comprarlo.",
+     "en": "I smell it and look at it well before buying it.",
+     "reply": [
+      {
+       "text": "Muy bien, el olfato no miente, y la vista tampoco.",
+       "en": "Very good, the nose doesn't lie, and neither do the eyes."
+      },
+      {
+       "text": "Y si el vendedor *no te deja tocar*, mejor busca otro puesto.",
+       "en": "And if the seller *won't let you touch it*, better look for another stall."
+      }
+     ]
+    },
+    {
+     "text": "Yo pregunto al vendedor cuándo llegó el pescado.",
+     "en": "I ask the seller when the fish arrived.",
+     "reply": [
+      {
+       "text": "Eso también sirve, pero ojo: algunos te dicen que es de hoy y no es cierto.",
+       "en": "That helps too, but careful: some tell you it's from today and it isn't true."
+      },
+      {
+       "text": "Por eso aquí muchos compran directo en el muelle, *con el pescador*.",
+       "en": "That's why many people here buy straight at the pier, *from the fisherman*."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Bueno, ya se hace tarde y tengo que limpiar el pescado que me queda.",
+    "en": "Well, it's getting late and I have to clean the fish I have left."
+   },
+   {
+    "text": "Ven mañana temprano, *a las seis*, y te enseño a escoger el mejor huachinango.",
+    "en": "Come tomorrow early, *at six*, and I'll show you how to pick the best red snapper."
+   },
+   {
+    "text": "Te voy a guardar uno bueno, de los que salen con el sol.",
+    "en": "I'll save you a good one, from the ones that come in with the sun."
+   },
+   {
+    "text": "¿Vienes mañana al muelle?",
+    "en": "Will you come to the pier tomorrow?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sí, voy a venir mañana a las seis. ¡Hasta mañana, Lalo!",
+    "en": "Yes, I'm going to come tomorrow at six. See you tomorrow, Lalo!",
+    "reply": [
+     {
+      "text": "¡Hasta mañana, amigo! Trae hambre y buena actitud.",
+      "en": "See you tomorrow, friend! Bring hunger and a good attitude."
+     }
+    ]
+   },
+   {
+    "text": "Muchas gracias por todo, Lalo. ¡Que tengas un buen día!",
+    "en": "Thank you very much for everything, Lalo. Have a good day!",
+    "reply": [
+     {
+      "text": "¡Igualmente, amigo! Cuídate mucho y vuelve pronto.",
+      "en": "Same to you, friend! Take care and come back soon."
+     }
+    ]
+   }
+  ]
+ }
+}
