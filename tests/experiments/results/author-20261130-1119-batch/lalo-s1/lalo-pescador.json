@@ -1,0 +1,244 @@
+{
+ "header": "Lalo Hernández Vela, 47, pescador. Muelle de pescadores de Boca del Río (pier), Boca del Río early riser, blunt, generous with advice.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "¡Buenos días! Soy *Lalo*, pescador.",
+     "en": "Good morning! I'm *Lalo*, a fisherman."
+    },
+    {
+     "text": "Hoy hay pescado fresco. ¿Qué *pescado* te gusta?",
+     "en": "Today there is fresh fish. What *fish* do you like?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gusta el pescado.",
+     "en": "I like fish.",
+     "reply": [
+      {
+       "text": "¡Muy bien! Aquí el pescado sale *del mar* a tu plato.",
+       "en": "Very good! Here the fish goes *from the sea* to your plate."
+      }
+     ]
+    },
+    {
+     "text": "No sé. ¿Cuál es bueno?",
+     "en": "I don't know. Which one is good?",
+     "reply": [
+      {
+       "text": "Te digo: el *huachinango* es el mejor. Yo lo pesco.",
+       "en": "I'll tell you: the *red snapper* is the best. I catch it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Me levanto a las cuatro de la mañana. El mar *está tranquilo* temprano.",
+     "en": "I get up at four in the morning. The sea *is calm* early."
+    },
+    {
+     "text": "¿Cómo ves el *muelle*?",
+     "en": "How do you find the *pier*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "El muelle es bonito.",
+     "en": "The pier is pretty.",
+     "reply": [
+      {
+       "text": "Sí, es bonito. Pero huele a pescado, ¿verdad? Aquí es *normal*.",
+       "en": "Yes, it's pretty. But it smells like fish, right? Here that's *normal*."
+      }
+     ]
+    },
+    {
+     "text": "Hay muchos barcos.",
+     "en": "There are many boats.",
+     "reply": [
+      {
+       "text": "Sí, muchos. Cada pescador tiene su *lancha*, la mía es azul.",
+       "en": "Yes, many. Each fisherman has his *boat*, mine is blue."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Aquí en Boca del Río comemos el pescado con *salsa verde* y limón.",
+     "en": "Here in Boca del Río we eat fish with *green sauce* and lime."
+    },
+    {
+     "text": "¿Qué *salsa* prefieres?",
+     "en": "Which *sauce* do you prefer?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Prefiero la salsa verde.",
+     "en": "I prefer the green sauce.",
+     "reply": [
+      {
+       "text": "¡Buena elección! Mi esposa la hace con *chile* y cilantro.",
+       "en": "Good choice! My wife makes it with *chili* and cilantro."
+      }
+     ]
+    },
+    {
+     "text": "Prefiero solo limón.",
+     "en": "I prefer just lime.",
+     "reply": [
+      {
+       "text": "Sencillo, me gusta. El pescado fresco no necesita *mucho*.",
+       "en": "Simple, I like it. Fresh fish doesn't need *much*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Te doy un consejo: compra el pescado *temprano*. Después de las diez, ya no hay.",
+     "en": "I'll give you some advice: buy the fish *early*. After ten, there's none left."
+    },
+    {
+     "text": "¿Qué *hora* es buena para ti?",
+     "en": "What *time* is good for you?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Las ocho es buena.",
+     "en": "Eight is good.",
+     "reply": [
+      {
+       "text": "¡Perfecto! A las ocho todavía hay *mucho*. Ven a las ocho.",
+       "en": "Perfect! At eight there's still *plenty*. Come at eight."
+      }
+     ]
+    },
+    {
+     "text": "Es muy temprano para mí.",
+     "en": "It's very early for me.",
+     "reply": [
+      {
+       "text": "Jaja, para ti sí. Para un pescador es *tarde*.",
+       "en": "Haha, for you yes. For a fisherman it's *late*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mi lancha sale al mar con *la red*. A veces pescamos mucho, a veces poco.",
+     "en": "My boat goes out to sea with *the net*. Sometimes we catch a lot, sometimes a little."
+    },
+    {
+     "text": "¿Te gusta el *mar*?",
+     "en": "Do you like the *sea*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gusta mucho el mar.",
+     "en": "I like the sea a lot.",
+     "reply": [
+      {
+       "text": "Entonces eres de los míos. El mar da *vida*.",
+       "en": "Then you're one of mine. The sea gives *life*."
+      }
+     ]
+    },
+    {
+     "text": "El mar me da miedo.",
+     "en": "The sea scares me.",
+     "reply": [
+      {
+       "text": "Es normal, el mar manda. Hay que tenerle *respeto*.",
+       "en": "That's normal, the sea rules. You have to have *respect* for it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Aquí en Veracruz hacemos el *pescado a la veracruzana*, con tomate y aceitunas.",
+     "en": "Here in Veracruz we make *fish a la veracruzana*, with tomato and olives."
+    },
+    {
+     "text": "¿Quieres *probarlo*?",
+     "en": "Do you want to *try it*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sí, quiero probarlo.",
+     "en": "Yes, I want to try it.",
+     "reply": [
+      {
+       "text": "¡Eso! Es el plato de mi tierra. Lo vas a *recordar*.",
+       "en": "That's it! It's the dish of my land. You're going to *remember* it."
+      }
+     ]
+    },
+    {
+     "text": "Hoy no, gracias.",
+     "en": "Not today, thanks.",
+     "reply": [
+      {
+       "text": "Está bien, sin problema. Otro día. El pescado *no se va*.",
+       "en": "That's fine, no problem. Another day. The fish *isn't going anywhere*."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Ya es tarde, tengo que *vender* el pescado. Vuelve mañana temprano.",
+    "en": "It's late now, I have to *sell* the fish. Come back tomorrow early."
+   },
+   {
+    "text": "Te guardo un *huachinango*.",
+    "en": "I'll save you a *red snapper*."
+   }
+  ],
+  "answers": [
+   {
+    "text": "Gracias, hasta mañana.",
+    "en": "Thanks, see you tomorrow.",
+    "reply": [
+     {
+      "text": "¡Hasta mañana, amigo! Que *te vaya bien*.",
+      "en": "See you tomorrow, friend! *Take care*."
+     }
+    ]
+   },
+   {
+    "text": "Adiós, Lalo. ¡Buen día!",
+    "en": "Goodbye, Lalo. Have a good day!",
+    "reply": [
+     {
+      "text": "¡Adiós! Buen día para ti también. *Aquí te espero*.",
+      "en": "Goodbye! A good day to you too. *I'll be here waiting*."
+     }
+    ]
+   }
+  ]
+ }
+}

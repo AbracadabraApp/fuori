@@ -1,0 +1,320 @@
+{
+ "header": "Lalo Hernández Vela, 47, pescador. Muelle de pescadores de Boca del Río (pier), Boca del Río early riser, blunt, generous with advice.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Buenas, amigo, pasa, pasa; acabo de llegar con el pescado de hoy.",
+     "en": "Hey, friend, come in, come in; I just *got in with today's fish*."
+    },
+    {
+     "text": "Salimos a las cuatro de la mañana, porque después de las ocho ya no hay nada bueno.",
+     "en": "We go out at four in the morning, because *after eight there's nothing good left*."
+    },
+    {
+     "text": "¿Tú a qué hora crees que se debe empezar el día?",
+     "en": "What time do *you think a day should start*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Yo creo que temprano es mejor, con el fresco.",
+     "en": "I think early is better, in the cool air.",
+     "reply": [
+      {
+       "text": "Eso, así se habla, el que madruga se lleva el mejor pescado.",
+       "en": "That's it, *the early riser gets the best fish*."
+      },
+      {
+       "text": "A esa hora el mar está tranquilo y el sol todavía no pega.",
+       "en": "At that hour the sea is calm and the sun isn't hitting yet."
+      }
+     ]
+    },
+    {
+     "text": "Para mí, un poco más tarde, con calma y un café.",
+     "en": "For me, a bit later, calmly, with a coffee.",
+     "reply": [
+      {
+       "text": "Jaja, con café sí te perdono, aquí el café de olla nunca falta.",
+       "en": "Ha, with coffee I forgive you, *the café de olla never runs out here*."
+      },
+      {
+       "text": "Pero el mar no espera, ¿eh? Por eso nos vamos de madrugada.",
+       "en": "But the sea doesn't wait, right? That's why we head out before dawn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mira lo que traje: huachinango, jurel y unos camarones.",
+     "en": "Look what I brought: *huachinango*, jack fish and some shrimp."
+    },
+    {
+     "text": "Aquí en Boca del Río el huachinango a la veracruzana es lo que manda.",
+     "en": "Here in Boca del Río, *huachinango a la veracruzana* is what rules."
+    },
+    {
+     "text": "¿Qué pescado te gusta más a ti, o cuál quisieras probar?",
+     "en": "Which fish do you *like best, or would like to try*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gustaría probar el huachinango, se ve fresquísimo.",
+     "en": "I'd like to try the huachinango, it looks super fresh.",
+     "reply": [
+      {
+       "text": "Buena elección, mira los ojos: si están brillantes, el pescado está fresco.",
+       "en": "Good choice, look at the eyes: *if they're shiny, the fish is fresh*."
+      },
+      {
+       "text": "Ese lo sacamos esta mañana, todavía casi se mueve.",
+       "en": "We pulled that one out this morning, it almost still moves."
+      }
+     ]
+    },
+    {
+     "text": "Me gustan los camarones, con ajo y limón.",
+     "en": "I like shrimp, with garlic and lime.",
+     "reply": [
+      {
+       "text": "Con ajo, mojo de ajo, así los hace mi esposa y no sobra ni uno.",
+       "en": "With garlic, *mojo de ajo*, that's how my wife makes them and not one is left."
+      },
+      {
+       "text": "Aquí hay camarón de sobra, nomás hay que saber escogerlo.",
+       "en": "There's plenty of shrimp here, you just have to know how to pick it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "La veracruzana lleva jitomate, aceitunas, alcaparras y chiles güeros.",
+     "en": "The veracruzana has tomato, olives, capers and *chiles güeros*."
+    },
+    {
+     "text": "Mucha gente piensa que es difícil, pero lo difícil es conseguir buen pescado.",
+     "en": "Lots of people think it's hard, but *the hard part is getting good fish*."
+    },
+    {
+     "text": "¿Tú crees que cocinar es más fácil o más difícil que pescar?",
+     "en": "Do you think cooking is *easier or harder than fishing*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Creo que pescar es más difícil, hay que esperar mucho.",
+     "en": "I think fishing is harder, you have to wait a lot.",
+     "reply": [
+      {
+       "text": "Tienes razón, la paciencia es lo principal; a veces pasas horas y nada.",
+       "en": "You're right, patience is the main thing; sometimes you spend hours and *nothing*."
+      },
+      {
+       "text": "Pero cuando pica uno bueno, se te olvida todo el cansancio.",
+       "en": "But when a good one bites, you forget all the tiredness."
+      }
+     ]
+    },
+    {
+     "text": "Yo pienso que cocinar es más difícil, tiene muchos pasos.",
+     "en": "I think cooking is harder, it has lots of steps.",
+     "reply": [
+      {
+       "text": "Pues mira, con un buen pescado casi se cocina solo, ya lo verás.",
+       "en": "Well look, with a good fish *it almost cooks itself*, you'll see."
+      },
+      {
+       "text": "Lo importante es no quemarlo; el pescado quiere poco fuego.",
+       "en": "What matters is not burning it; fish wants little heat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Ándale, aquí en el muelle todos nos conocemos, somos como una familia.",
+     "en": "Come on, here on the pier *we all know each other*, we're like a family."
+    },
+    {
+     "text": "Don Chuy arregla las redes y su hijo vende el hielo.",
+     "en": "Don Chuy mends the nets and his son sells the ice."
+    },
+    {
+     "text": "¿Para ti qué es lo más importante en un trabajo: el dinero o la gente?",
+     "en": "For you, what matters most in a job: the money or the people?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Para mí la gente, un buen ambiente vale mucho.",
+     "en": "For me the people, a good atmosphere is worth a lot.",
+     "reply": [
+      {
+       "text": "Así pienso yo también, sin buena gente el mar se hace muy largo.",
+       "en": "That's how I think too, without good people *the sea feels very long*."
+      },
+      {
+       "text": "Aquí nos echamos la mano en todo, hasta cuando hay tormenta.",
+       "en": "Here we lend each other a hand in everything, even in a storm."
+      }
+     ]
+    },
+    {
+     "text": "El dinero también importa, hay que vivir bien.",
+     "en": "Money matters too, you have to live well.",
+     "reply": [
+      {
+       "text": "Pues sí, no te voy a mentir, el dinero ayuda, pero no lo es todo.",
+       "en": "Well yes, I won't lie, money helps, but *it isn't everything*."
+      },
+      {
+       "text": "Un día bueno de pesca paga la semana; uno malo, ni la gasolina.",
+       "en": "One good fishing day pays the week; a bad one, not even the gas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Oye, cuando hay norte, el mar se pone bravo y nadie sale.",
+     "en": "Listen, when there's a *norte*, the sea gets rough and nobody goes out."
+    },
+    {
+     "text": "Esos días nos quedamos en el muelle, tomando café y jugando dominó.",
+     "en": "Those days we stay on the pier, drinking coffee and playing dominoes."
+    },
+    {
+     "text": "¿Prefieres un día de mar bravo con aventura, o uno tranquilo y sin sustos?",
+     "en": "Would you prefer a rough-sea day with adventure, or a calm one with *no scares*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Prefiero un día tranquilo, sin sustos.",
+     "en": "I prefer a calm day, no scares.",
+     "reply": [
+      {
+       "text": "Eres prudente, eso es bueno; el mar no perdona a los confiados.",
+       "en": "You're careful, that's good; *the sea doesn't forgive the overconfident*."
+      },
+      {
+       "text": "Yo también, ya van muchos años y prefiero llegar a casa a comer.",
+       "en": "Me too, it's been many years and I prefer getting home to eat."
+      }
+     ]
+    },
+    {
+     "text": "Me gusta la aventura, aunque dé un poquito de miedo.",
+     "en": "I like adventure, even if it's a little scary.",
+     "reply": [
+      {
+       "text": "Jaja, con esa actitud te llevo un día, pero con chaleco, ¿eh?",
+       "en": "Ha, with that attitude I'll take you one day, but *with a life vest*, okay?"
+      },
+      {
+       "text": "El mar de madrugada, con el sol saliendo, no se olvida nunca.",
+       "en": "The sea at dawn, with the sun rising, you never forget it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mi abuelo me enseñó a pescar aquí mismo, con una lancha de madera.",
+     "en": "My grandfather taught me to fish right here, with a wooden boat."
+    },
+    {
+     "text": "Ahora todo es de fibra de vidrio, pero el río es el mismo.",
+     "en": "Now everything is fiberglass, but the river is the same."
+    },
+    {
+     "text": "¿Tú qué piensas, es mejor lo de antes o lo de ahora?",
+     "en": "What do you think, is the old way better or *the way it is now*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Creo que lo de antes tenía más encanto.",
+     "en": "I think the old way had more charm.",
+     "reply": [
+      {
+       "text": "Pues sí, había más calma y se respetaba más el mar.",
+       "en": "Well yes, there was more calm and people respected the sea more."
+      },
+      {
+       "text": "Pero también se batallaba más; la lancha de ahora aguanta lo que sea.",
+       "en": "But it was also harder work; today's boat can take anything."
+      }
+     ]
+    },
+    {
+     "text": "Lo de ahora es mejor, es más seguro.",
+     "en": "The way it is now is better, it's safer.",
+     "reply": [
+      {
+       "text": "Tienes razón, la seguridad es primero, yo no cambio mi motor por nada.",
+       "en": "You're right, safety comes first, I wouldn't trade my motor for anything."
+      },
+      {
+       "text": "Aun así, a veces extraño el olor de la madera mojada.",
+       "en": "Even so, sometimes I miss the smell of wet wood."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Bueno, amigo, ya te quité mucho tiempo y tengo que lavar la lancha.",
+    "en": "Well, friend, I've taken a lot of your time and I have to wash the boat."
+   },
+   {
+    "text": "Vuelve mañana temprano y te guardo el mejor huachinango para que lo pruebes.",
+    "en": "*Come back early tomorrow* and I'll save you the best huachinango to try."
+   },
+   {
+    "text": "¿Cómo te fue hoy en el muelle, qué fue lo que más te gustó?",
+    "en": "How was your day at the pier, *what did you like most*?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Me gustó ver el pescado fresco. ¡Hasta mañana, Lalo!",
+    "en": "I liked seeing the fresh fish. See you tomorrow, Lalo!",
+    "reply": [
+     {
+      "text": "¡Eso, hasta mañana, amigo! Aquí te espero con el pescado y el café.",
+      "en": "That's it, *see you tomorrow*, friend! I'll be here waiting with the fish and the coffee."
+     }
+    ]
+   },
+   {
+    "text": "Me gustó hablar contigo. ¡Nos vemos pronto!",
+    "en": "I liked talking with you. See you soon!",
+    "reply": [
+     {
+      "text": "¡Igualmente, amigo! Cuídate mucho y vuelve cuando quieras, aquí siempre hay lugar.",
+      "en": "Likewise, friend! Take care and *come back whenever you like*, there's always room here."
+     }
+    ]
+   }
+  ]
+ }
+}

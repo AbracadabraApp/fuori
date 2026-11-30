@@ -1,0 +1,244 @@
+{
+ "header": "Mariano Gómez Pérez, 38, mayordomo. Templo de San Juan Chamula (church), San Juan Chamula serious, proud of his duty, dry humour.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Bienvenido a San Juan Chamula. Yo soy Mariano, soy *mayordomo* del templo.",
+     "en": "Welcome to San Juan Chamula. I'm Mariano, I'm a *steward* of the temple."
+    },
+    {
+     "text": "Hoy estoy cambiando las velas del altar. ¿Qué le parece el templo?",
+     "en": "Today I'm changing the candles at the altar. What do you think of the temple?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Es muy bonito y diferente a todo lo que conozco.",
+     "en": "It's very beautiful and different from anything I know.",
+     "reply": [
+      {
+       "text": "Sí, es *diferente*. Aquí no hay bancas ni sacerdote, y el piso está cubierto de ramas de pino.",
+       "en": "Yes, it is *different*. Here there are no pews and no priest, and the floor is covered in pine needles."
+      }
+     ]
+    },
+    {
+     "text": "Hay tanto humo y tantas velas. Es muy impresionante.",
+     "en": "There is so much smoke and so many candles. It's very impressive.",
+     "reply": [
+      {
+       "text": "Es el copal y las velas. Cada vela lleva una *petición* a los santos, y nunca se apagan por descuido.",
+       "en": "It's the copal and the candles. Each candle carries a *request* to the saints, and they never go out by neglect."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Cada familia trae sus velas, de colores distintos. Yo cuido que todo esté en su *lugar*.",
+     "en": "Each family brings its own candles, in different colors. I make sure everything is in its *place*."
+    },
+    {
+     "text": "Mire el piso, las flores y las ramas de pino. ¿Qué es lo que más le llama la atención?",
+     "en": "Look at the floor, the flowers and the pine branches. What catches your eye the most?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me llaman la atención las velas de tantos colores.",
+     "en": "The candles of so many colors catch my eye.",
+     "reply": [
+      {
+       "text": "Cada color *significa* algo: blanco, amarillo, rojo, verde. Quien sabe leerlos sabe qué pide la familia.",
+       "en": "Each color *means* something: white, yellow, red, green. Whoever can read them knows what the family is asking for."
+      }
+     ]
+    },
+    {
+     "text": "Me gusta que la gente hable con los santos.",
+     "en": "I like that people talk with the saints.",
+     "reply": [
+      {
+       "text": "Aquí se les habla con *confianza*, como a alguien de la familia. A veces con voz baja, a veces rezando en voz alta.",
+       "en": "Here people speak to them with *familiarity*, like to someone in the family. Sometimes quietly, sometimes praying aloud."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Muchos creen que el templo es solo para turistas, pero aquí se hace la *costumbre* de todos los días.",
+     "en": "Many think the temple is only for tourists, but here the everyday *custom* is carried out."
+    },
+    {
+     "text": "A veces se usa un huevo o un refresco en la ceremonia. ¿Qué piensa de eso?",
+     "en": "Sometimes an egg or a soda is used in the ceremony. What do you think of that?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me parece interesante. Cada cultura tiene sus formas.",
+     "en": "I find it interesting. Every culture has its ways.",
+     "reply": [
+      {
+       "text": "Así es. Para nosotros el refresco tiene sentido: el eructo *saca* lo malo del cuerpo.",
+       "en": "That's right. For us the soda makes sense: the burp *drives out* what is bad from the body."
+      }
+     ]
+    },
+    {
+     "text": "Me da curiosidad. ¿Por qué se usa el huevo?",
+     "en": "I'm curious. Why is the egg used?",
+     "reply": [
+      {
+       "text": "El curandero pasa el huevo por el cuerpo y *limpia* al enfermo. Después se lee en él lo que el mal dejó.",
+       "en": "The healer passes the egg over the body and *cleanses* the sick person. Afterward they read in it what the illness left."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Se nota que usted *quiere* aprender. Eso me gusta, porque pocos preguntan con respeto.",
+     "en": "You can tell you *want* to learn. I like that, because few ask with respect."
+    },
+    {
+     "text": "Hay una regla: aquí no se toman fotos. ¿Qué le parece esa regla?",
+     "en": "There is one rule: no photos are taken here. What do you think of that rule?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me parece bien. Es un lugar sagrado.",
+     "en": "I think it's good. It's a sacred place.",
+     "reply": [
+      {
+       "text": "Exacto. Lo que pasa aquí no es un *espectáculo*, es oración. Y los santos no posan.",
+       "en": "Exactly. What happens here is not a *show*, it's prayer. And the saints don't pose."
+      }
+     ]
+    },
+    {
+     "text": "Entiendo, pero a mí me gustaría tener un recuerdo.",
+     "en": "I understand, but I would like to have a keepsake.",
+     "reply": [
+      {
+       "text": "El mejor recuerdo es *lo que usted vio*. Y en el mercado hay artesanías que sí puede llevarse.",
+       "en": "The best keepsake is *what you saw*. And in the market there are crafts you can take with you."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mi cargo dura un año, y es un *honor* para mi familia. Me levanto antes del amanecer.",
+     "en": "My post lasts a year, and it is an *honor* for my family. I get up before dawn."
+    },
+    {
+     "text": "A veces es pesado, pero no me quejo. ¿Cómo ve usted un trabajo así?",
+     "en": "Sometimes it's heavy, but I don't complain. How do you see a job like this?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me parece un trabajo muy importante para la comunidad.",
+     "en": "I think it's a very important job for the community.",
+     "reply": [
+      {
+       "text": "Sí, sin nosotros el templo no *funciona*. Y mi mujer también ayuda; el cargo es de los dos.",
+       "en": "Yes, without us the temple doesn't *function*. And my wife helps too; the post belongs to both of us."
+      }
+     ]
+    },
+    {
+     "text": "Parece mucho trabajo, pero también un gran orgullo.",
+     "en": "It seems like a lot of work, but also a great pride.",
+     "reply": [
+      {
+       "text": "Ya lo dijo. Es *orgullo* y también cansancio. Pero cuando termina el año, todo el pueblo lo respeta.",
+       "en": "You said it. It's *pride* and also tiredness. But when the year ends, the whole town respects you."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Pronto es la fiesta del pueblo, y habrá música y mucha gente en la plaza. Nosotros *cuidamos* todo.",
+     "en": "Soon is the town festival, and there will be music and many people in the plaza. We *take care of* everything."
+    },
+    {
+     "text": "¿Qué le gustaría ver en una fiesta como esa?",
+     "en": "What would you like to see at a festival like that?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gustaría ver la música y los trajes tradicionales.",
+     "en": "I would like to see the music and the traditional clothes.",
+     "reply": [
+      {
+       "text": "Los trajes de lana negra son de *autoridad*. Los hombres con cargo los llevan con orgullo.",
+       "en": "The black wool outfits are for *authority*. The men with a post wear them with pride."
+      }
+     ]
+    },
+    {
+     "text": "Me gustaría ver las ceremonias y escuchar los rezos.",
+     "en": "I would like to see the ceremonies and hear the prayers.",
+     "reply": [
+      {
+       "text": "Los rezos son en *tzotzil*. Si escucha con atención, aprende más que con mil palabras en español.",
+       "en": "The prayers are in *Tzotzil*. If you listen carefully, you learn more than with a thousand words in Spanish."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Bueno, tengo que seguir con las velas. Gracias por *venir* con tanto respeto.",
+    "en": "Well, I have to keep working on the candles. Thank you for *coming* with so much respect."
+   },
+   {
+    "text": "Vuelva en la fiesta del pueblo y le enseño cómo se preparan las ofrendas. ¿Vuelve usted?",
+    "en": "Come back at the town festival and I'll show you how the offerings are prepared. Will you come back?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sí, con mucho gusto. Gracias por todo, Mariano.",
+    "en": "Yes, gladly. Thanks for everything, Mariano.",
+    "reply": [
+     {
+      "text": "Aquí lo espero. Que le vaya *bien*, y cuídese en el camino.",
+      "en": "I'll be here waiting. Go *well*, and take care on the road."
+     }
+    ]
+   },
+   {
+    "text": "Voy a intentar. Hasta luego y muchas gracias.",
+    "en": "I'll try. See you later and thank you very much.",
+    "reply": [
+     {
+      "text": "Con *calma*, aquí siempre hay lugar. Hasta luego, amigo.",
+      "en": "No *rush*, there is always room here. See you later, friend."
+     }
+    ]
+   }
+  ]
+ }
+}

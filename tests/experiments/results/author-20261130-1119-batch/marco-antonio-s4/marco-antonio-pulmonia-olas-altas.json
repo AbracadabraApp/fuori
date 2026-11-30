@@ -1,0 +1,320 @@
+{
+ "header": "Marco Antonio Zataráin, 41, chofer de pulmonía. Paseo de Olas Altas (street), Olas Altas chatty, proud of his town, always has a recommendation.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "¡Buenas tardes! Soy Marco Antonio, y esta es mi *pulmonía*, el coche de Mazatlán.",
+     "en": "Good afternoon! I'm Marco Antonio, and this is my *pulmonía*, Mazatlán's own car."
+    },
+    {
+     "text": "Aquí en Olas Altas, todos los turistas la quieren probar.",
+     "en": "Here on Olas Altas, every tourist wants to try it."
+    },
+    {
+     "text": "¿Qué te parece, es *un coche bonito*?",
+     "en": "What do you think, is it *a pretty car*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sí, es muy bonito y diferente.",
+     "en": "Yes, it's very pretty and different.",
+     "reply": [
+      {
+       "text": "¿Verdad que sí? Es abierta, sin puertas, y *por eso se llama pulmonía*, por el aire.",
+       "en": "Right? It's open, no doors, and *that's why it's called pulmonía*, because of the air."
+      },
+      {
+       "text": "Solo en Mazatlán las hay, y yo traigo la mía bien limpia.",
+       "en": "They exist only in Mazatlán, and I keep mine spotless."
+      }
+     ]
+    },
+    {
+     "text": "Me gusta, pero parece muy abierta.",
+     "en": "I like it, but it looks very open.",
+     "reply": [
+      {
+       "text": "Jaja, tienes razón, *por eso se llama pulmonía*, por el aire del mar.",
+       "en": "Haha, you're right, *that's why it's called pulmonía*, because of the sea air."
+      },
+      {
+       "text": "Pero te prometo que no te enfermas, con el sol de Mazatlán.",
+       "en": "But I promise you won't get sick, with Mazatlán's sun."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mira, ahí está el mar. Las olas aquí son altas, *por eso la calle se llama Olas Altas*.",
+     "en": "Look, there's the sea. The waves here are high, *that's why the street is called Olas Altas*."
+    },
+    {
+     "text": "Aquí venían los primeros turistas hace muchos años.",
+     "en": "The first tourists came here many years ago."
+    },
+    {
+     "text": "¿Prefieres *ver el mar* o caminar por la calle?",
+     "en": "Do you prefer *watching the sea* or walking down the street?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Prefiero ver el mar.",
+     "en": "I prefer watching the sea.",
+     "reply": [
+      {
+       "text": "¡Buena idea! Al atardecer, *el mar se pone naranja* y todos sacan fotos.",
+       "en": "Good idea! At sunset, *the sea turns orange* and everybody takes photos."
+      },
+      {
+       "text": "Te llevo al mejor lugar, sin problema.",
+       "en": "I'll take you to the best spot, no problem."
+      }
+     ]
+    },
+    {
+     "text": "Prefiero caminar por la calle.",
+     "en": "I prefer walking down the street.",
+     "reply": [
+      {
+       "text": "¡También está bien! Hay cafés, casas viejas y *mucha historia* en cada esquina.",
+       "en": "That's good too! There are cafés, old houses and *lots of history* on every corner."
+      },
+      {
+       "text": "Camina despacio, aquí nadie tiene prisa.",
+       "en": "Walk slowly, nobody here is in a hurry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Si tienes hambre, *te recomiendo* los camarones. Aquí son famosos.",
+     "en": "If you're hungry, *I recommend* the shrimp. They're famous here."
+    },
+    {
+     "text": "Mi tía los hace con ajo y limón, y quedan riquísimos.",
+     "en": "My aunt makes them with garlic and lime, and they come out delicious."
+    },
+    {
+     "text": "¿Qué te gusta más, el *pescado* o los camarones?",
+     "en": "Which do you like more, *fish* or shrimp?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gustan más los camarones.",
+     "en": "I like shrimp more.",
+     "reply": [
+      {
+       "text": "¡Ese es un buen turista! *Pide los camarones a la diabla* si te gusta el picante.",
+       "en": "Now that's a good tourist! *Order the shrimp a la diabla* if you like spicy."
+      },
+      {
+       "text": "Y toma una cerveza fría, claro.",
+       "en": "And have a cold beer, of course."
+      }
+     ]
+    },
+    {
+     "text": "Prefiero el pescado.",
+     "en": "I prefer the fish.",
+     "reply": [
+      {
+       "text": "También está muy bien. Prueba el *pescado zarandeado*, lo hacen en la parrilla.",
+       "en": "That's also very good. Try the *zarandeado fish*, they grill it."
+      },
+      {
+       "text": "Se come con tortillas y salsa, ¡una maravilla!",
+       "en": "You eat it with tortillas and salsa, a marvel!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mazatlán tiene un *carnaval* muy grande, el más famoso de México.",
+     "en": "Mazatlán has a very big *carnival*, the most famous in Mexico."
+    },
+    {
+     "text": "Hay desfiles, música y fuegos artificiales en el malecón.",
+     "en": "There are parades, music and fireworks on the boardwalk."
+    },
+    {
+     "text": "¿Te gustaría ir *al carnaval* algún día?",
+     "en": "Would you like to go *to the carnival* someday?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sí, me gustaría mucho.",
+     "en": "Yes, I would like it a lot.",
+     "reply": [
+      {
+       "text": "¡Qué bueno! Es en febrero, y *la ciudad se llena de gente* y de fiesta.",
+       "en": "How great! It's in February, and *the city fills with people* and celebration."
+      },
+      {
+       "text": "Reserva tu hotel temprano, porque todo se llena.",
+       "en": "Book your hotel early, because everything fills up."
+      }
+     ]
+    },
+    {
+     "text": "No sé, hay mucha gente.",
+     "en": "I don't know, there are lots of people.",
+     "reply": [
+      {
+       "text": "Entiendo, pero *vale la pena*, de verdad. La música y los colores son únicos.",
+       "en": "I understand, but *it's worth it*, really. The music and the colors are one of a kind."
+      },
+      {
+       "text": "Si prefieres tranquilidad, ven en otra fecha, ¡también es bonito!",
+       "en": "If you prefer calm, come another time, it's lovely too!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Ahora vamos a *subir* al Cerro del Faro. Desde allá se ve todo.",
+     "en": "Now we're going to *go up* to Cerro del Faro. From there you can see everything."
+    },
+    {
+     "text": "El faro es uno de los más altos del mundo, ¡y es nuestro!",
+     "en": "The lighthouse is one of the tallest in the world, and it's ours!"
+    },
+    {
+     "text": "¿Te da miedo *subir*, o te encanta?",
+     "en": "Does *going up* scare you, or do you love it?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me encanta subir.",
+     "en": "I love going up.",
+     "reply": [
+      {
+       "text": "¡Así me gusta! La vista del mar y la ciudad *te va a dejar sin palabras*.",
+       "en": "That's what I like! The view of the sea and the city *will leave you speechless*."
+      },
+      {
+       "text": "Lleva agua, que el camino es largo.",
+       "en": "Bring water, because the path is long."
+      }
+     ]
+    },
+    {
+     "text": "Un poco de miedo, la verdad.",
+     "en": "A little scared, honestly.",
+     "reply": [
+      {
+       "text": "No te preocupes, *poco a poco* se llega. Yo te acompaño, voy contigo.",
+       "en": "Don't worry, *little by little* you get there. I'll go with you."
+      },
+      {
+       "text": "Y la vista es tan bonita que se te quita el miedo.",
+       "en": "And the view is so pretty that the fear goes away."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Aquí arriba se escucha el mar y *sopla un viento* muy rico.",
+     "en": "Up here you hear the sea and *a lovely breeze blows*."
+    },
+    {
+     "text": "Mira allá, los barcos de los pescadores ya regresan.",
+     "en": "Look over there, the fishermen's boats are already coming back."
+    },
+    {
+     "text": "¿Qué es lo que más *te gusta* de Mazatlán hasta ahora?",
+     "en": "What do you *like* most about Mazatlán so far?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gusta la vista del mar.",
+     "en": "I like the view of the sea.",
+     "reply": [
+      {
+       "text": "¡Claro! El mar es el corazón de Mazatlán, *aquí vivimos de él*.",
+       "en": "Of course! The sea is the heart of Mazatlán, *we live off it here*."
+      },
+      {
+       "text": "Mi abuelo era pescador, y yo crecí mirando estas olas.",
+       "en": "My grandfather was a fisherman, and I grew up watching these waves."
+      }
+     ]
+    },
+    {
+     "text": "Me gusta la gente amable.",
+     "en": "I like the friendly people.",
+     "reply": [
+      {
+       "text": "¡Gracias! Aquí *todo el mundo saluda*, y siempre hay alguien que te ayuda.",
+       "en": "Thank you! Here *everybody says hello*, and there's always someone to help you."
+      },
+      {
+       "text": "Eso es lo mejor de mi pueblo, de verdad.",
+       "en": "That's the best part of my town, truly."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Bueno, ya es tarde y *se acaba* mi turno. Fue un gusto, de verdad.",
+    "en": "Well, it's late and *my shift is ending*. It was a pleasure, truly."
+   },
+   {
+    "text": "Vuelve mañana, te llevo a ver el atardecer desde la *pulmonía*.",
+    "en": "Come back tomorrow, I'll take you to watch the sunset from the *pulmonía*."
+   },
+   {
+    "text": "¿Nos vemos *mañana*?",
+    "en": "Shall we meet *tomorrow*?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sí, nos vemos mañana. ¡Adiós!",
+    "en": "Yes, see you tomorrow. Goodbye!",
+    "reply": [
+     {
+      "text": "¡Hasta mañana, amigo! *Que te vaya muy bien*.",
+      "en": "See you tomorrow, friend! *Take care*."
+     }
+    ]
+   },
+   {
+    "text": "Gracias por todo. ¡Hasta luego!",
+    "en": "Thanks for everything. See you later!",
+    "reply": [
+     {
+      "text": "¡De nada! Aquí estoy siempre, *cuando quieras volver*.",
+      "en": "You're welcome! I'm always here, *whenever you want to come back*."
+     }
+    ]
+   }
+  ]
+ }
+}

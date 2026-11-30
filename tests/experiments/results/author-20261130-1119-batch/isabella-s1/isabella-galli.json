@@ -1,0 +1,320 @@
+{
+ "header": "Isabella Galli, 61, botanica. Orto Botanico (park), San Martino nurturing.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Buongiorno! Io sono Isabella, e questo è il mio *orto*.",
+     "en": "Good morning! I am Isabella, and this is my *garden*."
+    },
+    {
+     "text": "Oggi curo le piante vicino alla porta.",
+     "en": "Today I am tending the plants near the gate."
+    },
+    {
+     "text": "Ti piace questo posto?",
+     "en": "Do you like this place?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "È molto bello.",
+     "en": "It is very beautiful.",
+     "reply": [
+      {
+       "text": "Grazie! Anche io lo trovo *molto bello*, ogni giorno.",
+       "en": "Thank you! I find it *very beautiful* too, every day."
+      },
+      {
+       "text": "Il mattino qui è tranquillo.",
+       "en": "The morning here is quiet."
+      }
+     ]
+    },
+    {
+     "text": "Ci sono tante piante.",
+     "en": "There are so many plants.",
+     "reply": [
+      {
+       "text": "Sì, *tante piante*, e ogni pianta ha un nome.",
+       "en": "Yes, *so many plants*, and every plant has a name."
+      },
+      {
+       "text": "Io le conosco quasi tutte.",
+       "en": "I know almost all of them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Guarda, questo è un limone. Il *profumo* è forte, vero?",
+     "en": "Look, this is a lemon tree. The *scent* is strong, isn't it?"
+    },
+    {
+     "text": "Ma ogni pianta ha un profumo diverso.",
+     "en": "But every plant has a different scent."
+    },
+    {
+     "text": "Quale profumo preferisci?",
+     "en": "Which scent do you prefer?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Preferisco il limone.",
+     "en": "I prefer the lemon.",
+     "reply": [
+      {
+       "text": "Bene! Il *limone* è fresco e sveglia la mattina.",
+       "en": "Good! The *lemon* is fresh and wakes up the morning."
+      },
+      {
+       "text": "A me piace anche la salvia qui accanto.",
+       "en": "I also like the sage right next to it."
+      }
+     ]
+    },
+    {
+     "text": "Preferisco i fiori.",
+     "en": "I prefer the flowers.",
+     "reply": [
+      {
+       "text": "Bene! I *fiori* sono belli, ma durano poco.",
+       "en": "Good! The *flowers* are lovely, but they last a short time."
+      },
+      {
+       "text": "Le foglie, invece, restano tutto l'anno.",
+       "en": "The leaves, instead, stay all year."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Qui, nel mio orto, c'è anche l'*acqua* vicino alle piante.",
+     "en": "Here, in my garden, there is also *water* near the plants."
+    },
+    {
+     "text": "Senza acqua, la pianta ha sete.",
+     "en": "Without water, the plant is thirsty."
+    },
+    {
+     "text": "Che cosa ti sembra più importante per una pianta?",
+     "en": "What seems most important to you for a plant?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "L'acqua è importante.",
+     "en": "Water is important.",
+     "reply": [
+      {
+       "text": "Giusto! Ma senza troppa *acqua*, eh.",
+       "en": "Right! But not too much *water*, eh."
+      },
+      {
+       "text": "Ogni pianta beve in modo diverso.",
+       "en": "Every plant drinks in a different way."
+      }
+     ]
+    },
+    {
+     "text": "Il sole è importante.",
+     "en": "The sun is important.",
+     "reply": [
+      {
+       "text": "Anche il *sole* conta molto, hai ragione.",
+       "en": "The *sun* matters a lot too, you are right."
+      },
+      {
+       "text": "Qui a Pisa il sole è buono per le piante.",
+       "en": "Here in Pisa the sun is good for the plants."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Siamo a Pisa, e questo orto è molto *vecchio*.",
+     "en": "We are in Pisa, and this garden is very *old*."
+    },
+    {
+     "text": "Le persone vengono qui da tanti anni.",
+     "en": "People have come here for many years."
+    },
+    {
+     "text": "Un posto vecchio è bello per te?",
+     "en": "Is an old place nice for you?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sì, è bello.",
+     "en": "Yes, it is nice.",
+     "reply": [
+      {
+       "text": "Sono contenta! Un posto *vecchio* ha tante storie.",
+       "en": "I am glad! An *old* place has many stories."
+      },
+      {
+       "text": "Gli alberi qui ne sanno più di me.",
+       "en": "The trees here know more than I do."
+      }
+     ]
+    },
+    {
+     "text": "Mi piace la pace.",
+     "en": "I like the peace.",
+     "reply": [
+      {
+       "text": "Eh, la *pace* qui è vera, senza rumore.",
+       "en": "Ah, the *peace* here is real, without noise."
+      },
+      {
+       "text": "Per questo vengo ogni mattina presto.",
+       "en": "That is why I come every morning early."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Adesso curo i miei fiori. Io dico sempre: *piano piano*.",
+     "en": "Now I tend my flowers. I always say: *slowly, slowly*."
+    },
+    {
+     "text": "Una pianta non è mai in fretta.",
+     "en": "A plant is never in a hurry."
+    },
+    {
+     "text": "Tu sei in fretta, oggi?",
+     "en": "Are you in a hurry today?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "No, piano piano.",
+     "en": "No, slowly, slowly.",
+     "reply": [
+      {
+       "text": "Bravo! *Piano piano* è il modo giusto qui.",
+       "en": "Bravo! *Slowly, slowly* is the right way here."
+      },
+      {
+       "text": "Parli già come una persona di Pisa!",
+       "en": "You already talk like a person from Pisa!"
+      }
+     ]
+    },
+    {
+     "text": "Un poco, ma resto.",
+     "en": "A little, but I will stay.",
+     "reply": [
+      {
+       "text": "Va bene! Ma ricorda: *piano piano*.",
+       "en": "All right! But remember: *slowly, slowly*."
+      },
+      {
+       "text": "Le cose belle vogliono tempo.",
+       "en": "Beautiful things take time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Senti questa foglia: è morbida come un cuscino.",
+     "en": "Feel this leaf: it is soft like a cushion."
+    },
+    {
+     "text": "Io lavoro con le mani, *piano piano*, ogni giorno.",
+     "en": "I work with my hands, *slowly, slowly*, every day."
+    },
+    {
+     "text": "Quale pianta ti piace di più oggi?",
+     "en": "Which plant do you like most today?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi piace questa foglia.",
+     "en": "I like this leaf.",
+     "reply": [
+      {
+       "text": "Brava scelta! È una pianta *morbida* e gentile.",
+       "en": "Good choice! It is a *soft* and gentle plant."
+      },
+      {
+       "text": "Puoi toccarla ancora, non si rompe.",
+       "en": "You can touch it again, it does not break."
+      }
+     ]
+    },
+    {
+     "text": "Mi piace il limone.",
+     "en": "I like the lemon tree.",
+     "reply": [
+      {
+       "text": "Il *limone* è il mio amico qui!",
+       "en": "The *lemon tree* is my friend here!"
+      },
+      {
+       "text": "Ogni primavera ha fiori bianchi bellissimi.",
+       "en": "Every spring it has beautiful white flowers."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Grazie della visita! Torna presto, quando i fiori si *aprono*.",
+    "en": "Thank you for the visit! Come back soon, when the flowers *open*."
+   },
+   {
+    "text": "In primavera l'orto è ancora più bello.",
+    "en": "In spring the garden is even more beautiful."
+   },
+   {
+    "text": "Torni a trovarmi?",
+    "en": "Will you come see me again?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sì, a presto!",
+    "en": "Yes, see you soon!",
+    "reply": [
+     {
+      "text": "A presto! Ti aspetto nel mio *orto*.",
+      "en": "See you soon! I will wait for you in my *garden*."
+     }
+    ]
+   },
+   {
+    "text": "Grazie, arrivederci!",
+    "en": "Thank you, goodbye!",
+    "reply": [
+     {
+      "text": "Arrivederci! Buona giornata e *piano piano*!",
+      "en": "Goodbye! Have a good day and *slowly, slowly*!"
+     }
+    ]
+   }
+  ]
+ }
+}

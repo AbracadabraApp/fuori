@@ -1,0 +1,320 @@
+{
+ "header": "Renata Villaseñor, 41, restauradora de murales. Murales de Diego Rivera, Palacio Nacional (landmark), Centro Histórico patient, precise, proud of Rivera's work.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Hola, soy Renata. *Trabajo aquí* en el Palacio Nacional.",
+     "en": "Hi, I'm Renata. I *work here* in the National Palace."
+    },
+    {
+     "text": "Hoy limpio un mural de Diego Rivera, con un pincel muy pequeño.",
+     "en": "Today I'm cleaning a Diego Rivera mural, with a very small brush."
+    },
+    {
+     "text": "¿Te gusta el arte?",
+     "en": "Do you like art?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gusta mucho.",
+     "en": "I like it a lot.",
+     "reply": [
+      {
+       "text": "¡Qué bueno! Con *poco a poco* se aprende a ver cada detalle.",
+       "en": "How great! *Little by little* you learn to see every detail."
+      },
+      {
+       "text": "Un centímetro del mural me toma un día.",
+       "en": "One centimeter of the mural takes me a day."
+      }
+     ]
+    },
+    {
+     "text": "Es muy bonito.",
+     "en": "It's very pretty.",
+     "reply": [
+      {
+       "text": "Sí, y *más grande* de lo que parece: son cientos de metros.",
+       "en": "Yes, and *bigger* than it looks: it's hundreds of square meters."
+      },
+      {
+       "text": "Yo lo miro todos los días y siempre veo algo nuevo.",
+       "en": "I look at it every day and always see something new."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Este mural es la historia de México, y hay mucha gente pintada.",
+     "en": "This mural is the history of Mexico, and there are many people painted."
+    },
+    {
+     "text": "Aquí vemos el mercado de Tlatelolco, con *mucho color*.",
+     "en": "Here we see the Tlatelolco market, with *lots of color*."
+    },
+    {
+     "text": "¿Qué parte te gusta más?",
+     "en": "Which part do you like most?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gusta el mercado.",
+     "en": "I like the market.",
+     "reply": [
+      {
+       "text": "A mí también. Rivera pintó frutas, flores y *cada cosa* con cuidado.",
+       "en": "Me too. Rivera painted fruit, flowers and *every little thing* with care."
+      },
+      {
+       "text": "Mira, aquí hay cacao, y el cacao era dinero.",
+       "en": "Look, here there's cacao, and cacao was money."
+      }
+     ]
+    },
+    {
+     "text": "Me gustan los colores.",
+     "en": "I like the colors.",
+     "reply": [
+      {
+       "text": "Son colores de la tierra, y *se usan* con mucha paciencia.",
+       "en": "They're colors of the earth, and *they're used* with great patience."
+      },
+      {
+       "text": "Por eso limpiar es tan lento: cada color es diferente.",
+       "en": "That's why cleaning is so slow: every color is different."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Para limpiar, primero miro, y después uso agua y un algodón.",
+     "en": "To clean, first I look, and then I use water and a cotton swab."
+    },
+    {
+     "text": "*Con cuidado*, porque la pintura es muy vieja.",
+     "en": "*Carefully*, because the paint is very old."
+    },
+    {
+     "text": "¿Crees que es difícil?",
+     "en": "Do you think it's hard?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Creo que sí, es muy difícil.",
+     "en": "I think so, it's very hard.",
+     "reply": [
+      {
+       "text": "Lo es, pero *con calma* todo se puede. Así trabajamos.",
+       "en": "It is, but *calmly* anything is possible. That's how we work."
+      },
+      {
+       "text": "A veces paso una hora en un solo ojo.",
+       "en": "Sometimes I spend an hour on a single eye."
+      }
+     ]
+    },
+    {
+     "text": "Creo que es tranquilo.",
+     "en": "I think it's peaceful.",
+     "reply": [
+      {
+       "text": "Sí, es muy tranquilo, y *con calma* se disfruta más.",
+       "en": "Yes, it's very peaceful, and *calmly* you enjoy it more."
+      },
+      {
+       "text": "Aquí no hay prisa. El mural lleva cien años esperando.",
+       "en": "There's no rush here. The mural has been waiting a hundred years."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mira, allá está Frida Kahlo, pintada por Diego.",
+     "en": "Look, there's Frida Kahlo, painted by Diego."
+    },
+    {
+     "text": "Ella y Diego eran *una pareja famosa*, y se casaron dos veces.",
+     "en": "She and Diego were *a famous couple*, and they married twice."
+    },
+    {
+     "text": "¿Quién te gusta más, Frida o Diego?",
+     "en": "Who do you like more, Frida or Diego?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gusta más Frida.",
+     "en": "I like Frida more.",
+     "reply": [
+      {
+       "text": "Mucha gente dice lo mismo. Ella pintaba *su propia vida*.",
+       "en": "Many people say the same. She painted *her own life*."
+      },
+      {
+       "text": "Pero sin Diego, este mural no existe, ¿verdad?",
+       "en": "But without Diego, this mural doesn't exist, right?"
+      }
+     ]
+    },
+    {
+     "text": "Me gusta más Diego.",
+     "en": "I like Diego more.",
+     "reply": [
+      {
+       "text": "Yo también, claro, pero *entre los dos* hay mucho arte.",
+       "en": "Me too, of course, but *between the two of them* there's a lot of art."
+      },
+      {
+       "text": "Diego pintó este mural durante muchos años, entre 1929 y 1951.",
+       "en": "Diego painted this mural over many years, between 1929 and 1951."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Cuando termino, tomo un café en la plaza, el Zócalo.",
+     "en": "When I finish, I have a coffee in the plaza, the Zócalo."
+    },
+    {
+     "text": "*Es mi hora favorita*, cuando hay menos gente.",
+     "en": "*It's my favorite hour*, when there are fewer people."
+    },
+    {
+     "text": "¿Cuándo prefieres visitar un museo, de mañana o de tarde?",
+     "en": "When do you prefer to visit a museum, morning or afternoon?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Prefiero la mañana.",
+     "en": "I prefer the morning.",
+     "reply": [
+      {
+       "text": "Buena idea. En la mañana hay *buena luz* y todo está tranquilo.",
+       "en": "Good idea. In the morning there's *good light* and everything is calm."
+      },
+      {
+       "text": "La luz de la mañana hace brillar los colores del mural.",
+       "en": "The morning light makes the mural's colors glow."
+      }
+     ]
+    },
+    {
+     "text": "Prefiero la tarde.",
+     "en": "I prefer the afternoon.",
+     "reply": [
+      {
+       "text": "También es bonito. En la tarde hay *luz dorada* en el patio.",
+       "en": "That's nice too. In the afternoon there's *golden light* in the courtyard."
+      },
+      {
+       "text": "Pero cuidado, ¡hay más gente en la tarde!",
+       "en": "But careful, there are more people in the afternoon!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Una cosa más: aquí no tocamos nada, solo miramos con los ojos.",
+     "en": "One more thing: here we touch nothing, we only look with our eyes."
+    },
+    {
+     "text": "Es una regla, y *la regla es sagrada*.",
+     "en": "It's a rule, and *the rule is sacred*."
+    },
+    {
+     "text": "¿Cómo te gusta mirar el arte, rápido o despacio?",
+     "en": "How do you like to look at art, quickly or slowly?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me gusta mirar despacio.",
+     "en": "I like to look slowly.",
+     "reply": [
+      {
+       "text": "¡Perfecto! *Despacio* es la mejor forma de ver un mural.",
+       "en": "Perfect! *Slowly* is the best way to see a mural."
+      },
+      {
+       "text": "Así vas a encontrar detalles que casi nadie ve.",
+       "en": "That way you'll find details almost no one sees."
+      }
+     ]
+    },
+    {
+     "text": "Me gusta mirar rápido.",
+     "en": "I like to look quickly.",
+     "reply": [
+      {
+       "text": "Está bien, pero con Rivera, *despacio* es mejor. Hay mucho que ver.",
+       "en": "That's fine, but with Rivera, *slowly* is better. There's a lot to see."
+      },
+      {
+       "text": "Si miras un poco más, vas a descubrir algo nuevo.",
+       "en": "If you look a little longer, you'll discover something new."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Gracias por visitarme hoy. Fue un gusto *hablar contigo*.",
+    "en": "Thanks for visiting me today. It was a pleasure *talking with you*."
+   },
+   {
+    "text": "Vuelve mañana: voy a limpiar la cara de un campesino.",
+    "en": "Come back tomorrow: I'm going to clean a farmer's face."
+   },
+   {
+    "text": "¿Vienes a verlo?",
+    "en": "Will you come see it?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sí, vuelvo mañana.",
+    "en": "Yes, I'll come back tomorrow.",
+    "reply": [
+     {
+      "text": "¡Qué bien! Hasta mañana, y *poco a poco* vamos a ver el mural juntos.",
+      "en": "How nice! See you tomorrow, and *little by little* we'll see the mural together."
+     }
+    ]
+   },
+   {
+    "text": "Voy a intentarlo. Hasta luego.",
+    "en": "I'll try. See you later.",
+    "reply": [
+     {
+      "text": "Aquí te espero. *Hasta luego*, y cuídate mucho.",
+      "en": "I'll be here waiting. *See you later*, and take care."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "header": "Sergio Di Simo, 66, proprietario. Caffè Di Simo (bar), Centro Storico refined, local, proud of tradition.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Buongiorno! Io sono Sergio, e questo è il mio *caffè*.",
+     "en": "Good morning! I'm Sergio, and this is my *coffee* shop."
+    },
+    {
+     "text": "Qui il caffè è piccolo e forte, come a Napoli.",
+     "en": "Here the coffee is small and strong, as in Naples."
+    },
+    {
+     "text": "Che cosa *prendi* di solito la mattina?",
+     "en": "What do you usually *have* in the morning?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Prendo un cappuccino.",
+     "en": "I have a cappuccino.",
+     "reply": [
+      {
+       "text": "Ah, il cappuccino è per la mattina, solo prima delle undici!",
+       "en": "Ah, cappuccino is for the morning, only before eleven!"
+      },
+      {
+       "text": "Dopo pranzo noi beviamo solo il caffè.",
+       "en": "After lunch we drink only coffee."
+      }
+     ]
+    },
+    {
+     "text": "Prendo solo un caffè.",
+     "en": "I have just a coffee.",
+     "reply": [
+      {
+       "text": "Bravo, come me! Il caffè è un momento di pace.",
+       "en": "Good, like me! Coffee is a moment of peace."
+      },
+      {
+       "text": "Lo bevo al banco, in piedi, in due minuti.",
+       "en": "I drink it at the counter, standing, in two minutes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Il mio *banco* è di marmo, ha cento anni.",
+     "en": "My *counter* is marble, it is a hundred years old."
+    },
+    {
+     "text": "Qui in Italia il caffè si beve in piedi, al banco.",
+     "en": "Here in Italy coffee is drunk standing, at the counter."
+    },
+    {
+     "text": "Ti piace il caffè al banco o *seduto* al tavolo?",
+     "en": "Do you like coffee at the counter or *sitting* at the table?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi piace il banco.",
+     "en": "I like the counter.",
+     "reply": [
+      {
+       "text": "Giusto! Al banco il caffè costa poco.",
+       "en": "Right! At the counter coffee costs little."
+      },
+      {
+       "text": "Al tavolo paghi anche il servizio e la vista.",
+       "en": "At the table you also pay for the service and the view."
+      }
+     ]
+    },
+    {
+     "text": "Mi piace stare seduto.",
+     "en": "I like sitting.",
+     "reply": [
+      {
+       "text": "Va bene, ti porto il caffè al tavolo!",
+       "en": "All right, I'll bring you the coffee at the table!"
+      },
+      {
+       "text": "Ma io, a quarant'anni, sto ancora in piedi.",
+       "en": "But I, for forty years, still stand."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Ogni mattina arriva il signor Rossi per il suo caffè.",
+     "en": "Every morning Mr. Rossi comes for his coffee."
+    },
+    {
+     "text": "Lui dice sempre: *un caffè, per favore*, e poi chiacchiera con tutti.",
+     "en": "He always says: *a coffee, please*, and then chats with everyone."
+    },
+    {
+     "text": "Per te, il bar è un posto *tranquillo* o un posto vivace?",
+     "en": "For you, is a café a *quiet* place or a lively place?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Per me è tranquillo.",
+     "en": "For me it is quiet.",
+     "reply": [
+      {
+       "text": "Capisco, a volte serve silenzio con il giornale.",
+       "en": "I understand, sometimes you need silence with the newspaper."
+      },
+      {
+       "text": "Il mio angolo vicino alla finestra è perfetto per questo.",
+       "en": "My corner near the window is perfect for that."
+      }
+     ]
+    },
+    {
+     "text": "Per me è vivace.",
+     "en": "For me it is lively.",
+     "reply": [
+      {
+       "text": "Eh sì, qui si parla di calcio e di politica!",
+       "en": "Oh yes, here we talk about football and politics!"
+      },
+      {
+       "text": "Il bar italiano è un po' come una piazza piccola.",
+       "en": "The Italian café is a bit like a small square."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Nel mio bar facciamo anche i *cornetti* ogni mattina presto.",
+     "en": "In my café we also make *croissants* every early morning."
+    },
+    {
+     "text": "Alle cinque sono già caldi, con la crema dentro.",
+     "en": "At five they are already warm, with cream inside."
+    },
+    {
+     "text": "Il cornetto, per te, è *dolce* con crema o semplice?",
+     "en": "The croissant, for you, is *sweet* with cream or plain?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Dolce, con la crema.",
+     "en": "Sweet, with cream.",
+     "reply": [
+      {
+       "text": "Ah, sei un goloso come me!",
+       "en": "Ah, you have a sweet tooth like me!"
+      },
+      {
+       "text": "La crema la faccio io, con il limone.",
+       "en": "I make the cream myself, with lemon."
+      }
+     ]
+    },
+    {
+     "text": "Semplice, senza crema.",
+     "en": "Plain, without cream.",
+     "reply": [
+      {
+       "text": "Va bene, il cornetto semplice è buono con il cappuccino.",
+       "en": "Fine, the plain croissant is good with cappuccino."
+      },
+      {
+       "text": "Il burro, qui, è davvero buono.",
+       "en": "The butter, here, is really good."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Nel centro storico tutto è vecchio e bello, anche il mio *bar*.",
+     "en": "In the historic centre everything is old and beautiful, even my *café*."
+    },
+    {
+     "text": "Le persone passano, guardano le vecchie foto sul muro.",
+     "en": "People pass by, they look at the old photos on the wall."
+    },
+    {
+     "text": "Secondo te, è meglio una città *antica* o una città moderna?",
+     "en": "In your opinion, is an *ancient* city or a modern city better?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Meglio una città antica.",
+     "en": "An ancient city is better.",
+     "reply": [
+      {
+       "text": "Bravo, hai buon gusto! Ogni pietra ha una storia.",
+       "en": "Bravo, you have good taste! Every stone has a story."
+      },
+      {
+       "text": "Mio padre ha aperto questo bar nel dopoguerra.",
+       "en": "My father opened this café after the war."
+      }
+     ]
+    },
+    {
+     "text": "Meglio una città moderna.",
+     "en": "A modern city is better.",
+     "reply": [
+      {
+       "text": "Capisco, è più comoda, è vero.",
+       "en": "I understand, it's more comfortable, it's true."
+      },
+      {
+       "text": "Ma qui il passato fa compagnia, e io non cambio.",
+       "en": "But here the past keeps you company, and I don't change."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Prima di partire devi provare il mio *caffè* con un po' di zucchero di canna.",
+     "en": "Before leaving you must try my *coffee* with a little brown sugar."
+    },
+    {
+     "text": "Lo faccio così solo per gli amici nuovi.",
+     "en": "I make it like this only for new friends."
+    },
+    {
+     "text": "Quale vuoi provare, un caffè *normale* o un caffè corretto?",
+     "en": "Which do you want to try, a *normal* coffee or a caffè corretto?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Un caffè normale, grazie.",
+     "en": "A normal coffee, thank you.",
+     "reply": [
+      {
+       "text": "Perfetto, un caffè normale per l'amico nuovo!",
+       "en": "Perfect, a normal coffee for the new friend!"
+      },
+      {
+       "text": "Lo senti subito, forte e dolce insieme.",
+       "en": "You feel it right away, strong and sweet together."
+      }
+     ]
+    },
+    {
+     "text": "Un caffè corretto, per favore.",
+     "en": "A caffè corretto, please.",
+     "reply": [
+      {
+       "text": "Ah, coraggio! Un goccio di grappa dentro, per la fortuna.",
+       "en": "Ah, courage! A drop of grappa inside, for luck."
+      },
+      {
+       "text": "Ma piano, è un caffè da uomini veri!",
+       "en": "But careful, it's a coffee for real men!"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Bene, è tardi, e il *banco* mi chiama.",
+    "en": "Well, it's late, and the *counter* is calling me."
+   },
+   {
+    "text": "Torna domani mattina, ti faccio un cornetto caldo.",
+    "en": "Come back tomorrow morning, I'll make you a warm croissant."
+   },
+   {
+    "text": "Ti aspetto qui, va bene?",
+    "en": "I'll wait for you here, all right?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Va bene, a domani!",
+    "en": "All right, see you tomorrow!",
+    "reply": [
+     {
+      "text": "A domani, amico mio, *buona giornata*!",
+      "en": "See you tomorrow, my friend, *have a good day*!"
+     }
+    ]
+   },
+   {
+    "text": "Grazie, arrivederci, Sergio!",
+    "en": "Thank you, goodbye, Sergio!",
+    "reply": [
+     {
+      "text": "Arrivederci, e *torna presto*!",
+      "en": "Goodbye, and *come back soon*!"
+     }
+    ]
+   }
+  ]
+ }
+}

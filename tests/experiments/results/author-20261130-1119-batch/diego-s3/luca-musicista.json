@@ -1,0 +1,320 @@
+{
+ "header": "Diego Quispe, 27, tranviere. Piazza Castello (piazza), Centro artistic, romantic, free-spirited.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Ciao! Sono Diego, guido il *tram* qui a Torino.",
+     "en": "Hi! I'm Diego, I drive the *tram* here in Turin."
+    },
+    {
+     "text": "Sono in pausa, qui in Piazza Castello, e guardo il palazzo: per me è il più bello.",
+     "en": "I'm on a break here in Piazza Castello, looking at the palace: for me it's the most beautiful."
+    },
+    {
+     "text": "Ti piace questa piazza?",
+     "en": "Do you like this square?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sì, è molto grande.",
+     "en": "Yes, it's very big.",
+     "reply": [
+      {
+       "text": "Eh sì, *grande* e piena di luce, soprattutto al tramonto.",
+       "en": "Oh yes, *big* and full of light, especially at sunset."
+      },
+      {
+       "text": "Io la guardo ogni giorno e non mi stanco mai.",
+       "en": "I look at it every day and never get tired of it."
+      }
+     ]
+    },
+    {
+     "text": "Mi piacciono i palazzi.",
+     "en": "I like the buildings.",
+     "reply": [
+      {
+       "text": "Allora hai occhio da artista, come me!",
+       "en": "Then you have an artist's eye, like me!"
+      },
+      {
+       "text": "Qui ogni palazzo ha una *storia*, e io le amo tutte.",
+       "en": "Here every building has a *story*, and I love them all."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Dal mio tram vedo Torino come un *quadro* che si muove.",
+     "en": "From my tram I see Turin like a *painting* that moves."
+    },
+    {
+     "text": "La mattina, la città è silenziosa e dolce.",
+     "en": "In the morning, the city is quiet and sweet."
+    },
+    {
+     "text": "Quale momento della giornata preferisci?",
+     "en": "Which time of day do you prefer?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Preferisco la mattina.",
+     "en": "I prefer the morning.",
+     "reply": [
+      {
+       "text": "Bravo! La *mattina* ha un profumo di caffè e di pane fresco.",
+       "en": "Nice! The *morning* smells of coffee and fresh bread."
+      },
+      {
+       "text": "Io inizio presto, e le strade sono tutte per me.",
+       "en": "I start early, and the streets are all mine."
+      }
+     ]
+    },
+    {
+     "text": "Preferisco la sera.",
+     "en": "I prefer the evening.",
+     "reply": [
+      {
+       "text": "Ah, la *sera* è romantica, le luci si accendono piano piano.",
+       "en": "Ah, the *evening* is romantic, the lights come on little by little."
+      },
+      {
+       "text": "A volte guido lento, solo per guardare.",
+       "en": "Sometimes I drive slowly, just to look."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Torino ha i tram *storici*, gialli e verdi, con il legno dentro.",
+     "en": "Turin has *historic* trams, yellow and green, with wood inside."
+    },
+    {
+     "text": "Sono belli, ma fanno un rumore! Ding ding!",
+     "en": "They're beautiful, but what a noise! Ding ding!"
+    },
+    {
+     "text": "Ti piacciono le cose vecchie?",
+     "en": "Do you like old things?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sì, hanno più carattere.",
+     "en": "Yes, they have more character.",
+     "reply": [
+      {
+       "text": "Esatto, le cose *vecchie* hanno un'anima.",
+       "en": "Exactly, *old* things have a soul."
+      },
+      {
+       "text": "Il mio tram preferito ha cento anni, e va ancora!",
+       "en": "My favorite tram is a hundred years old, and it still runs!"
+      }
+     ]
+    },
+    {
+     "text": "Preferisco le cose nuove.",
+     "en": "I prefer new things.",
+     "reply": [
+      {
+       "text": "Capisco! Anche le cose *nuove* sono comode e veloci.",
+       "en": "I get it! *New* things are comfortable and fast too."
+      },
+      {
+       "text": "Ma un tram storico, una volta, devi provarlo.",
+       "en": "But a historic tram, once, you have to try it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Qui in piazza c'è sempre qualcuno che suona o *dipinge*.",
+     "en": "Here in the square there's always someone playing music or *painting*."
+    },
+    {
+     "text": "Io non so dipingere, ma so fare un bel sorriso!",
+     "en": "I can't paint, but I can make a nice smile!"
+    },
+    {
+     "text": "Cosa ti piace di più: la musica o la pittura?",
+     "en": "What do you like more: music or painting?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi piace la musica.",
+     "en": "I like music.",
+     "reply": [
+      {
+       "text": "Anch'io! La *musica* mi accompagna in tutte le corse.",
+       "en": "Me too! *Music* goes with me on every run."
+      },
+      {
+       "text": "Canto sottovoce, ma i passeggeri non lo sanno.",
+       "en": "I sing under my breath, but the passengers don't know."
+      }
+     ]
+    },
+    {
+     "text": "Mi piace la pittura.",
+     "en": "I like painting.",
+     "reply": [
+      {
+       "text": "Bello! La *pittura* è silenzio e colore insieme.",
+       "en": "Lovely! *Painting* is silence and color together."
+      },
+      {
+       "text": "Qui vicino c'è un museo pieno di quadri, ti consiglio di andare.",
+       "en": "Near here there's a museum full of paintings, I recommend going."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "A Torino si fa l'*aperitivo* prima di cena: un drink e qualcosa da mangiare.",
+     "en": "In Turin people have an *aperitivo* before dinner: a drink and something to eat."
+    },
+    {
+     "text": "Per me è un piccolo rito di libertà.",
+     "en": "For me it's a little ritual of freedom."
+    },
+    {
+     "text": "Ti piace l'aperitivo?",
+     "en": "Do you like aperitivo?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sì, mi piace molto.",
+     "en": "Yes, I like it a lot.",
+     "reply": [
+      {
+       "text": "Perfetto! L'*aperitivo* è bello perché si parla con tutti.",
+       "en": "Perfect! *Aperitivo* is nice because you talk with everyone."
+      },
+      {
+       "text": "Dopo il lavoro, io vado sempre in un bar sotto i portici.",
+       "en": "After work, I always go to a bar under the arcades."
+      }
+     ]
+    },
+    {
+     "text": "Non lo conosco ancora.",
+     "en": "I don't know it yet.",
+     "reply": [
+      {
+       "text": "Allora devi provarlo, è una *tradizione* bellissima!",
+       "en": "Then you have to try it, it's a beautiful *tradition*!"
+      },
+      {
+       "text": "Si inizia con un bicchiere e un sorriso, il resto viene da sé.",
+       "en": "You start with a glass and a smile, the rest comes by itself."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Torino è la città del *cioccolato*, lo sai?",
+     "en": "Turin is the city of *chocolate*, did you know?"
+    },
+    {
+     "text": "Il gianduiotto è piccolo, dolce e perfetto con un caffè.",
+     "en": "The gianduiotto is small, sweet and perfect with a coffee."
+    },
+    {
+     "text": "Qual è il dolce più buono, secondo te?",
+     "en": "What's the best sweet, in your opinion?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Il cioccolato è il migliore.",
+     "en": "Chocolate is the best.",
+     "reply": [
+      {
+       "text": "Siamo d'accordo! Il *cioccolato* di Torino è il migliore al mondo.",
+       "en": "We agree! Turin's *chocolate* is the best in the world."
+      },
+      {
+       "text": "Prova un gianduiotto in una pasticceria del centro.",
+       "en": "Try a gianduiotto in a pastry shop in the center."
+      }
+     ]
+    },
+    {
+     "text": "Preferisco il gelato.",
+     "en": "I prefer gelato.",
+     "reply": [
+      {
+       "text": "Anche il *gelato* è una bella scelta, soprattutto in estate!",
+       "en": "*Gelato* is a fine choice too, especially in summer!"
+      },
+      {
+       "text": "Ma qui, in inverno, il cioccolato caldo è una coccola.",
+       "en": "But here, in winter, hot chocolate is a treat."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Devo tornare al mio *tram*, la pausa è finita.",
+    "en": "I have to go back to my *tram*, my break is over."
+   },
+   {
+    "text": "Torna a trovarmi in Piazza Castello, ti offro un caffè!",
+    "en": "Come see me again in Piazza Castello, I'll buy you a coffee!"
+   },
+   {
+    "text": "Ci vediamo presto?",
+    "en": "Shall we see each other soon?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sì, a presto!",
+    "en": "Yes, see you soon!",
+    "reply": [
+     {
+      "text": "Bravo! A presto, *buon viaggio* con la tua giornata!",
+      "en": "Great! See you soon, *have a good trip* through your day!"
+     }
+    ]
+   },
+   {
+    "text": "Grazie, ciao Diego!",
+    "en": "Thanks, bye Diego!",
+    "reply": [
+     {
+      "text": "Ciao, ciao! *Alla prossima*, e ding ding!",
+      "en": "Bye, bye! *Until next time*, and ding ding!"
+     }
+    ]
+   }
+  ]
+ }
+}

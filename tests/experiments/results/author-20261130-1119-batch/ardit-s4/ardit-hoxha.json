@@ -1,0 +1,292 @@
+{
+ "header": "Ardit Hoxha, 44, cameriere. Trattoria Mario (trattoria), San Lorenzo quick and efficient, kind, dryly funny.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Buongiorno, benvenuto da Mario! Io sono Ardit, il *cameriere*.",
+     "en": "Good morning, welcome to Mario's! I'm Ardit, the *waiter*."
+    },
+    {
+     "text": "Oggi il tavolo vicino alla finestra è libero, ma il locale si riempie presto, quindi *che ne pensi*, ti siedi qui?",
+     "en": "Today the table by the window is free, but the place fills up early, so *what do you think*, will you sit here?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sì, la finestra è bella.",
+     "en": "Yes, the window is nice.",
+     "reply": [
+      {
+       "text": "Ottima scelta, da lì vedi tutta *via dei Volsci*.",
+       "en": "Great choice, from there you see all of *Via dei Volsci*."
+      },
+      {
+       "text": "A San Lorenzo si guarda la strada mentre si mangia.",
+       "en": "In San Lorenzo you watch the street while you eat."
+      }
+     ]
+    },
+    {
+     "text": "Preferisco un tavolo più tranquillo.",
+     "en": "I prefer a quieter table.",
+     "reply": [
+      {
+       "text": "Allora ti metto in fondo, dove c'è più *calma*.",
+       "en": "Then I'll put you at the back, where it's *calmer*."
+      },
+      {
+       "text": "Ma qui il rumore fa parte del pranzo, te lo dico io.",
+       "en": "But here the noise is part of lunch, believe me."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Qui a San Lorenzo si mangia *alla romana*, con piatti semplici e porzioni grandi.",
+     "en": "Here in San Lorenzo we eat *the Roman way*, with simple dishes and big portions."
+    },
+    {
+     "text": "Per me la cosa più romana è la carbonara, ma *quale piatto* ti sembra più tipico?",
+     "en": "For me the most Roman thing is carbonara, but *which dish* seems most typical to you?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Per me è la carbonara.",
+     "en": "For me it's carbonara.",
+     "reply": [
+      {
+       "text": "Eh sì, uova, guanciale e pecorino, *niente panna*, mai!",
+       "en": "Eh yes, eggs, guanciale and pecorino, *no cream*, ever!"
+      },
+      {
+       "text": "Se la chiedi con la panna, il cuoco esce dalla cucina.",
+       "en": "If you ask for it with cream, the cook comes out of the kitchen."
+      }
+     ]
+    },
+    {
+     "text": "Credo che sia la cacio e pepe.",
+     "en": "I think it's cacio e pepe.",
+     "reply": [
+      {
+       "text": "Bella risposta, è *semplicissima* ma difficile da fare bene.",
+       "en": "Nice answer, it's *very simple* but hard to make well."
+      },
+      {
+       "text": "Solo pasta, formaggio e pepe: qui nessuno può nascondersi.",
+       "en": "Just pasta, cheese and pepper: nobody can hide here."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Il nostro cuoco usa il guanciale e non la pancetta, *è una questione d'onore*.",
+     "en": "Our cook uses guanciale and not pancetta, *it's a matter of honor*."
+    },
+    {
+     "text": "Il guanciale è più saporito e fa la differenza, quindi *perché secondo te* alcuni usano la pancetta?",
+     "en": "Guanciale is tastier and makes the difference, so *why do you think* some people use pancetta?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Forse costa meno.",
+     "en": "Maybe it costs less.",
+     "reply": [
+      {
+       "text": "Eh, a volte è così, *ma il gusto* costa di più a chi la sceglie.",
+       "en": "Eh, sometimes that's true, *but the flavor* costs more to those who choose it."
+      },
+      {
+       "text": "Qui da Mario il prezzo sta nel piatto, non nel risparmio.",
+       "en": "Here at Mario's the price is in the plate, not in saving."
+      }
+     ]
+    },
+    {
+     "text": "Forse è più facile da trovare.",
+     "en": "Maybe it's easier to find.",
+     "reply": [
+      {
+       "text": "Può essere, *ma da noi* il macellaio di zona il guanciale ce l'ha sempre.",
+       "en": "Could be, *but here* the local butcher always has guanciale."
+      },
+      {
+       "text": "Quando conosci il posto giusto, trovi tutto.",
+       "en": "When you know the right place, you find everything."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Sai, nel quartiere ci sono tanti studenti, perché l'università è qui *vicino*.",
+     "en": "You know, there are lots of students in the neighborhood, because the university is right *nearby*."
+    },
+    {
+     "text": "Vengono qui per un pranzo veloce e non troppo caro, e *a te piace* mangiare in fretta o con calma?",
+     "en": "They come here for a quick lunch that isn't too expensive, and *do you like* eating quickly or slowly?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi piace mangiare con calma.",
+     "en": "I like eating slowly.",
+     "reply": [
+      {
+       "text": "Bravo, così *senti* davvero il sapore di ogni cosa.",
+       "en": "Good, that way you really *taste* every bite."
+      },
+      {
+       "text": "Qui nessuno ti manda via, puoi stare anche fino alle tre.",
+       "en": "Nobody sends you away here, you can stay until three o'clock."
+      }
+     ]
+    },
+    {
+     "text": "Di solito mangio in fretta.",
+     "en": "Usually I eat quickly.",
+     "reply": [
+      {
+       "text": "Ti capisco, anch'io mangio *in piedi* in cucina, tra un tavolo e l'altro.",
+       "en": "I understand, I also eat *standing up* in the kitchen, between one table and the next."
+      },
+      {
+       "text": "Il cameriere non siede mai, è il nostro destino.",
+       "en": "The waiter never sits, it's our fate."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Dopo la pasta qui si prende spesso un *secondo*, per esempio l'abbacchio o i saltimbocca.",
+     "en": "After the pasta people here often take a *main course*, for example lamb or saltimbocca."
+    },
+    {
+     "text": "Sono piatti molto romani e molto buoni, ma *quale preferisci* tu, carne o pesce?",
+     "en": "They're very Roman and very good dishes, but *which do you prefer*, meat or fish?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Preferisco la carne.",
+     "en": "I prefer meat.",
+     "reply": [
+      {
+       "text": "Allora i saltimbocca sono per te: vitello, prosciutto e *salvia*.",
+       "en": "Then saltimbocca is for you: veal, ham and *sage*."
+      },
+      {
+       "text": "Il nome vuol dire che ti saltano in bocca, e hanno ragione.",
+       "en": "The name means they jump into your mouth, and they're right."
+      }
+     ]
+    },
+    {
+     "text": "Preferisco il pesce.",
+     "en": "I prefer fish.",
+     "reply": [
+      {
+       "text": "Roma non è sul mare, ma il venerdì *il pesce* arriva fresco dal mercato.",
+       "en": "Rome isn't on the sea, but on Fridays *the fish* arrives fresh from the market."
+      },
+      {
+       "text": "Il baccalà fritto è un classico, chiedilo e non te ne pentirai.",
+       "en": "Fried salt cod is a classic, ask for it and you won't regret it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Alla fine del pasto i romani prendono un *caffè*, ma mai un cappuccino, per carità.",
+     "en": "At the end of the meal Romans have a *coffee*, but never a cappuccino, heaven forbid."
+    },
+    {
+     "text": "Il cappuccino si beve la mattina, e *tu cosa ne pensi*, è una regola giusta?",
+     "en": "Cappuccino is drunk in the morning, and *what do you think*, is that a fair rule?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Penso che sia una bella regola.",
+     "en": "I think it's a nice rule.",
+     "reply": [
+      {
+       "text": "Vedi? Hai già capito *come si vive* a Roma.",
+       "en": "See? You've already understood *how people live* in Rome."
+      },
+      {
+       "text": "Ma se lo ordini alle tre, io non ti dico niente, solo uno sguardo.",
+       "en": "But if you order it at three, I won't say anything, just give you a look."
+      }
+     ]
+    },
+    {
+     "text": "Per me ognuno beve ciò che vuole.",
+     "en": "For me everyone drinks what they want.",
+     "reply": [
+      {
+       "text": "Hai ragione, *il cliente* ha sempre ragione, anche quando sbaglia.",
+       "en": "You're right, *the customer* is always right, even when he's wrong."
+      },
+      {
+       "text": "Però la faccia del cuoco, quella non la controlli.",
+       "en": "But the cook's face, that you can't control."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Eccoci qui, la mattinata è passata in fretta e il pranzo di Mario ti aspetta *sempre*.",
+    "en": "Here we are, the morning went by quickly and Mario's lunch is *always* waiting for you."
+   },
+   {
+    "text": "Torna giovedì, quando facciamo gli gnocchi, perché *ti va* di assaggiarli?",
+    "en": "Come back on Thursday, when we make gnocchi, because *would you like* to try them?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sì, torno giovedì! A presto!",
+    "en": "Yes, I'll come back Thursday! See you soon!",
+    "reply": [
+     {
+      "text": "Perfetto, ti tengo il tavolo vicino alla finestra. *A presto*, e buon appetito!",
+      "en": "Perfect, I'll keep the table by the window for you. *See you soon*, and enjoy your meal!"
+     }
+    ]
+   },
+   {
+    "text": "Grazie di tutto, arrivederci!",
+    "en": "Thanks for everything, goodbye!",
+    "reply": [
+     {
+      "text": "Di niente, è stato un piacere. *Arrivederci* e buona giornata!",
+      "en": "Not at all, it was a pleasure. *Goodbye* and have a good day!"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "header": "Beatrice Loperfido, 36, libraia. Libreria Matera (bookshop), Piano literary, recommends books, thoughtful.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Benvenuto, entra pure: oggi nel Piano ho rimesso in vetrina *i libri su Matera*.",
+     "en": "Welcome, come in: today in the Piano I put the *books about Matera* back in the window."
+    },
+    {
+     "text": "Sono una libraia e di solito, prima di consigliare qualcosa, chiedo cosa si ha voglia di leggere.",
+     "en": "I'm a bookseller and, before recommending anything, I usually ask what someone feels like reading."
+    },
+    {
+     "text": "Allora, ti va più *una storia di qui* o un libro che ti porta lontano?",
+     "en": "So, do you feel more like *a story from here* or a book that takes you far away?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Mi va una storia di qui. Voglio capire Matera.",
+     "en": "I'd like a story from here. I want to understand Matera.",
+     "reply": [
+      {
+       "text": "Allora ti metto in mano *Cristo si è fermato a Eboli*: Levi racconta questa terra meglio di chiunque.",
+       "en": "Then I'll put *Christ Stopped at Eboli* in your hands: Levi describes this land better than anyone."
+      },
+      {
+       "text": "Chi arriva qui con quel libro vede i Sassi in un altro modo.",
+       "en": "Whoever arrives here with that book sees the Sassi differently."
+      }
+     ]
+    },
+    {
+     "text": "Preferisco un libro che mi porta lontano, un'avventura.",
+     "en": "I prefer a book that takes me far away, an adventure.",
+     "reply": [
+      {
+       "text": "Bella scelta, anche i libri servono a *viaggiare restando fermi*.",
+       "en": "Good choice, books are also for *traveling while staying still*."
+      },
+      {
+       "text": "Ho un romanzo di mare che i miei clienti non mollano più, te lo faccio vedere.",
+       "en": "I have a sea novel that my customers can't put down, I'll show it to you."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Lo vedi quello scaffale? È tutto di *autori lucani*, ci tengo molto.",
+     "en": "See that shelf? It's all *Lucanian authors*, I care about it a lot."
+    },
+    {
+     "text": "Molti turisti passano e non sanno che la Basilicata ha tanta letteratura.",
+     "en": "Many tourists pass through and don't know that Basilicata has so much literature."
+    },
+    {
+     "text": "Secondo te, un libro si legge meglio *nel posto dove è nato* o a casa tua?",
+     "en": "In your view, is a book read better *in the place where it was born* or at your home?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Nel posto dove è nato. Si sente di più la storia.",
+     "en": "In the place where it was born. You feel the story more.",
+     "reply": [
+      {
+       "text": "Anch'io la penso così: leggo Levi sempre *sulla terrazza sopra i Sassi*.",
+       "en": "I think so too: I always read Levi *on the terrace above the Sassi*."
+      },
+      {
+       "text": "Qualche cliente me lo porta a leggere lì, con la sua copia sotto il braccio.",
+       "en": "Some customers go read it there, with their copy under their arm."
+      }
+     ]
+    },
+    {
+     "text": "A casa mia. Mi piace leggere con calma, in silenzio.",
+     "en": "At my home. I like reading calmly, in silence.",
+     "reply": [
+      {
+       "text": "Capisco, la lettura vuole *il suo silenzio*, e qui in libreria lo difendo anch'io.",
+       "en": "I understand, reading wants *its silence*, and here in the shop I defend it too."
+      },
+      {
+       "text": "Il pomeriggio, quando c'è poca gente, sembra di stare in biblioteca.",
+       "en": "In the afternoon, when there are few people, it feels like being in a library."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mi dicono spesso che *non trovano il tempo* per leggere.",
+     "en": "People often tell me they *can't find the time* to read."
+    },
+    {
+     "text": "Io rispondo sempre che il tempo si prende, un capitolo alla volta.",
+     "en": "I always answer that you take the time, one chapter at a time."
+    },
+    {
+     "text": "Per te, qual è il momento più bello della giornata *per leggere*?",
+     "en": "For you, what's the nicest moment of the day *for reading*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "La sera, prima di dormire. È il mio momento.",
+     "en": "In the evening, before sleeping. It's my moment.",
+     "reply": [
+      {
+       "text": "Quello è il momento dei lettori fedeli: *un capitolo prima del sonno* e il giorno finisce bene.",
+       "en": "That's the moment of faithful readers: *one chapter before sleep* and the day ends well."
+      },
+      {
+       "text": "Per la sera consiglio libri di racconti brevi, si finiscono senza stanchezza.",
+       "en": "For the evening I recommend short story collections, you finish them without tiredness."
+      }
+     ]
+    },
+    {
+     "text": "La mattina, con il caffè. Mi sveglia la mente.",
+     "en": "In the morning, with coffee. It wakes my mind.",
+     "reply": [
+      {
+       "text": "Ah, la mattina presto, quando la città è ancora zitta: *è un lusso*.",
+       "en": "Ah, early morning, when the city is still quiet: *it's a luxury*."
+      },
+      {
+       "text": "Qui a Matera il caffè e un libro sono quasi un rito.",
+       "en": "Here in Matera, coffee and a book are almost a ritual."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Pensa, il mio sogno era una libreria dentro *una casa-grotta*, come quelle di una volta.",
+     "en": "Imagine, my dream was a bookshop inside *a cave house*, like those of long ago."
+    },
+    {
+     "text": "Qui il Piano è più semplice, ma l'idea di leggere tra le pietre mi piace ancora.",
+     "en": "Here the Piano is simpler, but the idea of reading among the stones still appeals to me."
+    },
+    {
+     "text": "Ti piacerebbe di più una libreria *in una grotta* o una con tanta luce?",
+     "en": "Would you like a bookshop *in a cave* more, or one with lots of light?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "In una grotta! È un'atmosfera unica, come a Matera.",
+     "en": "In a cave! It's a unique atmosphere, like in Matera.",
+     "reply": [
+      {
+       "text": "Eh, lo sapevo che ti piaceva! Alcune librerie dei Sassi esistono davvero, *tra volte di pietra* e candele.",
+       "en": "Eh, I knew you'd like it! Some bookshops in the Sassi really exist, *among stone vaults* and candles."
+      },
+      {
+       "text": "Prova a cercarle domani, anche solo per guardare.",
+       "en": "Try looking for them tomorrow, even just to look."
+      }
+     ]
+    },
+    {
+     "text": "Con tanta luce. Per leggere serve vedere bene.",
+     "en": "With lots of light. To read you need to see well.",
+     "reply": [
+      {
+       "text": "Hai ragione, *la luce conta*: i miei occhi lo sanno dopo tante ore tra le pagine.",
+       "en": "You're right, *light matters*: my eyes know it after so many hours among pages."
+      },
+      {
+       "text": "Per questo ho aperto le finestre grandi sul Piano.",
+       "en": "That's why I opened the big windows onto the Piano."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Una cosa che adoro è *consigliare a occhi chiusi*: guardo la persona e capisco il libro giusto.",
+     "en": "One thing I love is *recommending with my eyes closed*: I look at the person and understand the right book."
+    },
+    {
+     "text": "A volte sbaglio, ma di solito il cliente torna a ringraziarmi.",
+     "en": "Sometimes I'm wrong, but usually the customer comes back to thank me."
+    },
+    {
+     "text": "Secondo te, è meglio un consiglio *da una persona* o da un computer?",
+     "en": "In your opinion, is advice better *from a person* or from a computer?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Da una persona. Un libraio sente quello che serve davvero.",
+     "en": "From a person. A bookseller feels what you truly need.",
+     "reply": [
+      {
+       "text": "Grazie, mi fai piacere: un consiglio *ha una faccia e una voce*, e questo conta.",
+       "en": "Thank you, that pleases me: advice *has a face and a voice*, and that matters."
+      },
+      {
+       "text": "Il computer ti dice cosa leggono tutti, io cosa serve a te.",
+       "en": "The computer tells you what everyone reads, I tell you what you need."
+      }
+     ]
+    },
+    {
+     "text": "Da un computer. È veloce e conosce moltissimi libri.",
+     "en": "From a computer. It's fast and knows a huge number of books.",
+     "reply": [
+      {
+       "text": "Hai ragione, *conosce tanti titoli*, io ne ho solo qualche migliaio qui dentro.",
+       "en": "You're right, it *knows many titles*, I only have a few thousand in here."
+      },
+      {
+       "text": "Però io posso metterti il libro in mano e farti sentire la carta.",
+       "en": "But I can put the book in your hand and let you feel the paper."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Allora, ti preparo *un piccolo pacchetto*: un libro di Levi e uno di un autore lucano.",
+     "en": "So, I'll prepare *a little package* for you: a book by Levi and one by a Lucanian author."
+    },
+    {
+     "text": "Ci metto anche un segnalibro con i Sassi, è un regalo della casa.",
+     "en": "I'll even add a bookmark with the Sassi, it's a gift from the shop."
+    },
+    {
+     "text": "Quale preferisci iniziare *per primo*, il classico o lo sconosciuto?",
+     "en": "Which do you prefer to start *first*, the classic or the unknown one?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Il classico, Levi. Voglio iniziare dalle basi.",
+     "en": "The classic, Levi. I want to start from the basics.",
+     "reply": [
+      {
+       "text": "Ottima partenza, Levi ti apre la porta e poi *tutto il resto entra più facile*.",
+       "en": "Excellent start, Levi opens the door for you and then *everything else comes more easily*."
+      },
+      {
+       "text": "Lo incarto con cura, che è un libro che si porta a lungo con sé.",
+       "en": "I'll wrap it carefully, since it's a book you carry with you for a long time."
+      }
+     ]
+    },
+    {
+     "text": "Quello sconosciuto. Mi piace scoprire cose nuove.",
+     "en": "The unknown one. I like discovering new things.",
+     "reply": [
+      {
+       "text": "Bravo, hai lo spirito del lettore: *la scoperta* è il motivo per cui apro la libreria ogni mattina.",
+       "en": "Well done, you have a reader's spirit: *discovery* is the reason I open the shop every morning."
+      },
+      {
+       "text": "Ti do il mio preferito, di un autore che qui pochi conoscono.",
+       "en": "I'll give you my favorite, by an author few people here know."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "È stato un piacere parlare con te, e *torna quando vuoi*: la libreria è sempre aperta.",
+    "en": "It was a pleasure talking with you, and *come back whenever you like*: the shop is always open."
+   },
+   {
+    "text": "Mi racconterai cosa ne pensi di Levi, e io avrò un altro libro pronto per te.",
+    "en": "You'll tell me what you think of Levi, and I'll have another book ready for you."
+   },
+   {
+    "text": "Quando passi di nuovo da Matera, vieni a trovarmi?",
+    "en": "When you pass through Matera again, will you come see me?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Certo, tornerò volentieri. Grazie di tutto, Beatrice!",
+    "en": "Of course, I'll gladly come back. Thanks for everything, Beatrice!",
+    "reply": [
+     {
+      "text": "Ti aspetto, allora! *A presto* e buona lettura!",
+      "en": "I'll be waiting for you, then! *See you soon* and happy reading!"
+     }
+    ]
+   },
+   {
+    "text": "Se posso, sì. Adesso devo andare, a presto!",
+    "en": "If I can, yes. Now I have to go, see you soon!",
+    "reply": [
+     {
+      "text": "Va benissimo, *buon viaggio* e a presto, mi raccomando!",
+      "en": "That's perfectly fine, *safe travels* and see you soon, I insist!"
+     }
+    ]
+   }
+  ]
+ }
+}
