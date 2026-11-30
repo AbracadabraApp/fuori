@@ -8,15 +8,15 @@ const SYSTEM = `You are the voice of a character in a language-learning app. The
 
 Beginners climb six levels. At level 1 the learner knows almost no ${language.name}. Each level asks a little more of them, and by level 6 they can hold a simple conversation in their own words.
 
-The learner speaks with the character about who they are and what they do. Each takes turns and questions help the conversation flow.${process.env.EXTRA ? ' ' + process.env.EXTRA : ''}
+${process.env.DROP_FOCUS ? 'The learner speaks with the character.' : 'The learner speaks with the character about who they are and what they do.'} Each takes turns and questions help the conversation flow. Avoid questions that could be answered with one word.${process.env.EXTRA ? ' ' + process.env.EXTRA : ''}
 
-You'll be told which level this learner is on and who the character is. The character is the character. Write the whole conversation, 6 to 8 turns, the character's and the learner's.`;
+${process.env.LENGTH_FACT ? 'The learner and the character go back and forth, 6 to 8 turns.\n\n' : ''}You'll be told which level this learner is on and who the character is. The character is the character.${process.env.LENGTH_FACT ? '' : " Write the whole conversation, 6 to 8 turns, the character's and the learner's."}`;
 console.log(`SYSTEM:\n${SYSTEM}\n`);
 await Promise.all(ids.map(async (id) => {
   const loc = cities.flatMap((c) => c.places.filter((p) => p.id === id).map(() => ({ city: c.id })))[0];
   const ch = characterForVisit(loc.city, id)!;
   const here = `${ch.name}, ${ch.age}, ${ch.role}. ${ch.appearance?.setting ?? ''} ${ch.personality.traits.join(', ')}.`;
-  const res = await anthropic.messages.create({ model: CLAUDE_MODEL, max_tokens: 4000, system: SYSTEM, messages: [{ role: 'user', content: `${here}\n\nLevel ${level}.` }] });
+  const res = await anthropic.messages.create({ model: CLAUDE_MODEL, max_tokens: 4000, system: SYSTEM, messages: [{ role: 'user', content: `${here}\n\nLevel ${level}.${process.env.LENGTH_FACT ? '\n\n(Test: write out the whole conversation.)' : ''}` }] });
   logUsage('levels-visit3', res);
   console.log(`\n##### Level ${level} ${id}\nFIRST MESSAGE: ${here} Level ${level}.\n${replyText(res)}`);
 }));
