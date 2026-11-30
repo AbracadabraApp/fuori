@@ -257,6 +257,9 @@ Josh, 2026-11-30, after his first App Tree visit (Lalo, Boca del Río, Veracruz,
 ### B70. Hearing an offered answer uses the phone's own voice; change it to ElevenLabs
 Josh, 2026-11-30: "add a bug for hear the answer link using system voice change to 11labs". The answer bubble's hear icon (`ConversationModel.hearAnswer`, D40) says the answer with `AVSpeechSynthesizer`, as Say it's hear it does (`hearLine`). That was chosen because it's the learner's line and the character never reads the answers (Josh, 2026-11-14: "i don't want the character reading any reply bubbles"). So the open question for the fix is which ElevenLabs voice: one that isn't the character's (a voice for the learner's lines), or the character's. Say it's hear it is the same path and would likely change with it. **Status: open.**
 
+### B71. App Tree sometimes writes a visit of one turn, with no replies
+Found 2026-11-30 reading trial trees, not in play: of 20 App Tree trees written for the +1 trials, one (Ardit, Trattoria Mario, step 3) had a single turn whose two answers had no replies, then the wind-down; the creator-prompt trial had four of ten like that (Chelo, Isabella, Ardit, Diego). The tree's schema (`lib/app-tree.ts` → treeJsonSchema) doesn't require six turns or a reply to each answer. In play this would be a visit that jumps to its goodbye after the first answer, the character saying nothing to what the learner said. Not seen in Josh's visit (Lalo, 1a3460de, 7 turns). **Status: open.**
+
 ## Kept: what play says works
 
 Not bugs; recorded so a fix doesn't undo them.
