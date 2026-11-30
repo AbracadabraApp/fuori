@@ -1,13 +1,15 @@
 # Fuori Development Progress
 
-## 2026-11-30 (laptop): App Tree built behind the hidden switch (not released)
+## 2026-11-30 (laptop): App Tree built behind the hidden switch, released
 
 - **Josh: "Yes"** to building it (`docs/app-tree-plan.md` → As built). `lib/app-tree.ts`, `content/<country>/prompts/app-tree.md` (loop 3's prompt; changelog), a branch in `lib/conversation/take-turn.ts`, the route reads `x-fuori-engine: tree`, and the app's hidden panel has an App Tree row (`APIClient.engineTreeKey`). Beginner ordinary visits only; everything after the turn (the step's mix, saving, drafts, memory) unchanged.
 - **Structure over sentences:** the tree is a JSON schema; the wind-down is its own field after a rewritten visit ran on with no goodbye.
 - **Shared fix:** replies written ahead were keyed by the answer's words, so an answer offered again got an earlier turn's reply; new answers now drop the last turn's unclaimed drafts (`DraftStore.dropPrefix`, `test:draft`). Production benefits too.
 - **Checked:** tsc, lint, `test:app-tree` both countries (offline and `--live`), `test:draft`, `test:prompt`, `test:claude-usage-log`, `test:turn-request`, `ios make build`; three visits through `/v1/turn` on a local server (`scripts/app-tree-local.mts`), 7–9 turns saved as `app-tree-2026-11-30a/s1`. `test:language` fails only on `ContentTests.swift` (an old fixture, not this change). Not run: Swift package tests (CI), the phone.
 - **Then (Josh: "Yes"; "Streaming fix is needed"):** the build with the App Tree switch installed on his iPhone 16 Pro; the opening now streams sentence by sentence (first sentence to the voice in about 2.2 s, through the route). **Not released:** `npm run release` was refused by the session's permission check ("Destructive or Unwanted Actions"), so the server on the phone is still the old one and the switch does nothing until it's released.
-- **Next:** release (Josh runs `npm run release`, or allows it); then he turns on Settings → hold Version → App Tree and plays.
+- **Released** on Josh's "npm run release" (0618395; smoke both OK). His first visit with the switch on (Lucía, Pátzcuaro, f5b50b58) had run minutes before, on the old server, which ignored the switch and played production; read and added to B46 (yes/no, his words in play) and B13 (help in Spanish only).
+- **The switch is accurate or an error** (Josh: "The switch should be accurate or give an error"): each turn with the switch on carries `engine`; the app stops an ordinary visit's turn App Tree didn't play, with a note saying why. Released (47eff0b, smoke both OK, no errors in the logs) and the build installed on his phone, on his "Go".
+- **Next:** Josh plays Beginner visits with App Tree on; read them (`prompt_version` starts `app-tree-`).
 
 ## 2026-11-30 (laptop), early: the genius loop run
 
