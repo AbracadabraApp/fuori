@@ -160,6 +160,9 @@ interface Visit {
   /** Resolves when the call writing turns from `from` has written turn k, or has ended (then undefined) */
   wait: (k: number) => Promise<TreeTurn | undefined>;
   hard?: boolean;
+  /** The call's whole tree came back short (B71): fewer turns than asked for, or an answer with no reply. The visit is
+   *  then rewritten from the next turn instead of served from the tree */
+  short?: boolean;
 }
 const visits = new Map<string, Visit>();
 /** Visits kept at once: the oldest go first (a Map keeps insertion order). Not dropped at the close: replies are written
@@ -184,9 +187,10 @@ export function appTreeVersion(step: number): string {
   return `app-tree-${readPromptFile('app-tree.md').version}/s${step}`;
 }
 
-/** The first message: who the character is, what they know of the learner (production's lines), the level */
+/** The first message: who the character is, what they know of the learner (production's lines), the level. No traits
+ *  (B72, 2026-11-30: "hums while she talks" was voiced as "mmm" all visit; production never sends them either) */
 function opening(character: CharacterSheet, memory: RememberedLearner | undefined, addressedAs: Gender | undefined, step: number, now: Date): string {
-  const header = `${character.name}, ${character.age}, ${character.role}. ${character.appearance?.setting ?? ''} ${character.personality.traits.join(', ')}.`;
+  const header = `${character.name}, ${character.age}, ${character.role}. ${character.appearance?.setting ?? ''}`;
   return [header, relationshipLine(loadTemplate(), memory, now), personLine(addressedAs), `Level ${step}.`].filter(Boolean).join('\n\n');
 }
 
@@ -197,7 +201,22 @@ function soFar(transcript: Turn[], learnerSaid: string): string {
 }
 
 /** Start one streamed call; each trunk turn is put at `base + i` in the visit's turns as its JSON closes */
-function write(visit: Visit, base: number, user: string, setHard: boolean, onSay?: (ss: Sentence[]) => void): Promise<void> {
+/** What's wrong with a whole tree the model returned (B71: a visit of one turn whose answers had no replies, in trial
+ *  runs): fewer trunk turns than `expect`, an answer with no reply, a turn with no answers. Empty when it's whole */
+export function treeProblems(whole: { turns: TreeTurn[]; windDown?: TreeTurn }, expect: number): string[] {
+  const out: string[] = [];
+  // A rewrite for a learner who's leaving writes no turns, only a goodbye with no answers: that's whole
+  if (!whole.turns.length && whole.windDown && !whole.windDown.answers.length) return out;
+  if (whole.turns.length < expect) out.push(`${whole.turns.length} of ${expect} turns`);
+  whole.turns.forEach((t, i) => {
+    if (!t.answers.length) out.push(`turn ${i + 1} has no answers`);
+    t.answers.forEach((a, k) => { if (!a.reply.some((x) => x.text.trim())) out.push(`turn ${i + 1}, answer ${k + 1} has no reply`); });
+  });
+  if (!whole.windDown?.say.length) out.push('no wind-down');
+  return out;
+}
+
+function write(visit: Visit, base: number, user: string, setHard: boolean, onSay?: (ss: Sentence[]) => void, expect = 0): Promise<void> {
   const waiting = new Map<number, ((t: TreeTurn | undefined) => void)[]>();
   let ended = false;
   const settle = () => {
@@ -227,6 +246,12 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
     const whole = JSON.parse(res.content.filter((b) => b.type === 'text').map((b) => (b as { text: string }).text).join('')) as { turns: TreeTurn[]; windDown?: TreeTurn };
     whole.turns.forEach((t, i) => { visit.turns[base + i] ??= t; });
     if (whole.windDown) visit.turns[base + whole.turns.length] = whole.windDown;
+    // B71: a short tree isn't served past what's already gone out; the next turn rewrites the rest. Logged, not hidden
+    const problems = treeProblems(whole, expect);
+    if (problems.length) {
+      visit.short = true;
+      console.log(JSON.stringify({ level: 'warn', event: 'app-tree-short', base, problems }));
+    }
   }).finally(() => { ended = true; settle(); });
 }
 
@@ -278,7 +303,7 @@ export async function treeTurn(p: {
   if (!p.transcript.length) {
     const visit: Visit = { turns: [], wait: async () => undefined };
     keep(key, visit);
-    const writing = write(visit, 0, first, false, p.onSay && ((ss) => p.onSay!(braced(ss))));
+    const writing = write(visit, 0, first, false, p.onSay && ((ss) => p.onSay!(braced(ss))), TREE_TURNS - 1);
     writing.catch(() => undefined);
     const t0 = await visit.wait(0);
     if (!t0) { await writing; throw new Error('The tree ended before its first turn'); }
@@ -289,7 +314,8 @@ export async function treeTurn(p: {
   const visit = visits.get(key);
   const offered = visit?.turns[k - 1]?.answers ?? [];
   const picked = said ? offered.findIndex((a) => readHeard(said, [a.text]) === 'said-back') : -1;
-  if (visit && picked >= 0) {
+  // Said back, and the tree is whole with a reply to that answer (B71); otherwise it's rewritten from here, below
+  if (visit && picked >= 0 && !visit.short && offered[picked].reply.some((x) => x.text.trim())) {
     const answer = offered[picked];
     // The tree's own end is its wind-down (a field of its own): the reply to one of its answers is the close
     const next = await visit.wait(k);
@@ -301,7 +327,7 @@ export async function treeTurn(p: {
   const cont = fill(readPromptFile('app-tree.md').block('Continue'), { said, left: String(left), language: language.name });
   const next: Visit = { turns: visit?.turns.slice(0, k) ?? [], wait: async () => undefined };
   keep(key, next);
-  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true, p.onSay && ((ss) => p.onSay!(braced(ss))));
+  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true, p.onSay && ((ss) => p.onSay!(braced(ss))), left);
   writing.catch(() => undefined);
   const t = await next.wait(k);
   if (!t) { await writing; throw new Error('The rewrite ended before its first turn'); }

@@ -3,7 +3,7 @@
 // the opening, answers said back, a line of their own, a request for help, then answers said back to the goodbye.
 //   npm run test:app-tree            COUNTRY=es-mx npm run test:app-tree
 //   npm run test:app-tree -- --live
-import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
+import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
 import { readPromptFile } from '@/lib/prompts/template';
 import { cities, pack } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -33,6 +33,13 @@ check(sayWritten(stream, 0).length === 2, 'sayWritten: both sentences of turn 0,
 check(sayWritten(stream, 1).length === 1 && sayWritten(stream, 1)[0].text === 'Tre', 'sayWritten: turn 1 read on its own');
 check(braced([{ text: 'Hola, *amigo*.', en: 'Hi, *friend*.' }, { text: ' ', en: '' }]) === '{Hola, *amigo*. | Hi, *friend*.}', 'braced: sentences as {text | en}, blank ones dropped');
 
+// B71: a tree of one turn whose answers have no replies (trial runs, 2026-11-30) is caught; a whole one passes; a
+// goodbye-only rewrite for a learner who's leaving is whole
+const turn = (reply: boolean): TreeTurn => ({ say: [{ text: 'T', en: 'T' }], answers: [{ text: 'A', en: 'A', reply: reply ? [{ text: 'R', en: 'R' }] : [] }, { text: 'B', en: 'B', reply: reply ? [{ text: 'R', en: 'R' }] : [] }] });
+const bye: TreeTurn = { say: [{ text: 'Adiós', en: 'Bye' }], answers: [] };
+check(treeProblems({ turns: [turn(false)], windDown: bye }, TREE_TURNS - 1).length >= 2, 'treeProblems: a one-turn tree with no replies should be caught');
+check(treeProblems({ turns: Array.from({ length: TREE_TURNS - 1 }, () => turn(true)), windDown: bye }, TREE_TURNS - 1).length === 0, 'treeProblems: a whole tree should pass');
+check(treeProblems({ turns: [], windDown: bye }, 3).length === 0, 'treeProblems: a goodbye for a learner who is leaving is whole');
 // The prompt: both blocks there, filled without leftovers
 const f = readPromptFile('app-tree.md');
 check(/\{country\}/.test(f.block('System')) && /\{language\}/.test(f.block('System')), 'app-tree.md System: {country} and {language} placeholders');
