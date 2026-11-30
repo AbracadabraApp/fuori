@@ -1,0 +1,3149 @@
+[
+ {
+  "id": "teodoro-cantinero-quince-letras",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F2",
+    "n": 1,
+    "quotes": [
+     "¿Qué instrumento le gusta más para un bolero?"
+    ]
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "El próximo domingo viene el trío a tocar boleros."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 1,
+    "quotes": [
+     "Es de colección, no la vendo, solo la presumo."
+    ]
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 1,
+    "quotes": [
+     "Esta cantina es muy antigua, de hace más de cien años."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "gerardo-profe-jubilado",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 1,
+    "quotes": [
+     "¿Regresa pronto a la plaza?"
+    ]
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 3,
+    "quotes": [
+     "Fue un obispo que llegó hace casi quinientos años",
+     "le dicen «Tata Vasco»",
+     "En medio hay una isla que se llama Janitzio."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "mercedes-danzonera",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 1,
+    "quotes": [
+     "¿Vienes a practicar conmigo?"
+    ]
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Vuelve el jueves y te enseño *el paso básico* del danzón."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 2,
+    "quotes": [
+     "Aquí nadie baila danzón en tenis.",
+     "Pero las señoras como yo preferimos el café."
+    ]
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 1,
+    "quotes": [
+     "¿Por qué crees que se baila tan despacio?"
+    ]
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 1,
+    "quotes": [
+     "El *lechero* de los Portales es famoso en todo Veracruz."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "rosendo-acordeonista-santa-cecilia",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 1,
+    "quotes": [
+     "¿Va a volver mañana a escucharme?"
+    ]
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 1,
+    "quotes": [
+     "¡Con mucho gusto! Este se llama *El Caballo Blanco*."
+    ]
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Venga otro día; mañana toco un corrido *nuevo*."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 2,
+    "quotes": [
+     "Mi acordeón tiene *treinta años*.",
+     "Este se llama *El Caballo Blanco*."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "ramiro-taquero",
+  "counts": [
+   {
+    "id": "F2",
+    "n": 1,
+    "quotes": [
+     "¿Qué sabor de postre buscarías después de tanto taco?"
+    ]
+   },
+   {
+    "id": "F13",
+    "n": 1,
+    "quotes": [
+     "Algo de coco, creo que sí."
+    ]
+   },
+   {
+    "id": "G2",
+    "n": 1,
+    "quotes": [
+     "Mi abuelo me enseñó a cortar la carne con paciencia, no con prisa."
+    ]
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Vuelve el sábado, que preparo una salsa de chile de árbol nueva."
+    ]
+   },
+   {
+    "id": "G8",
+    "n": 1,
+    "quotes": [
+     "Don Chuy siempre pide cinco con todo y sin cebolla, y se queja igual."
+    ]
+   },
+   {
+    "id": "G12",
+    "n": 1,
+    "quotes": [
+     "Ahorita te la sirvo."
+    ]
+   },
+   {
+    "id": "G13",
+    "n": 1,
+    "quotes": [
+     "Don Chuy siempre pide cinco con todo y sin cebolla, y se queja igual."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "marisol-ceramista",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F2",
+    "n": 1,
+    "quotes": [
+     "What colour would you like for a clay cup?"
+    ]
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 1,
+    "quotes": [
+     "Oh, sorry, I think I left a kiln on... I can't remember!"
+    ]
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Come back next week and *I'll show you how to make* a little cup."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 1,
+    "quotes": [
+     "Oh, sorry, I think I left a kiln on... I can't remember!"
+    ]
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 2,
+    "quotes": [
+     "chuecos",
+     "regios"
+    ]
+   },
+   {
+    "id": "G13",
+    "n": 1,
+    "quotes": [
+     "From the studio you can see the *Cerro de la Silla*, it's gorgeous!"
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "nacho-taquero",
+  "counts": [
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Vuelve mañana y te hago una salsa nueva para probar."
+    ]
+   },
+   {
+    "id": "G12",
+    "n": 3,
+    "quotes": [
+     "¡Quihubo!",
+     "Tengo pastor, bistec, suadero y *tripa*, güero.",
+     "¡Va, compa! Mañana te espero con la salsa lista."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "victor-jubilado",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 1,
+    "quotes": [
+     "¿vienes a platicar otra vez?"
+    ]
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Mañana te cuento de los *murales de Orozco*; ¿vienes a platicar otra vez?"
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 1,
+    "quotes": [
+     "¡Muy bien dicho! Es *vieja pero fuerte*, como yo."
+    ]
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 1,
+    "quotes": [
+     "Este parque lleva el nombre de Benito Juárez, un presidente muy importante."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "simone-pieri",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 1,
+    "quotes": [
+     "Allora, ci vediamo *presto* qui da Simone?"
+    ]
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Torna all'osteria quando vuoi, abbiamo sempre *un vino nuovo* da raccontare. (Come back to the osteria whenever you like, we always have *a new wine* to tell about.) Ti faccio provare *il vin santo* con i biscotti, buono a fine cena."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 3,
+    "quotes": [
+     "Ma la mia zuppa preferita è *la zuppa di farro*, della Garfagnana.",
+     "Io, dopo il lavoro, vado in piazza dell'Anfiteatro per *un caffè*.",
+     "Ci sono sette lecci, *piccoli e antichi*, dentro un giardino in alto."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "vittorio-brunelli",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Torni al Mugolone, e le faccio assaggiare un vino speciale."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "efrain-zocalo-de-puebla",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F2",
+    "n": 2,
+    "quotes": [
+     "¿Qué le parece a usted la Catedral desde aquí?",
+     "¿Qué tal le quedó el zapato?"
+    ]
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 1,
+    "quotes": [
+     "Mi abuelo también fue bolero y me enseñó el oficio de niño."
+    ]
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Venga otro día y le cuento el chisme del Portal de Hidalgo."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 1,
+    "quotes": [
+     "Gracias, joven, cincuenta años de práctica, ja, ja."
+    ]
+   },
+   {
+    "id": "G9",
+    "n": 1,
+    "quotes": [
+     "Primero le pongo la grasa y después le saco brillo con el trapo."
+    ]
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 1,
+    "quotes": [
+     "son cuarenta pesos"
+    ]
+   },
+   {
+    "id": "G12",
+    "n": 1,
+    "quotes": [
+     "Ahorita le pongo el otro zapato, no se mueva mucho."
+    ]
+   },
+   {
+    "id": "G13",
+    "n": 3,
+    "quotes": [
+     "la empezaron hace casi cuatrocientos cincuenta años",
+     "una hierba que se llama pápalo",
+     "el chisme del Portal de Hidalgo"
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "estela-chiles-mercado-hidalgo",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Vuelva el sábado, que hago *mole fresco* y se lo dejo probar."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 3,
+    "quotes": [
+     "¡Buenos días, pásele, pásele!",
+     "Yo les doy un poquito más, como *la ñapa*.",
+     "Arroz, tortillas y *pollo o guajolote*."
+    ]
+   },
+   {
+    "id": "G13",
+    "n": 1,
+    "quotes": [
+     "Aquí en Tijuana también comemos mucho *pescado y mariscos*."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "beatrice-storica",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "A settembre torna il festival: vieni a *Mantova* e ti faccio vedere gli incontri più belli."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 4,
+    "quotes": [
+     "Palazzo Te fu costruito da *Giulio Romano* per la famiglia Gonzaga, nel Cinquecento.",
+     "Sono formati dal fiume Mincio, e d'estate sono pieni di fiori di loto.",
+     "Mantova è piccola, e ha una grande storia di *poeti*: qui nacque Virgilio."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "sofia-libraia",
+  "counts": [
+   {
+    "id": "F9",
+    "n": 1,
+    "quotes": [
+     "Adesso devo servire un altro cliente, ma è stato un piacere parlare con te."
+    ]
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Torna *sabato* per la presentazione: ti consiglio un libro perfetto!"
+    ]
+   },
+   {
+    "id": "G10",
+    "n": 1,
+    "quotes": [
+     "Secondo te, perché è *importante* scrivere nella lingua del popolo?"
+    ]
+   },
+   {
+    "id": "G13",
+    "n": 4,
+    "quotes": [
+     "Firenze è la città di *Dante*, e qui in libreria lui è sempre presente.",
+     "Dentro ci sono la ribollita, la pappa al pomodoro e la bistecca alla fiorentina.",
+     "Ogni mattina apro la libreria alle *nove e mezza*."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "francesca-vitale",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 1,
+    "quotes": [
+     "Verrete a provarle con una brioche calda?"
+    ]
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 1,
+    "quotes": [
+     "Adesso devo tornare in sala, ma è stato un piacere parlare con voi. Tornate presto: a luglio facciamo le granite con i gelsi neri appena colti."
+    ]
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Tornate presto: a luglio facciamo le granite con i gelsi neri appena colti."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 2,
+    "quotes": [
+     "Siamo qui, vicino al Politeama, dal 1860.",
+     "la famiglia Spinnato è qui da quattro generazioni"
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "rosaria-mozzarella",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 1,
+    "quotes": [
+     "Ci vediamo domani, allora?"
+    ]
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 1,
+    "quotes": [
+     "Grazie della visita! Per oggi basta: devo *servire i clienti*. Torna domani mattina: domani faccio la *treccia*, e ti insegno come si fa!"
+    ]
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 1,
+    "quotes": [
+     "Non lo so. Me lo dice lei?"
+    ]
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Torna domani mattina: domani faccio la *treccia*, e ti insegno come si fa!"
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 1,
+    "quotes": [
+     "da noi si dice *'a mozzarella è 'na cosa seria*"
+    ]
+   },
+   {
+    "id": "G13",
+    "n": 1,
+    "quotes": [
+     "Questa mozzarella è stata fatta *stamattina alle cinque*."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "lucia-greco",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 1,
+    "quotes": [
+     "Grazie Lucia, *a presto* e buon lavoro!"
+    ]
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Tornate presto al Metastasio, perché in autunno cambio tutto il *menù* con funghi e zucca."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 2,
+    "quotes": [
+     "Per esempio un grillo o un catarratto, freschi e profumati.",
+     "Bravissimi, *i pistacchi* di Bronte sono i migliori, verdi e profumati."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "francesca-verdura",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Torni domani: arrivano le prime fragole e le ciliegie di stagione."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 2,
+    "quotes": [
+     "Guardi questi pomodori: sono di Pachino, dolci e profumati.",
+     "Il nome viene da un'opera di Bellini, di Catania."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "marcello-artigiano",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Quando vuoi, torna alla *Scuola del Cuoio*: il giovedì i ragazzi tagliano il cuoio nuovo."
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 1,
+    "quotes": [
+     "Secondo te, perché il tempo è così importante?"
+    ]
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 4,
+    "quotes": [
+     "Le concerie sono lungo il fiume Arno, da secoli.",
+     "A Firenze il cuoio si vende anche al *Mercato di San Lorenzo*.",
+     "Dopo la guerra, i frati francescani hanno aperto la scuola per aiutare gli *orfani*."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ },
+ {
+  "id": "marietta-pellegrino",
+  "counts": [
+   {
+    "id": "F1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F2",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F6",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F9",
+    "n": 1,
+    "quotes": [
+     "Che bella chiacchierata! Adesso devo tornare in cucina. (What a lovely chat! Now I have to go back to the kitchen.) Domani preparo le *orecchiette* con il sugo di pomodoro fresco. (Tomorrow I'm making *orecchiette* with fresh tomato sauce.) Torna a trovarmi, e ti faccio vedere come si fa il sugo!"
+    ]
+   },
+   {
+    "id": "F10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F13",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F14",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F15",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F16",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F17",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F18",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "F19",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G1",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G2",
+    "n": 1,
+    "quotes": [
+     "Mia nonna faceva così, e la nonna di mia nonna."
+    ]
+   },
+   {
+    "id": "G3",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G4",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G5",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G6",
+    "n": 1,
+    "quotes": [
+     "Torna a trovarmi, e ti faccio vedere come si fa il sugo!"
+    ]
+   },
+   {
+    "id": "G7",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G8",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G9",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G10",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G11",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G12",
+    "n": 0,
+    "quotes": []
+   },
+   {
+    "id": "G13",
+    "n": 1,
+    "quotes": [
+     "Da noi a Lecce c'è il pasticciotto, un dolce con la crema."
+    ]
+   },
+   {
+    "id": "G14",
+    "n": 0,
+    "quotes": []
+   }
+  ]
+ }
+]

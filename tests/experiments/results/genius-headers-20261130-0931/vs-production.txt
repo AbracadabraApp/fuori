@@ -1,0 +1,51 @@
+Share of visits with each entry: production (39 real visits) vs App Tree (20 trees, step 3)
+
+FAULTS
+100% →  35%  F1 Closed yes/no questions that stall the talk
+              "¿Regresa pronto a la plaza?" · "¿Vienes a practicar conmigo?"
+ 72% →  20%  F2 Do-you-like-it polling on trivia
+              "¿Qué instrumento le gusta más para un bolero?" · "¿Qué sabor de postre buscarías después de tanto taco?"
+  5% →   0%  F3 Learner's request deflected or ignored
+ 10% →   0%  F4 Vague cultural content
+  0% →   0%  F5 Offers pushed again after a decline
+ 13% →   0%  F6 Character loops on one stock detail within a visit
+  3% →   0%  F7 Revisit replays the earlier visit as if new
+ 10% →   0%  F8 Abrupt farewell mid-scene
+ 41% →  25%  F9 Farewell is the same template everywhere
+              "Oh, sorry, I think I left a kiln on... I can't remember!" · "Adesso devo servire un altro cliente, ma è stato un piacere parlare con te."
+  5% →   0%  F10 No sense of arc or end
+ 10% →   0%  F11 Character builds facts from garbled input
+ 26% →   0%  F12 Offered answers are one generic template
+ 28% →  15%  F13 Offered answers with placeholders, odd fits or register clashes
+              "Algo de coco, creo que sí." · "Non lo so. Me lo dice lei?"
+ 44% →   0%  F14 Reflexive approval of the learner's like
+ 10% →   0%  F15 Season or date slips
+  0% →   0%  F16 Church scenes funnel into a candle offer
+  8% →   5%  F17 Promised sound or action never arrives
+              "¡Con mucho gusto! Este se llama *El Caballo Blanco*."
+ 31% →   0%  F18 Garbled bilingual splices and duplicated glosses
+  3% →   0%  F19 Idiom wedged in out of nowhere
+
+GOLD
+ 23% →   0%  G1 Guess-the-idiom mini game
+ 23% →  15%  G2 Character with a personal memory or family stake
+              "Mi abuelo me enseñó a cortar la carne con paciencia, no con prisa." · "Mi abuelo también fue bolero y me enseñó el oficio de niño."
+ 13% →   0%  G3 Culture taught through the reason behind it
+  8% →   0%  G4 Character adapts when the learner complains about the conversation
+ 15% →   0%  G5 Character uses what the learner reveals about themselves
+ 59% →  95%  G6 Specific, routine-based invitation to return
+              "El próximo domingo viene el trío a tocar boleros." · "Vuelve el jueves y te enseño *el paso básico* del danzón."
+ 28% →   0%  G7 Clear, usable language help on request
+  8% →  30%  G8 Wry personality and humor
+              "Es de colección, no la vendo, solo la presumo." · "Aquí nadie baila danzón en tenis."
+ 33% →   5%  G9 Character performs the activity during the talk
+              "Primero le pongo la grasa y después le saco brillo con el trapo."
+  5% →  15%  G10 Open why/opinion question that invites a real sentence
+              "¿Por qué crees que se baila tan despacio?" · "Secondo te, perché è *importante* scrivere nella lingua del popolo?"
+ 13% →   5%  G11 Real-life practicalities of the place
+              "son cuarenta pesos"
+ 15% →  30%  G12 Regional voice and slang
+              "Ahorita te la sirvo." · "chuecos"
+ 49% →  90%  G13 Concrete names, numbers and landmarks
+              "Esta cantina es muy antigua, de hace más de cien años." · "Fue un obispo que llegó hace casi quinientos años"
+  8% →   0%  G14 Character remembers the learner as a regular
