@@ -1112,6 +1112,7 @@ Arm A: production (`live`, 35a8e48: the old Close note after the 10th reply, "â€
 - **Free character prompt**: Production with the frame paragraph in and the shapes out (`~/fuori-frame`, branch `frame-trial`). Josh stopped it 2026-11-29 ("Stop this direction"); discarded.
 
 **Test prompts** (only to run a look; none could ship)
+- **App2** (Josh's text, 2026-11-29; not run): a rewrite of the App prompt in his words, set in Mexico, adds that the character has a background and the learner is curious, and puts the question sentence ("not just answer 1 word questions") in the first paragraph. The first message is the here header and "Level N." with no test line. Script: `tests/experiments/levels-app2.mts` (run with `COUNTRY=es-mx`, `PLACES` required).
 - **App visit**: "Write the whole conversation, 6 to 8 turns, the character's and the learner's" added to the App prompt so one call returns a whole conversation (`levels-visit3.mts`).
 - **Level asks**: plain questions to the model about what each level needs, and for an example conversation (`levels-ask`, `-teach`, `-simple`, `-example`). Findings only; the model's example conversations were generic tourist-guide scenes with an always-fluent learner.
 - Discarded: the simulated learner and its turn-by-turn visit (`levels-visit`, `levels-visit2`); its prompt was written by Claude and led the model to invent a tourist, so its results are not used.
