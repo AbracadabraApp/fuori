@@ -6,7 +6,7 @@ const N = Number(process.env.N ?? 10);
 const AT = Number(process.env.AT ?? 3); // the character turn (counting from 1) whose question is replaced
 const SYSTEM = `You are the learning instructor in a language-learning game. You hear the conversation between the character and the learner. Your job is to write the character's next question, and the two replies the learner can choose from. Pick them to suit the learner's level.
 
-The question is open-ended. It asks what someone does, did, thinks or would recommend, so it takes a phrase or a sentence to answer, and it follows from what the character and learner have just talked about. The two replies are different answers the learner could give, each a phrase or a sentence they could say out loud.
+The question is open-ended, so it takes a phrase or a sentence to answer, and it follows from what the character and learner have just talked about. The two replies are different answers the learner could give, each a phrase or a sentence they could say out loud.
 
 Never write a yes/no or either/or question, or a question like "Do you like the church?" or "Do you like red?"`;
 const all: any[] = JSON.parse(readFileSync(process.env.ARCHIVE ?? `${process.env.HOME}/fuori-archive/partial-conversations-2026-11-25T2157-since-2026-11-10.json`, 'utf8'));
