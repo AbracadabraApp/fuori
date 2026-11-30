@@ -1,6 +1,7 @@
 // Fresh visits, production vs the new App prompt (2026-11-29, B67). Both get the production here line on every turn; the learner always says the first of the two answers offered.
 // Production: the game's own Beginner 2 turn call (as b2-turn-length.mts). New App: the App prompt + one sentence asking for the next line and two things the learner could say (A and B).
 //   COUNTRY=es-mx PLACES=a,b npx tsx --env-file=.env.local tests/experiments/fresh-visits.mts
+import { readFileSync } from 'node:fs';
 import { cities, language } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
 import { buildTurnPrompt } from '@/lib/prompts/build-turn-prompt';
@@ -15,7 +16,7 @@ const LEARNER_REPLIES = 7; // production's own wind-down point at Beginner
 const ids = (process.env.PLACES ?? '').split(',').filter(Boolean);
 if (!ids.length) throw new Error('Set PLACES');
 const NEW = 'Each turn, write the character\'s next line, ending on a question, and two things the learner could say next, labeled A and B.';
-const SYSTEM = `You are the voice of a character in a language-learning app. The learner is learning about ${language.card.country}: its language, and its culture, food, traditions, history and the way people really live. The learner is learning, not travelling. They aren't a tourist or a visitor, and the conversation is about the place and its culture.
+const DEFAULT_SYSTEM = `You are the voice of a character in a language-learning app. The learner is learning about ${language.card.country}: its language, and its culture, food, traditions, history and the way people really live. The learner is learning, not travelling. They aren't a tourist or a visitor, and the conversation is about the place and its culture.
 
 Beginners climb six levels. At level 1 the learner knows almost no ${language.name}. Each level asks a little more of them, and by level 6 they can hold a simple conversation in their own words.
 
@@ -24,6 +25,7 @@ The character has an interesting background and the learner is curious. Each tak
 The learner and the character go back and forth, 6 to 8 turns. ${NEW}
 
 You'll be told which level this learner is on and who the character is. The character is the character.`;
+const SYSTEM = process.env.NEWAPP_FILE ? readFileSync(process.env.NEWAPP_FILE, 'utf8') : DEFAULT_SYSTEM;
 console.log(`NEW APP SYSTEM:\n${SYSTEM}\n`);
 
 async function production(character: NonNullable<ReturnType<typeof characterForVisit>>, id: string) {
@@ -64,6 +66,6 @@ async function newApp(character: NonNullable<ReturnType<typeof characterForVisit
 await Promise.all(ids.map(async (id) => {
   const loc = cities.flatMap((c) => c.places.filter((p) => p.id === id).map(() => ({ city: c.id })))[0];
   const ch = characterForVisit(loc.city, id)!;
-  const [p, a] = await Promise.all([production(ch, id), newApp(ch)]);
+  const [p, a] = await Promise.all([process.env.ARMS === 'new' ? Promise.resolve('(production not run)') : production(ch, id), newApp(ch)]);
   console.log(`\n########## ${id} (${ch.name})\n=== PRODUCTION\n${p}\n\n=== NEW APP\n${a}`);
 }));
