@@ -1,0 +1,534 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 0,
+     "quote": "¡Buenos días! Soy Lalo, *pescador*. Hoy tengo huachinango y jaiba."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿A qué hora salgo, a las cuatro o a las diez?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "¿Qué pescado quieres ver primero?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Mucha gente va al malecón por la tarde."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "¡Salsa! Aquí en Veracruz nos gusta el picante."
+    },
+    {
+     "goal": "where",
+     "met": false,
+     "count": 0,
+     "quote": "Hoy tengo huachinango y jaiba."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Mi mamá siempre pone limón y un poco de sal."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Salsa, por favor."
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Mira, aquí se trabaja según los vientos, y cuando llega un norte, *no se sale al mar*, así de simple."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿tú dónde la pondrías?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "¿tú cómo le harías para decidir si hay riesgo?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí en el muelle siempre digo que el que madruga ve primero lo mejor del mar"
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "En Veracruz lo preparamos a la veracruzana, con jitomate, aceitunas, alcaparras y chiles güeros"
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí en Boca del Río, donde el río Jamapa se junta con el mar, salimos de madrugada"
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Vente otro día temprano y te enseño a tirar la red"
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Yo la pondría cerca de la barra, donde se junta el río con el mar."
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 0,
+     "quote": "Hola, soy Renata. Trabajo en el Palacio Nacional. Yo *restauro* los murales de Diego Rivera. Hoy limpio una pared muy grande."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿Qué uso para limpiar, agua o un pincel suave?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "¿Qué compro en la calle, unos tacos o un tamal?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Mi mamá vive cerca, en el Centro Histórico."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Es una comida muy vieja, de antes de los españoles."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Hola, soy Renata. Trabajo en el Palacio Nacional."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Yo limpio con mucho cuidado, centímetro por centímetro."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Usa un pincel suave."
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Ya casi es hora del ensayo y el público llega pronto."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿Cuál debo cantar al final: una alegre o una triste?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "¿Por qué creen que la gente tiene costumbres antes de cantar?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí, en Boca del Río, venía a descansar y a escribir sus canciones."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "El bolero es una canción lenta y romántica, y aquí en Veracruz es como una oración."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "¡Bienvenido a la Casa Museo de Agustín Lara!"
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Mi maestro, don Efraín, me decía: «Lorena, no cantes la letra, ¡*vívela*!»"
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Creo que cantas «Solamente una vez»."
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 0,
+     "quote": "Buenas tardes. Soy Mariano, y soy *mayordomo* del templo de San Juan Chamula. Eso quiere decir que cuido las velas, las flores y los santos durante todo un año de servicio. Ahorita estoy poniendo las velas en el suelo, porque aquí dentro no hay bancas. Los pisos de pino están cubiertos de agujas verdes"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "Me ves cargando este bastón de mando, ¿verdad?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "¿Qué le diría usted a Pedro sobre este trabajo?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Para nosotros, cada santo está vivo, y una foto sería como robarle algo."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí el rezo es una conversación entre cada persona y su santo."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Soy Mariano, y soy *mayordomo* del templo de San Juan Chamula."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Otra cosa que debes saber: aquí dentro no se permite tomar fotos."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Tal vez es una ofrenda para pedir algo."
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 0,
+     "quote": "Buongiorno! Io sono Isabella. Sono *una botanica* e lavoro qui. Questo è l'orto botanico, un parco di piante."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Il cartello è di legno o di metallo?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "Quanti anni ha la palma, secondo te?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Qui a Napoli fa *caldo*."
+    },
+    {
+     "goal": "culture",
+     "met": false,
+     "count": 0,
+     "quote": "Qui ogni pianta ha un *nome*. Il nome è scritto su un piccolo cartello."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Questo è l'orto botanico, un parco di piante."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Le piante vecchie sono come i nonni: sanno tante cose."
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Ha venti anni."
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 0,
+     "quote": "Ciao! Io sono Diego e guido il tram *numero 15*. Oggi parto da Piazza Castello, in centro a Torino. Qui vicino c'è Palazzo Madama, ma io guardo sempre i binari!"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Cosa pensi che ordini Giulia di solito: un caffè o un cioccolato caldo?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "Tu come ti chiami, e di dove sei?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Io suono il campanello ogni volta che passo davanti al Teatro Regio."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Il *bicerin* è la nostra bevanda: caffè, cioccolato e crema di latte, in un bicchiere piccolo."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Oggi parto da Piazza Castello, in centro a Torino."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Se torni a Piazza Castello, cerca il tram *numero 15* e suona il campanello con me."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Penso un cioccolato caldo, è tipico di Torino."
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Una cosa curiosa: Matera è stata *capitale europea della cultura* nel 2019."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "secondo te, quale devo scegliere, un romanzo o un libro di storia?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "secondo te, quale è meglio, una con tante fotografie o una con tante storie?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Mia nonna Lucia, per esempio, è nata nel Caveoso, in una casa che era per metà una grotta."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Quasi tutti parlano di questa città, perché da noi la gente ha vissuto nelle grotte fino agli anni Cinquanta."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "questa è la mia libreria, qui a Matera, vicino ai Sassi."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Ti aspetto di nuovo in libreria: ti faccio vedere il romanzo sui Sassi"
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Quella con le storie, così capisci davvero il posto."
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 0,
+     "quote": "Mio nonno ha messo questo banco di marmo, ed è ancora qui."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Dove si mette la tazzina vuota: sul banco o sul piattino?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "Secondo lei, quando la mangiano i napoletani: la mattina o la sera?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Il mio bar è nel centro storico, e ha cento anni."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "A Napoli c'è una tradizione: il *caffè sospeso*."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Il mio bar lo fa ancora, ma chi ne ha bisogno: un uomo o una signora?"
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Torni domani mattina, e preparo una sfogliatella calda per lei."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Forse un uomo senza lavoro."
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 0,
+     "quote": "Ieri sera mio cugino Besnik mi ha aiutato in sala, ma oggi *sono da solo* con quindici tavoli."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "Quando sei pronto, *ci vediamo presto*, va bene?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "A quel signore *manca solo un consiglio*: *che dolce gli porto*, il tiramisù o la panna cotta?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "L'università La Sapienza è qui vicino, e questo quartiere vive di loro."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "A Roma si usa il guanciale, la guancia del maiale, mai la pancetta: i romani si offendono!"
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Siamo a San Lorenzo, un quartiere di Roma pieno di studenti, e stasera il locale è già pieno."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Se passi da San Lorenzo, vieni a *Trattoria Mario* e chiedi di Ardit: ti faccio provare il tiramisù di Lucia."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Consiglio il bianco, è fresco e leggero."
+    }
+   ]
+  }
+ ]
+}

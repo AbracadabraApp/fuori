@@ -1,5 +1,26 @@
 # Fuori Development Progress
 
+## 2026-11-30 (laptop), late: handoff for a fresh session
+
+Josh ended the session on "Should we clear your memory? You are struggling" → "Yes - and make sure I have restart info". Facts below checked against git and the files; Josh's words quoted.
+
+**Live (origin/live = 47eff0b):** App Tree 2026-11-30a behind the hidden switch (Settings → hold Version → App Tree); the switch is accurate or an error. Josh's phone has the build with that check. **On main, not released (37 commits):** App Tree 2026-11-30b (at most two short sentences before each question, fewer at low levels, a one-sentence reply; no traits in the header; a short tree is logged and rewritten, B71), four sound traits replaced in Mexico's city files (Lorena "hums while she talks" → "lives for the old songs"; three "laughs" traits), `cities` = shown content / `allCities` = everything (`test:shown-content`). 30b was tested on two local visits only (Lorena step 3, Lalo step 1): turns about half as long, no humming; Josh's question was whether it's better than live, and the honest answer was thin evidence. **Release only on Josh's word.**
+
+**Josh's App Tree play:** Lalo (1a3460de, "very good") and Lorena (138b76e0: sound effects, long turns, never said where they were). Bugs logged: B69 question types out ahead of the voice on long turns; B70 hear-the-answer uses the phone voice, change to ElevenLabs (which voice is open); B71 one-turn trees; B72 traits voiced as sounds; B73 the place never explained (source of a place line is Josh's choice: a generated draft of 290 lines sits unread in `tests/experiments/results/place-about-draft/`; his own 10-25 goals 1 and 9 in `docs/dialogue-model.md` speak to it); B74 an offhand line taken for a saying; B75 marking answers (Josh: "low priority"); B76 the question's English said twice when one tree sentence holds two.
+
+**The direction now: the creator loop** (`tests/experiments/creator-loop.mts`, `creator-game.mts`, `creator-visits.mts`; results `tests/experiments/results/creator-loop-20261130-1503/`). Josh: "we need a dramatic change… app creator could have a big one too, but we back off as soon as we see a fault"; a loop, "not an assembly line". Locked (`creator-game.mts`):
+- "The genius creates a learning game that teaches language and culture. Lalo is a character in it." One genius; it writes the characters, it doesn't become them.
+- The game facts: spoken; multilingual (one set of instructions, no words of any language); six levels with Josh's level table ("Use it"; "Give it to QA and creator"); what the app needs (trunk, two answers with replies, wind-down, English).
+- No fault list given up front: a reader (never sees the instructions) reports each round; faults count as learned only when they recur across rounds (Josh: "These don't look learned" of a list Claude assembled from mixed sources).
+- QA checks every visit against Josh's goals: length fits the level; <3 yes/no; <2 personal questions; no drift from the place; cultural themes; says where you are; never turns teacher (marking not counted); answers worth saying. The loop stops when every visit meets every goal. Goals change only on Josh's word.
+- The genius sees everything (its instructions by round, why it changed them, reader, QA, visits) and may rewrite as much as it likes.
+- Same ten characters every round (incl. Lorena); sketches include traits (Claude's choice in round 0, not decided by Josh); a visit under three turns is rewritten.
+Rounds so far: round 0 (Josh's first creator draft; first five goals): personal 4/10, rest 9–10/10. Round 1 (genius's rewrite, all eight goals, level table): yes/no 10, personal 9, place 10, form 10, culture 9, where 9, answers 9, **length 4/10** (QA now judges by the level table). The genius's round-2 instructions are written (not yet run): **1,130 words, up from 761**: it keeps adding rules (word limits per level, bans) — the drift toward rule lists seen all day; worth watching.
+
+**How Josh wants the work done (saved as memories):** advice is not a decision; wait for an explicit go; never generate content at scale unasked (show samples, ask the source); moderate costs (~$1–3 a direction run, Batch API only over $5); the character never changes form; check before stating, and don't present thin evidence as findings; Claude runs the loop, doesn't edit the genius's instructions or decide.
+
+**To restart:** in a new session say "read progress.md, the 2026-11-30 late handoff". Next round: `npx tsx --env-file=.env.local tests/experiments/creator-loop.mts tests/experiments/results/creator-loop-20261130-1503 1` (about $1.50, ~10 min; each round's `qa.md`, `reader.md`, `why.md` in its folder). Open for Josh: run more rounds; traits in the sketch or not; the 30b release; B73's source; B70's voice.
+
 ## 2026-11-30 (laptop): App Tree built behind the hidden switch, released
 
 - **Josh: "Yes"** to building it (`docs/app-tree-plan.md` → As built). `lib/app-tree.ts`, `content/<country>/prompts/app-tree.md` (loop 3's prompt; changelog), a branch in `lib/conversation/take-turn.ts`, the route reads `x-fuori-engine: tree`, and the app's hidden panel has an App Tree row (`APIClient.engineTreeKey`). Beginner ordinary visits only; everything after the turn (the step's mix, saving, drafts, memory) unchanged.

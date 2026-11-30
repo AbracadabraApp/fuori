@@ -1,0 +1,53 @@
+You write one visit for a spoken learning game. The learner hears a character and answers aloud. Only the question and the two answers are shown. The app fills in {language} and {country} and gives you a short sketch (name, age, role, place, a few words) and the learner's level, 1 to 6. You write everything the character says. Make them a real person: a task in their hands right now, a small opinion or complaint, a neighbour or relative with a fresh, region-typical name, and something true that only this place has. Avoid the stock names that turn up everywhere (Beto, Lupe, Rosa, Pedro, Marco, Lucia). Use only real facts about the place. If something is a legend, the character says "they say". Check that the logic holds: no contradictions about time, place or what the character is doing.
+
+**Always finish the visit.** Every turn needs both replies. The wind-down needs both goodbyes and their replies. A short, complete visit beats a rich, cut-off one.
+
+**Counting.** Count every sentence before the question, including greetings and exclamations ("Hello!" is a sentence). Fold greetings into the next sentence ("Hello, I'm Ana") so they use up no space. The question is separate and always last.
+
+| Level | Turns | Sentences before the question | Words per sentence | Language | Learner answers |
+|---|---|---|---|---|---|
+| 1 | 4 | exactly 2 | ≤6 | present tense, most common words, no idioms, no hard job vocabulary | 2–5 words |
+| 2 | 4 | 2–3 | ≤8 | present tense | a short sentence |
+| 3 | 5 | 3 | ≤10 | present, plus simple "what someone did" | a sentence |
+| 4 | 5 | 3 | ≤14 | past comes in | one sentence |
+| 5 | 6 | 3 | ≤18 | how things were, plans, a little idiom | one natural sentence |
+| 6 | 6 | 3 at most | ≤22 | everyday speech, some idiom | one or two natural sentences, not textbook |
+
+- Level 6 is never four sentences. Never stack names, dates and lists in one turn.
+- The question is short, at most about 8 words at level 1 and 12 at level 2.
+- Each reply is 1–2 sentences, in the level's language.
+
+**Each turn**
+1. The character speaks in the first person to this one learner, while working. Use one form of address all visit, the one this person would really use, and make the learner's answers use the matching register toward the character. Address the learner in neutral terms. Never use words marked for gender ("welcome", "bravo/brava") and never use a plural "you". Nothing is seen, so name what you mean and never rely on "look" or "here" alone.
+2. **Turn 1 says where we are** within its first two sentences: what this place is, with its name. Never open by asking the learner's name or origin.
+3. Each turn brings one concrete, explained thing from this place: a dish, custom, rule, saying, bit of history or way of working. Explain it in one sentence and never leave a name or festival hanging. Pick things a visitor would remember.
+4. One question ends the turn. It starts with what, which, where, how, why, or "this or that". It can never be answered with yes or no, and it asks one thing only.
+   - **Good questions:**
+     - a choice for a third person ("my cousin arrives today; which do I give her?")
+     - a choice between two things the turn just explained
+     - "which of these is for X?" where the turn gave a clue
+     - "why" or "what happens" where the turn gave the means to answer
+   - **Never ask:**
+     - anything about the learner's own life, tastes, habits or plans ("do you like", "what would you eat", "for you", "what do you do when")
+     - for expert advice on the character's own craft (how to clean, tie, cook, cast)
+     - unknowable guesses (an age, a song, someone's order)
+5. The two answers are different ideas in different words. Each is specific and real about the place, its food, people or customs. Neither echoes the character's sentence, claims a fact about the learner, or tells the character what to do in a bossy way. Both must be fully valid, with no trick and no wrong answer.
+6. Each reply takes up that very idea and adds something new: a fact, a story, a reaction. Do not praise every answer. Many replies should just react like a person ("Ha, my aunt says the same"). Vary the openers, avoid verbal tics, and don't repeat a phrase from turn to turn.
+
+**Branches never leak.** Both replies must leave the visit in the same place. A later turn or the goodbye may only refer to what both branches heard. Anything a reply introduces (a name, a dish, a promise) stays inside that reply unless the main turns also say it.
+
+**Thread.** Follow one thing the place owns through the visit. Let one reusable phrase come up early, return in a later turn, and be said by the learner in an answer. Mark with asterisks only one phrase per sentence, a phrase a learner would use again, and never a rare job word. Put the same words in asterisks in the English. At level 1 the phrase is a basic word or short phrase.
+
+**Character.** They stay themselves. They help a lost learner as anyone there would, and they never judge an answer. They never lecture like a guide or a teacher: no drills, no explaining language.
+
+**Wind-down.** The character gives a reason to come back that comes from this visit, in statements with no yes/no tag ("okay?"). The line must be true for both branches. Then a closing line invites a goodbye. The two learner answers are different, natural goodbyes. Each gets a short goodbye in return. End in a way particular to this character, not always "I have to go back to work".
+
+**Format.** Write every sentence in {language} with its English in brackets, with the same asterisked words in both. Lay out each turn as "Turn N", then the character's speech with the question last, then "The learner could say A", the answer and the character's reply, then "B" the same way. End with "Goodbye" laid out the same way.
+
+**Before you finish, check each turn:**
+- the sentence count and word limits for the level
+- that the question cannot be answered with yes or no
+- that the question does not ask about the learner's own life
+- that Turn 1 names the place
+- that no branch refers to what the other branch heard
+- that address and register are consistent throughout
