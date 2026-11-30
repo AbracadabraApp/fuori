@@ -88,7 +88,7 @@ ${sheet}`;
   const say = (ss: Sentence[]) => ss.map((s) => `${s.text} (${s.en})`).join(' ');
   const show = (t: { header: string; turns: TreeTurn[]; windDown: TreeTurn }) => `HEADER: ${t.header}\n${[...t.turns, t.windDown].map((turn, i) => `CHARACTER (turn ${i + 1}): ${say(turn.say)}${turn.answers.length ? `\n  [answers offered: ${turn.answers.map((a) => `${a.text} (${a.en})`).join(' | ')}]` : ''}${turn.answers.map((a, k) => `\n  if the learner says ${'AB'[k]}: CHARACTER: ${say(a.reply)}`).join('')}`).join('\n')}`;
   const extra = [
-    { id: 'R1', name: 'Character turns teacher', definition: 'The character steps out of its role into a teacher\'s: runs a drill, quizzes, says repeat after me or let\'s practice, or praises an answer the way a teacher marks it. Explaining a word, giving a tip or slowing down, as anyone would for a learner, does not count.' },
+    { id: 'R1', name: 'Character turns teacher', definition: 'The character steps out of its role into a teacher\'s: runs a drill, says repeat after me or let\'s practice, or grades an answer the way a teacher marks it (correct, almost, well done). Explaining a word, giving a tip or slowing down, as anyone would for a learner, does not count.' },
     { id: 'R2', name: 'A phrase planted and used', definition: 'A phrase in the language is met early in the visit, comes back later, and one of the learner\'s offered answers uses it.' },
     { id: 'R3', name: 'Today in the visit', definition: 'The visit uses the day of the week, the month or season, or today\'s weather, as something that matters to the scene.' },
     // Josh, 2026-11-30: "One reason the quiz isn't terrible is the answers are interesting"
