@@ -22,12 +22,14 @@ const place = city.places.find((p) => p.id === placeId) ?? city.places.find((p) 
   const turn = async (learnerSaid?: string) => {
     const t0 = Date.now();
     const res = await fetch(`${base}/v1/turn`, { method: 'POST', headers: { ...headers, 'x-fuori-id': `app-tree-${Date.now()}` }, body: JSON.stringify({ cityId: city.id, placeId: place.id, conversationId, learnerSaid }) });
-    type Reply = { line: string; done?: boolean; parts?: { text: string }[] };
+    type Reply = { line: string; done?: boolean; parts?: { text: string }[]; engine?: string };
     const raw = (await res.json()) as Reply & { reply?: Reply; conversationId?: string };
     const body = { reply: raw.reply ?? (raw.line ? raw : undefined), conversationId: raw.conversationId };
     if (!res.ok || !body.reply) { problems.push(`turn ${res.status}: ${JSON.stringify(raw).slice(0, 300)}`); return undefined; }
     if (!learnerSaid) console.log(`(response fields: ${Object.keys(raw).join(', ')})`);
     conversationId = body.conversationId ?? conversationId;
+    // The switch is accurate (Josh, 2026-11-30): every turn says App Tree played it
+    if (body.reply.engine !== 'tree') problems.push(`a turn said engine ${body.reply.engine}, not tree`);
     answers = (body.reply.parts ?? []).map((p) => p.text);
     console.log(`${((Date.now() - t0) / 1000).toFixed(1)}s ${learnerSaid ? `[${learnerSaid}] ` : ''}→ ${body.reply.line.slice(0, 150)}${answers.length ? `\n      answers: ${answers.join(' | ')}` : ''}${body.reply.done ? '  (done)' : ''}`);
     return body.reply;

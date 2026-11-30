@@ -150,6 +150,20 @@ public actor APIClient {
         /// This turn as the server played it, for the debug panel
         /// (Settings → Developer). Nil from servers before 2026-11-15
         public var debug: TurnDebug? = nil
+        /// What played the turn, when the hidden App Tree switch asked for it: "tree" or "production".
+        /// Nil when the switch is off, and from a server that doesn't know the switch
+        public var engine: String? = nil
+    }
+
+    /// The App Tree switch is accurate or it's an error (Josh, 2026-11-30): with the switch on, an ordinary visit's
+    /// turn that App Tree didn't play stops the visit instead of playing production unannounced. The welcome and
+    /// lessons aren't App Tree's, so they play as they are
+    public static func engineMismatch(_ reply: TurnReply, treeOn: Bool, ordinaryVisit: Bool) -> APIError? {
+        guard treeOn, ordinaryVisit, reply.engine != "tree" else { return nil }
+        let why = reply.engine == nil
+            ? "App Tree is on, but the server doesn't have it."
+            : "App Tree is on, but it plays only Beginner visits."
+        return APIError(code: .badRequest, message: "\(why) Turn it off in Settings to play this visit.", retryable: false)
     }
 
     /// What the debug panel shows about a turn: the level and step it was
@@ -232,7 +246,12 @@ public actor APIClient {
         for try await line in bytes.lines {
             switch try TurnStreamEvent.parse(line) {
             case .first(let first, let parts): onFirst(first, parts)
-            case .reply(let reply): return reply
+            case .reply(let reply):
+                if var error = Self.engineMismatch(reply, treeOn: UserDefaults.standard.bool(forKey: Self.engineTreeKey), ordinaryVisit: welcome != true && lesson == nil) {
+                    error.requestId = requestId
+                    throw error
+                }
+                return reply
             case .error(var error):
                 error.requestId = requestId
                 throw error

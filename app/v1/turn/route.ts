@@ -1,7 +1,7 @@
 /**
  * POST /v1/turn
  *   { cityId, placeId, tripTo?, conversationId?, learnerSaid?, speed? }
- *   → { line, en, conversationId, promptVersion, replies, stage }
+ *   → { line, en, conversationId, promptVersion, replies, stage, engine? }  (engine: only when x-fuori-engine asked for one, what played)
  *
  * Without conversationId: the character's opening line, and a new
  * conversation. With it: the learner's line (learnerSaid) and the reply. The
@@ -275,7 +275,7 @@ export async function POST(request: Request) {
         if (result.memory) headers['x-memory'] = `${result.memory.visits} visits, ${result.memory.notes.length} notes`;
         if (result.isTutor) headers['x-study-file'] = `${result.memory?.notes.length ?? 0} lines, ${result.memory?.visits ?? 0} lessons`;
         return {
-          body: { ...result.reply, conversationId: result.conversationId, promptVersion: result.promptVersion, replies, stage, ...(result.debug ? { debug: result.debug } : {}) },
+          body: { ...result.reply, conversationId: result.conversationId, promptVersion: result.promptVersion, replies, stage, ...(result.debug ? { debug: result.debug } : {}), ...(result.engine ? { engine: result.engine } : {}) },
           headers,
           ...(draft ? { after: (saidNow?: string, replyMs?: number) => { result.commit?.(saidNow, replyMs); learnAhead(saidNow); } } : {}),
         };

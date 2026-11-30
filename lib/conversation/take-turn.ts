@@ -115,6 +115,8 @@ export interface TakeTurnResult {
   debug?: TurnDebug;
   /** Only for a deferred save: saves the exchange (once), with the learner's own words when given, and what they waited for the reply (replyMs) when given */
   commit?: (learnerSaid?: string, replyMs?: number) => void;
+  /** Only when the app's switch asked for App Tree (engine 'tree'): what played this turn, so the app can tell when it didn't */
+  engine?: 'tree' | 'production';
 }
 
 export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
@@ -227,6 +229,8 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
   const turnSeed = seedOf(`${conversationId ?? `${learnerId ?? ''}:${character.id}`}:${npcTurns}`);
   const assemble = (text: string, partial: boolean) => (setting ? saySentences(text, setting, turnSeed, partial) : assemblePieces(text, partial));
   if (setup) p.onAssemble?.(assemble);
+  // Set when App Tree plays this turn: the switch reports what really played (Josh, 2026-11-30: "The switch should be accurate or give an error")
+  let treePlayed = false;
 
   // A lesson (lib/lesson.ts): every part in the Beginner format with its brief, Magda included;
   // the Intermediate lessons in the speaking mode, the character prompt with its brief
@@ -254,6 +258,7 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
       // back as production's raw reply, said at the step and saved like every other turn
       // Its first sentences go to the early voice as they're written, the way runTurn's stream does: a JSON line still open
       await treeTurn({ learnerId, character, transcript, learnerSaid, memory, addressedAs, step: Math.max(0, CLUSTERS.indexOf(cluster)) + 1, onSay: (line) => p.onText?.(JSON.stringify({ line: `${line} ` }).replace(/"\}$/, '')) }).then((r) => {
+        treePlayed = true;
         p.onText?.(JSON.stringify({ line: r.line, en: r.en }));
         const treeSetup: Setup = { ...setup, id: r.done ? CLOSE.id : 'two-en', maxAnswers: r.answers.length, vars: undefined };
         const out = lineWithAnswers({ ...r, line: assemble(r.line, false), ...(setting ? { en: englishOf(r.line) } : {}) }, treeSetup, cluster);
@@ -312,7 +317,7 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     ? `magda-${tutorPrompt.version}`
     : welcome
     ? welcomeVersion()
-    : setup && p.engine === 'tree'
+    : treePlayed
     ? appTreeVersion(Math.max(0, CLUSTERS.indexOf(cluster)) + 1)
     : setup
     ? beginner2Version(cluster)
@@ -391,6 +396,6 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     }
   }
 
-  return { reply, promptVersion: version, conversationId: savedId, memory, isTutor, debug, ...(commit ? { commit } : {}) };
+  return { reply, promptVersion: version, conversationId: savedId, memory, isTutor, debug, ...(commit ? { commit } : {}), ...(p.engine ? { engine: treePlayed ? 'tree' as const : 'production' as const } : {}) };
 }
 

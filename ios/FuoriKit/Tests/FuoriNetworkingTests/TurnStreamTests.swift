@@ -36,6 +36,21 @@ import Testing
         #expect(error.retryAfterMs == 2000)
     }
 
+    /// The App Tree switch is accurate or an error (Josh, 2026-11-30): on 11-30 a server without App Tree ignored the
+    /// switch and played production, and the visit was played as if it were App Tree
+    @Test func appTreeSwitchIsAccurateOrAnError() throws {
+        func reply(_ engine: String?) throws -> APIClient.TurnReply {
+            let field = engine.map { #","engine":"\#($0)""# } ?? ""
+            return try JSONDecoder().decode(APIClient.TurnReply.self, from: Data(#"{"line":"Hola.","en":"Hi.","conversationId":"c","promptVersion":"v"\#(field)}"#.utf8))
+        }
+        #expect(APIClient.engineMismatch(try reply("tree"), treeOn: true, ordinaryVisit: true) == nil)
+        #expect(APIClient.engineMismatch(try reply(nil), treeOn: true, ordinaryVisit: true)?.message.contains("server doesn't have it") == true)
+        #expect(APIClient.engineMismatch(try reply("production"), treeOn: true, ordinaryVisit: true)?.message.contains("only Beginner") == true)
+        // Off, or the welcome and lessons: whatever played is right
+        #expect(APIClient.engineMismatch(try reply(nil), treeOn: false, ordinaryVisit: true) == nil)
+        #expect(APIClient.engineMismatch(try reply("production"), treeOn: true, ordinaryVisit: false) == nil)
+    }
+
     /// An older server answers with the reply body, not a stream
     @Test func readsUnstreamedReply() throws {
         let event = try APIClient.TurnStreamEvent.parse(#"{"line":"Hola.","en":"Hi.","conversationId":"c","promptVersion":"v"}"#)
