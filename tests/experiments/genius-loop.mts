@@ -15,12 +15,13 @@ const DIR = 'tests/experiments/results';
 const WORK = `${DIR}/genius-loop-${STAMP}`;
 mkdirSync(WORK, { recursive: true });
 const ROUNDS = Number(process.env.ROUNDS ?? 5);
-const CAP = 300;
+const CAP = Number(process.env.CAP ?? 300);
 const GROUPS = [
   { country: 'it', spec: ['lucca/duomo-san-martino', 'lucca/piazza-anfiteatro'] },
   { country: 'es-mx', spec: ['zacatecas/plaza-de-armas-zacatecas'] },
 ];
-const LEVELS = [1, 3, 6];
+// Loop 3 (RETURNING=1): levels 3 and 6 are return visits, with production's relationship line and Josh's real notes
+const RETURNING = process.env.RETURNING === '1';
 
 const BASELINE = `You are the voice of a character in a language-learning app. The learner is learning about {country}: its language, and its culture, food, traditions, history and the way people really live. The learner is learning, not travelling. They aren't a tourist or a visitor, and the conversation is about the place and its culture.
 
@@ -32,7 +33,6 @@ The learner and the character go back and forth, 6 to 8 turns. Write the visit a
 
 You'll be told which level this learner is on and who the character is. The character is the character.`;
 
-type Visit = { country: string; city: string; place: string; level: number; name: string; header: string; here: string; text: string; stop: string; outTokens: number; ms: number };
 
 function run(cmd: string, args: string[], env: Record<string, string>): Promise<void> {
   return new Promise((ok, fail) => execFile(cmd, args, { env: { ...process.env, ...env }, maxBuffer: 1 << 26 }, (e, _o, err) => (e ? fail(new Error(`${e.message}\n${err}`)) : ok())));
@@ -43,89 +43,26 @@ async function writeVisits(prompt: string, tag: string): Promise<Visit[]> {
   writeFileSync(pf, prompt);
   const parts = await Promise.all(GROUPS.map(async (g) => {
     const out = `${WORK}/${tag}-${g.country}.json`;
-    const spec = g.spec.flatMap((s) => LEVELS.map((l) => `${s}:${l}`)).join(',');
+    const spec = g.spec.flatMap((s) => LEVELS.map((l) => `${s}:${l}${RETURNING && l > 1 ? ':r' : ''}`)).join(',');
     const args = ['tsx', '--env-file=.env.local', 'tests/experiments/genius-gen.mts'];
-    const env = { COUNTRY: g.country, PROMPT_FILE: pf, SPEC: spec, OUT: out };
+    const env = { COUNTRY: g.country, PROMPT_FILE: pf, SPEC: spec, OUT: out, NOTES_FILE: process.env.NOTES_FILE ?? '' };
     try { await run('npx', args, env); } catch { await run('npx', args, env); }
     return JSON.parse(readFileSync(out, 'utf8')) as Visit[];
   }));
   return parts.flat();
 }
 
-// --- counting (rough by design: a look for direction, Josh 2026-11-16) ---
-const strip = (s: string) => s.replace(/\[[^\]]*\]|\([^)]*\)/g, ' ').replace(/\*+/g, '').replace(/\s+/g, ' ').trim();
-function lines(text: string) {
-  const out: { who: string; text: string }[] = [];
-  for (const raw of text.split('\n')) {
-    const l = raw.replace(/\*\*/g, '').replace(/^\s*[-•]\s*/, '').trim();
-    const m = l.match(/^(RA|RB|C|A|B)\s*[:.)]\s*(.+)$/);
-    if (m) out.push({ who: m[1], text: m[2].replace(/^["“]|["”]$/g, '') });
-  }
-  return out;
-}
-const questionsIn = (s: string) => (strip(s).match(/¿?[^.!?¿]*\?/g) ?? []).map((q) => q.trim()).filter((q) => q.length > 3);
-const OPEN_ES = /(qué|cuál|cuáles|cómo|dónde|cuándo|por qué|quién|quiénes|cuánt[oa]s?|adónde)/i;
-const OPEN_IT = /(^|[,¿]\s*|\b(e|ed|allora|dimmi|ma|tu|lei)\s+)(che cosa|cosa|che|chi|come|dove|quando|perché|qual[ei]?|qual è|quant[oaie])(?=[\s,?'’]|$)|\b(cosa|chi|dove|quando|perché|qual[ei]?|quant[oaie]|come mai)(?=[\s,?'’]|$)/i;
-const isOpen = (q: string) => OPEN_ES.test(q) || OPEN_IT.test(q);
-const CHOICE = /prefieres|preferisci|scegli|escoges|eliges|: [^?]* o [^?]*\?| o [^?]*\?$/i;
-const isEitherOr = (q: string) => / o [^?]*\?$/.test(q);
-const ABOUT_LEARNER = new RegExp([
-  String.raw`\b(tu|su|tus|sus)\s+(país|ciudad|casa|familia|trabajo|pueblo|nombre|vida|escuela|barrio)\b`, String.raw`\ben (tu|su) (país|ciudad|casa|pueblo|familia|barrio)\b`,
-  String.raw`\bde dónde\b`, String.raw`\bdónde (vives|vive)\b`, String.raw`\bcómo te llamas\b`, String.raw`\bcómo se llama usted\b`, String.raw`\ba qué te dedicas\b`, String.raw`\ba qué se dedica\b`,
-  String.raw`\bpor qué (estudias|aprendes|quieres aprender|quiere aprender|estudia|aprende)\b`,
-  String.raw`\b(tuo|tua|tuoi|tue|suo|sua)\s+(paese|città|casa|famiglia|lavoro|nome|vita|quartiere)\b`, String.raw`\b(nel|nella) (tuo|tua|suo|sua)\b`,
-  String.raw`\bdi dove\b`, String.raw`\bda dove (vieni|viene)\b`, String.raw`\bdove (vivi|abiti|abita|vive)\b`, String.raw`\bcome ti chiami\b`, String.raw`\bcome si chiama lei\b`,
-  String.raw`\bche lavoro (fai|fa)\b`, String.raw`\b(che )?cosa fai nella vita\b`, String.raw`\bperché (studi|impari|vuoi imparare|studia|impara)\b`,
-].join('|'), 'i');
-const words = (s: string) => strip(s).split(/\s+/).filter(Boolean).length;
-const avg = (xs: number[]) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
-const sentenceLen = (ss: string[]) => avg(ss.flatMap((s) => strip(s).split(/(?<=[.!?])\s+/)).filter((s) => s.length > 2).map(words));
-
-function countVisits(visits: Visit[]) {
-  let learnerQs = 0, yesNo = 0, eitherOr = 0, choice = 0, questions = 0, cutoffs = 0, unparsed = 0;
-  const openings: string[] = [];
-  const learnerEx: string[] = [], yesNoEx: string[] = [];
-  const perLevel: Record<string, Record<number, { sentence: number; answer: number }>> = {};
-  for (const v of visits) {
-    if (v.stop === 'max_tokens') cutoffs++;
-    const ls = lines(v.text);
-    if (!ls.some((l) => l.who === 'C')) unparsed++;
-    for (const l of ls.filter((l) => ['C', 'RA', 'RB'].includes(l.who))) {
-      const qs = questionsIn(l.text);
-      questions += qs.length;
-      for (const q of qs) if (ABOUT_LEARNER.test(q)) { learnerQs++; learnerEx.push(`${v.name} L${v.level}: ${q}`); }
-      const last = qs.at(-1);
-      if (l.who === 'C' && last && CHOICE.test(last)) choice++;
-      if (l.who === 'C' && last) {
-        if (isEitherOr(last) && !isOpen(last)) eitherOr++;
-        else if (!isOpen(last)) { yesNo++; yesNoEx.push(`${v.name} L${v.level}: ${last}`); }
-      }
-    }
-    for (const l of ls.filter((l) => l.who === 'A' || l.who === 'B')) openings.push(strip(l.text).toLowerCase().split(/\s+/).slice(0, 2).join(' '));
-    (perLevel[v.name] ??= {})[v.level] = { sentence: +sentenceLen(ls.filter((l) => l.who === 'C').map((l) => l.text)).toFixed(1), answer: +avg(ls.filter((l) => l.who === 'A' || l.who === 'B').map((l) => words(l.text))).toFixed(1) };
-  }
-  let levelScore = 0;
-  for (const byLevel of Object.values(perLevel)) for (const k of ['sentence', 'answer'] as const) {
-    const xs = LEVELS.map((l) => byLevel[l]?.[k] ?? 0);
-    if (xs[0] < xs[1] && xs[1] < xs[2]) levelScore++;
-  }
-  const byOpening = openings.reduce((m, o) => m.set(o, (m.get(o) ?? 0) + 1), new Map<string, number>());
-  const formulaOpenings = [...byOpening.entries()].filter(([o, n]) => n >= 3 && !/^(hasta|adiós|arrivederci|ciao|grazie|gracias|a presto)/.test(o)).sort((a, b) => b[1] - a[1]);
-  const formula = formulaOpenings.reduce((a, [, n]) => a + n, 0);
-  const ms = visits.map((v) => v.ms).sort((a, b) => a - b);
-  return { learnerQs, yesNo, eitherOr, choice, formula, formulaEx: formulaOpenings.map(([o, n]) => `${o} ×${n}`), answers: openings.length, questions, levelScore, levelMax: 2 * Object.keys(perLevel).length, cutoffs, unparsed, perLevel, medianSeconds: Math.round(ms[Math.floor(ms.length / 2)] / 1000), maxSeconds: Math.round(ms.at(-1)! / 1000), medianTokens: visits.map((v) => v.outTokens).sort((a, b) => a - b)[Math.floor(visits.length / 2)], learnerEx, yesNoEx };
-}
-type Counts = ReturnType<typeof countVisits>;
-function compare(best: Counts, cand: Counts) {
-  const better = [cand.learnerQs < best.learnerQs && 'questions about the learner', cand.yesNo < best.yesNo && 'yes/no', cand.cutoffs < best.cutoffs && 'cut-offs', cand.levelScore > best.levelScore && 'level fit', cand.choice < best.choice && 'choice questions', cand.formula < best.formula && 'answers built the same way'].filter(Boolean) as string[];
-  const worse = [cand.learnerQs > best.learnerQs && 'questions about the learner', cand.yesNo > best.yesNo && 'yes/no', cand.cutoffs > best.cutoffs && 'cut-offs', cand.levelScore < best.levelScore && 'level fit', cand.choice > best.choice && 'choice questions', cand.formula > best.formula && 'answers built the same way', cand.unparsed > best.unparsed && 'visits code couldn\'t read'].filter(Boolean) as string[];
-  return { kept: better.length > 0 && worse.length === 0, better, worse };
-}
+import { countVisits, compare, LEVELS, type Counts, type Visit } from './genius-count.mts';
 const countsText = (c: Counts) => `Questions about the learner's own life: ${c.learnerQs} of ${c.questions} questions${c.learnerEx.length ? ` (${c.learnerEx.slice(0, 8).join(' | ')})` : ''}
 Yes/no questions ending a trunk turn: ${c.yesNo}${c.yesNoEx.length ? ` (${c.yesNoEx.slice(0, 8).join(' | ')})` : ''}; either/or: ${c.eitherOr}
 Level fit: ${c.levelScore} of ${c.levelMax} (a point for each character whose average sentence length, and whose average answer length, rises from level 1 to 3 to 6). By character and level, sentence words / answer words: ${Object.entries(c.perLevel).map(([n, b]) => `${n}: ${LEVELS.map((l) => `L${l} ${b[l]?.sentence}/${b[l]?.answer}`).join(', ')}`).join('; ')}
 Choice questions ("X or Y?", "which do you prefer") ending a trunk turn: ${c.choice}
 Answers that open the same way as two or more others: ${c.formula} of ${c.answers}${c.formulaEx.length ? ` (${c.formulaEx.slice(0, 8).join(', ')})` : ''}
+Quiz questions (both answers only say back what the character just told them): ${c.quiz} of ${c.forks} forks${c.quizEx.length ? ` (${c.quizEx.slice(0, 6).join(' | ')})` : ''}
+Level 1 length: ${c.level1Words} words of the language per character turn on average (a fault above 20)
+Format faults (a line not all in {language | English} braces, or a character sentence without exactly one *marked* phrase in both languages): ${c.format}
+Return visits (levels 3 and 6): the character introduced itself again ${c.reintro} times${c.reintroEx.length ? ` (${c.reintroEx.join(' | ')})` : ''}; asked a name the notes already have ${c.askedKnown} times
+Ending: visits whose last trunk turn is a question, not a goodbye: ${c.noGoodbye}; visits under 7 trunk turns: ${c.short}
 Visits cut off at the token limit: ${c.cutoffs}; visits code couldn't read: ${c.unparsed}`;
 
 // --- the genius ---
@@ -133,14 +70,15 @@ const BRIEF = `You're improving a prompt for a language-learning app. Learners l
 
 The prompt is read by the model that writes a whole visit. It gets a header (the character's name, age, role, place and traits) and the level, nothing else. {country} and {language} in the prompt are filled in with the country's and language's names; keep them, and don't name a country or language yourself.
 
-Goals:
+Goals (Josh, the app's designer: "interesting questions that give the learner a chance to participate"):
+0. Questions worth answering: ones a curious person would want to answer, that let the learner take part, not a check of what the character just said (a quiz) and not a stock form repeated.
 1. The character's questions are about the place, the character's work and world, and the culture, not about the learner's own life (their country, city, home, family, job, name, or why they're learning).
 2. The dialogue fits the level: simplest at level 1 (short sentences, short answers), fuller by level 6 (longer sentences, answers the learner could say in their own words).
 3. Questions a learner can really answer, not ones answered with yes or no, and varied: not "X or Y?" or "which do you prefer?" again and again, and offered answers not all built the same way ("I think that…", "I imagine…").
 
 Below: the current prompt; the counts for its nine visits (three characters, each at levels 1, 3 and 6) and what they mean; the nine visits; every earlier round (what changed, why, the counts, kept or dropped); the three characters' "here" lines, which say what each one's world holds (the visit model doesn't see them); a catalogue of problems the app's current prompt has met in play and the sentences it uses against them; and three real visits from the current app with a real learner, for how learners answer.
 
-Rewrite the prompt to do better on the counts. You may change any sentence, and add or delete as many as you need. Rules: under ${CAP} words; plain sentences, no lists, headings or bullet points; no lists of words or phrases to ban or require; no lines copied from the visits. You may bring back a change an earlier round dropped, if you say why it should work now. Prefer a sentence from the catalogue that is known to work over a new one. Don't prescribe a kind of question for a level or for every turn: a fixed form becomes a stock pattern the visits repeat.
+Rewrite the prompt to do better on the counts. You may change any sentence, and add or delete as many as you need. Rules: under ${CAP} words; plain sentences, no lists, headings or bullet points; no lists of words or phrases to ban or require; no lines copied from the visits. You may bring back a change an earlier round dropped, if you say why it should work now. Prefer a sentence from the catalogue that is known to work over a new one. The prompt must keep what the app needs to use the visit: every sentence in braces as {language | English} with its one marked phrase, the answers in braces with their English, the visit's length and its ending (a wind-down that invites them back, then a goodbye with two goodbye answers). The visits at levels 3 and 6 are return visits: the visit model is told it has met the learner and what it remembers, as the app does. Don't prescribe a kind of question for a level or for every turn: a fixed form becomes a stock pattern the visits repeat.
 
 Return exactly: <prompt>the whole new prompt</prompt><change>what you changed, in one or two lines</change><why>why, from the visits and counts</why><expect>which counts should move, and which way</expect>`;
 
@@ -157,6 +95,7 @@ function problems(p: string) {
   if (/^\s*([-*•]|\d+[.)]|#)/m.test(p)) out.push('a list, heading or bullet');
   if (!p.includes('{country}') || !p.includes('{language}')) out.push('{country} or {language} missing');
   if (/\b(Italy|Italian|Mexico|Mexican|Spanish|Italia|México|italiano|español)\b/i.test(p)) out.push('names a country or language');
+  if (!/\{[^{}]*\|[^{}]*\}|braces/i.test(p)) out.push('the braces format is gone');
   return out;
 }
 async function genius(current: Round, history: Round[]) {
