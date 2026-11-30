@@ -9,7 +9,10 @@
 - **Then (Josh: "Yes"; "Streaming fix is needed"):** the build with the App Tree switch installed on his iPhone 16 Pro; the opening now streams sentence by sentence (first sentence to the voice in about 2.2 s, through the route). **Not released:** `npm run release` was refused by the session's permission check ("Destructive or Unwanted Actions"), so the server on the phone is still the old one and the switch does nothing until it's released.
 - **Released** on Josh's "npm run release" (0618395; smoke both OK). His first visit with the switch on (Lucía, Pátzcuaro, f5b50b58) had run minutes before, on the old server, which ignored the switch and played production; read and added to B46 (yes/no, his words in play) and B13 (help in Spanish only).
 - **The switch is accurate or an error** (Josh: "The switch should be accurate or give an error"): each turn with the switch on carries `engine`; the app stops an ordinary visit's turn App Tree didn't play, with a note saying why. Released (47eff0b, smoke both OK, no errors in the logs) and the build installed on his phone, on his "Go".
-- **Next:** Josh plays Beginner visits with App Tree on; read them (`prompt_version` starts `app-tree-`).
+- **Genius discovery** (Josh: the genius identifies and grades, "you and I review"): faults and gold from 39 real production visits, two rounds with Josh's rulings (`docs/prompt-trials.md` → Genius discovery); header discovery on 20 App Tree trees; App Tree against production on the same list (yes/no 100% → 35%, "do you like" 72% → 20%, reflex praise 44% → 0; lost: the idiom game, the character doing their work). B68 logged (a "…" gap in an offered answer). Production's rules sheet for the genius written, not used yet.
+- **Shown content by default** (Josh: "Yes"): `cities` is what a learner can meet, `allCities` everything (`test:shown-content`).
+- **Found:** App Tree's header lacks production's today line (weekday, month, weather). Not changed.
+- **Next, open for Josh:** play App Tree; the header rewrite (Josh: "if we rewrite all the headers what should we change"), proposed as a genius process on ~320 shown characters; give App Tree back the idiom game and the character doing their work; the today line in App Tree.
 
 ## 2026-11-30 (laptop), early: the genius loop run
 
