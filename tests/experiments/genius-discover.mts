@@ -8,7 +8,7 @@
 //      definitions and counts each fault and gold moment, with quotes.
 // The result is a page for Claude and Josh to review; nothing is kept or dropped by the script.
 //   npx tsx --env-file=.env.local tests/experiments/genius-discover.mts [archive.json]
-//   MIN_LINES=4 (the learner's lines a visit needs) LIMIT=60 (newest visits read)
+//   MIN_LINES=4 (the learner's lines a visit needs) LIMIT=20 (newest visits read)
 //   Round 2 on: PREV=<last round's folder> RULINGS=<file of Josh's and Claude's rulings on it> IDS=1 (ID runs; 2 in round 1)
 // Real transcripts hold learners' own lines: the results are written to ~/fuori-archive/, not to git.
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, chmodSync } from 'node:fs';
@@ -25,7 +25,7 @@ type Grade = { visit: string; counts: { id: string; n: number; quotes: string[] 
 const archiveDir = join(homedir(), 'fuori-archive');
 const file = process.argv[2] ?? join(archiveDir, readdirSync(archiveDir).filter((f) => f.endsWith('.json') && f.includes('conversations')).sort().at(-1)!);
 const MIN_LINES = Number(process.env.MIN_LINES ?? 4);
-const LIMIT = Number(process.env.LIMIT ?? 60);
+const LIMIT = Number(process.env.LIMIT ?? 20); // Josh, 2026-11-30: "Cut the number of dialogues to 20" (cost)
 const raw = JSON.parse(readFileSync(file, 'utf8'));
 const all: Conv[] = raw.conversations ?? raw;
 const learnerLines = (c: Conv) => c.turns.filter((t) => t.who === 'learner').length;
