@@ -230,16 +230,16 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
   }).finally(() => { ended = true; settle(); });
 }
 
-/** A whole visit's tree in one call, as the engine writes an opening (same system, first message and schema), for
+/** A whole visit's tree in one call, as the engine writes an opening (same system unless one is given, first message and schema), for
  * experiments that read what a header or a prompt produces without playing it (tests/experiments/genius-headers.mts) */
-export async function writeWholeTree(character: CharacterSheet, step: number, memory?: RememberedLearner, now = new Date()): Promise<{ header: string; turns: TreeTurn[]; windDown: TreeTurn }> {
+export async function writeWholeTree(character: CharacterSheet, step: number, memory?: RememberedLearner, now = new Date(), system = systemPrompt()): Promise<{ header: string; turns: TreeTurn[]; windDown: TreeTurn }> {
   const user = opening(character, memory, undefined, step, now);
   const res = await anthropic.messages.create({
     model: TURN_MODEL,
     max_tokens: 8000,
     temperature: 1.0,
     ...noThinkingFor(TURN_MODEL),
-    system: systemPrompt(),
+    system,
     messages: [{ role: 'user', content: user }],
     output_config: { format: { type: 'json_schema', schema: treeJsonSchema } },
   } as Parameters<typeof anthropic.messages.create>[0], { timeout: 300_000 }) as Anthropic.Message;
