@@ -13,6 +13,7 @@ import { characterForVisit } from '@/lib/characters/for-visit';
 import { writeWholeTree, type TreeTurn, type Sentence } from '@/lib/app-tree';
 import { anthropic, CLAUDE_MODEL, logUsage, replyText } from '@/lib/claude';
 import { seedOf } from '@/lib/dialogue/pieces';
+import { isStation } from '@/lib/content-api';
 
 type Tree = { country: string; id: string; city: string; place: string; header: string; turns: TreeTurn[]; windDown: TreeTurn };
 type Entry = { id: string; name: string; definition: string; learner: string; examples: { character: string; quote: string }[] };
@@ -33,8 +34,9 @@ if (cmd === 'gen') {
   const N = Number(process.env.N ?? 10), STEP = Number(process.env.STEP ?? 3), SEED = process.env.SEED ?? '1';
   // Every character a learner can meet (shown city, shown place), in a fixed shuffled order, so a run is repeatable and
   // spread across cities. Round 1 drew from hidden ones too: 8 of its 10 Italian characters were never shown (Josh: "Many
-  // characters are not active")
-  const all = cities.filter((c) => !c.hidden).flatMap((c) => c.places.filter((p) => !p.hidden).map((p) => ({ city: c, place: p, ch: characterForVisit(c.id, p.id) }))).filter((x) => x.ch && x.ch.origin === 'generated');
+  // characters are not active"). Not the station's ticket seller: stations have no conversation (Josh: "Ticket sellers
+  // aren't playable in stations")
+  const all = cities.filter((c) => !c.hidden).flatMap((c) => c.places.filter((p) => !p.hidden && !isStation(p.id)).map((p) => ({ city: c, place: p, ch: characterForVisit(c.id, p.id) }))).filter((x) => x.ch && x.ch.origin === 'generated');
   const picked = all.sort((a, b) => seedOf(`${SEED}|${a.ch!.id}`) - seedOf(`${SEED}|${b.ch!.id}`)).slice(0, N);
   console.log(`${pack.id}: ${picked.length} of ${all.length} characters, step ${STEP}`);
   const trees = await pool(picked, 5, async ({ city, place, ch }) => {
