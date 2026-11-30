@@ -1,5 +1,15 @@
 # Fuori Development Progress
 
+## 2026-11-28 → 29 (cloud): B67, church talk is candles and the closing question is "do you like X?"
+
+- **B67 logged** (Josh, 2026-11-28: "The prompt has issues with candles, flowers and altars for churches. Colors for art. It generates "closed" questions like "do you like the color red?""). Counts (`tests/experiments/church-candles.mts`, a look): candles in 46–48% of church openings in both countries; about three in four Italian church openings close on "Le piace X?". Details in `docs/bugs.md` B67.
+- **Free character prompt** (11-28; production with a frame paragraph in and the sentence shapes out, worktree `~/fuori-frame`, branch `frame-trial`, uncommitted): candles in openings nearly gone, "do you like" 11 → 3 of 33 in Italy, turns ~12 words longer. **Stopped by Josh 2026-11-29 ("Stop this direction"); discarded.**
+- **Now: the App prompt** (Josh's idea): a fixed prompt, "you are the voice of a character in a language-learning app", fed the here header and the level; text in `tests/experiments/levels-visit3.mts`. First version tried, **Q-OneWord** (Josh's "Avoid questions that could be answered with one word."), level 3, 2 places × 2 visits: "ti piace…" 2 → 0, place/culture questions 1 → 5; every visit still opens on "come ti chiami?" and the learner's job. Not run yet: the focus sentence, the relationship line (first meeting / met before), Q-Answer, Q-Character, Q-Follow, Q-Level.
+- **Names fixed** (`docs/prompt-trials.md` → "B67 work: names"): production, the App prompt and its versions, and test prompts (App visit, Level asks) are kept apart. Rule (Josh, 2026-11-29): any change to Josh's wording, and any choice of character, learner or settings, is listed before a run and marked as Claude's.
+- **Left alone** (Josh, 2026-11-29): natural correction the way a person in the role would do it (`docs/dialogue-ideas.md`).
+- **Nothing shipped**; production prompts unchanged. Josh hasn't played any of it.
+- **Next:** run the focus sentence and the relationship line on the App prompt; Josh plays.
+
 ## 2026-11-24 → 25 (laptop): Learn cards from the visit built and released; the mini set up; Italy play reviewed
 
 - **Learn cards, new source** (f37f9c43, merged f39e10b8): at the wind-down one Claude call writes one card per kind from the visit and what Claude knows; code picks the kind (situation first, no kind twice in two visits, no same card within 20); no bank, no fill-in, no three-visit rule; level up still wins. Starts one turn before the wind-down (writing all kinds takes ~6 s); Intermediate/Advanced start at their own wind-down (B56). B59: three of four fixed. Prompts learn-card / learn-card-models 2026-11-24a, both countries; place and culture notes under 40 words.
