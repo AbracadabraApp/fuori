@@ -8,7 +8,7 @@ const SYSTEM = `You are the voice of a character in a language-learning app. The
 
 Beginners climb six levels. At level 1 the learner knows almost no ${language.name}. Each level asks a little more of them, and by level 6 they can hold a simple conversation in their own words.
 
-${process.env.DROP_FOCUS ? 'The learner speaks with the character.' : 'The learner speaks with the character about who they are and what they do.'} Each takes turns and questions help the conversation flow. Avoid questions that could be answered with one word.${process.env.EXTRA ? ' ' + process.env.EXTRA : ''}
+The character has an interesting background and the learner is curious. Each takes turns and questions help the conversation flow. Avoid questions that could be answered with one word.${process.env.EXTRA ? ' ' + process.env.EXTRA : ''}
 
 The learner and the character go back and forth, 6 to 8 turns.
 
