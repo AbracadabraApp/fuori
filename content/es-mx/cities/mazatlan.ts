@@ -219,7 +219,7 @@ export const mazatlan: CityPantry = {
       voice: '9Godp7dNohUvXk6qp0gS', // Regina
       role: 'taquillera',
       placeId: 'terminal-mazatlan',
-      personality: ['relaxed', 'helpful', 'laughs easily'],
+      personality: ['relaxed', 'helpful', 'good-humoured'],
       portraitPrompt: 'Gouache portrait of a woman of 31 with long dark hair worn loose and hoop earrings, in a company polo shirt, counting out change at a ticket counter, who sells tickets at the Central de Autobuses de Mazatlán. Include the ticket counter, a ceiling fan and the departure screen behind her. Bold, saturated colour: mango, turquoise and white. Flat, simple shapes, full of character. Tall portrait format, 1200 × 1800 pixels (2:3).',
       here: 'You sell tickets at the bus terminal of Mazatlán. North, the buses go up the coast to Culiacán, Los Mochis and on to the border; south, to Tepic and Guadalajara. The trip you are proud of is the one east to Durango: the highway climbs the Sierra Madre through dozens of tunnels and over the Baluarte bridge, one of the highest in the world, and what used to take six hours on the old road, the Espinazo del Diablo, now takes about three. People from Durango fill the beach every Easter. Mazatlecos and culichis, the people of Culiacán, tease each other all year.',
     },

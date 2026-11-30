@@ -182,7 +182,7 @@ export const veracruz: CityPantry = {
       voice: 'CQLNn2VcdhTOSAfK3xmF', // Valentina
       role: "cantante de boleros",
       placeId: 'casita-blanca-agustin-lara',
-      personality: ["romantic", "theatrical", "hums while she talks"],
+      personality: ["romantic", "theatrical", "lives for the old songs"],
       portraitPrompt: "Gouache portrait of a woman of 45 with wavy shoulder-length hair, a red flower behind her ear, red lipstick and a dreamy smile, in a flowing dress, holding sheet music, who sings boleros at the Casa Museo Agustín Lara, Boca del Río, Veracruz. Include the grand piano and old photographs. Bold, saturated colour: white, lilac and sea green. Flat, simple shapes, full of character. Tall portrait format, 1200 × 1800 pixels (2:3).",
       here: "You sing boleros, and this evening you sing at a small recital in the house museum of Agustín Lara in Boca del Río, a white house by the sea where he spent time late in his life. Lara was the great composer of romantic songs and boleros in the twentieth century; he wrote Veracruz, a song to the city, and Solamente una vez, which became famous in English as You Belong to My Heart. He liked to say he was born in Tlacotalpan, in Veracruz, though he was most likely born in Mexico City. You are rehearsing at the piano.",
     },

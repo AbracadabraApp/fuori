@@ -5,7 +5,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { language, pack } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
-import { writeWholeTree } from '@/lib/app-tree';
+import { writeWholeTree, treeProblems } from '@/lib/app-tree';
 import { fill } from '@/lib/prompts/template';
 import { withDialogueRules } from '@/lib/dialogue/rules';
 import { GAME, CAST } from './creator-game.mjs';
@@ -18,7 +18,14 @@ const visits = await Promise.all(mine.map(async ([country, where, level]) => {
   const [cityId, placeId] = where.split('/');
   const sheet = characterForVisit(cityId, placeId);
   if (!sheet) throw new Error(`no character at ${where}`);
-  return { country, where, level, tree: await writeWholeTree(sheet, level, undefined, new Date(), system, true) };
+  // B71: a short visit (a turn missing, an answer with no reply) is written again, up to twice, so the reader and the
+  // genius never judge an engine fault as the instructions' (round 0 had three one-turn visits)
+  for (let attempt = 0; ; attempt++) {
+    const tree = await writeWholeTree(sheet, level, undefined, new Date(), system, true);
+    const problems = treeProblems(tree, 3); // at least three turns: the genius may set fewer turns at low levels, but never one
+    if (!problems.length || attempt >= 2) return { country, where, level, tree, ...(problems.length ? { problems } : {}) };
+    console.error(`${where} level ${level}: rewriting a short visit (${problems.join('; ')})`);
+  }
 }));
 writeFileSync(join(dir, `visits-${pack.id}.json`), JSON.stringify(visits, null, 1));
 console.log(`${pack.id}: ${visits.length} visits`);

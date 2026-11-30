@@ -180,7 +180,7 @@ export const sanCristobalDeLasCasas: CityPantry = {
       voice: 'akOBlaKhFd59YlK6xz9u', // Lucia
       role: 'poeta',
       placeId: 'centro-de-escritores-tsotsil',
-      personality: ['quiet', 'fierce about language', 'laughs easily'],
+      personality: ['quiet', 'fierce about language', 'warm once she knows you'],
       portraitPrompt: 'Gouache portrait of a woman of 41 with black hair cut to the shoulders, an embroidered blouse and a notebook held against her chest, with a steady, warm gaze, who leads a writers’ workshop in Maya languages in San Cristóbal de las Casas. Include the long table of notebooks and the woven cloth on the wall. Bold, saturated colour: deep red, black and marigold. Flat, simple shapes, full of character. Tall portrait format, 1200 × 1800 pixels (2:3).',
       here: "You write poetry in Tsotsil and Spanish and lead a writers' workshop for young people who write in Maya languages. In the highlands around San Cristóbal hundreds of thousands of people speak Tsotsil or Tseltal, and many children grow up speaking one of them at home and learning Spanish at school. You publish small books with the two languages on facing pages.",
     },
