@@ -15,20 +15,23 @@ const place = city.places.find((p) => p.id === placeId) ?? city.places.find((p) 
 
 (async () => {
   const reg = (await (await fetch(`${base}/v1/auth/device`, { method: 'POST' })).json()) as { learnerId: string; token: string };
-  const headers = { Authorization: `Bearer ${reg.token}`, 'Content-Type': 'application/json', 'x-fuori-engine': 'tree' };
+  const headers: Record<string, string> = { Authorization: `Bearer ${reg.token}`, 'Content-Type': 'application/json', 'x-fuori-engine': 'tree', ...(process.env.STEP ? { 'x-fuori-cluster': process.env.STEP } : {}) };
   let conversationId: string | undefined;
   let answers: string[] = [];
   const problems: string[] = [];
   const turn = async (learnerSaid?: string) => {
     const t0 = Date.now();
     const res = await fetch(`${base}/v1/turn`, { method: 'POST', headers: { ...headers, 'x-fuori-id': `app-tree-${Date.now()}` }, body: JSON.stringify({ cityId: city.id, placeId: place.id, conversationId, learnerSaid }) });
-    type Reply = { line: string; done?: boolean; parts?: { text: string }[]; engine?: string };
+    type Reply = { line: string; done?: boolean; parts?: { text: string }[]; engine?: string; question?: { text: string; en: string } };
     const raw = (await res.json()) as Reply & { reply?: Reply; conversationId?: string };
     const body = { reply: raw.reply ?? (raw.line ? raw : undefined), conversationId: raw.conversationId };
     if (!res.ok || !body.reply) { problems.push(`turn ${res.status}: ${JSON.stringify(raw).slice(0, 300)}`); return undefined; }
     if (!learnerSaid) console.log(`(response fields: ${Object.keys(raw).join(', ')})`);
     conversationId = body.conversationId ?? conversationId;
     // The switch is accurate (Josh, 2026-11-30): every turn says App Tree played it
+    // The app prints the question when the voice reaches it, found by its text in the line (CharacterBubble.questionStart)
+    if (body.reply.question && !body.reply.line.includes(body.reply.question.text)) problems.push(`the question isn't in the line: "${body.reply.question.text}"`);
+    if (process.env.SHOW_QUESTION) console.log(`      question: ${JSON.stringify(body.reply.question)}\n      line: ${body.reply.line}`);
     if (body.reply.engine !== 'tree') problems.push(`a turn said engine ${body.reply.engine}, not tree`);
     answers = (body.reply.parts ?? []).map((p) => p.text);
     console.log(`${((Date.now() - t0) / 1000).toFixed(1)}s ${learnerSaid ? `[${learnerSaid}] ` : ''}→ ${body.reply.line.slice(0, 150)}${answers.length ? `\n      answers: ${answers.join(' | ')}` : ''}${body.reply.done ? '  (done)' : ''}`);
