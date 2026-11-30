@@ -52,7 +52,7 @@ async function writeVisits(prompt: string, tag: string): Promise<Visit[]> {
   return parts.flat();
 }
 
-import { countVisits, compare, LEVELS, type Counts, type Visit } from './genius-count.mts';
+import { countVisits, compare, LEVELS, type Counts, type Visit } from './genius-count.mjs';
 const countsText = (c: Counts) => `Questions about the learner's own life: ${c.learnerQs} of ${c.questions} questions${c.learnerEx.length ? ` (${c.learnerEx.slice(0, 8).join(' | ')})` : ''}
 Yes/no questions ending a trunk turn: ${c.yesNo}${c.yesNoEx.length ? ` (${c.yesNoEx.slice(0, 8).join(' | ')})` : ''}; either/or: ${c.eitherOr}
 Level fit: ${c.levelScore} of ${c.levelMax} (a point for each character whose average sentence length, and whose average answer length, rises from level 1 to 3 to 6). By character and level, sentence words / answer words: ${Object.entries(c.perLevel).map(([n, b]) => `${n}: ${LEVELS.map((l) => `L${l} ${b[l]?.sentence}/${b[l]?.answer}`).join(', ')}`).join('; ')}

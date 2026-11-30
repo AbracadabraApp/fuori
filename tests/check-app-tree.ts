@@ -1,0 +1,68 @@
+// App Tree (lib/app-tree.ts; docs/app-tree-plan.md). Without --live: the stream reader, the braced line and the
+// prompt's blocks, no API calls. With --live (loads .env.local): one visit played against Claude through treeTurn:
+// the opening, answers said back, a line of their own, a request for help, then answers said back to the goodbye.
+//   npm run test:app-tree            COUNTRY=es-mx npm run test:app-tree
+//   npm run test:app-tree -- --live
+import { closedTurns, braced, treeTurn, clearTreeVisits, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
+import { readPromptFile } from '@/lib/prompts/template';
+import { cities, pack } from '@/content';
+import { characterForVisit } from '@/lib/characters/for-visit';
+import type { Turn } from '@/lib/types';
+
+const problems: string[] = [];
+const check = (ok: boolean, what: string) => { if (!ok) problems.push(what); };
+
+// The stream reader: turns come out as their JSON closes, never half a turn, strings with braces and quotes intact
+const t1: TreeTurn = { say: [{ text: 'Uno {raro} "dos"', en: 'One' }], answers: [{ text: 'A', en: 'A', reply: [{ text: 'R]', en: 'R' }] }] };
+const t2: TreeTurn = { say: [{ text: 'Tre', en: 'Three' }], answers: [] };
+const whole = JSON.stringify({ hard: false, turns: [t1, t2] });
+check(closedTurns(whole).length === 2, 'closedTurns: a whole tree should give two turns');
+check(JSON.stringify(closedTurns(whole)[0]) === JSON.stringify(t1), 'closedTurns: the first turn should come back unchanged (braces and quotes inside strings)');
+for (let cut = 0; cut < whole.length; cut++) {
+  const got = closedTurns(whole.slice(0, cut)).length;
+  const end1 = whole.indexOf(JSON.stringify(t1)) + JSON.stringify(t1).length;
+  if (got > (cut >= end1 ? 2 : 0) || (cut < end1 && got !== 0)) { problems.push(`closedTurns: ${got} turns at ${cut} of ${whole.length} characters`); break; }
+}
+check(braced([{ text: 'Hola, *amigo*.', en: 'Hi, *friend*.' }, { text: ' ', en: '' }]) === '{Hola, *amigo*. | Hi, *friend*.}', 'braced: sentences as {text | en}, blank ones dropped');
+
+// The prompt: both blocks there, filled without leftovers
+const f = readPromptFile('app-tree.md');
+check(/\{country\}/.test(f.block('System')) && /\{language\}/.test(f.block('System')), 'app-tree.md System: {country} and {language} placeholders');
+check(/\{said\}/.test(f.block('Continue')) && /\{left\}/.test(f.block('Continue')), 'app-tree.md Continue: {said} and {left} placeholders');
+
+async function live() {
+  const city = cities.find((c) => c.places.some((p) => characterForVisit(c.id, p.id)?.origin === 'generated'))!;
+  const place = city.places.find((p) => characterForVisit(city.id, p.id))!;
+  const character = characterForVisit(city.id, place.id)!;
+  clearTreeVisits();
+  const transcript: Turn[] = [];
+  const play = async (said?: string) => {
+    const t0 = Date.now();
+    const r = await treeTurn({ learnerId: null, character, transcript, learnerSaid: said, step: 2 });
+    if (said) transcript.push({ who: 'learner', transcript: said } as Turn);
+    transcript.push({ who: 'npc', transcript: r.line, translation: r.en, ...(r.hard ? { hard: true } : {}), offered: r.answers.map((a) => a.text) } as Turn);
+    console.log(`${((Date.now() - t0) / 1000).toFixed(1)}s ${said ? `[${said}] ` : ''}→ ${r.line.slice(0, 140)}${r.answers.length ? `\n      answers: ${r.answers.map((a) => a.text).join(' | ')}` : ''}${r.done ? '  (done)' : ''}${r.hard ? '  (hard)' : ''}`);
+    return r;
+  };
+  console.log(`${pack.id}: ${character.name}, ${place.name}`);
+  let r = await play();
+  check(r.answers.length === 2 && /\{[^}]*\|[^}]*\}/.test(r.line), 'live: the opening should be braced with two answers');
+  r = await play(r.answers[0].text);
+  check(r.answers.length === 2, 'live: an answer said back should get the next turn with two answers');
+  const offTree = await play(language().other);
+  check(offTree.answers.length > 0 || offTree.done, 'live: a line of their own should get a rewritten turn');
+  const helped = await play(language().help);
+  check(helped.hard === true, 'live: asking for help should set hard');
+  r = helped;
+  let turns = transcript.filter((t) => t.who === 'npc').length;
+  while (!r.done && turns < TREE_TURNS + 4) { r = await play(r.answers[0].text); turns++; }
+  check(r.done, `live: saying answers back should reach the goodbye (stopped after ${turns} turns)`);
+}
+// A line of their own and a request for help, in the learner's own words (English: what any learner might say)
+function language() { return { other: 'Sorry, I was looking at the dog over there. Is it yours?', help: "I don't understand, can you say that in English?" }; }
+
+(async () => {
+  if (process.argv.includes('--live')) await live();
+  if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
+  console.log(`OK: ${pack.id} app tree${process.argv.includes('--live') ? ' (live visit)' : ''}`);
+})().catch((err) => { console.error(err); process.exit(1); });

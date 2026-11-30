@@ -32,6 +32,7 @@ import type { Laps } from '@/lib/timing';
 import { languageShare } from '@/lib/dialogue/share';
 import { CLOSE_AT, CLUSTERS } from '@/lib/beginner-2';
 import { learnerStep, countedConversations, countFrom, LEVEL_UP_AFTER } from '@/lib/level-up';
+import { treeTurn, appTreeVersion } from '@/lib/app-tree';
 
 export interface TakeTurnParams {
   /** null when there's no database (local runs): no memory, nothing recorded */
@@ -77,6 +78,8 @@ export interface TakeTurnParams {
   onAssemble?: (assemble: (text: string, partial: boolean) => string) => void;
   /** The Beginner's cluster of the reply ladder from the app's header (lib/beginner-2.ts → clusterHeaderFrom); the learner's stored step otherwise (lib/level-up.ts) */
   beginnerCluster?: Setup[];
+  /** The app's hidden switch (x-fuori-engine): 'tree' plays a Beginner's ordinary visit from App Tree (lib/app-tree.ts; docs/app-tree-plan.md) */
+  engine?: 'tree';
 }
 
 /** This turn as the game played it, for the app's debug panel: nothing here changes play */
@@ -246,6 +249,17 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
         const parts = step === 'opening' ? [...r.parts, ...addressAnswers()] : r.parts;
         return { ...r, parts, done: step === 'answers' && r.done === true, ...welcomeTurnFlags(step) };
       })()
+    : beginner && setup && p.engine === 'tree'
+    ? // App Tree, behind the hidden switch (lib/app-tree.ts): the visit written ahead as a trunk with forks. Its turn comes
+      // back as production's raw reply, said at the step and saved like every other turn
+      await treeTurn({ learnerId, character, transcript, learnerSaid, memory, addressedAs, step: Math.max(0, CLUSTERS.indexOf(cluster)) + 1 }).then((r) => {
+        p.onText?.(JSON.stringify({ line: r.line, en: r.en }));
+        const treeSetup: Setup = { ...setup, id: r.done ? CLOSE.id : 'two-en', maxAnswers: r.answers.length, vars: undefined };
+        const out = lineWithAnswers({ ...r, line: assemble(r.line, false), ...(setting ? { en: englishOf(r.line) } : {}) }, treeSetup, cluster);
+        if (r.done) out.done = true;
+        steps = { ...turnSteps(out.parts, treeSetup, cluster, []) };
+        return out;
+      })
     : beginner && setup
     ? // A Beginner's ordinary visit, every step (cluster 1 2026-11-10s, all six 2026-11-14): the English frame on the Intermediate reply, one flowing line with the
       // level block as the brief, the path that made the list Josh judged (docs/archive/summary-and-mixed.md → Frame mix). Not the
@@ -297,6 +311,8 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     ? `magda-${tutorPrompt.version}`
     : welcome
     ? welcomeVersion()
+    : setup && p.engine === 'tree'
+    ? appTreeVersion(Math.max(0, CLUSTERS.indexOf(cluster)) + 1)
     : setup
     ? beginner2Version(cluster)
     : promptVersion(level);

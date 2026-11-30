@@ -1,0 +1,245 @@
+/**
+ * App Tree (docs/app-tree-plan.md; B67): a Beginner's visit written ahead as a trunk with forks, the trial engine
+ * beside production. On only when the app's hidden switch sends `x-fuori-engine: tree` (app/v1/turn).
+ *
+ * One streamed call writes the whole visit: seven trunk turns, each ending on a question with two answers and the
+ * character's reply to each. Each trunk turn is used the moment its JSON closes, so the opening waits only for the
+ * first turn (about 2.7 s, docs/prompt-trials.md → Genius loop), and later turns are written before they're needed.
+ * When the learner says one of the two answers back, the reply and the next trunk turn go out together. Anything
+ * else (their own words, a question, help, leaving) goes to one call that rewrites the rest of the visit from there.
+ *
+ * Each character turn comes back as production's raw reply (a braced line `{language | English}`, its English, the
+ * answers, done), so lib/conversation/take-turn.ts says it at the learner's step and saves it as it does every turn.
+ * The visit is kept in memory by learner and character (one visit at a time each); a server restart loses it, and the
+ * next turn then rewrites the rest from the transcript.
+ */
+import { anthropic, TURN_MODEL, logUsage, noThinkingFor } from '@/lib/claude';
+import { language } from '@/content';
+import { readPromptFile, fill } from '@/lib/prompts/template';
+import { loadTemplate, relationshipLine, personLine, type RememberedLearner } from '@/lib/prompts/build-turn-prompt';
+import { withDialogueRules, helpNote } from '@/lib/dialogue/rules';
+import { readHeard } from '@/lib/dialogue/heard';
+import type { CharacterSheet, Gender, Turn } from '@/lib/types';
+
+/** Trunk turns in a visit, the wind-down included: production's Beginner wind-down answers the 7th reply and the close the 8th (lib/dialogue/ending.ts) */
+export const TREE_TURNS = 7;
+
+export interface Sentence { text: string; en: string }
+export interface TreeAnswer { text: string; en: string; reply: Sentence[] }
+export interface TreeTurn { say: Sentence[]; answers: TreeAnswer[] }
+
+const sentence = {
+  type: 'object',
+  properties: {
+    text: { type: 'string', description: 'One sentence in the language, with the phrase most worth catching in *asterisks*' },
+    en: { type: 'string', description: 'Its English, with the same phrase in *asterisks*' },
+  },
+  required: ['text', 'en'],
+  additionalProperties: false,
+} as const;
+
+const turnSchema = {
+  type: 'object',
+  properties: {
+    say: { type: 'array', items: sentence, description: 'The character\'s turn, sentence by sentence, ending on its question (a goodbye has none)' },
+    answers: {
+      type: 'array',
+      description: 'Two things the learner could say, each with the character\'s reply; none on a goodbye that ends the visit',
+      items: {
+        type: 'object',
+        properties: {
+          text: { type: 'string', description: 'What they can say, in the language' },
+          en: { type: 'string', description: 'Its English' },
+          reply: { type: 'array', items: sentence, description: 'The character\'s reply to this answer, before the trunk goes on' },
+        },
+        required: ['text', 'en', 'reply'],
+        additionalProperties: false,
+      },
+    },
+  },
+  required: ['say', 'answers'],
+  additionalProperties: false,
+} as const;
+
+// The wind-down is its own field after the turns (2026-11-30): asked for in words, a rewritten visit ran on and ended
+// on a question; as structure, every visit ends on it
+export const treeJsonSchema = {
+  type: 'object',
+  properties: {
+    hard: { type: 'boolean', description: 'True when their last line asked for help, said they did not understand, or said it is hard' },
+    turns: { type: 'array', items: turnSchema, description: 'The visit\'s turns before the wind-down' },
+    windDown: { ...turnSchema, description: 'The last turn: winds down and invites them back; its two answers are goodbyes and the reply to each is a short, warm goodbye that ends the visit. When they are leaving now, a short goodbye with no answers' },
+  },
+  required: ['hard', 'turns', 'windDown'],
+  additionalProperties: false,
+} as const;
+
+/**
+ * The trunk turns whose JSON has closed in a streamed snapshot of `{"hard":…,"turns":[{…},{…`: a scan for each object
+ * that closes at the depth of the turns array, outside strings. Partial objects are left for the next snapshot.
+ */
+export function closedTurns(snapshot: string): TreeTurn[] {
+  const at = snapshot.indexOf('"turns"');
+  if (at < 0) return [];
+  const open = snapshot.indexOf('[', at);
+  if (open < 0) return [];
+  const out: TreeTurn[] = [];
+  let depth = 0, inString = false, escaped = false, start = -1;
+  for (let i = open + 1; i < snapshot.length; i++) {
+    const ch = snapshot[i];
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (ch === '\\') escaped = true;
+      else if (ch === '"') inString = false;
+      continue;
+    }
+    if (ch === '"') inString = true;
+    else if (ch === '{' || ch === '[') {
+      if (depth === 0 && ch === '{') start = i;
+      depth++;
+    } else if (ch === '}' || ch === ']') {
+      if (depth === 0) break; // the turns array closed
+      depth--;
+      if (depth === 0 && ch === '}' && start >= 0) {
+        try { out.push(JSON.parse(snapshot.slice(start, i + 1)) as TreeTurn); } catch { /* not a whole turn yet */ }
+        start = -1;
+      }
+    }
+  }
+  return out;
+}
+
+/** Sentences as production's braced line, `{text | en}` each, so the step's setting can say them (lib/dialogue/pieces.ts) */
+export const braced = (ss: Sentence[]) => ss.filter((s) => s.text.trim()).map((s) => `{${s.text.trim()} | ${s.en.trim()}}`).join(' ');
+
+interface Visit {
+  /** Trunk turns in the order served: turns[k] is the character's turn k (k = character turns before it) */
+  turns: TreeTurn[];
+  /** Resolves when the call writing turns from `from` has written turn k, or has ended (then undefined) */
+  wait: (k: number) => Promise<TreeTurn | undefined>;
+  hard?: boolean;
+}
+const visits = new Map<string, Visit>();
+/** Visits kept at once: the oldest go first (a Map keeps insertion order). Not dropped at the close: replies are written
+ *  ahead for both goodbye answers, and the second would otherwise find no tree and pay for a rewrite */
+const MAX_VISITS = 500;
+function keep(key: string, visit: Visit) {
+  visits.delete(key);
+  visits.set(key, visit);
+  while (visits.size > MAX_VISITS) visits.delete(visits.keys().next().value!);
+}
+const keyOf = (learnerId: string | null, characterId: string) => `${learnerId ?? 'local'}:${characterId}`;
+
+/** Drop every kept visit (tests) */
+export function clearTreeVisits(): void { visits.clear(); }
+
+function systemPrompt(): string {
+  const f = readPromptFile('app-tree.md');
+  return withDialogueRules(fill(f.block('System'), { country: language.card.country, language: language.name }));
+}
+
+export function appTreeVersion(step: number): string {
+  return `app-tree-${readPromptFile('app-tree.md').version}/s${step}`;
+}
+
+/** The first message: who the character is, what they know of the learner (production's lines), the level */
+function opening(character: CharacterSheet, memory: RememberedLearner | undefined, addressedAs: Gender | undefined, step: number, now: Date): string {
+  const header = `${character.name}, ${character.age}, ${character.role}. ${character.appearance?.setting ?? ''} ${character.personality.traits.join(', ')}.`;
+  return [header, relationshipLine(loadTemplate(), memory, now), personLine(addressedAs), `Level ${step}.`].filter(Boolean).join('\n\n');
+}
+
+/** The visit so far as the model reads it when rewriting the rest */
+function soFar(transcript: Turn[], learnerSaid: string): string {
+  const lines = transcript.map((t) => (t.who === 'npc' ? `You: ${t.translation ? `${t.transcript} (${t.translation})` : t.transcript}` : `They: ${t.transcript}`));
+  return `${lines.join('\n')}\nThey: ${learnerSaid}`;
+}
+
+/** Start one streamed call; each trunk turn is put at `base + i` in the visit's turns as its JSON closes */
+function write(visit: Visit, base: number, user: string, setHard: boolean): Promise<void> {
+  const waiting = new Map<number, ((t: TreeTurn | undefined) => void)[]>();
+  let ended = false;
+  const settle = () => {
+    for (const [k, fns] of waiting) if (visit.turns[k] || ended) { fns.forEach((f) => f(visit.turns[k])); waiting.delete(k); }
+  };
+  visit.wait = (k) => (visit.turns[k] || ended ? Promise.resolve(visit.turns[k]) : new Promise((resolve) => waiting.set(k, [...(waiting.get(k) ?? []), resolve])));
+  const stream = anthropic.messages.stream({
+    model: TURN_MODEL,
+    max_tokens: 8000,
+    temperature: 1.0,
+    ...noThinkingFor(TURN_MODEL),
+    system: systemPrompt(),
+    messages: [{ role: 'user', content: user }],
+    output_config: { format: { type: 'json_schema', schema: treeJsonSchema } },
+  }, { timeout: 120_000 });
+  let seen = 0;
+  stream.on('text', (_d, snapshot) => {
+    const closed = closedTurns(snapshot);
+    for (; seen < closed.length; seen++) visit.turns[base + seen] = closed[seen];
+    if (setHard && visit.hard === undefined) { const m = snapshot.match(/"hard"\s*:\s*(true|false)/); if (m) visit.hard = m[1] === 'true'; }
+    settle();
+  });
+  return stream.finalMessage().then((res) => {
+    logUsage('app-tree', res);
+    const whole = JSON.parse(res.content.filter((b) => b.type === 'text').map((b) => (b as { text: string }).text).join('')) as { turns: TreeTurn[]; windDown?: TreeTurn };
+    whole.turns.forEach((t, i) => { visit.turns[base + i] ??= t; });
+    if (whole.windDown) visit.turns[base + whole.turns.length] = whole.windDown;
+  }).finally(() => { ended = true; settle(); });
+}
+
+export interface TreeReply { line: string; en: string; answers: { text: string; en: string }[]; done: boolean; hard?: boolean }
+
+const reply = (ss: Sentence[], next: TreeTurn | undefined, hard?: boolean): TreeReply => {
+  const all = [...ss, ...(next?.say ?? [])];
+  return { line: braced(all), en: all.map((s) => s.en.replace(/\*/g, '').trim()).join(' '), answers: (next?.answers ?? []).map((a) => ({ text: a.text, en: a.en })), done: !next || !next.answers.length, ...(hard ? { hard } : {}) };
+};
+
+/**
+ * The character's next turn from the tree: the opening when the transcript is empty, the reply to an answer said back,
+ * or a rewrite of the rest when they said something else. Errors from the call are thrown, as runTurn's are.
+ */
+export async function treeTurn(p: {
+  learnerId: string | null;
+  character: CharacterSheet;
+  transcript: Turn[];
+  learnerSaid?: string;
+  memory?: RememberedLearner;
+  addressedAs?: Gender;
+  /** The learner's Beginner step, 1 to 6 */
+  step: number;
+  now?: Date;
+}): Promise<TreeReply> {
+  const key = keyOf(p.learnerId, p.character.id);
+  const now = p.now ?? new Date();
+  const first = opening(p.character, p.memory, p.addressedAs, p.step, now);
+  if (!p.transcript.length) {
+    const visit: Visit = { turns: [], wait: async () => undefined };
+    keep(key, visit);
+    const writing = write(visit, 0, first, false);
+    writing.catch(() => undefined);
+    const t0 = await visit.wait(0);
+    if (!t0) { await writing; throw new Error('The tree ended before its first turn'); }
+    return reply([], t0);
+  }
+  const k = p.transcript.filter((t) => t.who === 'npc').length; // the character's turn being written now
+  const said = p.learnerSaid ?? '';
+  const visit = visits.get(key);
+  const offered = visit?.turns[k - 1]?.answers ?? [];
+  const picked = said ? offered.findIndex((a) => readHeard(said, [a.text]) === 'said-back') : -1;
+  if (visit && picked >= 0) {
+    const answer = offered[picked];
+    // The tree's own end is its wind-down (a field of its own): the reply to one of its answers is the close
+    const next = await visit.wait(k);
+    return reply(answer.reply, next);
+  }
+  // Off the tree (or the tree was lost): rewrite the rest of the visit from here
+  const left = Math.max(0, TREE_TURNS - 1 - k); // turns before the wind-down
+  const help = p.transcript.some((t) => t.who === 'npc' && t.hard) ? `\n\n${helpNote()}` : '';
+  const cont = fill(readPromptFile('app-tree.md').block('Continue'), { said, left: String(left), language: language.name });
+  const next: Visit = { turns: visit?.turns.slice(0, k) ?? [], wait: async () => undefined };
+  keep(key, next);
+  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true);
+  writing.catch(() => undefined);
+  const t = await next.wait(k);
+  if (!t) { await writing; throw new Error('The rewrite ended before its first turn'); }
+  return { ...reply([], t, next.hard), done: !t.answers.length };
+}

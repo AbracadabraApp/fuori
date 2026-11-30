@@ -52,6 +52,10 @@ Since 2026-11-15 the steps are settings in code (`SETTINGS`, `lib/dialogue/piece
 
 **The old Beginner** was removed on 2026-11-15 (D22). What's left of `lib/path.ts` is onboarding's placement and the shape of the record kept for an Intermediate learner's conversations (how it felt, moving nobody). The welcome and the lessons still play on `beginner.md` and the parts format (rows 6 and 7).
 
+### App Tree, behind the hidden switch (2026-11-30)
+
+With the hidden panel's App Tree on, the app sends `x-fuori-engine: tree` and a Beginner's ordinary visit plays from `lib/app-tree.ts` instead of the per-turn Beginner call (`lib/conversation/take-turn.ts`, the branch before it). One streamed call (`content/<country>/prompts/app-tree.md` → System, with dialogue.md's Every conversation rules, the header, production's relationship and person lines, and the step as the level) writes the visit as JSON: six turns and a wind-down, each a list of `{text, en}` sentences ending on a question, with two answers and the character's reply to each. Each turn is used as its JSON closes. A line said back (`readHeard`) gets that answer's reply and the next turn; anything else gets one call that rewrites the rest from there (→ Continue; the help note after help was asked; `hard` from the reply). The turn returns as production's raw reply (braced line, English, answers, done), so the step's setting, saving, drafts, memory and the debug panel are unchanged. Kept in memory per learner and character; a restart loses it and the next turn rewrites. Prompt version `app-tree-<version>/s<step>`. Checked: `npm run test:app-tree` (`-- --live` plays a visit), `scripts/app-tree-local.mts` through `/v1/turn`. Not on by default; nothing else reads the header.
+
 ## 3. Memory
 
 At the end of a visit `remember.ts` runs `memory.md` once, as an observer, not the character. It writes two things.

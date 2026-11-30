@@ -210,6 +210,8 @@ export async function POST(request: Request) {
           // The app's hidden step picker, when set; the learner's stored step otherwise. (The old Old/New Beginner
           // header, x-fuori-beginner, isn't read any more: older apps still send it)
           beginnerCluster: clusterHeaderFrom(request.headers),
+          // App Tree (lib/app-tree.ts): the app's hidden switch, Beginner ordinary visits only
+          ...(request.headers.get('x-fuori-engine') === 'tree' ? { engine: 'tree' as const } : {}),
           welcome: body.data.welcome,
           lesson: body.data.lesson,
         });
@@ -309,6 +311,8 @@ export async function POST(request: Request) {
         { who: 'npc' as const, transcript: line.line, translation: line.en, offered: ((r.body as { parts?: Part[] }).parts ?? []).filter((x) => x.kind === 'answer').map((x) => x.text) },
       ]);
       offer(`${learnerId}|${conv}`, answers);
+      // The last turn's unclaimed drafts go: an answer offered again must get this turn's reply, not the old one's
+      drafts.dropPrefix(`${learnerId}|${conv}|`);
       for (const a of answers) drafts.start(`${learnerId}|${conv}|${a}`, (emit) => settle((first, parts) => emit({ first, parts }), { said: a, transcript: after, conversationId: conv }));
     };
 

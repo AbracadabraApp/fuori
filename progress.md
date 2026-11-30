@@ -1,5 +1,13 @@
 # Fuori Development Progress
 
+## 2026-11-30 (laptop): App Tree built behind the hidden switch (not released)
+
+- **Josh: "Yes"** to building it (`docs/app-tree-plan.md` → As built). `lib/app-tree.ts`, `content/<country>/prompts/app-tree.md` (loop 3's prompt; changelog), a branch in `lib/conversation/take-turn.ts`, the route reads `x-fuori-engine: tree`, and the app's hidden panel has an App Tree row (`APIClient.engineTreeKey`). Beginner ordinary visits only; everything after the turn (the step's mix, saving, drafts, memory) unchanged.
+- **Structure over sentences:** the tree is a JSON schema; the wind-down is its own field after a rewritten visit ran on with no goodbye.
+- **Shared fix:** replies written ahead were keyed by the answer's words, so an answer offered again got an earlier turn's reply; new answers now drop the last turn's unclaimed drafts (`DraftStore.dropPrefix`, `test:draft`). Production benefits too.
+- **Checked:** tsc, lint, `test:app-tree` both countries (offline and `--live`), `test:draft`, `test:prompt`, `test:claude-usage-log`, `test:turn-request`, `ios make build`; three visits through `/v1/turn` on a local server (`scripts/app-tree-local.mts`), 7–9 turns saved as `app-tree-2026-11-30a/s1`. `test:language` fails only on `ContentTests.swift` (an old fixture, not this change). Not run: Swift package tests (CI), the phone.
+- **Next:** Josh's yes to install the build with the switch, and his word to release the server; then he plays App Tree beside production. The opening could stream sentence by sentence (4–7 s now, production's first words 1.2–1.7 s).
+
 ## 2026-11-30 (laptop), early: the genius loop run
 
 - **Josh: "do it all"**, then "im going to rely on your read". Built and ran the loop as designed (`docs/prompt-trials.md` → Genius loop): five rounds on nine App Tree visits each (Padre Augusto, Matteo, Abel × levels 1, 3, 6). Page: https://claude.ai/artifact/BsvUi6YHy5guECb459UUFf

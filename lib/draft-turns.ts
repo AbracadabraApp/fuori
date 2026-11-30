@@ -70,6 +70,21 @@ export class DraftStore<R> {
     return held.entry;
   }
 
+  /**
+   * Drop the unclaimed drafts whose key starts with `prefix`, reported as wasted: a turn that offers new answers drops
+   * the last turn's, so a draft written for an earlier turn is never handed over when the same words are offered again
+   * (found 2026-11-30 with App Tree, whose answers can repeat: the reply to an earlier "Un cornetto, per favore" was
+   * served two turns later; production characters repeat answers too, B4)
+   */
+  dropPrefix(prefix: string): void {
+    for (const [key, held] of this.entries) {
+      if (!key.startsWith(prefix)) continue;
+      clearTimeout(held.timer);
+      this.entries.delete(key);
+      this.onWasted(key, held.entry);
+    }
+  }
+
   /** Drop every draft (tests) */
   clear(): void {
     for (const { timer } of this.entries.values()) clearTimeout(timer);

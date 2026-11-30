@@ -1,6 +1,6 @@
 # App Tree: plan (B67)
 
-Draft, 2026-11-30, for Josh to read before anything is built. Josh: "Run the show"; "You might also think about loops to get the design fully implementable- parts in production that the evil genius should incorporate". The looks and loops so far: `docs/prompt-trials.md` → App Tree, Genius loop. Known problems and production's fixes: `docs/dialogue-catalogue.md` (DC ids).
+Draft, 2026-11-30, for Josh to read before anything is built. **Built 2026-11-30** on Josh's "Yes", behind the hidden switch, not released (how it works now: `docs/dialogue-now.md` → App Tree). Josh: "Run the show"; "You might also think about loops to get the design fully implementable- parts in production that the evil genius should incorporate". The looks and loops so far: `docs/prompt-trials.md` → App Tree, Genius loop. Known problems and production's fixes: `docs/dialogue-catalogue.md` (DC ids).
 
 ## What the learner hears differently
 
@@ -18,7 +18,7 @@ Draft, 2026-11-30, for Josh to read before anything is built. Josh: "Run the sho
 
 ## How it would work
 
-1. **Opening.** With App Tree on (a hidden switch in the Version panel, below), the opener's `/v1/turn` starts one streamed call: the App Tree prompt, the header, the level (the learner's step), and production's relationship line ("You're meeting them for the first time." or "You've met them… You remember: …"). The first trunk line goes out as the opener; the first fork's two answers go with it as today's answers.
+1. **Opening.** With App Tree on (the hidden panel's App Tree row), the opener's `/v1/turn` starts one streamed call: the App Tree prompt, the header, the level (the learner's step), and production's relationship line ("You're meeting them for the first time." or "You've met them… You remember: …"). The first trunk line goes out as the opener; the first fork's two answers go with it as today's answers.
 2. **The tree is kept** for the visit on the server, keyed by the conversation, the way drafted turns are (`lib/draft-turns.ts`).
 3. **Each turn.** The learner's words are matched against the two answers offered, with `readHeard` (`lib/dialogue/heard.ts`), which already tells "said back" from "other". Said back: the reply to that answer and the next trunk line go out as the character's turn, with the next fork's answers. Nothing to wait for but the voice.
 4. **Off the tree** ("other", a question, help asked, a goodbye): one call writes the rest of the tree from that point, with the conversation so far and what they said. Its first piece goes out; the rest replaces the old tree.
@@ -40,3 +40,11 @@ What changes in code: a tree engine beside `lib/conversation/take-turn.ts` (serv
 2. Josh reads the pages; his word on the prompt.
 3. Build the engine and the hidden switch, both countries; the suites, `test:language`, `smoke:live`; the walk.
 4. Josh plays App Tree beside production on his phone (his yes to install), and his ear decides.
+
+## As built (2026-11-30)
+
+- **Structure, not sentences.** The tree is a JSON schema (`lib/app-tree.ts` → treeJsonSchema): sentences as `{text, en}` (the app builds production's braces from them), and the wind-down a field of its own after the turns. Both came from failures in the loops and the first runs: a tree wrote its own correction into its output, and a rewritten visit ran on and ended on a question when its ending was only asked for in words.
+- **A shared fix found on the way:** the route's replies written ahead were keyed by the answer's words alone, so an answer offered again two turns later was handed the earlier turn's reply. A turn that offers new answers now drops the last turn's unclaimed drafts (`DraftStore.dropPrefix`); production characters repeat answers too (B4). `test:draft` checks it.
+- **Run:** two live visits each country (`test:app-tree -- --live`) and three through `/v1/turn` on a local server (`scripts/app-tree-local.mts`): opening in about 4–7 s, a line said back 0.1 s once the tree is written, a line of their own about 5 s (the rewrite), help answered in English and `hard` set, the wind-down's goodbye answers ending on the close; 7–9 character turns saved as `app-tree-2026-11-30a/s1`.
+- **Seen in those runs, for Josh's ear:** level 1 still leans to quiz questions; answers sometimes follow one pattern for a whole visit ("Bevono… / Mangiano… / Vendono…"); one wind-down was "now I have to serve" (B65's back-to-work close).
+- **Not done:** the opening isn't streamed sentence by sentence yet (its first turn arrives whole, about 4–7 s against production's 1.2–1.7 s to first words); the app build with the switch isn't on Josh's phone (his yes to install), and the server isn't released (his word).

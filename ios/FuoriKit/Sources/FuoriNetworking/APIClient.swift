@@ -729,11 +729,16 @@ public actor APIClient {
         // A step set on the hidden stepper (Josh's override, 2–6); otherwise the server uses the learner's stored step
         let step = UserDefaults.standard.integer(forKey: Self.beginnerStepKey)
         if step > 1 { req.setValue(String(step), forHTTPHeaderField: "x-fuori-cluster") }
+        // App Tree, the trial engine for Beginner visits, set on the hidden panel (lib/app-tree.ts; docs/app-tree-plan.md)
+        if UserDefaults.standard.bool(forKey: Self.engineTreeKey) { req.setValue("tree", forHTTPHeaderField: "x-fuori-engine") }
         return req
     }
 
     /// Settings → touch and hold Version → Step: the step of scaffolding, 1–6 (docs/glossary.md → Level up)
     public static let beginnerStepKey = "settings.beginnerCluster"
+
+    /// Settings → touch and hold Version → App Tree: Beginner visits from the trial engine beside production
+    public static let engineTreeKey = "settings.engineTree"
 
     /// The app's version (CFBundleShortVersionString); nil when not running in the app (tests)
     static let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String

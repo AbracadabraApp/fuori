@@ -72,6 +72,21 @@ async function main() {
   // The offered answers expire with the drafts (2026-11-09 review: a conversation that ended after offering answers kept them until a restart)
   check(/offered\.delete\(key\), AHEAD_MS\)/.test(route) && /new DraftStore<Settled>\(AHEAD_MS/.test(route), 'offered answers expire on the drafts\' timer');
   check(!/offered\.set\(`/.test(route) && /takeOffered\(`/.test(route), 'offered answers are only set and taken through offer() and takeOffered()');
+
+  // A turn that offers new answers drops the last turn's unclaimed drafts (2026-11-30, App Tree): the same words offered
+  // two turns later were handed the earlier turn's reply, because a second draft of a key is ignored
+  {
+    const wasted: string[] = [];
+    const store = new DraftStore<string>(60_000, (k) => wasted.push(k));
+    store.start('l|c|Un cornetto', async () => 'old reply');
+    store.dropPrefix('l|c|');
+    store.start('l|c|Un cornetto', async () => 'new reply');
+    const got = await store.claim('l|c|Un cornetto')?.done;
+    check(got === 'new reply', `an answer offered again gets this turn's draft (got ${got})`);
+    check(wasted.includes('l|c|Un cornetto'), 'the dropped draft is reported as wasted');
+    store.clear();
+    check(/drafts\.dropPrefix\(`\$\{learnerId\}\|\$\{conv\}\|`\)/.test(route), 'the route drops the last turn\'s drafts when it offers new answers');
+  }
 }
 
 main().then(() => {
