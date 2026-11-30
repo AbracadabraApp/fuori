@@ -5,7 +5,7 @@
 //   COUNTRY=es-mx npx tsx --env-file=.env.local scripts/learn-card-replay.mts --archive=<file.json> [--ids=4335c671,78e59d51] [visits, default 10]
 //   (or with no --archive, the live server's admin route; ADMIN_KEY in .env.local)
 import { readFileSync } from 'node:fs';
-import { pack, cities } from '@/content';
+import { pack, allCities as cities } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
 import { aboutOf, cardFrom, NOT_AGAIN_FOR, pickKind, startAt, writeCards } from '@/lib/learn-card-writer';
 import type { LearnCard } from '@/lib/learn-card';

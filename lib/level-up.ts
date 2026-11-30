@@ -16,7 +16,7 @@ import { query } from '@/lib/db';
 import { anthropic, CLAUDE_MODEL, logUsage, replyText } from '@/lib/claude';
 import { fill, readPromptFile } from '@/lib/prompts/template';
 import { turnOutputJsonSchema } from '@/lib/prompts/turn-output-schema';
-import { cities, language, onboarding } from '@/content';
+import { allCities as cities, language, onboarding } from '@/content';
 import { CLUSTERS, LEVEL_OF_CLUSTER, type Setup } from '@/lib/beginner-2';
 import { SCAFFOLDING_FILE } from '@/lib/beginner';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -276,7 +276,7 @@ export async function levelUpOffer(learnerId: string, conversationId: string, op
   const next = opts.lite
     ? { line: last.text, en: last.en ?? '' }
     : await rewriteAtStep({ character: { name: character.name, role: character.role, city: character.city }, line: last.text, nextStep, level: moveLevelText(move), ...(move.to === 'step' ? { setting: SETTINGS[nextStep - 1] } : {}) });
-  const { cities } = await import('@/content');
+  const { allCities: cities } = await import('@/content');
   const city = cities.find((c) => c.id === conv.city_id);
   const place = city?.places.find((p) => p.id === conv.place_id);
   return {

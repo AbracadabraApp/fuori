@@ -23,7 +23,7 @@
  * (lib/onboarding.ts → resetOnboarding). Its prompt version starts with
  * "onboarding", so it gets no record (lib/conversation-record.ts).
  */
-import { cities, language, onboarding } from '@/content';
+import { allCities as cities, language, onboarding } from '@/content';
 import { query } from '@/lib/db';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import { finishOnboarding } from '@/lib/onboarding';

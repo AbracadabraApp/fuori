@@ -4,7 +4,7 @@
 // a school, the ticket seller with a trip), that a sent sheet is ignored, and
 // that oversized requests are refused.
 import { readFileSync } from 'fs';
-import { cities, tutor } from '@/content';
+import { allCities as cities, tutor } from '@/content';
 import { characterForPlace, HERE_LINES } from '@/lib/characters/for-place';
 import { departureFor } from '@/lib/travel/departure';
 import { parseTurnRequest, fitStoredTranscript, MAX_SAID_CHARS, MAX_TURNS, MAX_LINE_CHARS } from '@/lib/turn-request';

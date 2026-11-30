@@ -10,7 +10,7 @@
  * (claimForMemory), so two servers or a late end call can't save twice.
  */
 import { query } from '@/lib/db';
-import { cities } from '@/content';
+import { allCities as cities } from '@/content';
 import { markConversationEnded, recordingEnabled } from '@/lib/recording';
 import { rememberConversation, type RememberResult } from '@/lib/remember';
 

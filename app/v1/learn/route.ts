@@ -16,7 +16,7 @@
  * the conversation from the database; the app never sends a transcript.
  */
 import { z } from 'zod';
-import { cities } from '@/content';
+import { allCities as cities } from '@/content';
 import { apiError, apiJson, withLearner } from '@/lib/api';
 import { allow } from '@/lib/rate-limit';
 import { parseTurnRequest } from '@/lib/turn-request';

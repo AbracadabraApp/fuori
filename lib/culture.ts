@@ -14,7 +14,7 @@
  */
 import { existsSync, readFileSync } from 'fs';
 import { join } from 'path';
-import { cities, language, pack } from '@/content';
+import { allCities as cities, language, pack } from '@/content';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 
 export interface CultureItem {

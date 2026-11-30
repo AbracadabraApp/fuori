@@ -5,7 +5,7 @@ import { join } from 'path';
 // the people list, hidden cities and places are left out, and nothing the
 // server keeps to itself (prompts, personalities, image prompts, voices)
 // leaks into it. Run for both countries (COUNTRY=es-mx).
-import { cities, country, imageListFor, pack, travelMapFor } from '@/content';
+import { allCities as cities, country, imageListFor, pack, travelMapFor } from '@/content';
 import { buildContent } from '@/lib/content-api';
 
 const problems: string[] = [];

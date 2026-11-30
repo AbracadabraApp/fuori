@@ -9,7 +9,7 @@
  */
 import { existsSync, readFileSync } from 'fs';
 import { join } from 'path';
-import { cities, language, pack } from '@/content';
+import { allCities as cities, language, pack } from '@/content';
 import type { CharacterSheet } from '@/lib/types';
 
 type Weather = Record<string, Record<string, string[]>>;

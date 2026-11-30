@@ -8,7 +8,7 @@
 // content/<country>/images.json lists it: that list is what the app loads.
 import { existsSync, readdirSync, readFileSync, statSync } from 'fs';
 import { join } from 'path';
-import { cities, pack, tutor, country } from '@/content';
+import { allCities as cities, pack, tutor, country } from '@/content';
 
 const listPath = `content/${country}/images.json`;
 const listed = new Set(Object.keys(existsSync(listPath) ? (JSON.parse(readFileSync(listPath, 'utf8')) as { images: Record<string, unknown> }).images : {}));

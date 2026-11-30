@@ -36,7 +36,7 @@ import { takeTurn } from '@/lib/conversation/take-turn';
 import { logServerError } from '@/lib/server-log';
 import { Laps } from '@/lib/timing';
 import { scaffoldFacts, scaffoldStage } from '@/lib/scaffold';
-import { cities, tutor } from '@/content';
+import { allCities as cities, tutor } from '@/content';
 import { writeLearnAhead } from '@/lib/learn-ahead';
 import { startLearnCard } from '@/lib/learn-card-writer';
 import { startEarlyVoice, DEFAULT_APP_SPEED, LineWatcher } from '@/lib/voice/early-voice';

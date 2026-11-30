@@ -17,7 +17,7 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { anthropic, CLAUDE_MODEL, logUsage, noThinkingFor, replyText } from '@/lib/claude';
-import { cities, language, pack } from '@/content';
+import { allCities as cities, language, pack } from '@/content';
 import { query } from '@/lib/db';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import { ENDING_AT } from '@/lib/dialogue/ending';

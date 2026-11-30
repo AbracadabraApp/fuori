@@ -9,7 +9,7 @@
  */
 
 import { isTutorScene, tutorSheet } from '@/lib/tutor';
-import { cities } from '@/content';
+import { allCities as cities } from '@/content';
 import { characterForPlace } from './for-place';
 import { clerkSetting, departureFor, tripFacts } from '@/lib/travel/departure';
 import type { CharacterSheet } from '@/lib/types';

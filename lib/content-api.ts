@@ -12,7 +12,7 @@
 
 import { tutorSheet as magdaSheet } from '@/lib/tutor';
 import { createHash } from 'crypto';
-import { cities, country, language, onboarding, pack } from '@/content';
+import { allCities as cities, country, language, onboarding, pack } from '@/content';
 import { welcomeContent } from '@/lib/welcome';
 import { flashcards, deckCards } from '@/lib/flashcards';
 import { lessonUnits, lessonAreas } from '@/lib/lessons';

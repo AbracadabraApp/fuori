@@ -3,7 +3,7 @@
 // Mexico's five new cities (2026-11-09); works for any city in the active pack.
 //   COUNTRY=es-mx npx tsx scripts/here-lines.mts veracruz,merida > lines.json
 //   COUNTRY=es-mx npx tsx --env-file=.env.local scripts/fact-check.mts lines.json
-import { cities } from '@/content';
+import { allCities as cities } from '@/content';
 
 const wanted = new Set((process.argv[2] ?? '').split(',').filter(Boolean));
 if (!wanted.size) {

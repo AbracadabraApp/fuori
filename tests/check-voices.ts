@@ -1,5 +1,5 @@
 // Every character gets a voice that matches their gender, and characters in the same city don't all share one voice.
-import { cities, voices, elevenLabsVoiceFor, browserVoiceFor, language } from '@/content';
+import { allCities as cities, voices, elevenLabsVoiceFor, browserVoiceFor, language } from '@/content';
 import { characterForPlace } from '@/lib/characters/for-place';
 import { elevenLabsError } from '@/lib/voice/providers/elevenlabs';
 import { voiceNote, FuoriError } from '@/lib/errors';

@@ -21,7 +21,7 @@ import { memoryOutputJsonSchema } from './prompts/memory-output-schema';
 import { claimForMemory, releaseMemoryClaim, saveConversationMemory, loadCharacterMemory } from './memory';
 import { recordingEnabled, earlierCharacterLines } from './recording';
 import { characterForPlace } from './characters/for-place';
-import { cities, tutor } from '@/content';
+import { allCities as cities, tutor } from '@/content';
 import { writeStudyFileWithClaude, saveStudyFile, trackStudyFileWrite, type StudyFileWriter } from './study-file';
 import type { CharacterSheet } from './types';
 import { scoreConversation, saveConversationScore, judgeWithClaude, type Judge } from './quality';

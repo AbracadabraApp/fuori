@@ -6,7 +6,7 @@
 // This runs the script's --dry and checks every portrait prompt arrives whole.
 // COUNTRY=es-mx npm run test:image-prompts for Mexico.
 import { execFileSync } from 'child_process';
-import { cities, country } from '@/content';
+import { allCities as cities, country } from '@/content';
 
 const out = execFileSync('node', ['scripts/generate-images.mjs', '--type', 'portrait', '--force', '--dry'], {
   env: { ...process.env, COUNTRY: country },

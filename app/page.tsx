@@ -5,7 +5,7 @@ import { PlaceCard } from './components/PlaceCard';
 import { ShowMore } from './components/ShowMore';
 import { SettingsButton } from './components/SettingsButton';
 import { CityPicker } from './components/CityPicker';
-import { language, cities as cityPantries, pack } from '@/content';
+import { language, allCities as cityPantries, pack } from '@/content';
 import { ConversationScreen } from './components/ConversationScreen';
 import { characterForVisit } from '@/lib/characters/for-visit';
 import { feedOrder } from '@/lib/places/feed-order';

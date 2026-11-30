@@ -1,7 +1,7 @@
 // The level trial (lib/conversation/level-trial.ts): off unless both settings
 // are set, only for listed learners, and the block reaches the prompt and the
 // recorded version. Run for each country (COUNTRY=es-mx).
-import { cities, pack } from '@/content';
+import { allCities as cities, pack } from '@/content';
 import { characterForPlace } from '@/lib/characters/for-place';
 import { buildTurnPrompt, promptVersion } from '@/lib/prompts/build-turn-prompt';
 import { readPromptFile } from '@/lib/prompts/template';

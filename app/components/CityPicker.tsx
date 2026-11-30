@@ -1,6 +1,6 @@
 'use client';
 
-import { cities, pack, language } from '@/content';
+import { allCities as cities, pack, language } from '@/content';
 import type { CityPantry } from '@/lib/types';
 import styles from './CityPicker.module.css';
 

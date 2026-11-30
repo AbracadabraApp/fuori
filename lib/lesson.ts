@@ -14,7 +14,7 @@
  * stamps and the path (lib/visits.ts, lib/conversation-record.ts).
  */
 import { tutorScene } from '@/lib/tutor';
-import { cities, tutor } from '@/content';
+import { allCities as cities, tutor } from '@/content';
 import { characterForPlace } from '@/lib/characters/for-place';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import { imageUrl, isStation } from '@/lib/content-api';

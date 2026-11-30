@@ -19,7 +19,7 @@ import { z } from 'zod';
 import { anthropic, TURN_MODEL, logUsage, replyText, finalWithDeadline, noThinkingFor } from '@/lib/claude';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import { loadTemplate, relationshipLine, personLine, type RememberedLearner } from '@/lib/prompts/build-turn-prompt';
-import { cities, language } from '@/content';
+import { allCities as cities, language } from '@/content';
 import type { CharacterSheet, Gender, Turn } from '@/lib/types';
 import type { Laps } from '@/lib/timing';
 import { withDialogueRules, heardNote } from '@/lib/dialogue/rules';

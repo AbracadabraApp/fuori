@@ -24,7 +24,7 @@
  */
 import { z } from 'zod';
 import { anthropic, TURN_MODEL, logUsage, replyText, WAITING } from '@/lib/claude';
-import { cities, country, language, tutor } from '@/content';
+import { allCities as cities, country, language, tutor } from '@/content';
 import { query } from '@/lib/db';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import type { Level } from '@/lib/onboarding';

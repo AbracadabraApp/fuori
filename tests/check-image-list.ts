@@ -6,7 +6,7 @@
 // Offline: compares files, doesn't call R2.
 import { createHash } from 'crypto';
 import { existsSync, readFileSync } from 'fs';
-import { cities, pack, tutor, country } from '@/content';
+import { allCities as cities, pack, tutor, country } from '@/content';
 
 const listPath = `content/${country}/images.json`;
 if (!existsSync(listPath)) {

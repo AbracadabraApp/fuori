@@ -13,7 +13,7 @@
 import { tutorSheet } from '@/lib/tutor';
 import { tutorStudio } from '@/content';
 import { query } from './db';
-import { cities, language, tutor } from '@/content';
+import { allCities as cities, language, tutor } from '@/content';
 import { characterForPlace } from './characters/for-place';
 import type { RecordedConversation } from './recording';
 

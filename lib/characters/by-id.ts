@@ -3,7 +3,7 @@
  * character. /v1/speak uses it to pick the voice on the server, so the app
  * sends only the character id.
  */
-import { cities, tutor } from '@/content';
+import { allCities as cities, tutor } from '@/content';
 import type { Gender } from '@/lib/types';
 
 export function characterGender(id: string): Gender | undefined {

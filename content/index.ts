@@ -23,7 +23,20 @@ export const country: CountryId = activeCountry();
 export const pack = packs[country];
 
 export const language = pack.language;
-export const cities = pack.cities;
+/**
+ * Every city, place and character in the files, hidden ones included (Italy's showcase hides most). For finding a
+ * saved conversation's or a memory's person by id; never for picking or listing what a learner meets. Only the files
+ * listed in tests/check-shown-content.ts may use it (Josh, 2026-11-30: yes to quarantining what isn't shown).
+ */
+export const allCities = pack.cities;
+type City = (typeof pack.cities)[number];
+/** What a learner can meet: shown cities, their shown places, and those places' characters. The default for anything
+ *  that picks, lists, samples or tests "the cities" (8 of 10 Italian characters a header run drew were hidden) */
+export const cities: City[] = pack.cities.filter((c) => !c.hidden).map((c) => {
+  const places = c.places.filter((p) => !p.hidden);
+  const met = new Set(places.map((p) => p.characterId).filter(Boolean));
+  return { ...c, places, ...(c.characters ? { characters: c.characters.filter((ch) => met.has(ch.id)) } : {}) };
+});
 export const tutor = pack.tutor;
 export const tutorStudio = pack.tutorStudio;
 export const onboarding = pack.onboarding;

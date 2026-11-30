@@ -115,7 +115,8 @@
     "deploy:wait": "node scripts/deploy-wait.mjs",
     "release": "node scripts/release.mjs",
     "dev:sim": "zsh scripts/dev-sim.sh",
-    "test:learn-card": "tsx tests/check-learn-card.ts"
+    "test:learn-card": "tsx tests/check-learn-card.ts",
+    "test:shown-content": "tsx tests/check-shown-content.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.133.0",

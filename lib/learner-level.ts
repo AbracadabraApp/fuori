@@ -16,7 +16,7 @@ import { z } from 'zod';
 import { anthropic, CLAUDE_MODEL, logUsage, replyText } from '@/lib/claude';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import { characterForPlace } from '@/lib/characters/for-place';
-import { cities, language, tutor } from '@/content';
+import { allCities as cities, language, tutor } from '@/content';
 import { LEVELS, type Level } from '@/lib/onboarding';
 import { query } from '@/lib/db';
 

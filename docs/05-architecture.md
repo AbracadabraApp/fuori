@@ -65,6 +65,8 @@ The full TypeScript interfaces are in [Data model](09-data-model.md), which is t
 
 Hand-written content (city pantries, Magda, level rules, prompts, idioms) lives in the repo as TypeScript, JSON and Markdown files under `content/<country>/` (`content/it/`, `content/es-mx/`). Generated characters and scenes are learner data, stored with the learner's progress.
 
+**Shown and hidden content** (2026-11-30): Italy's showcase hides most cities' places (about 160 of 650 characters can be met; Mexico shows nearly all). `cities` from `@/content` is only what a learner can meet; `allCities` is everything, hidden included, for finding a saved conversation's or a memory's person by id and for checks of every file. `npm run test:shown-content` fails when a file not on its list uses `allCities`.
+
 ### Where learner data lives (decided 2026-10-10)
 
 Learner data, starting with character memory in M1, lives in **Railway Postgres**, not on the phone. Reasons (written for the web app):
