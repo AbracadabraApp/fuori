@@ -15,8 +15,16 @@ const visits = await Promise.all(specs.map(async ({ city, place, level }) => {
   const person = cities.find((c) => c.id === city)?.characters?.find((p) => p.id === ch.id);
   const header = `${ch.name}, ${ch.age}, ${ch.role}. ${ch.appearance?.setting ?? ''} ${ch.personality.traits.join(', ')}.`;
   const t0 = Date.now();
-  const res = await anthropic.messages.create({ model: CLAUDE_MODEL, max_tokens: 8000, ...noThinkingFor(CLAUDE_MODEL), system, messages: [{ role: 'user', content: `${header}\n\nLevel ${level}.\n\n${FORMAT}` }] }, { timeout: 300_000 });
+  // Streamed (2026-11-30): when the first trunk line and the first whole fork (its RB reply) are written, as the app would use them
+  let text = '', firstLineMs = 0, firstForkMs = 0;
+  const stream = anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 8000, ...noThinkingFor(CLAUDE_MODEL), system, messages: [{ role: 'user', content: `${header}\n\nLevel ${level}.\n\n${FORMAT}` }] }, { timeout: 300_000 });
+  stream.on('text', (d) => {
+    text += d;
+    if (!firstLineMs && /(^|\n)\W*C\W*:[^\n]*\n/.test(text)) firstLineMs = Date.now() - t0;
+    if (!firstForkMs && /(^|\n)\W*RB\W*:[^\n]*\n/.test(text)) firstForkMs = Date.now() - t0;
+  });
+  const res = await stream.finalMessage();
   logUsage('genius-gen', res);
-  return { country: process.env.COUNTRY ?? 'it', city, place, level, name: ch.name, header, here: person?.here ?? '', text: replyText(res), stop: res.stop_reason, outTokens: res.usage.output_tokens, ms: Date.now() - t0 };
+  return { country: process.env.COUNTRY ?? 'it', city, place, level, name: ch.name, header, here: person?.here ?? '', text: replyText(res), stop: res.stop_reason, outTokens: res.usage.output_tokens, ms: Date.now() - t0, firstLineMs, firstForkMs };
 }));
 writeFileSync(process.env.OUT!, JSON.stringify(visits, null, 1));
