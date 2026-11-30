@@ -252,7 +252,8 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     : beginner && setup && p.engine === 'tree'
     ? // App Tree, behind the hidden switch (lib/app-tree.ts): the visit written ahead as a trunk with forks. Its turn comes
       // back as production's raw reply, said at the step and saved like every other turn
-      await treeTurn({ learnerId, character, transcript, learnerSaid, memory, addressedAs, step: Math.max(0, CLUSTERS.indexOf(cluster)) + 1 }).then((r) => {
+      // Its first sentences go to the early voice as they're written, the way runTurn's stream does: a JSON line still open
+      await treeTurn({ learnerId, character, transcript, learnerSaid, memory, addressedAs, step: Math.max(0, CLUSTERS.indexOf(cluster)) + 1, onSay: (line) => p.onText?.(JSON.stringify({ line: `${line} ` }).replace(/"\}$/, '')) }).then((r) => {
         p.onText?.(JSON.stringify({ line: r.line, en: r.en }));
         const treeSetup: Setup = { ...setup, id: r.done ? CLOSE.id : 'two-en', maxAnswers: r.answers.length, vars: undefined };
         const out = lineWithAnswers({ ...r, line: assemble(r.line, false), ...(setting ? { en: englishOf(r.line) } : {}) }, treeSetup, cluster);

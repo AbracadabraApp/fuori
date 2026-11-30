@@ -109,6 +109,47 @@ export function closedTurns(snapshot: string): TreeTurn[] {
   return out;
 }
 
+/**
+ * The sentences of trunk turn `index` (counting from the start of the turns array) whose JSON has closed, while that
+ * turn is still being written: the early voice starts on the first one, as production's does (2026-11-30, Josh:
+ * "Streaming fix is needed"; the opening had waited for its whole first turn, about 4-7 s)
+ */
+export function sayWritten(snapshot: string, index: number): Sentence[] {
+  const at = snapshot.indexOf('"turns"');
+  const open = at < 0 ? -1 : snapshot.indexOf('[', at);
+  if (open < 0) return [];
+  let depth = 0, inString = false, escaped = false, turn = -1, sayAt = -1, sayDepth = -1, start = -1;
+  const out: Sentence[] = [];
+  for (let i = open + 1; i < snapshot.length; i++) {
+    const ch = snapshot[i];
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (ch === '\\') escaped = true;
+      else if (ch === '"') inString = false;
+      continue;
+    }
+    if (ch === '"') {
+      inString = true;
+      if (turn === index && depth === 1 && sayAt < 0 && snapshot.startsWith('"say"', i)) sayAt = i;
+    } else if (ch === '{' || ch === '[') {
+      if (depth === 0 && ch === '{') turn++;
+      if (turn === index && sayAt >= 0 && sayDepth < 0 && ch === '[') sayDepth = depth + 1;
+      else if (turn === index && sayDepth >= 0 && depth === sayDepth && ch === '{') start = i;
+      depth++;
+    } else if (ch === '}' || ch === ']') {
+      if (depth === 0) break;
+      depth--;
+      if (turn === index && sayDepth >= 0 && depth === sayDepth && ch === '}' && start >= 0) {
+        try { out.push(JSON.parse(snapshot.slice(start, i + 1)) as Sentence); } catch { /* not whole yet */ }
+        start = -1;
+      }
+      if (turn === index && sayDepth >= 0 && depth === sayDepth - 1 && ch === ']') return out; // its say is complete
+      if (depth === 0 && turn >= index) return out;
+    }
+  }
+  return out;
+}
+
 /** Sentences as production's braced line, `{text | en}` each, so the step's setting can say them (lib/dialogue/pieces.ts) */
 export const braced = (ss: Sentence[]) => ss.filter((s) => s.text.trim()).map((s) => `{${s.text.trim()} | ${s.en.trim()}}`).join(' ');
 
@@ -155,7 +196,7 @@ function soFar(transcript: Turn[], learnerSaid: string): string {
 }
 
 /** Start one streamed call; each trunk turn is put at `base + i` in the visit's turns as its JSON closes */
-function write(visit: Visit, base: number, user: string, setHard: boolean): Promise<void> {
+function write(visit: Visit, base: number, user: string, setHard: boolean, onSay?: (ss: Sentence[]) => void): Promise<void> {
   const waiting = new Map<number, ((t: TreeTurn | undefined) => void)[]>();
   let ended = false;
   const settle = () => {
@@ -171,8 +212,10 @@ function write(visit: Visit, base: number, user: string, setHard: boolean): Prom
     messages: [{ role: 'user', content: user }],
     output_config: { format: { type: 'json_schema', schema: treeJsonSchema } },
   }, { timeout: 120_000 });
-  let seen = 0;
+  let seen = 0, said = 0;
   stream.on('text', (_d, snapshot) => {
+    // The awaited turn (the first this call writes), sentence by sentence, until it's whole
+    if (onSay && !visit.turns[base]) { const ss = sayWritten(snapshot, 0); if (ss.length > said) { said = ss.length; onSay(ss); } }
     const closed = closedTurns(snapshot);
     for (; seen < closed.length; seen++) visit.turns[base + seen] = closed[seen];
     if (setHard && visit.hard === undefined) { const m = snapshot.match(/"hard"\s*:\s*(true|false)/); if (m) visit.hard = m[1] === 'true'; }
@@ -207,6 +250,8 @@ export async function treeTurn(p: {
   /** The learner's Beginner step, 1 to 6 */
   step: number;
   now?: Date;
+  /** The opening's (or a rewrite's) first sentences as they're written, for the early voice */
+  onSay?: (line: string) => void;
 }): Promise<TreeReply> {
   const key = keyOf(p.learnerId, p.character.id);
   const now = p.now ?? new Date();
@@ -214,7 +259,7 @@ export async function treeTurn(p: {
   if (!p.transcript.length) {
     const visit: Visit = { turns: [], wait: async () => undefined };
     keep(key, visit);
-    const writing = write(visit, 0, first, false);
+    const writing = write(visit, 0, first, false, p.onSay && ((ss) => p.onSay!(braced(ss))));
     writing.catch(() => undefined);
     const t0 = await visit.wait(0);
     if (!t0) { await writing; throw new Error('The tree ended before its first turn'); }
@@ -237,7 +282,7 @@ export async function treeTurn(p: {
   const cont = fill(readPromptFile('app-tree.md').block('Continue'), { said, left: String(left), language: language.name });
   const next: Visit = { turns: visit?.turns.slice(0, k) ?? [], wait: async () => undefined };
   keep(key, next);
-  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true);
+  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true, p.onSay && ((ss) => p.onSay!(braced(ss))));
   writing.catch(() => undefined);
   const t = await next.wait(k);
   if (!t) { await writing; throw new Error('The rewrite ended before its first turn'); }

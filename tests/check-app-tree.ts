@@ -3,7 +3,7 @@
 // the opening, answers said back, a line of their own, a request for help, then answers said back to the goodbye.
 //   npm run test:app-tree            COUNTRY=es-mx npm run test:app-tree
 //   npm run test:app-tree -- --live
-import { closedTurns, braced, treeTurn, clearTreeVisits, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
+import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
 import { readPromptFile } from '@/lib/prompts/template';
 import { cities, pack } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -23,6 +23,14 @@ for (let cut = 0; cut < whole.length; cut++) {
   const end1 = whole.indexOf(JSON.stringify(t1)) + JSON.stringify(t1).length;
   if (got > (cut >= end1 ? 2 : 0) || (cut < end1 && got !== 0)) { problems.push(`closedTurns: ${got} turns at ${cut} of ${whole.length} characters`); break; }
 }
+// The early voice's reader (2026-11-30): the first turn's sentences as each closes, while the turn is unfinished
+const two: TreeTurn = { say: [{ text: 'Ciao "a" {b}.', en: 'Hi.' }, { text: 'Due?', en: 'Two?' }], answers: [{ text: 'A', en: 'A', reply: [{ text: 'R', en: 'R' }] }] };
+const stream = JSON.stringify({ hard: false, turns: [two, t2] });
+const firstEnd = stream.indexOf(JSON.stringify(two.say[0])) + JSON.stringify(two.say[0]).length;
+check(sayWritten(stream.slice(0, firstEnd - 1), 0).length === 0, 'sayWritten: nothing before the first sentence closes');
+check(sayWritten(stream.slice(0, firstEnd), 0).length === 1 && sayWritten(stream.slice(0, firstEnd), 0)[0].text === two.say[0].text, 'sayWritten: the first sentence as soon as it closes, quotes and braces intact');
+check(sayWritten(stream, 0).length === 2, 'sayWritten: both sentences of turn 0, not its reply sentences');
+check(sayWritten(stream, 1).length === 1 && sayWritten(stream, 1)[0].text === 'Tre', 'sayWritten: turn 1 read on its own');
 check(braced([{ text: 'Hola, *amigo*.', en: 'Hi, *friend*.' }, { text: ' ', en: '' }]) === '{Hola, *amigo*. | Hi, *friend*.}', 'braced: sentences as {text | en}, blank ones dropped');
 
 // The prompt: both blocks there, filled without leftovers
@@ -38,7 +46,9 @@ async function live() {
   const transcript: Turn[] = [];
   const play = async (said?: string) => {
     const t0 = Date.now();
-    const r = await treeTurn({ learnerId: null, character, transcript, learnerSaid: said, step: 2 });
+    let firstSay = 0;
+    const r = await treeTurn({ learnerId: null, character, transcript, learnerSaid: said, step: 2, onSay: () => { firstSay ||= Date.now() - t0; } });
+    if (firstSay) console.log(`      first sentence for the voice at ${(firstSay / 1000).toFixed(1)}s`);
     if (said) transcript.push({ who: 'learner', transcript: said } as Turn);
     transcript.push({ who: 'npc', transcript: r.line, translation: r.en, ...(r.hard ? { hard: true } : {}), offered: r.answers.map((a) => a.text) } as Turn);
     console.log(`${((Date.now() - t0) / 1000).toFixed(1)}s ${said ? `[${said}] ` : ''}→ ${r.line.slice(0, 140)}${r.answers.length ? `\n      answers: ${r.answers.map((a) => a.text).join(' | ')}` : ''}${r.done ? '  (done)' : ''}${r.hard ? '  (hard)' : ''}`);
