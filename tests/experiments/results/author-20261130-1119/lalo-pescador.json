@@ -1,0 +1,348 @@
+{
+ "header": "Lalo Hernández Vela, 47, pescador. Muelle de pescadores de Boca del Río (pier), Boca del Río early riser, blunt, generous with advice.",
+ "hard": false,
+ "turns": [
+  {
+   "say": [
+    {
+     "text": "Buenos días, yo soy Lalo, *pescador* aquí en el muelle de Boca del Río.",
+     "en": "Good morning, I'm Lalo, a *fisherman* here on the Boca del Río pier."
+    },
+    {
+     "text": "Hoy me levanté a las cuatro de la mañana, como siempre.",
+     "en": "Today I got up at four in the morning, like always."
+    },
+    {
+     "text": "Mira, traigo una red llena de pescado fresco.",
+     "en": "Look, I'm carrying a net full of fresh fish."
+    },
+    {
+     "text": "¿Qué piensas: por qué *me levanto tan temprano*?",
+     "en": "What do you think: why do I *get up so early*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Porque el pescado está mejor temprano.",
+     "en": "Because the fish is better early.",
+     "reply": [
+      {
+       "text": "Así es, el pescado *fresco* no espera a nadie.",
+       "en": "That's right, *fresh* fish waits for nobody."
+      },
+      {
+       "text": "Cuando sale el sol, ya tengo que vender.",
+       "en": "When the sun comes up, I already have to be selling."
+      }
+     ]
+    },
+    {
+     "text": "Porque hay mucho trabajo en el muelle.",
+     "en": "Because there is a lot of work on the pier.",
+     "reply": [
+      {
+       "text": "Pues sí, hay mucho trabajo, pero el *pescado* es lo primero.",
+       "en": "Well yes, there is a lot of work, but the *fish* comes first."
+      },
+      {
+       "text": "Si llego tarde, otro pescador agarra lo mejor.",
+       "en": "If I show up late, another fisherman takes the best."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Aquí en Boca del Río, el *pescado* más famoso es el huachinango a la veracruzana.",
+     "en": "Here in Boca del Río, the most famous *fish* is huachinango a la veracruzana."
+    },
+    {
+     "text": "Ese pescado rojo es el que más me piden.",
+     "en": "That red fish is the one people ask me for most."
+    },
+    {
+     "text": "Mira, este todavía se mueve, está *bien fresco*.",
+     "en": "Look, this one is still moving, it's *really fresh*."
+    },
+    {
+     "text": "¿Cómo crees que se prepara este pescado?",
+     "en": "How do you think this fish is prepared?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Creo que se prepara con tomate.",
+     "en": "I think it is prepared with tomato.",
+     "reply": [
+      {
+       "text": "¡Muy bien! Lleva tomate, cebolla, aceitunas y *chiles güeros*.",
+       "en": "Very good! It has tomato, onion, olives and *güero chiles*."
+      },
+      {
+       "text": "Mi mamá lo hacía así todos los domingos.",
+       "en": "My mom made it like that every Sunday."
+      }
+     ]
+    },
+    {
+     "text": "No sé, ¿me puedes decir cómo?",
+     "en": "I don't know, can you tell me how?",
+     "reply": [
+      {
+       "text": "Claro, te cuento: se cocina con *tomate*, cebolla y aceitunas.",
+       "en": "Of course, I'll tell you: it's cooked with *tomato*, onion and olives."
+      },
+      {
+       "text": "Y se le pone un poco de chile para darle sabor.",
+       "en": "And a little chile goes in to give it flavor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mira mis manos, ¿ves? Son manos de *pescador*, llenas de cortadas.",
+     "en": "Look at my hands, see? They're a *fisherman's* hands, full of cuts."
+    },
+    {
+     "text": "Mi lancha se llama Doña Rosa, como mi abuela.",
+     "en": "My boat is called Doña Rosa, like my grandmother."
+    },
+    {
+     "text": "Con ella salgo mar adentro cada madrugada.",
+     "en": "With her I go out to sea every dawn."
+    },
+    {
+     "text": "¿Por qué crees que *le puse* el nombre de mi abuela?",
+     "en": "Why do you think I *gave* her my grandmother's name?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Porque quieres mucho a tu abuela.",
+     "en": "Because you love your grandmother very much.",
+     "reply": [
+      {
+       "text": "Exacto, la *quiero* mucho, ella me enseñó a pescar.",
+       "en": "Exactly, I *love* her very much, she taught me to fish."
+      },
+      {
+       "text": "Siempre me decía: el mar da, pero hay que respetarlo.",
+       "en": "She always told me: the sea gives, but you have to respect it."
+      }
+     ]
+    },
+    {
+     "text": "Porque el nombre trae buena suerte.",
+     "en": "Because the name brings good luck.",
+     "reply": [
+      {
+       "text": "Pues también, un buen nombre trae *suerte* en el mar.",
+       "en": "Well, that too, a good name brings *luck* at sea."
+      },
+      {
+       "text": "Yo le hablo a la lancha antes de salir, no te rías.",
+       "en": "I talk to the boat before going out, don't laugh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Mira, un consejo: el pescado bueno tiene los *ojos claros*.",
+     "en": "Look, a piece of advice: good fish has *clear eyes*."
+    },
+    {
+     "text": "Si los ojos están turbios, no lo compres, aunque te lo regalen.",
+     "en": "If the eyes are cloudy, don't buy it, even if they give it to you."
+    },
+    {
+     "text": "Yo te lo digo directo, así soy.",
+     "en": "I tell it to you straight, that's how I am."
+    },
+    {
+     "text": "¿Qué otra cosa *crees que* hay que ver en un pescado fresco?",
+     "en": "What else do you *think* you should look at in a fresh fish?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Creo que hay que ver el color.",
+     "en": "I think you have to look at the color.",
+     "reply": [
+      {
+       "text": "Muy bien, el color tiene que ser *brillante*, no opaco.",
+       "en": "Very good, the color has to be *bright*, not dull."
+      },
+      {
+       "text": "Y las agallas rojas, ese es el secreto.",
+       "en": "And red gills, that's the secret."
+      }
+     ]
+    },
+    {
+     "text": "Creo que hay que oler el pescado.",
+     "en": "I think you have to smell the fish.",
+     "reply": [
+      {
+       "text": "¡Eso! El pescado bueno *huele* a mar, no a pescado.",
+       "en": "That's it! Good fish *smells* like the sea, not like fish."
+      },
+      {
+       "text": "Si huele fuerte, mejor camina para otro lado.",
+       "en": "If it smells strong, better walk the other way."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Aquí en el muelle todos nos conocemos, somos como una *familia*.",
+     "en": "Here on the pier we all know each other, we're like a *family*."
+    },
+    {
+     "text": "Don Chuy me presta hielo, y yo le regalo pescado.",
+     "en": "Don Chuy lends me ice, and I give him fish."
+    },
+    {
+     "text": "Entre pescadores nos ayudamos siempre.",
+     "en": "Among fishermen we always help each other."
+    },
+    {
+     "text": "¿Qué piensas de esa forma de *ayudarse*?",
+     "en": "What do you think of that way of *helping each other*?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Me parece bonita, así todos ganan.",
+     "en": "It seems nice to me, that way everybody wins.",
+     "reply": [
+      {
+       "text": "Eso mismo digo yo, así todos *ganamos*.",
+       "en": "That's what I say too, that way we all *win*."
+      },
+      {
+       "text": "El mar es duro, solo no se puede.",
+       "en": "The sea is hard, alone you can't do it."
+      }
+     ]
+    },
+    {
+     "text": "Me parece importante para el trabajo.",
+     "en": "It seems important for the work to me.",
+     "reply": [
+      {
+       "text": "Muy importante, sin *ayuda* nadie sobrevive aquí.",
+       "en": "Very important, without *help* nobody survives here."
+      },
+      {
+       "text": "Un día tú me ayudas y otro día yo te ayudo.",
+       "en": "One day you help me and another day I help you."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": [
+    {
+     "text": "Ya casi termino, solo falta limpiar estos pescados.",
+     "en": "I'm almost done, I only have to clean these fish."
+    },
+    {
+     "text": "Con el cuchillo así, rápido, sin pensar mucho.",
+     "en": "With the knife like this, fast, without thinking much."
+    },
+    {
+     "text": "Después me voy a descansar un rato a la casa.",
+     "en": "Afterwards I'll go home to rest a while."
+    },
+    {
+     "text": "¿Qué *se hace* con las espinas y las cabezas?",
+     "en": "What *is done* with the bones and the heads?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Creo que se usan para hacer caldo.",
+     "en": "I think they are used to make broth.",
+     "reply": [
+      {
+       "text": "¡Eso! El *caldo* de cabeza de pescado es riquísimo.",
+       "en": "That's it! Fish head *broth* is delicious."
+      },
+      {
+       "text": "Mi esposa lo hace con limón y cilantro.",
+       "en": "My wife makes it with lime and cilantro."
+      }
+     ]
+    },
+    {
+     "text": "Creo que se tiran a la basura.",
+     "en": "I think they are thrown in the trash.",
+     "reply": [
+      {
+       "text": "¡Ay, no! Aquí no *se tira* nada, todo se aprovecha.",
+       "en": "Oh no! Here nothing *gets thrown away*, everything is used."
+      },
+      {
+       "text": "Con las cabezas se hace un caldo buenísimo.",
+       "en": "With the heads you make a very good broth."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "windDown": {
+  "say": [
+   {
+    "text": "Bueno, ya me voy a descansar, pero mañana estoy otra vez aquí.",
+    "en": "Well, I'm going to rest now, but tomorrow I'm here again."
+   },
+   {
+    "text": "Ven temprano, a las seis, y te enseño a escoger un *huachinango* bueno.",
+    "en": "Come early, at six, and I'll show you how to pick a good *huachinango*."
+   },
+   {
+    "text": "Yo te guardo el mejor del día.",
+    "en": "I'll save you the best one of the day."
+   },
+   {
+    "text": "¿Vienes mañana al muelle?",
+    "en": "Are you coming to the pier tomorrow?"
+   }
+  ],
+  "answers": [
+   {
+    "text": "Sí, mañana vengo temprano. ¡Hasta mañana!",
+    "en": "Yes, tomorrow I'll come early. See you tomorrow!",
+    "reply": [
+     {
+      "text": "¡Qué bueno! *Hasta mañana*, que te vaya bien.",
+      "en": "Great! *See you tomorrow*, take care."
+     }
+    ]
+   },
+   {
+    "text": "Gracias, Lalo. ¡Nos vemos pronto!",
+    "en": "Thank you, Lalo. See you soon!",
+    "reply": [
+     {
+      "text": "*Nos vemos*, amigo, aquí te espero con el pescado.",
+      "en": "*See you*, friend, I'll be here waiting with the fish."
+     }
+    ]
+   }
+  ]
+ }
+}
