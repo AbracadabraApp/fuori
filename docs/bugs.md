@@ -248,6 +248,9 @@ What moved it: Lupita's job changed to catechist took her openings from candles 
 App Tree built behind the hidden switch (2026-11-30, `docs/app-tree-plan.md`), not released.
 **Status: open, being worked in App Tree.**
 
+### B68. An offered answer with a literal "…" to fill in
+Found by the genius discovery (2026-11-30, round 1 over 39 visits since 11-16; Josh: "Yes", log it). Answers to say back with a gap: openers "Piacere, io sono …. Che bel ponte!" (Carlo, gondolier, 9ea5568e, 2026-11-17), "Piacere, mi chiamo …. Che cosa fotografa oggi?" (Alberto Marino, 38248284, 2026-11-17), "Piacere, io sono … Che cosa vuol dire "tosto"?" (Marco Terzi, 02c7e609, 2026-11-25); and mid-visit "Me gusta dibujar … Es difícil." (Andrés Cabañas, 65e7cbf7, 2026-11-16, two-en), where nothing is missing. The gap is asked for: scaffolding.md, "Where an answer needs their name, a place or a number you don't know, write …". So the name slot is by design; what's wrong is a gap where nothing is missing (Andrés), and maybe how a gap reads to a learner who says the bubble aloud (the genius: "The learner can't read the line aloud as written"). Lessons use the same gap on purpose ("Me llamo …", "Soy de …"). **Status: open.**
+
 ## Kept: what play says works
 
 Not bugs; recorded so a fix doesn't undo them.

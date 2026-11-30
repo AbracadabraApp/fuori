@@ -8,7 +8,8 @@
 //      definitions and counts each fault and gold moment, with quotes.
 // The result is a page for Claude and Josh to review; nothing is kept or dropped by the script.
 //   npx tsx --env-file=.env.local tests/experiments/genius-discover.mts [archive.json]
-//   MIN_LINES=4 (the learner's lines a visit needs) LIMIT=60 (newest visits read) TRIES=1
+//   MIN_LINES=4 (the learner's lines a visit needs) LIMIT=60 (newest visits read)
+//   Round 2 on: PREV=<last round's folder> RULINGS=<file of Josh's and Claude's rulings on it> IDS=1 (ID runs; 2 in round 1)
 // Real transcripts hold learners' own lines: the results are written to ~/fuori-archive/, not to git.
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, chmodSync } from 'node:fs';
 import { homedir } from 'node:os';
@@ -17,7 +18,7 @@ import { anthropic, CLAUDE_MODEL, logUsage, replyText } from '@/lib/claude';
 
 type Turn = { who: 'npc' | 'learner'; text?: string; transcript?: string; en?: string; translation?: string; parts?: { kind?: string; text: string; en?: string }[]; hard?: boolean };
 type Conv = { id: string; learner_id: string; character_id: string; city_id: string; place_id: string; prompt_version: string; started_at: string; turns: Turn[] };
-type Entry = { id: string; name: string; definition: string; learner: string; examples: { visit: string; quote: string }[] };
+type Entry = { id: string; name: string; definition: string; learner: string; source: string; examples: { visit: string; quote: string }[] };
 type Discovery = { faults: Entry[]; gold: Entry[] };
 type Grade = { visit: string; counts: { id: string; n: number; quotes: string[] }[] };
 
@@ -65,9 +66,9 @@ const SETTLED = [
 ].map((l) => `- ${l}`).join('\n');
 
 const entrySchema = {
-  type: 'object', additionalProperties: false, required: ['id', 'name', 'definition', 'learner', 'examples'],
+  type: 'object', additionalProperties: false, required: ['id', 'name', 'definition', 'learner', 'source', 'examples'],
   properties: {
-    id: { type: 'string' }, name: { type: 'string' }, definition: { type: 'string' }, learner: { type: 'string' },
+    id: { type: 'string' }, name: { type: 'string' }, definition: { type: 'string' }, learner: { type: 'string' }, source: { type: 'string', enum: ['rule', 'character', 'both'] },
     examples: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['visit', 'quote'], properties: { visit: { type: 'string' }, quote: { type: 'string' } } } },
   },
 };
@@ -77,6 +78,15 @@ const gradeSchema = {
   properties: { counts: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['id', 'n', 'quotes'], properties: { id: { type: 'string' }, n: { type: 'integer' }, quotes: { type: 'array', items: { type: 'string' } } } } } },
 };
 
+// What production decides by rule, not the character (Josh, 2026-11-30: "Note idioms is currently rule driven. Many
+// others"): so an entry can say whether its cause is a rule, the character, or both. Facts from the code, not hints
+const RULES = `Some of what you'll read is decided by the game's rules, not by the character (in the Beginner visits; Intermediate has only the ending rules):
+- Each character turn is given one setup note. "Opener" (the first turn): "open with your place or what you're doing right now, and ask them about that, not about them. Give them two short answers they could say back." "Two answers": "ask about what's here or what you're doing, and offer two answers." "Two questions to ask": "don't ask them anything: carry on… and give them two short questions they could ask you about what you just told them." "Comment": "end not on a question but on one short comment… Give them two short answers they could say back." "No answers": "give no answers: end on one short question in the language they can answer in their own words."
+- Offered answers: "each a different idea, each two short sentences a local would say: one replying to you, then one keeping the talk going. Where an answer needs their name, a place or a number you don't know, write …"
+- About one visit in three, the fourth character turn is an idiom turn: an idiom from the game's hand-written store, its literal words in English, and "what do you think it means?" with two answers.
+- The ending: at the learner's 7th reply the character is told "The conversation is almost done and you've enjoyed it. Invite them to see you again for a specific reason."; at the 8th, "say goodbye and stop", whatever is going on. The goodbye turn's two answers are goodbyes.
+- How much is in English at each Beginner step is set by code, sentence by sentence.`;
+
 const ID_BRIEF = `You're the evil genius behind a voice-first language-learning game. Learners visit people in places in Italy or Mexico and talk with them: the character speaks, the learner answers by voice. Beginners climb six steps: at the lowest the character speaks mostly English with phrases in the language, and offers two answers to say back; each step takes English away. Intermediate learners talk freely. The goal is that the learner learns the country, its language and its culture, by talking with real people about real things; and that the visits feel right: alive, natural, worth coming back to.
 
 Below are real visits, played by real learners (the game's designer and his family). The learner's lines are speech-to-text, so mishearings are the recognizer's, not the learner's. Sometimes the learner speaks to the character about the conversation itself ("that's a yes/no question"): treat those as the learner telling you what's wrong.
@@ -85,7 +95,9 @@ Read every visit. Then decide, yourself, what is wrong and what is good:
 - faults: anything a learner would find wrong, dull, confusing, unnatural, unhelpful for learning, or that would make them not come back. Patterns over one-offs, but a single severe instance counts.
 - gold: moments worth having more of: what makes a visit alive, teaches well, or feels like a real person.
 
-For each entry: a short id (F1, F2… or G1, G2…), a name, a definition precise enough that someone else could count it in a visit they've never seen without your examples, what it does to the learner, and two to four examples (visit id and an exact quote). Don't pad: as many entries as there really are. Don't merge different things to keep the list short, and don't split one thing to make it long.
+${RULES}
+
+For each entry: a short id (F1, F2… or G1, G2…), a name, a definition precise enough that someone else could count it in a visit they've never seen without your examples, what it does to the learner, its source ("rule" when a rule above produces it, "character" when the character does it on its own, "both" when a rule invites it and the character's way of doing it makes it), and two to four examples (visit id and an exact quote). Don't pad: as many entries as there really are. Don't merge different things to keep the list short, and don't split one thing to make it long.
 
 The designer has already settled that these are not faults:
 ${SETTLED}`;
@@ -131,8 +143,15 @@ console.log(`${visits.length} visits from ${file.split('/').at(-1)}; ID with ${C
 const t0 = Date.now();
 // The ID twice, apart (Josh, 2026-11-30: "Twice"): if the two lists agree, discovery finds real things. Run A is graded;
 // run B is listed beside it for the review to match by hand
-const idContent = `${ID_BRIEF}\n\n# The visits\n\n${shown.join('\n\n')}`;
-const [discovery, second] = await Promise.all([1, 2].map(() => ask<Discovery>('genius-discover-id', idContent, discoverySchema, 32000)));
+// Round 2 on: last round's list and the rulings on it; the rulings are fixed, the rest is the genius's to revise
+const prev = process.env.PREV ? readFileSync(join(process.env.PREV, 'discovery.json'), 'utf8') : '';
+const rulings = process.env.RULINGS ? readFileSync(process.env.RULINGS, 'utf8') : '';
+const revise = prev ? `\n\n# Last round\nYou wrote this list last round. The designer and his assistant reviewed it; their rulings below are fixed: apply every one. Then revise the rest by the visits: keep, sharpen, merge, split or add entries as the visits show, and renumber freely.\n\n## Last round's list\n${prev}\n\n## Rulings\n${rulings}` : '';
+const idContent = `${ID_BRIEF}${revise}\n\n# The visits\n\n${shown.join('\n\n')}`;
+const IDS = Number(process.env.IDS ?? (prev ? 1 : 2));
+const runs = await Promise.all(Array.from({ length: IDS }, () => ask<Discovery>('genius-discover-id', idContent, discoverySchema, 32000)));
+const [discovery] = runs;
+const second = runs[1] ?? { faults: [], gold: [] };
 writeFileSync(join(outDir, 'discovery.json'), JSON.stringify(discovery, null, 1));
 writeFileSync(join(outDir, 'discovery-b.json'), JSON.stringify(second, null, 1));
 console.log(`ID A: ${discovery.faults.length} faults, ${discovery.gold.length} gold; B: ${second.faults.length} faults, ${second.gold.length} gold (${Math.round((Date.now() - t0) / 1000)} s)`);
@@ -151,10 +170,10 @@ function block(e: Entry) {
   const hits = grades.map((g) => ({ visit: g.visit, c: g.counts.find((x) => x.id === e.id) })).filter((h) => h.c && h.c.n > 0);
   const total = hits.reduce((s, h) => s + h.c!.n, 0);
   const quotes = hits.slice(0, 4).flatMap((h) => h.c!.quotes.slice(0, 1).map((q) => `  - ${h.visit} (${levelOf.get(h.visit)}): "${q}"`));
-  return `### ${e.id}. ${e.name}\n**In ${hits.length} of ${visits.length} visits, ${total} times.** ${e.definition}\n*For the learner:* ${e.learner}\n*Genius's examples:*\n${e.examples.map((x) => `  - ${x.visit}: "${x.quote}"`).join('\n')}\n*Grader's quotes:*\n${quotes.join('\n') || '  - none'}\n`;
+  return `### ${e.id}. ${e.name} (source: ${e.source})\n**In ${hits.length} of ${visits.length} visits, ${total} times.** ${e.definition}\n*For the learner:* ${e.learner}\n*Genius's examples:*\n${e.examples.map((x) => `  - ${x.visit}: "${x.quote}"`).join('\n')}\n*Grader's quotes:*\n${quotes.join('\n') || '  - none'}\n`;
 }
 const byVisits = (e: Entry) => grades.filter((g) => (g.counts.find((x) => x.id === e.id)?.n ?? 0) > 0).length;
-const page = `# Genius discovery, ${stamp}\n\n${visits.length} real visits (${MIN_LINES}+ learner lines, newest first, from ${file.split('/').at(-1)}): ${[...new Set(visits.map((c) => level(c.prompt_version)))].map((l) => `${l} ${visits.filter((c) => level(c.prompt_version) === l).length}`).join(', ')}. ID and grade by ${CLAUDE_MODEL}, separate calls; nothing kept or dropped by the script.\n\n## Faults\n\n${[...discovery.faults].sort((a, b) => byVisits(b) - byVisits(a)).map(block).join('\n')}\n## Gold\n\n${[...discovery.gold].sort((a, b) => byVisits(b) - byVisits(a)).map(block).join('\n')}\n## The second ID (run B, not graded), to match against A\n\n${[...second.faults, ...second.gold].map((e) => `- **${e.id}. ${e.name}.** ${e.definition}`).join('\n')}\n`;
+const page = `# Genius discovery, ${stamp}\n\n${visits.length} real visits (${MIN_LINES}+ learner lines, newest first, from ${file.split('/').at(-1)}): ${[...new Set(visits.map((c) => level(c.prompt_version)))].map((l) => `${l} ${visits.filter((c) => level(c.prompt_version) === l).length}`).join(', ')}. ID and grade by ${CLAUDE_MODEL}, separate calls; nothing kept or dropped by the script.\n\n## Faults\n\n${[...discovery.faults].sort((a, b) => byVisits(b) - byVisits(a)).map(block).join('\n')}\n## Gold\n\n${[...discovery.gold].sort((a, b) => byVisits(b) - byVisits(a)).map(block).join('\n')}${IDS < 2 ? '' : `\n## The second ID (run B, not graded), to match against A\n\n${[...second.faults, ...second.gold].map((e) => `- **${e.id}. ${e.name}.** ${e.definition}`).join('\n')}`}\n`;
 writeFileSync(join(outDir, 'page.md'), page);
 for (const f of ['discovery.json', 'discovery-b.json', 'grades.json', 'page.md']) chmodSync(join(outDir, f), 0o600);
 console.log(`→ ${outDir}/page.md (${Math.round((Date.now() - t0) / 1000)} s)`);
