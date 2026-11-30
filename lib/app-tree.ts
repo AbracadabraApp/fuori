@@ -14,6 +14,7 @@
  * next turn then rewrites the rest from the transcript.
  */
 import { anthropic, TURN_MODEL, logUsage, noThinkingFor } from '@/lib/claude';
+import type Anthropic from '@anthropic-ai/sdk';
 import { language } from '@/content';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import { loadTemplate, relationshipLine, personLine, type RememberedLearner } from '@/lib/prompts/build-turn-prompt';
@@ -227,6 +228,24 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
     whole.turns.forEach((t, i) => { visit.turns[base + i] ??= t; });
     if (whole.windDown) visit.turns[base + whole.turns.length] = whole.windDown;
   }).finally(() => { ended = true; settle(); });
+}
+
+/** A whole visit's tree in one call, as the engine writes an opening (same system, first message and schema), for
+ * experiments that read what a header or a prompt produces without playing it (tests/experiments/genius-headers.mts) */
+export async function writeWholeTree(character: CharacterSheet, step: number, memory?: RememberedLearner, now = new Date()): Promise<{ header: string; turns: TreeTurn[]; windDown: TreeTurn }> {
+  const user = opening(character, memory, undefined, step, now);
+  const res = await anthropic.messages.create({
+    model: TURN_MODEL,
+    max_tokens: 8000,
+    temperature: 1.0,
+    ...noThinkingFor(TURN_MODEL),
+    system: systemPrompt(),
+    messages: [{ role: 'user', content: user }],
+    output_config: { format: { type: 'json_schema', schema: treeJsonSchema } },
+  } as Parameters<typeof anthropic.messages.create>[0], { timeout: 300_000 }) as Anthropic.Message;
+  logUsage('app-tree-experiment', res);
+  const whole = JSON.parse(res.content.filter((b) => b.type === 'text').map((b) => (b as { text: string }).text).join('')) as { turns: TreeTurn[]; windDown: TreeTurn };
+  return { header: user.split('\n\n')[0], ...whole };
 }
 
 export interface TreeReply { line: string; en: string; answers: { text: string; en: string }[]; done: boolean; hard?: boolean }
