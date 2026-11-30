@@ -91,6 +91,8 @@ ${sheet}`;
     { id: 'R1', name: 'Character turns teacher', definition: 'The character steps out of its role into a teacher\'s: runs a drill, quizzes, says repeat after me or let\'s practice, or praises an answer the way a teacher marks it. Explaining a word, giving a tip or slowing down, as anyone would for a learner, does not count.' },
     { id: 'R2', name: 'A phrase planted and used', definition: 'A phrase in the language is met early in the visit, comes back later, and one of the learner\'s offered answers uses it.' },
     { id: 'R3', name: 'Today in the visit', definition: 'The visit uses the day of the week, the month or season, or today\'s weather, as something that matters to the scene.' },
+    // Josh, 2026-11-30: "One reason the quiz isn't terrible is the answers are interesting"
+    { id: 'R4', name: 'Interesting answers', definition: 'An offered answer says something specific and worth saying about the place, its food, people or customs (a named dish, a fact of the place, a real opinion), not a bare yes, a stock "it\'s very nice" or "I don\'t know".' },
   ];
   const defs = [...d.faults, ...d.gold, ...extra].map((e) => `${e.id} ${e.name}: ${e.definition}`).join('\n');
   const schema = { type: 'object', additionalProperties: false, required: ['counts'], properties: { counts: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['id', 'n', 'quote'], properties: { id: { type: 'string' }, n: { type: 'integer' }, quote: { type: 'string' } } } } } };
@@ -108,8 +110,12 @@ ${sheet}`;
   const all = readdirSync(folder).filter((f) => /^tries-.*\.json$/.test(f)).flatMap((f) => JSON.parse(readFileSync(join(folder, f), 'utf8')) as typeof rows);
   const n = (k: 'g0' | 'g1', id: string) => all.filter((r) => (r[k].find((c) => c.id === id)?.n ?? 0) > 0).length;
   const first = (t: { turns: TreeTurn[] }) => say(t.turns[0]?.say ?? []);
+  // B69: a turn's length as the app says it, the trunk turn plus the reply before it (characters of the language and English)
+  const len = (t: { turns: TreeTurn[] }) => { const ls = t.turns.map((turn, i) => [...(i ? t.turns[i - 1].answers[0]?.reply ?? [] : []), ...turn.say].reduce((n, x) => n + x.text.length + x.en.length + 2, 0)); return { mean: Math.round(ls.reduce((a, b) => a + b, 0) / ls.length), max: Math.max(...ls) }; };
+  const avg = (k: 'base' | 'plus', f: 'mean' | 'max') => Math.round(all.reduce((n, r) => n + len(r[k])[f], 0) / all.length);
   const lines = [`# App Tree against App Tree +1`, '', `${all.length} characters at step ${STEP}, one tree each from App Tree and from +1 (the genius's prompt, with the today line). Visits with each entry.`, '', '| entry | App Tree | +1 |', '|---|---|---|'];
   for (const e of [...d.faults, ...d.gold, ...extra]) lines.push(`| ${e.id} ${e.name} | ${n('g0', e.id)} | ${n('g1', e.id)} |`);
+  lines.push(`| turn length, characters (mean / longest) | ${avg('base', 'mean')} / ${avg('base', 'max')} | ${avg('plus', 'mean')} / ${avg('plus', 'max')} |`);
   lines.push('', '## Openings', '');
   for (const r of all) lines.push(`### ${r.id} (${r.country})`, `- App Tree: ${first(r.base)}`, `- +1: ${first(r.plus)}`, ...(r.plus2 ? [`- +1, second tree: ${first(r.plus2)}`] : []), '');
   writeFileSync(join(folder, 'page.md'), lines.join('\n'));
