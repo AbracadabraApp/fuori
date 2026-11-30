@@ -204,7 +204,7 @@ Rounds so far: round 0 (Josh's first creator draft; first five goals): personal 
 - **My view, asked:** the tree is the better direction, built beside production (its turn machinery, the mix, memory and goodbyes kept; the live call for learners off the tree). Risks: home questions (a known fix, DC31/DC32), the wait while a tree is written (not timed).
 - **Next:** build and run the genius loop as designed (`docs/prompt-trials.md` → Genius loop): levels and asking about the learner; then time one tree visit; then App Tree beside production in the Version panel for Josh to play.
 
-## 2026-11-28 → 29 (Mac mini): B67 and the App prompt (Josh, long session; handed off clean)
+## 2026-11-28 → 29 (laptop): B67 and the App prompt (Josh, long session; handed off clean)
 
 Nothing shipped, nothing released. Production prompts and app code unchanged. All of it is tests in `tests/experiments/` and notes in `docs/prompt-trials.md`; I read every run myself, small samples, direction only.
 
