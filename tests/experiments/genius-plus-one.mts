@@ -99,7 +99,8 @@ ${sheet}`;
   const grade = async (text: string) => (JSON.parse(await ask('genius-plus-one-grade', `Below is one visit from a voice-first language-learning game, written ahead as a tree: each character turn offers two answers and gives the character's reply to each. There are no learner lines of their own. And a list of things to count, faults (F), good moments (G) and three more (R), each with its definition. For every entry, count how many times it happens in this visit by its definition alone (0 if never), and quote one instance exactly (empty when 0). Count only what the definition describes; an entry that needs a learner's own words is 0.\n\n# The list\n${defs}\n\n# The visit\n${text}`, 6000, schema)) as { counts: { id: string; n: number; quote: string }[] }).counts;
   console.log(`${pack.id}: ${people.length} characters, step ${STEP}`);
   const rows = await Promise.all(people.map(async (sheet, i) => {
-    const timely: CharacterSheet = { ...sheet, appearance: { ...sheet.appearance, setting: withToday(sheet.appearance?.setting ?? '', new Date(), cityIdFor(sheet), sheet.id) } };
+    // NO_TODAY=1: the +1 header as App Tree's, so +1 differs only in its prompt (the small version, Josh: "Ok")
+    const timely: CharacterSheet = process.env.NO_TODAY ? sheet : { ...sheet, appearance: { ...sheet.appearance, setting: withToday(sheet.appearance?.setting ?? '', new Date(), cityIdFor(sheet), sheet.id) } };
     const [base, plus, plus2] = await Promise.all([writeWholeTree(sheet, STEP), writeWholeTree(timely, STEP, undefined, new Date(), plusSystem), i < REPEATS ? writeWholeTree(timely, STEP, undefined, new Date(), plusSystem) : Promise.resolve(undefined)]);
     const [g0, g1] = await Promise.all([grade(show(base)), grade(show(plus))]);
     process.stdout.write('.');
@@ -113,9 +114,11 @@ ${sheet}`;
   // B69: a turn's length as the app says it, the trunk turn plus the reply before it (characters of the language and English)
   const len = (t: { turns: TreeTurn[] }) => { const ls = t.turns.map((turn, i) => [...(i ? t.turns[i - 1].answers[0]?.reply ?? [] : []), ...turn.say].reduce((n, x) => n + x.text.length + x.en.length + 2, 0)); return { mean: Math.round(ls.reduce((a, b) => a + b, 0) / ls.length), max: Math.max(...ls) }; };
   const avg = (k: 'base' | 'plus', f: 'mean' | 'max') => Math.round(all.reduce((n, r) => n + len(r[k])[f], 0) / all.length);
-  const lines = [`# App Tree against App Tree +1`, '', `${all.length} characters at step ${STEP}, one tree each from App Tree and from +1 (the genius's prompt, with the today line). Visits with each entry.`, '', '| entry | App Tree | +1 |', '|---|---|---|'];
+  const lines = [`# App Tree against App Tree +1`, '', `${all.length} characters at step ${STEP}, one tree each from App Tree and from +1 (${process.env.NO_TODAY ? 'plus-one-prompt.txt in this folder; header as App Tree\'s' : 'the genius\'s prompt, with the today line'}). Visits with each entry.`, '', '| entry | App Tree | +1 |', '|---|---|---|'];
   for (const e of [...d.faults, ...d.gold, ...extra]) lines.push(`| ${e.id} ${e.name} | ${n('g0', e.id)} | ${n('g1', e.id)} |`);
   lines.push(`| turn length, characters (mean / longest) | ${avg('base', 'mean')} / ${avg('base', 'max')} | ${avg('plus', 'mean')} / ${avg('plus', 'max')} |`);
+  // The phrase each +1 visit planted (R2's quote), to see whether the arc repeats across visits
+  lines.push('', '## Phrases planted (R2)', '', ...all.map((r) => `- ${r.id}: App Tree "${r.g0.find((c) => c.id === 'R2')?.quote ?? ''}" · +1 "${r.g1.find((c) => c.id === 'R2')?.quote ?? ''}"`));
   lines.push('', '## Openings', '');
   for (const r of all) lines.push(`### ${r.id} (${r.country})`, `- App Tree: ${first(r.base)}`, `- +1: ${first(r.plus)}`, ...(r.plus2 ? [`- +1, second tree: ${first(r.plus2)}`] : []), '');
   writeFileSync(join(folder, 'page.md'), lines.join('\n'));
