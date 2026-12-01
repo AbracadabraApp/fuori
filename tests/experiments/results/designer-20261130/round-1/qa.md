@@ -1,0 +1,39 @@
+QA against the designer's goals: 28 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 7 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 1 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 0 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 10 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 9 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 10 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 10 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 5 of 10
+Missed:
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): language: "Lleva tomate y aceitunas. ¿Te gusta picante o no?"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): personal (6): "¿Qué color te gusta más, azul o rojo?"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): answers: "Me gusta el rojo."
+- Lalo Hernández Vela, 47, pescador (Mexico, level 6): language: "Eso, sin complicaciones, lo sencillo es lo mejor. Con una tortilla calientita y un buen chile, no se necesita más."
+- Lalo Hernández Vela, 47, pescador (Mexico, level 6): personal (6): "¿usted qué se pediría, una cerveza bien fría o un agua de jamaica?"
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): language: "Rivera pintó este mural con la historia de México."
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): personal (4): "¿Qué le gusta más: un mercado o una fiesta?"
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): answers: "Me parece muy grande."
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): length (7): "7 sentences, limit 6: Qué bonito, *la música es el alma* de esta casa. Cuando canto aquí, parece que Agustín me escucha. Agustín Lara escribió canciones para todo el mundo. Su canción más famosa se llama *Solamente una vez*. Dice que el amor llega *solamente una vez* en la vida. A mí me parece muy triste, pero también muy hermoso. ¿Usted cree que el amor llega *una sola vez* o muchas veces?"
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): language: "No, no creo que haya fantasmas."
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): personal (5): "¿A usted le gusta más la mañana o la noche?"
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): answers: "Prefiero una canción alegre."
+- Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5): language: "Eso es buena costumbre; quien agradece primero, camina mejor después. Una amarilla, entonces, y que le dure toda la visita."
+- Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5): personal (5): "¿qué prefiere hacer usted: guardar el teléfono o guardar el recuerdo en la memoria?"
+- Isabella Galli, 61, botanica (Italy, level 1): length (6): "6 sentences, limit 4: Grazie, *mi fa piacere*! Io lavoro qui da tanti anni. Nell'orto ci sono *tante piante*. Ci sono piante da tutto il mondo. Qui vicino c'è un limone. Che cosa preferisci, il limone o l'arancio?"
+- Isabella Galli, 61, botanica (Italy, level 1): language: "Oggi è una bella giornata per le piante."
+- Isabella Galli, 61, botanica (Italy, level 1): personal (5): "Quale colore preferisci, rosso o giallo?"
+- Isabella Galli, 61, botanica (Italy, level 1): culture: "Il profumo è dolce e leggero."
+- Isabella Galli, 61, botanica (Italy, level 1): answers: "Sì, è molto bello."
+- Diego Quispe, 27, tranviere (Italy, level 3): length (7): "7 sentences, limit 6: Hai ragione, di giorno i *mattoni rossi* sembrano caldi. Anche per me è il momento migliore. Sai, a Torino i tram gialli sono *una tradizione*. Alcuni sono vecchi di cento anni, con il legno dentro. Io guido il tram e ho sempre *il mio quaderno* in tasca. Quando aspetto qui in piazza, disegno le persone che passano. Tu cosa preferisci guardare in una città: i palazzi o le persone?"
+- Diego Quispe, 27, tranviere (Italy, level 3): language: "Tu cosa faresti, se trovi un ombrello sul tram?"
+- Diego Quispe, 27, tranviere (Italy, level 3): personal (6): "E tu, dove vai quando non hai fretta: in un parco o in un caffè?"
+- Beatrice Loperfido, 36, libraia (Italy, level 6): language: "Anch'io credo che leggere prima cambi lo sguardo, perché ogni vicolo ti parla di più. Ma c'è chi preferisce arrivare a mani vuote e farsi sorprendere."
+- Beatrice Loperfido, 36, libraia (Italy, level 6): personal (6): "E lei, dove preferisce leggere: in un angolo tranquillo di casa o fuori, in mezzo alla gente?"
+- Beatrice Loperfido, 36, libraia (Italy, level 6): answers: "Di solito no, vengo con un'idea precisa e la seguo."
+- Sergio Di Simo, 66, proprietario (Italy, level 2): language: "Mio padre ha aperto questo bar tanti anni fa."
+- Sergio Di Simo, 66, proprietario (Italy, level 2): personal (6): "Lei preferisce il caffè lungo o ristretto?"
+- Ardit Hoxha, 44, cameriere (Italy, level 4): personal (5): "Voi che cosa ne pensate, preferite il pane con il sale o senza?"

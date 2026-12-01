@@ -1,0 +1,594 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 4: Yo también, *el sol* es bueno para el mar. Yo me levanto muy *temprano*. A las cuatro de la mañana ya estoy aquí. Tú, ¿a qué hora *te levantas*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Lleva tomate y aceitunas. ¿Te gusta picante o no?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 6,
+     "quote": "¿Qué color te gusta más, azul o rojo?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Me gusta el rojo."
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Mire nomás, un hombre de buen gusto, el huachinango *nunca falla*. Eso sí, tiene que estar fresquecito, con el ojo brillante y las agallas rojas. Aquí no hay secreto: pescado bueno es pescado que *sabe a mar y a nada más*. Mi abuelo me enseñó a oler la pesca antes de comprarla, y todavía lo hago aunque la vea con mis propios ojos. Aquí en Veracruz el pescado se come de mil maneras, y cada familia jura que la suya es la buena. Yo no le voy a decir cuál es la mejor, pero el que lo hace frito y sin nada raro casi nunca se equivoca. ¿Usted cómo lo pediría, frito o a la veracruzana?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Eso, sin complicaciones, lo sencillo es lo mejor. Con una tortilla calientita y un buen chile, no se necesita más."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 6,
+     "quote": "¿usted qué se pediría, una cerveza bien fría o un agua de jamaica?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 5: Sí, *es enorme*, y tiene muchísimos detalles. Yo cuido estos murales todos los días. Con un pincel pequeño limpio la pared poco a poco. Es un trabajo lento, pero me gusta. ¿Qué prefiere usted: trabajar rápido o con calma?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Rivera pintó este mural con la historia de México."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 4,
+     "quote": "¿Qué le gusta más: un mercado o una fiesta?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Me parece muy grande."
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Qué bonito, *la música es el alma* de esta casa. Cuando canto aquí, parece que Agustín me escucha. Agustín Lara escribió canciones para todo el mundo. Su canción más famosa se llama *Solamente una vez*. Dice que el amor llega *solamente una vez* en la vida. A mí me parece muy triste, pero también muy hermoso. ¿Usted cree que el amor llega *una sola vez* o muchas veces?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "No, no creo que haya fantasmas."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 5,
+     "quote": "¿A usted le gusta más la mañana o la noche?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Prefiero una canción alegre."
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Sí, el copal limpia el aire, y *ese olor* nos acompaña todo el año. Dicen que huele a bosque, pero para nosotros huele a oración. Cada color de vela tiene su razón, y hay que saber cuál se enciende para cada petición. La blanca es para pedir *por la salud*, y la amarilla es para dar gracias. La negra la usamos para alejar el mal, y la verde para las cosechas. Mucha gente llega de los parajes, caminando horas, solo para encender una vela. Si usted tuviera que encender una hoy, ¿sería para pedir algo o para dar gracias?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Eso es buena costumbre; quien agradece primero, camina mejor después. Una amarilla, entonces, y que le dure toda la visita."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 5,
+     "quote": "¿qué prefiere hacer usted: guardar el teléfono o guardar el recuerdo en la memoria?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 4: Grazie, *mi fa piacere*! Io lavoro qui da tanti anni. Nell'orto ci sono *tante piante*. Ci sono piante da tutto il mondo. Qui vicino c'è un limone. Che cosa preferisci, il limone o l'arancio?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Oggi è una bella giornata per le piante."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 5,
+     "quote": "Quale colore preferisci, rosso o giallo?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": false,
+     "count": 0,
+     "quote": "Il profumo è dolce e leggero."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Sì, è molto bello."
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Hai ragione, di giorno i *mattoni rossi* sembrano caldi. Anche per me è il momento migliore. Sai, a Torino i tram gialli sono *una tradizione*. Alcuni sono vecchi di cento anni, con il legno dentro. Io guido il tram e ho sempre *il mio quaderno* in tasca. Quando aspetto qui in piazza, disegno le persone che passano. Tu cosa preferisci guardare in una città: i palazzi o le persone?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Tu cosa faresti, se trovi un ombrello sul tram?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 6,
+     "quote": "E tu, dove vai quando non hai fretta: in un parco o in un caffè?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Le storie di famiglia sono quelle che *restano addosso* più a lungo, e a Matera ne abbiamo tante. Qui ogni vicinato dei Sassi ha le sue, e spesso finiscono nei libri. Una cosa che i lettori scoprono qui è che *Carlo Levi* ha scritto di questa terra in un libro famoso, *Cristo si è fermato a Eboli*. Lo scrisse dopo essere stato mandato in Basilicata come *confinato*, negli anni Trenta. Per anni la gente di qui ha avuto *un rapporto complicato* con quelle pagine, perché raccontavano una miseria che pesava. Oggi invece lo leggiamo come un pezzo della nostra memoria, e molti lo comprano proprio dopo aver visitato i Sassi. Lei, *un libro così*, lo leggerebbe prima di vedere i luoghi o dopo?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Anch'io credo che leggere prima cambi lo sguardo, perché ogni vicolo ti parla di più. Ma c'è chi preferisce arrivare a mani vuote e farsi sorprendere."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 6,
+     "quote": "E lei, dove preferisce leggere: in un angolo tranquillo di casa o fuori, in mezzo alla gente?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Di solito no, vengo con un'idea precisa e la seguo."
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 5: Il *cappuccino* è per la mattina, giusto! Qui al bancone la gente beve il caffè in piedi. Si *paga prima* alla cassa, poi si ordina. Al tavolino il prezzo è più alto. Lei dove vuole *sedersi*, al bancone o al tavolino?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Mio padre ha aperto questo bar tanti anni fa."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 6,
+     "quote": "Lei preferisce il caffè lungo o ristretto?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Ottima scelta, il *vino della casa* qui è onesto e non fa danni. Il tavolo è pronto, accomodatevi pure, ma attenti alla testa! Il soffitto qui è basso, e molti clienti lo scoprono a loro spese. Il nostro menù cambia ogni giorno, secondo quello che trovo al mercato. Per cominciare, a Firenze si prende spesso un antipasto di crostini toscani. Preferite i crostini col fegatino o l'affettato misto?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 5,
+     "quote": "Voi che cosa ne pensate, preferite il pane con il sale o senza?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}
