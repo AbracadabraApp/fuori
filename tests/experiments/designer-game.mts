@@ -31,4 +31,5 @@ export const BRIEF = `## What we've learned we need to make the game great for a
    - Two real choices: different ideas, each taking the conversation somewhere different.
    - At the learner's level: short enough to say by ear, in the level table's language.
    - True where it counts: invented details (a legend, a price, a family story) stay in the character's lines; a cultural claim inside an answer is generally true of the real place or custom, because the learner will say it to real people.
-3. Language and turn length a learner at that level can follow by ear, per the level table.`;
+3. Language and turn length a learner at that level can follow by ear, per the level table.
+   Point 3 is a limit, not a priority: every turn fits its level's sentence count and language, whatever else it carries.`;
