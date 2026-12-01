@@ -21,6 +21,11 @@ Claude's pick from round 6 (Josh: "only take what you think looks uaeful"): L4 a
 calls for them: turns per level, one question mark, the learner as subject, the thread phrase, a local thing every
 turn (30c's visits are already particular), address and gender, language per level (Josh 2026-11-30: undecided).
 
+**Run 2026-12-01, all five at level 1** (`length-l1l5-20261201`): in band it 0 → 48/60, mx 2 → 39/60; replies one
+sentence. Read: without "add your own" (L3) the replies turned to bare praise ("A very tasty flavor!"); more
+this-or-that and opinion questions ("in your opinion, soft or crunchy?"); less about the place each turn; 2 of 6
+Mexico trees empty after turn 1. Next tried: L3 undone, so the one-sentence reply still adds something.
+
 Dropped: the question as its own field (B76, 3 of 696 lines; Josh: not worth fixing).
 
 ## Game rules: creator round 6 against 30c
