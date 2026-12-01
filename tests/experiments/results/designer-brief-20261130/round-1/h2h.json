@@ -1,0 +1,142 @@
+{
+ "bar": "tests/experiments/results/designer-20261130/round-5",
+ "wins": 8,
+ "of": 18,
+ "byPoint": {
+  "place": 4,
+  "answers": 3,
+  "ear": 1
+ },
+ "pairs": 6,
+ "broken": [
+  "length 4/6 vs 6/6"
+ ],
+ "results": [
+  {
+   "point": "place",
+   "where": "ciudad-de-mexico/murales-palacio-nacional",
+   "level": 2,
+   "won": false,
+   "why": "X is rooted in the specific work and place (cleaning a Rivera fresco with cotton swab and soap, the hidden assistant's signature, scaffold, café de olla with piloncillo, tamal verde and champurrado in the Centro), while Y stays with general facts about Mexico (corn as base, tamales, Zócalo, Templo Mayor) that could be said by anyone."
+  },
+  {
+   "point": "answers",
+   "where": "ciudad-de-mexico/murales-palacio-nacional",
+   "level": 2,
+   "won": false,
+   "why": "X's answers are adult, reusable statements tied to specific real things (café de olla, piloncillo, tamal verde, champurrado, fresco, the Centro), and each pair is a real choice with a culturally rooted follow-up, while Y's answers include odd or unnatural lines like 'Le recomiendo unos tamales' (the learner recommending to the character) and plain preference picks such as brush vs. magnifying glass or green vs. red that carry little culture."
+  },
+  {
+   "point": "ear",
+   "where": "ciudad-de-mexico/murales-palacio-nacional",
+   "level": 2,
+   "won": false,
+   "why": "X keeps each turn to short, simple sentences with a concrete either/or question and brief learner answers that echo the question's keyword, whereas Y packs in longer turns with more complex sentences (subordinate clauses, past-tense narrative, idioms like 'me cae perfecto' and 'se antojan') and longer learner lines that are harder for a level 2 learner to catch and answer by ear."
+  },
+  {
+   "point": "place",
+   "where": "veracruz/casita-blanca-agustin-lara",
+   "level": 3,
+   "won": true,
+   "why": "Y is richer in verifiable local specifics: the Casa Museo de Agustín Lara in Boca del Río, the Jamapa River, the café lechero ritual of tapping the glass with a spoon, arroz a la tumbada, the malecón with pan de elote, shrimp cocktail and marimbas, and the song Veracruz, whereas X is thinner and more generic, with weaker details like warm water with honey and a loose danzón/ice-cream outing."
+  },
+  {
+   "point": "answers",
+   "where": "veracruz/casita-blanca-agustin-lara",
+   "level": 3,
+   "won": true,
+   "why": "Y's answers are full adult sentences about real, specific things in Boca del Río (Agustín Lara's piano and records, the Veracruz and Granada songs, café lechero, pan de elote, shrimp cocktail, Friday trio nights) that a learner could say again to a real person there, whereas X leans on short, formulaic replies like 'Primero un cafecito, por favor' and 'Prefiero uno de amor' and includes weaker choices like sitting in the courtyard or living room, warm water versus lemon tea, and 'a song or a coffee'."
+  },
+  {
+   "point": "ear",
+   "where": "veracruz/casita-blanca-agustin-lara",
+   "level": 3,
+   "won": false,
+   "why": "X keeps turns short (about four brief sentences) in simple present-tense Spanish with a clear either/or question whose options are echoed in the learner's reply, whereas Y runs longer, uses denser vocabulary and structures (subjunctive, conditionals, legend, narrated past, 'se ponen a cantar', 'se lo van a servir') and bundles more ideas per turn, which is harder for a level-3 learner to catch by ear."
+  },
+  {
+   "point": "place",
+   "where": "san-cristobal-de-las-casas/templo-de-san-juan-chamula",
+   "level": 5,
+   "won": false,
+   "why": "X stays inside the Chamula temple and gives place-specific details such as pine needles on the floor, copal, the candle colors and their meanings, the one-year mayordomo post, eggs and hens for healers, cola as a cleansing drink, Tzotzil prayer and the elders' \"jtotik\" greeting, while Y drifts into generic Chiapas or tourist material (chipilín tamales, a lookout, market shopping, souvenirs, advice on when to visit)."
+  },
+  {
+   "point": "answers",
+   "where": "san-cristobal-de-las-casas/templo-de-san-juan-chamula",
+   "level": 5,
+   "won": true,
+   "why": "Y's answers are full adult sentences with a reason that a visitor could say to a real person in Chamula, and they offer real choices about specific things (chipilín tamal vs. broth with handmade tortillas, the lookout vs. atole agrio, listening to Tzotzil prayers vs. watching the candles being changed); X's answers are mostly short, bare phrases like \"Con el abuelo, primero\", and some are odd or unsayable (\"Me llevo el olor del copal\", a guess about soda in a basket), so they carry less culture of their own."
+  },
+  {
+   "point": "ear",
+   "where": "san-cristobal-de-las-casas/templo-de-san-juan-chamula",
+   "level": 5,
+   "won": false,
+   "why": "X keeps each turn to five short, simple sentences and offers brief, easy answers, which suits a level-5 learner who has to catch the speech by ear, while Y uses long six-sentence turns with dense detail and long, complex answer options that are harder to follow and reply to."
+  },
+  {
+   "point": "place",
+   "where": "lucca/orto-botanico",
+   "level": 1,
+   "won": true,
+   "why": "Y ties the garden to its real Ligurian setting (San Martino, Genoese basil for pesto, famous Ligurian lemons, the lungomare, the botanist's family garden in Genoa), whereas X mostly offers generic garden talk (roses, greenhouse, coffee break) with only a passing nod to Genoa, pesto and focaccia."
+  },
+  {
+   "point": "answers",
+   "where": "lucca/orto-botanico",
+   "level": 1,
+   "won": false,
+   "why": "X's choices are tied to real Genoese things (pesto vs focaccia, a coffee or mint tea at the 11am break, a focaccia or gelato for the road, sea or centro) that a learner could say to a real person there, whereas Y drifts into generic picks (rose vs tulip, a palm vs a succulent, the woods vs the greenhouse) and ends with a bland tomorrow/next week choice."
+  },
+  {
+   "point": "ear",
+   "where": "lucca/orto-botanico",
+   "level": 1,
+   "won": false,
+   "why": "X uses short, simple sentences with highly repetitive question frames (che cosa vuoi/preferisci/bevi/prendi), concrete everyday vocabulary, and very short learner replies, so a level-1 learner can catch the question and answer; Y packs in longer turns with more abstract content (thirty years, grandmother, jam, botanist) and less predictable phrasing."
+  },
+  {
+   "point": "place",
+   "where": "firenze/trattoria-mario-nuova",
+   "level": 4,
+   "won": true,
+   "why": "Y ties the visit to San Lorenzo's real history and geography (Verano cemetery, La Sapienza, wartime bombing, via dei Sabelli, murals), the waiter's Albanian-immigrant life and byrek, and Roman food rules like no cream in carbonara and the Jewish Ghetto tart, while X mostly lists generic Roman trattoria dishes with only light local touches."
+  },
+  {
+   "point": "answers",
+   "where": "firenze/trattoria-mario-nuova",
+   "level": 4,
+   "won": false,
+   "why": "In X the learner's own lines name specific Roman dishes and customs (carbonara vs amatriciana, saltimbocca vs coda alla vaccinara, a quarter of red vs chilled white, caffè with sambuca) that they could say again in a real trattoria, while many of Y's answers are generic preferences or filler (\"sono molto curioso\", \"acqua frizzante\", \"un caffè e poi vado a casa\") that carry little culture themselves."
+  },
+  {
+   "point": "ear",
+   "where": "firenze/trattoria-mario-nuova",
+   "level": 4,
+   "won": false,
+   "why": "X keeps each turn to short, simple sentences with common food vocabulary and a clear either/or question, and gives short answers a level-4 learner can say, whereas Y uses longer turns with heavier history and backstory (bombings, the cemetery, the Jewish Ghetto), long learner answers, and a formal 'lei' register that is harder to catch by ear."
+  },
+  {
+   "point": "place",
+   "where": "matera/libreria-matera",
+   "level": 6,
+   "won": true,
+   "why": "X is packed with Matera-specific detail (IGP bread made with twice-milled semolina and shaped like a cornetto, peperoni cruschi as the 'red gold', the Casalnuovo neighbourhood, over 150 rock churches with Byzantine frescoes, the 1993 UNESCO listing, Murgia Timone viewpoint, Nativity films shot there, Levi, life with the mule in the caves), while Y covers similar themes more thinly and fills several turns with generic bookshop chatter about reading habits and morning or evening preferences."
+  },
+  {
+   "point": "answers",
+   "where": "matera/libreria-matera",
+   "level": 6,
+   "won": true,
+   "why": "X's answers are full adult-register sentences with a reason that point to specific, real Matera things (Sassi history, Lucanian novels, peperoni cruschi, rock churches, Murgia Timone), which suits level 6 and can be said again to a real person there, whereas Y's are short, simple fragments ('Mi sembra una storia più triste', 'Lo leggo sul divano') and several choices are generic (sad vs beautiful, sofa vs train, evening vs morning)."
+  },
+  {
+   "point": "ear",
+   "where": "matera/libreria-matera",
+   "level": 6,
+   "won": true,
+   "why": "For a level-6 learner, X's longer, richer turns and fuller answers (conditionals, subordinate clauses, cultural detail) fit someone familiar with the language, while Y's very short, simple turns and tiny one-clause answers are pitched at a much lower level."
+  }
+ ]
+}

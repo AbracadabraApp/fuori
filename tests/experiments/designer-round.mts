@@ -28,9 +28,9 @@ const score = (d: string) => {
   // learner's life at 8 of 10 or better; QA's share breaks ties
   if (process.env.FRESH_SEED && existsSync(join(d, 'h2h.json'))) {
     const qv = (JSON.parse(r(join(d, 'qa.json'))) as { visits: { checks: { goal: string; met: boolean }[] }[] }).visits;
-    const personal = qv.filter((v) => v.checks.find((c) => c.goal === 'personal')?.met).length;
-    if (personal < 0.8 * qv.length) return -1;
-    const h = JSON.parse(r(join(d, 'h2h.json'))) as { wins: number; of: number };
+    const h = JSON.parse(r(join(d, 'h2h.json'))) as { wins: number; of: number; broken?: string[] };
+    // Nothing that worked broken (the three-way head to head reports it); older rounds: the learner-question guardrail
+    if (h.broken ? h.broken.length : qv.filter((v) => v.checks.find((c) => c.goal === 'personal')?.met).length < 0.8 * qv.length) return -1;
     const c = qv.flatMap((v) => v.checks);
     return h.wins / h.of + c.filter((x) => x.met).length / c.length / 100;
   }
