@@ -64,6 +64,9 @@ versions['L1-L5'] = {
     .replace("never state a fact about their life you don't know.", "never state a fact about their life you don't know. Both answers are right; your reply never tells them otherwise. Neither reply gives away what the next turn asks, and later turns use only what both replies said."),
   schema: oneReply,
 };
+// L3 undone (Josh, 2026-12-01: "1"): the L1-L5 run's replies turned to bare praise without "then add your own"
+versions['L1-L5 no L3'] = { system: versions['L1-L5'].system.replace('Start from what they just said.', 'Start from what they just said, then add your own.'), schema: oneReply };
+if (process.env.ONLY_NEW) { delete versions['reply-1']; delete versions['L1-L5']; }
 if (false) versions['line+question'] = { system: versions['level-line'].system, schema: withQuestion };
 
 // One character from each of the first N shown cities, the first place that has one
