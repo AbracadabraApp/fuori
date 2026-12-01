@@ -1,0 +1,29 @@
+QA against the designer's goals: 18 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 8 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 6 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 0 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 10 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 10 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 9 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 10 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 9 of 10
+Missed:
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): language: "Mi abuelo me enseñó a pescar."
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): personal (4): "¿Qué quieres tomar, agua de limón o una cerveza?"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): where: "Hoy hay pescado fresco."
+- Lalo Hernández Vela, 47, pescador (Mexico, level 6): length (8): "8 sentences, limit 7: Ese olor lo traigo en la ropa desde que tenía *doce años*. Mi abuelo decía que el río huele distinto cuando va a llover. Mi red tiene un hoyo grande que se rompió con un tronco que venía en la corriente. Aquí cuando algo se rompe decimos que *se echó a perder*. Mi compadre Beto dice que mejor compre una nueva, pero ya sé que siempre se queja de todo. Yo la prefiero remendar con paciencia, hilo por hilo, como me enseñaron. Ahorita tengo aquí dos hilos y no sé cuál usar primero, el grueso o el delgado. ¿Cuál usaría usted para empezar a remendar, el grueso o el delgado?"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 6): personal (3): "¿Cómo le gusta más el pescado, frito con limón o en caldo con chile?"
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): length (6): "6 sentences, limit 5: Los *rojos y azules* de Diego son muy fuertes. Por eso uso la brocha con mucho cuidado. Mira, trabajo con un *poco de agua* y un algodón. El polvo de cinco siglos sale despacio. Si hay mucha prisa, el mural sufre. ¿Qué prefieres, el algodón o la brocha?"
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): language: "De niña, yo miraba el Palacio desde su puesto."
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): personal (4): "¿Qué le dices tú, hola o buenos días?"
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): personal (4): "¿Con qué lo tomas, con leche o negro?"
+- Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5): personal (2): "¿Qué prefiere probar después, el pozol frío o las tostadas con frijol?"
+- Isabella Galli, 61, botanica (Italy, level 1): language: "Mia nonna parlava con le piante."
+- Isabella Galli, 61, botanica (Italy, level 1): personal (5): "Ora preferite una panchina al sole o all'ombra?"
+- Isabella Galli, 61, botanica (Italy, level 1): answers: "L'odore è bello."
+- Diego Quispe, 27, tranviere (Italy, level 3): personal (5): "Lei che cosa sceglie, un aperitivo o un gelato?"
+- Beatrice Loperfido, 36, libraia (Italy, level 6): personal (4): "Lei come lo preferisce, amaro come me o con un po' di zucchero?"
+- Sergio Di Simo, 66, proprietario (Italy, level 2): language: "Mio padre diceva che la macchina ha un carattere."
+- Sergio Di Simo, 66, proprietario (Italy, level 2): personal (6): "Domani per colazione, cornetto o pane con la marmellata?"
+- Ardit Hoxha, 44, cameriere (Italy, level 4): personal (6): "Di solito ci vuole un buon pane per finire il sugo, quale preferite, quello scuro o quello bianco?"
