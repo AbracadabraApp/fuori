@@ -46,3 +46,17 @@ them to choose which round he continues from; he's handed that round's rules, pr
 
 ## He doesn't get
 Josh's goals or scores, QA's misses, the reader's report, word caps or the "keep it short" nudge.
+
+## The brief (draft, 2026-11-30; not in what he's taught yet)
+Josh: "specificity of place and cultural content are probably my overall top interests, and second would be the quality
+of the answers"; "Does the creator need to know more about these goals?". Goals, not a fault list. In Josh's order:
+1. Specificity of place and cultural content, drawn from the real place the header names (the visit model knows a great
+   deal about real places).
+2. The answers the learner says:
+   - Worth saying: answers an adult would use for a question about something specific and real about the place, its
+     food, people or customs, not a bare yes/no, or a stock compliment. (Josh's wording)
+   - Carrying the culture: the answer itself holds the cultural content, not only the question.
+   - Reusable with a real person there.
+   - Two real choices: different ideas, each taking the conversation somewhere different.
+   - At the learner's level: short enough to say by ear, in the level table's language.
+3. Language and turn length a learner at that level can follow by ear, per the level table.
