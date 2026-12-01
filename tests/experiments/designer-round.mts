@@ -45,7 +45,10 @@ const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
 // before he edits it, with the shrink-to-tie request that took 1,024 words to 500 on the first try; code checks the count
 const SHRINK_FROM = 7;
 const shrinkLog: string[] = [];
-async function shrink(text: string): Promise<string> {
+// In stages: three tries from 2,258 words came back at 1,693, 1,655 and 1,587 (a steady ~30% cut, never the 55% needed), so
+// each round's target is 70% of the current length or the limit, whichever is larger
+const targetFor = (t: string) => Math.max(LIMIT, Math.round(words(t) * 0.7));
+async function shrink(text: string, target = targetFor(text)): Promise<string> {
   let again = '';
   for (let attempt = 0; attempt < 3; attempt++) {
     const res = await anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 64000, messages: [{ role: 'user', content: `${TAUGHT}
@@ -54,18 +57,18 @@ async function shrink(text: string): Promise<string> {
 ${text}${again}
 
 ## Your task
-Shorten these instructions to at most ${LIMIT} words so they make the same visits they make now. Don't fix, improve or add anything: only shorten. Merge what repeats, drop what the game facts above already say, and say each thing in fewer words; where something has to go, drop what does least. Keep the same form you wrote them in.
+Shorten these instructions to at most ${target} words so they make the same visits they make now. Don't fix, improve or add anything: only shorten. Merge what repeats, drop what the game facts above already say, and say each thing in fewer words; where something has to go, drop what does least. Keep the same form you wrote them in.
 
 Return them between <instructions> and </instructions>.` }] }, { timeout: 1_200_000 }).finalMessage();
     // No "count the words" (round 7's shrink spent all 32,000 tokens thinking, counting, and wrote nothing; Josh: "Prompts don't
     // count well"): code counts, and a rewrite over the limit goes back with its count
     logUsage('designer-shrink', res);
     const got = tag(replyText(res), 'instructions');
-    if (got && words(got) <= LIMIT) { shrinkLog.push(`Shrunk ${words(text)} → ${words(got)} words${attempt ? ` (try ${attempt + 1})` : ''}.`); return got; }
-    again = `\n\n## Your last shortening (${words(got)} words)\n${got}\n\nIt is over ${LIMIT} words. Shorten it again.`;
+    if (got && words(got) <= target) { shrinkLog.push(`Shrunk ${words(text)} → ${words(got)} words${attempt ? ` (try ${attempt + 1})` : ''}.`); return got; }
+    again = `\n\n## Your last shortening (${words(got)} words)\n${got}\n\nIt is over ${target} words. Shorten it again.`;
     console.log(`round ${n}: shrink came back at ${words(got)} words; asking again`);
   }
-  throw new Error(`round ${n}: no shrink within ${LIMIT} words after three tries`);
+  throw new Error(`round ${n}: no shrink within ${target} words after three tries`);
 }
 const start = from ? r(join(from, 'instructions.txt')).trimEnd() : '';
 const prev = editing && n >= SHRINK_FROM && words(start) > LIMIT ? await shrink(start) : start;
@@ -147,7 +150,8 @@ for (let attempt = 0; attempt < 3; attempt++) {
 }
 if (tag(out, 'questions') && !prompt) { writeFileSync(join(dir, 'questions.md'), `${tag(out, 'questions')}\n`); console.log(`round ${n}: he has questions:\n${tag(out, 'questions')}`); process.exit(0); }
 if (!tag(out, 'rules') || !prompt) throw new Error(`round ${n}: no <rules> or prompt:\n${out.slice(0, 500)}`);
-if (editing && n >= SHRINK_FROM && words(prompt) > LIMIT) prompt = await shrink(prompt);
+// After his edits: back to where the round started if they grew it (not another 30% cut)
+if (editing && n >= SHRINK_FROM && words(prompt) > Math.max(LIMIT, words(prev))) prompt = await shrink(prompt, Math.max(LIMIT, words(prev)));
 writeFileSync(join(dir, 'rules.md'), `${tag(out, 'rules')}\n`);
 writeFileSync(join(dir, 'instructions.txt'), `${prompt}\n`);
 if (editing) {
