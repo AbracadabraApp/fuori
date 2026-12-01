@@ -43,7 +43,9 @@ export const GOALS = [
   { id: 'length', goal: "Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.", counted: true },
   { id: 'language', goal: "The language fits the level: tenses and words, and the answers the learner can say." },
   { id: 'yesno', goal: 'Fewer than 3 questions in the visit that yes or no could answer.' },
-  { id: 'personal', goal: "Fewer than 2 questions in the visit about the learner's own life, tastes or habits." },
+  // Josh, 2026-11-30, of in-role choices ("How do you take it, with milk or black?", "Which cicchetto do you want to try?"):
+  // "First type is good. Second mixed between ok and bad": a choice about what's here is fine; the learner's life isn't
+  { id: 'personal', goal: "Fewer than 2 questions in the visit about the learner's own life outside this place: where they're from, their home, family, job, or habits back home. Offering a choice of what's here (what to try, how they take it, which one they'd pick) is fine and not counted." },
   { id: 'place', goal: "No drift from the place: the talk stays with this place and the character's world, not general facts about the country." },
   { id: 'culture', goal: 'The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.' },
   // Added by Josh the same day ("These are good")
