@@ -1,5 +1,8 @@
 # app-tree.md changelog
 
+### 2026-11-30c
+Changed: the turn-length line goes back to 30a's "Speak briefly." Everything else from 30b stays: no traits in the header (B72) and the B71 check that rewrites a short tree (both in lib/app-tree.ts). Why: 30b's line ("at most two short sentences before each question, fewer at the lower levels … listening by ear … one short sentence" of reply) was a cap written in the creator trials; Josh had said yes to short turns, not to that cap, and rejected it because it caps dialogue (Josh: "No. Because I just learned. It caps dialogue"). Long turns (B69) stay open until Josh decides what short means. Prompted by Josh: "Just edit 30a with no traits and B71".
+
 ### 2026-11-30b
 Changed: "Speak briefly." became at most two short sentences before each question, fewer at the lower levels, and one short sentence of reply to each answer; and the character no longer gets the header's traits (lib/app-tree.ts). Why: Josh's two App Tree visits, Lalo (1a3460de) and Lorena (138b76e0): the printed question typed out ahead of the voice on long turns (B69; "So long and so many sound effects"); Lorena's "hums while she talks" was voiced as "mmm" all visit (B72). A line on what the place is (B73) waits for Josh to choose its source; a generated draft is in tests/experiments/results/place-about-draft/, not read by the game. The short-turn wording is the writer's from the creator trials, where it kept turns short and scaled with the level (docs/prompt-trials.md). Prompted by Josh: "Yes" to short turns, no traits, one line on the place, and the B71 check; the B71 check is in lib/app-tree.ts (treeProblems).
 
