@@ -37,12 +37,15 @@ const before = from ? `\n\n## Your design so far\n### Your rules\n${r(join(from,
 // and checks at most one addition, which costs two deletions while the prompt is over 1,000 words. Edits to a sentence
 // are free. Every round's additions, deletions and edits are logged (edits.md) and he sees the log of earlier rounds.
 const EDIT_FROM = 4, LIMIT = 1000;
+// From round 5 (Josh, 2026-11-30: "Should he be able to edit more per test 3 adds 6 deletes"; "Go"): three additions
+// while the prompt is over 1,000 words, one at or under it; each addition still costs two deletions
 const editing = n >= EDIT_FROM && !!from;
 const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
 const prev = from ? r(join(from, 'instructions.txt')).trimEnd() : '';
 // Sentences keep their line: a line's sentences are joined back with spaces, lines with newlines
 const lines = prev.split('\n').map((line) => (line.trim() ? line.split(/(?<=[.!?])\s+(?=\S)/) : []));
 const numbered: { id: number; line: number; text: string }[] = [];
+const MAX_ADD = n >= 5 && words(prev) > LIMIT ? 3 : 1;
 lines.forEach((ss, li) => ss.forEach((t) => numbered.push({ id: numbered.length + 1, line: li, text: t })));
 const log = readdirSync(folder).filter((f) => /^round-\d+$/.test(f) && Number(f.slice(6)) < n).sort((x, y) => Number(x.slice(6)) - Number(y.slice(6))).map((f) => join(folder, f, 'edits.md')).filter(existsSync).map((f) => r(f)).join('\n');
 type Ops = { add: { after: number; text: string }[]; del: number[]; edit: { id: number; text: string }[] };
@@ -68,8 +71,8 @@ function apply(ops: Ops): string {
 function editProblems(ops: Ops): string[] {
   const out: string[] = [];
   const ids = new Set(numbered.map((x) => x.id));
-  if (ops.add.length > 1) out.push(`${ops.add.length} additions; one is allowed`);
-  if (ops.add.length && words(prev) > LIMIT && new Set(ops.del).size < 2) out.push(`an addition needs two deletions while the prompt is over ${LIMIT} words; you deleted ${new Set(ops.del).size}`);
+  if (ops.add.length > MAX_ADD) out.push(`${ops.add.length} additions; ${MAX_ADD} allowed`);
+  if (new Set(ops.del).size < 2 * ops.add.length) out.push(`${ops.add.length} additions need ${2 * ops.add.length} deletions; you deleted ${new Set(ops.del).size}`);
   for (const id of [...ops.del, ...ops.edit.map((e) => e.id)]) if (!ids.has(id)) out.push(`there is no sentence ${id}`);
   if (!ops.add.length && !ops.del.length && !ops.edit.length) out.push('no edits');
   return out;
@@ -90,7 +93,7 @@ const EDITS = `${log ? `## Your edits so far\n${log}\n\n` : ''}## Your prompt, s
 ${numbered.map((x) => `[${x.id}] ${x.text}`).join('\n')}
 
 ## Now
-First write your rules: the game's design in your own words, for yourself; they're yours to rewrite freely. Then edit your prompt. You may edit any sentence. You may add at most one new sentence, and while the prompt is over ${LIMIT} words an addition costs two deletions. Return the rules between <rules> and </rules>, then your edits between <edits> and </edits>, one per line:
+First write your rules: the game's design in your own words, for yourself; they're yours to rewrite freely. Then edit your prompt. You may edit any sentence. You may add at most ${MAX_ADD === 1 ? 'one new sentence' : `${MAX_ADD} new sentences`}, and each addition costs two deletions. Return the rules between <rules> and </rules>, then your edits between <edits> and </edits>, one per line:
 EDIT <n>: <the sentence as it should read>
 DELETE <n>
 ADD after <n>: <the new sentence>
