@@ -51,6 +51,16 @@ import Testing
         #expect(APIClient.engineMismatch(try reply("production"), treeOn: true, ordinaryVisit: false) == nil)
     }
 
+    /// B77: the hidden stepper sends its step from 1 once touched (Step 1 used to send nothing, so the stored step played)
+    @Test func stepperSendsEveryStep() {
+        let defaults = UserDefaults(suiteName: "stepper-\(UUID())")!
+        #expect(APIClient.stepHeader(defaults) == nil)
+        defaults.set(1, forKey: APIClient.beginnerStepKey)
+        #expect(APIClient.stepHeader(defaults) == "1")
+        defaults.set(5, forKey: APIClient.beginnerStepKey)
+        #expect(APIClient.stepHeader(defaults) == "5")
+    }
+
     /// An older server answers with the reply body, not a stream
     @Test func readsUnstreamedReply() throws {
         let event = try APIClient.TurnStreamEvent.parse(#"{"line":"Hola.","en":"Hi.","conversationId":"c","promptVersion":"v"}"#)

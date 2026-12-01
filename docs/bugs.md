@@ -275,6 +275,9 @@ Seen in both of Josh's App Tree visits, 2026-11-30: Lalo (1a3460de) "Casi, amigo
 ### B76. The question's English said twice when one written sentence holds two (App Tree)
 Found 2026-11-30 on a local App Tree visit (Don Chucho, step 1): "Aquí lustro zapatos. ¿Qué color de betún uso? Here I shine shoes. What color of polish do I use? What color of polish do I use?" Reproduced offline: when the tree writes a statement and the question as one sentence item ({"Aquí lustro zapatos. ¿Qué color de betún uso?" | "Here I shine shoes. What color of polish do I use?"}), the step's question echo (lineWithAnswers → withQuestionEnglish) adds the question's English again, at steps 1 and 3. Production asks for one sentence per pair of braces, so it rarely meets this. Not caused by 2026-11-30b; seen once in three local visits. **Status: open.**
 
+### B77. The Step stepper can't go below the stored step: Step 1 plays as step 3
+Josh, 2026-11-30, after the 30c release: "The level picker is broken. All levels are beginner 3"; "Step stepper"; "I can go up to 5". The app sent the stepper's step only from 2 up (`APIClient.request`: `if step > 1`), so at Step 1 it sent nothing and the server used his stored step, 3 (every App Tree visit that night logged cluster=3, e.g. E-4HFE Jorge, E-YGEZ Genaro). The server plays whatever step arrives (live Mexico, 2026-11-30: steps 1, 2, 5 gave s1, s2, s5). Fix: the app sends every step from 1 once the stepper has been touched (`APIClient.stepHeader`); a stepper never touched still sends nothing. Needs a new build on the phone. **Status: fixed in code, not yet seen on the phone.**
+
 ## Kept: what play says works
 
 Not bugs; recorded so a fix doesn't undo them.
