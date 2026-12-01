@@ -1,5 +1,13 @@
 # Fuori Development Progress
 
+## 2026-12-01 (laptop), later: Learn review; the Intermediate+ review card designed
+
+- **Learn reviewed** (area, cards, lesson review): the three parts don't feed each other; two Learn surfaces in each visit (the 1.0 sheet mid-visit, the card at the goodbye); a lesson is "done" on reaching the review; the visit's learning notes go only to the study file.
+- **Josh's decisions** (all in `docs/learn.md` → Magda's review leaves the lesson): Magda's spoken review leaves the lesson, its back end kept. Today's after-visit card becomes the **Beginner** card; **Intermediate and Advanced get a review card** of the visit instead (one card, no Magda). Not the whole transcript: **What worked** and **To work on** at the top, each To work on line naming the problem ("Conjugate the verb: faccio, not fare", "Verb agreement", "Gender agreement"), then **one link, Show corrections**, opening every fix in context (the character's question, the learner's line struck and corrected, one note).
+- **Canvas:** "Intermediate review card", https://claude.ai/artifact/SLEkrizjfSYczMCZNjNUU9; the top board is the chosen shape, from Josh's real visit with Sergio (Lucca, 2026-11-25, 9bb475b3, from `~/fuori-archive`). Lower rows: earlier trials (lesson scenes, notebook vs typewriter, whole transcript, three what-to-show trials).
+- **How it would be written** (agreed, not built): summary written on the wind-down and goodbye turns, the way the Learn 1.0 page is written ahead; corrections written only on the tap; code does quotes, redline, questions, grouping. Details in learn.md.
+- **Open:** Josh's go to build. A lesson's "done" needs a new mark once the review leaves the lesson. Card rules 7 and 11 (no red, no corrections) get an exception for this card.
+
 ## 2026-12-01 (laptop): Josh's play of production, 30a, 30c; sharing without TestFlight talked through
 
 - **Josh on his play:** "they are fine - likely better than production - a and c are basically the same corrected for changes Claude made on its own". No decision yet on making App Tree the default.
