@@ -63,26 +63,79 @@ const turnSchema = {
 } as const;
 
 // The wind-down is its own field after the turns (2026-11-30): asked for in words, a rewritten visit ran on and ended
-// on a question; as structure, every visit ends on it
-export const treeJsonSchema = {
+// on a question; as structure, every visit ends on it.
+// Fixed fields (Josh, 2026-11-30: "the fixed-field tree format"; "Just complete"): about one tree in five came back as a
+// first turn whose answers had no replies and nothing after it (B71). Structured outputs can't require an array's length,
+// so the turns are named fields t1…tn, each with answers a and b, each answer with its reply's first sentence required:
+// a tree can't end early. toTurns turns them back into TreeTurns.
+const fixedAnswer = {
   type: 'object',
   properties: {
-    hard: { type: 'boolean', description: 'True when their last line asked for help, said they did not understand, or said it is hard' },
-    turns: { type: 'array', items: turnSchema, description: 'The visit\'s turns before the wind-down' },
-    windDown: { ...turnSchema, description: 'The last turn: winds down and invites them back; its two answers are goodbyes and the reply to each is a short, warm goodbye that ends the visit. When they are leaving now, a short goodbye with no answers' },
+    text: { type: 'string', description: 'What they can say, in the language' },
+    en: { type: 'string', description: 'Its English' },
+    reply: { ...sentence, description: 'The first sentence of the character\'s reply to this answer, before the trunk goes on' },
+    more: { type: 'array', items: sentence, description: 'The rest of that reply, if any' },
   },
-  required: ['hard', 'turns', 'windDown'],
+  required: ['text', 'en', 'reply', 'more'],
   additionalProperties: false,
 } as const;
+
+const fixedTurn = {
+  type: 'object',
+  properties: {
+    say: turnSchema.properties.say,
+    answers: { type: 'object', description: 'Two things the learner could say, each with the character\'s reply', properties: { a: fixedAnswer, b: fixedAnswer }, required: ['a', 'b'], additionalProperties: false },
+  },
+  required: ['say', 'answers'],
+  additionalProperties: false,
+} as const;
+
+const schemas = new Map<number, object>();
+/** The tree's schema for `n` trunk turns before the wind-down (the opening's, or a rewrite's `left`) */
+export function treeSchema(n: number): object {
+  if (!schemas.has(n)) {
+    const keys = Array.from({ length: n }, (_, i) => `t${i + 1}`);
+    schemas.set(n, {
+      type: 'object',
+      properties: {
+        hard: { type: 'boolean', description: 'True when their last line asked for help, said they did not understand, or said it is hard' },
+        // One definition the fields refer to: six copies inline made a grammar the API refuses as too large
+        turns: { type: 'object', description: `The visit's ${n} turns before the wind-down, in order`, properties: Object.fromEntries(keys.map((k) => [k, { $ref: '#/$defs/turn' }])), required: keys, additionalProperties: false },
+        windDown: { ...turnSchema, description: 'The last turn: winds down and invites them back; its two answers are goodbyes and the reply to each is a short, warm goodbye that ends the visit. When they are leaving now, a short goodbye with no answers' },
+      },
+      required: ['hard', 'turns', 'windDown'],
+      additionalProperties: false,
+      $defs: { turn: fixedTurn },
+    });
+  }
+  return schemas.get(n)!;
+}
+
+type FixedAnswer = { text: string; en: string; reply?: Sentence; more?: Sentence[] };
+/** A turn as written (fixed answers a and b, or the wind-down's list) as a TreeTurn */
+export function toTurn(raw: { say: Sentence[]; answers: TreeAnswer[] | { a?: FixedAnswer; b?: FixedAnswer } }): TreeTurn {
+  if (Array.isArray(raw.answers)) return raw as TreeTurn;
+  return { say: raw.say, answers: [raw.answers.a, raw.answers.b].filter((x): x is FixedAnswer => !!x).map((x) => ({ text: x.text, en: x.en, reply: [...(x.reply ? [x.reply] : []), ...(x.more ?? [])] })) };
+}
+/** The turns field as written (t1…tn, or a list) as TreeTurns in order */
+export function toTurns(turns: unknown): TreeTurn[] {
+  if (Array.isArray(turns)) return turns.map(toTurn);
+  const byKey = (turns ?? {}) as Record<string, Parameters<typeof toTurn>[0]>;
+  return Object.keys(byKey).sort((x, y) => Number(x.slice(1)) - Number(y.slice(1))).map((k) => toTurn(byKey[k]));
+}
+
+/** Where the turns open in a streamed snapshot: `"turns": [` (a list) or `"turns": {` (fixed fields t1…tn); -1 before */
+function turnsOpen(snapshot: string): number {
+  const m = /"turns"\s*:\s*([[{])/.exec(snapshot);
+  return m ? m.index + m[0].length - 1 : -1;
+}
 
 /**
  * The trunk turns whose JSON has closed in a streamed snapshot of `{"hard":…,"turns":[{…},{…`: a scan for each object
  * that closes at the depth of the turns array, outside strings. Partial objects are left for the next snapshot.
  */
 export function closedTurns(snapshot: string): TreeTurn[] {
-  const at = snapshot.indexOf('"turns"');
-  if (at < 0) return [];
-  const open = snapshot.indexOf('[', at);
+  const open = turnsOpen(snapshot);
   if (open < 0) return [];
   const out: TreeTurn[] = [];
   let depth = 0, inString = false, escaped = false, start = -1;
@@ -102,7 +155,7 @@ export function closedTurns(snapshot: string): TreeTurn[] {
       if (depth === 0) break; // the turns array closed
       depth--;
       if (depth === 0 && ch === '}' && start >= 0) {
-        try { out.push(JSON.parse(snapshot.slice(start, i + 1)) as TreeTurn); } catch { /* not a whole turn yet */ }
+        try { out.push(toTurn(JSON.parse(snapshot.slice(start, i + 1)))); } catch { /* not a whole turn yet */ }
         start = -1;
       }
     }
@@ -116,8 +169,7 @@ export function closedTurns(snapshot: string): TreeTurn[] {
  * "Streaming fix is needed"; the opening had waited for its whole first turn, about 4-7 s)
  */
 export function sayWritten(snapshot: string, index: number): Sentence[] {
-  const at = snapshot.indexOf('"turns"');
-  const open = at < 0 ? -1 : snapshot.indexOf('[', at);
+  const open = turnsOpen(snapshot);
   if (open < 0) return [];
   let depth = 0, inString = false, escaped = false, turn = -1, sayAt = -1, sayDepth = -1, start = -1;
   const out: Sentence[] = [];
@@ -231,8 +283,8 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
     ...noThinkingFor(TURN_MODEL),
     system: systemPrompt(),
     messages: [{ role: 'user', content: user }],
-    output_config: { format: { type: 'json_schema', schema: treeJsonSchema } },
-  }, { timeout: 120_000 });
+    output_config: { format: { type: 'json_schema', schema: treeSchema(expect) } },
+  } as Parameters<typeof anthropic.messages.stream>[0], { timeout: 120_000 });
   let seen = 0, said = 0;
   stream.on('text', (_d, snapshot) => {
     // The awaited turn (the first this call writes), sentence by sentence, until it's whole
@@ -244,7 +296,8 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
   });
   return stream.finalMessage().then((res) => {
     logUsage('app-tree', res);
-    const whole = JSON.parse(res.content.filter((b) => b.type === 'text').map((b) => (b as { text: string }).text).join('')) as { turns: TreeTurn[]; windDown?: TreeTurn };
+    const raw = JSON.parse(res.content.filter((b) => b.type === 'text').map((b) => (b as { text: string }).text).join('')) as { turns: unknown; windDown?: TreeTurn };
+    const whole = { turns: toTurns(raw.turns), windDown: raw.windDown };
     whole.turns.forEach((t, i) => { visit.turns[base + i] ??= t; });
     if (whole.windDown) visit.turns[base + whole.turns.length] = whole.windDown;
     // B71: a short tree isn't served past what's already gone out; the next turn rewrites the rest. Logged, not hidden
@@ -258,7 +311,7 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
 
 /** A whole visit's tree in one call, as the engine writes an opening (same system unless one is given, first message and schema), for
  * experiments that read what a header or a prompt produces without playing it (tests/experiments/genius-headers.mts) */
-export async function writeWholeTree(character: CharacterSheet, step: number, memory?: RememberedLearner, now = new Date(), system = systemPrompt(), traits = false): Promise<{ header: string; turns: TreeTurn[]; windDown: TreeTurn }> {
+export async function writeWholeTree(character: CharacterSheet, step: number, memory?: RememberedLearner, now = new Date(), system = systemPrompt(), traits = false, turns = TREE_TURNS - 1): Promise<{ header: string; turns: TreeTurn[]; windDown: TreeTurn }> {
   const user = opening(character, memory, undefined, step, now, traits);
   const res = await anthropic.messages.create({
     model: TURN_MODEL,
@@ -268,11 +321,11 @@ export async function writeWholeTree(character: CharacterSheet, step: number, me
     // Cached: an experiment writes many visits on one system (the creator loop's ten a round)
     system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }],
     messages: [{ role: 'user', content: user }],
-    output_config: { format: { type: 'json_schema', schema: treeJsonSchema } },
+    output_config: { format: { type: 'json_schema', schema: treeSchema(turns) } },
   } as Parameters<typeof anthropic.messages.create>[0], { timeout: 300_000 }) as Anthropic.Message;
   logUsage('app-tree-experiment', res);
-  const whole = JSON.parse(res.content.filter((b) => b.type === 'text').map((b) => (b as { text: string }).text).join('')) as { turns: TreeTurn[]; windDown: TreeTurn };
-  return { header: user.split('\n\n')[0], ...whole };
+  const raw = JSON.parse(res.content.filter((b) => b.type === 'text').map((b) => (b as { text: string }).text).join('')) as { turns: unknown; windDown: TreeTurn };
+  return { header: user.split('\n\n')[0], turns: toTurns(raw.turns), windDown: raw.windDown };
 }
 
 export interface TreeReply { line: string; en: string; answers: { text: string; en: string }[]; done: boolean; hard?: boolean }
