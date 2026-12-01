@@ -74,6 +74,8 @@ async function judge(dir: string) {
     return { text, missed: done.visits.flatMap((v) => v.checks.filter((c) => !c.met).map((c) => `${v.visit}: ${c.goal}`)) };
   }
   // The reader: no instructions, the game as a learner meets it, plain words with quotes, no fixes
+  // The reader is out of the designer's chain (Josh, 2026-11-30: "maybe we just separate read from the chain"): NO_READER
+  if (!process.env.NO_READER) {
   const report = await ask('creator-loop-reader', `You read visits from a spoken game for learning a country's language and culture. A learner visits a character at their place; the character speaks, and at each turn the learner says one of two offered answers aloud, and the character replies. Beginners climb six levels: level 1 is a total beginner, level 6 is someone familiar with the language. The English in brackets is there to help; the character speaks the language.
 
 Read each visit as the learner would hear it. Say in plain words, with short quotes:
@@ -85,11 +87,19 @@ Then, across all of them, what's good and what's wrong that comes up more than o
 
 ${text}`, 32000);
   writeFileSync(join(dir, 'reader.md'), report);
+  }
   // QA: each visit against Josh's goals, met or not, with the line that shows it; the round passes when all are met
   const qaSchema = { type: 'object', additionalProperties: false, required: ['visits'], properties: { visits: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['visit', 'checks'], properties: { visit: { type: 'string' }, checks: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['goal', 'met', 'count', 'quote'], properties: { goal: { type: 'string', enum: judged.map((g) => g.id) }, met: { type: 'boolean' }, count: { type: 'integer' }, quote: { type: 'string' } } } } } } } } };
-  const qaRes = await anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 64000, messages: [{ role: 'user', content: `You check visits from a spoken game for learning a country's language and culture against the designer's goals. For every visit (named by its heading) and every goal, say whether the visit meets it; for the counting goals give the count; for a goal not met, quote the worst line; for a goal met, leave the quote empty. Judge by the goal alone; for language, judge each visit by its level's line below.\n\n# Goals\n${judged.map((g) => `- ${g.id}: ${g.goal}`).join('\n')}\n\n# The levels\n${LEVELS}\n\n# The visits\n${text}` }], output_config: { format: { type: 'json_schema', schema: qaSchema } } } as Parameters<typeof anthropic.messages.stream>[0], { timeout: 1_800_000 }).finalMessage() as Parameters<typeof logUsage>[1] & Parameters<typeof replyText>[0];
-  logUsage('creator-loop-qa', qaRes);
-  const qa = JSON.parse(replyText(qaRes)) as { visits: { visit: string; checks: { goal: string; met: boolean; count: number; quote: string }[] }[] };
+  // QA per visit, all at once (Josh, 2026-11-30: "Output1 to reader qa, output2 to reader qa"; "Yes"): each visit is judged on
+  // its own anyway; one call for all of them took ~2 min and overflowed at 20 visits
+  const one = (v: (typeof visits)[number]) => `# ${v.tree.header.split('.')[0]} (${v.country === 'it' ? 'Italy' : 'Mexico'}, level ${v.level})\n${show(v.tree)}`;
+  const qa = { visits: await Promise.all(visits.map(async (v) => {
+    const res = await anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 16000, messages: [{ role: 'user', content: `You check visits from a spoken game for learning a country's language and culture against the designer's goals. For this visit (named by its heading) and every goal, say whether the visit meets it; for the counting goals give the count; for a goal not met, quote the worst line; for a goal met, leave the quote empty. Judge by the goal alone; for language, judge the visit by its level's line below.\n\n# Goals\n${judged.map((g) => `- ${g.id}: ${g.goal}`).join('\n')}\n\n# The levels\n${LEVELS}\n\n# The visit\n${one(v)}` }], output_config: { format: { type: 'json_schema', schema: qaSchema } } } as Parameters<typeof anthropic.messages.stream>[0], { timeout: 900_000 }).finalMessage() as Parameters<typeof logUsage>[1] & Parameters<typeof replyText>[0];
+    logUsage('creator-loop-qa', res);
+    const got = JSON.parse(replyText(res)) as { visits: { visit: string; checks: { goal: string; met: boolean; count: number; quote: string }[] }[] };
+    if (got.visits.length !== 1) throw new Error(`QA returned ${got.visits.length} visits for one`);
+    return got.visits[0];
+  })) };
   // Length by code: the longest turn against the level's limit, the band's top plus one (MAX_SENTENCES)
   if (qa.visits.length !== visits.length) throw new Error(`QA returned ${qa.visits.length} visits for ${visits.length}`);
   qa.visits.forEach((q, i) => {

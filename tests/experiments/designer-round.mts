@@ -7,7 +7,7 @@
 //   npx tsx --env-file=.env.local tests/experiments/designer-round.mts <folder> <round>
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { spawn } from 'node:child_process';
 import { anthropic, CLAUDE_MODEL, logUsage, replyText } from '@/lib/claude';
 import type { TreeTurn, Sentence } from '@/lib/app-tree';
 import { TAUGHT } from './designer-game.mjs';
@@ -136,5 +136,8 @@ if (editing) {
 }
 if (from) writeFileSync(join(dir, 'from.txt'), `${from}\n`);
 console.log(`round ${n}: rules ${words(tag(out, 'rules'))} words, prompt ${words(prompt)} words${editing ? ` (from ${words(prev)}; ${ops.add.length} added, ${new Set(ops.del).size} deleted, ${ops.edit.length} edited)` : ''}${from ? `, continuing ${from}` : ''}`);
-for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country, DESIGNER: '1', ...(n >= 3 ? { NO_TRAITS: '1' } : {}) }, stdio: ['ignore', 'inherit', 'inherit'] });
-execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-loop.mts', dir, 'judge'], { stdio: ['ignore', 'inherit', 'inherit'] });
+// Both countries at once, then QA per visit, no reader (Josh, 2026-11-30: "maybe we just separate read from the chain. I want
+// the creator to churn")
+const run = (args: string[], env: NodeJS.ProcessEnv) => new Promise<void>((ok, fail) => spawn('npx', args, { env, stdio: ['ignore', 'inherit', 'inherit'] }).on('exit', (code) => (code ? fail(new Error(`${args.join(' ')}: exit ${code}`)) : ok())));
+await Promise.all(['es-mx', 'it'].map((country) => run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { ...process.env, COUNTRY: country, DESIGNER: '1', ...(n >= 3 ? { NO_TRAITS: '1' } : {}) })));
+await run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-loop.mts', dir, 'judge'], { ...process.env, NO_READER: '1' });
