@@ -14,7 +14,7 @@ const dir = process.argv[2];
 const values = { country: language.card.country, language: language.name };
 const system = withDialogueRules(fill(`${GAME}\n\n${readFileSync(join(dir, 'instructions.txt'), 'utf8')}`, values));
 const mine = CAST.filter(([c]) => c === pack.id);
-const visits = await Promise.all(mine.map(async ([country, where, level]) => {
+const one = async ([country, where, level]: (typeof mine)[number]) => {
   const [cityId, placeId] = where.split('/');
   const sheet = characterForVisit(cityId, placeId);
   if (!sheet) throw new Error(`no character at ${where}`);
@@ -26,6 +26,9 @@ const visits = await Promise.all(mine.map(async ([country, where, level]) => {
     if (!problems.length || attempt >= 2) return { country, where, level, tree, ...(problems.length ? { problems } : {}) };
     console.error(`${where} level ${level}: rewriting a short visit (${problems.join('; ')})`);
   }
-}));
+};
+// The first visit alone, so it writes the cached system the rest read
+const first = await one(mine[0]);
+const visits = [first, ...(await Promise.all(mine.slice(1).map(one)))];
 writeFileSync(join(dir, `visits-${pack.id}.json`), JSON.stringify(visits, null, 1));
 console.log(`${pack.id}: ${visits.length} visits`);

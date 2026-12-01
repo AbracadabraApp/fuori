@@ -26,6 +26,13 @@ const r = (f: string) => readFileSync(f, 'utf8');
 // What the learner hears before each turn of theirs: the first turn's lines, then the reply to each answer and the next turn
 const heard = (t: { turns: TreeTurn[] }) => [t.turns[0].say, ...t.turns.slice(1).flatMap((turn, i) => t.turns[i].answers.map((a) => [...a.reply, ...turn.say]))].filter(Boolean);
 const judged = GOALS.filter((g) => !('counted' in g));
+/** Share of all goal checks met in a judged round, 0 when it hasn't been judged */
+const score = (d: string) => {
+  if (!existsSync(join(d, 'qa.json'))) return 0;
+  const checks = (JSON.parse(r(join(d, 'qa.json'))) as { visits: { checks: { met: boolean }[] }[] }).visits.flatMap((v) => v.checks);
+  return checks.filter((c) => c.met).length / checks.length;
+};
+const pct = (x: number) => `${Math.round(x * 100)}%`;
 const tag = (t: string, name: string) => t.match(new RegExp(`<${name}>([\\s\\S]*?)</${name}>`))?.[1].trim() ?? '';
 
 async function ask(label: string, content: string, maxTokens: number): Promise<string> {
@@ -48,6 +55,11 @@ async function judge(dir: string) {
   // the genius, and named in qa.md (round 2: Isabella's one-turn visit read as "cut off for length")
   const broken = all.filter((v) => v.problems), visits = all.filter((v) => !v.problems);
   const text = visits.map((v) => `# ${v.tree.header.split('.')[0]} (${v.country === 'it' ? 'Italy' : 'Mexico'}, level ${v.level})\n${show(v.tree)}`).join('\n\n');
+  // Already judged (a rerun of the genius's step): read it back, no calls
+  if (existsSync(join(dir, 'qa.json'))) {
+    const done = JSON.parse(r(join(dir, 'qa.json'))) as { visits: { visit: string; checks: { goal: string; met: boolean; count: number; quote: string }[] }[] };
+    return { text, missed: done.visits.flatMap((v) => v.checks.filter((c) => !c.met).map((c) => `${v.visit}: ${c.goal}`)) };
+  }
   // The reader: no instructions, the game as a learner meets it, plain words with quotes, no fixes
   const report = await ask('creator-loop-reader', `You read visits from a spoken game for learning a country's language and culture. A learner visits a character at their place; the character speaks, and at each turn the learner says one of two offered answers aloud, and the character replies. Beginners climb six levels: level 1 is a total beginner, level 6 is someone familiar with the language. The English in brackets is there to help; the character speaks the language.
 
@@ -62,7 +74,7 @@ ${text}`, 32000);
   writeFileSync(join(dir, 'reader.md'), report);
   // QA: each visit against Josh's goals, met or not, with the line that shows it; the round passes when all are met
   const qaSchema = { type: 'object', additionalProperties: false, required: ['visits'], properties: { visits: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['visit', 'checks'], properties: { visit: { type: 'string' }, checks: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['goal', 'met', 'count', 'quote'], properties: { goal: { type: 'string', enum: judged.map((g) => g.id) }, met: { type: 'boolean' }, count: { type: 'integer' }, quote: { type: 'string' } } } } } } } } };
-  const qaRes = await anthropic.messages.create({ model: CLAUDE_MODEL, max_tokens: 32000, messages: [{ role: 'user', content: `You check visits from a spoken game for learning a country's language and culture against the designer's goals. For every visit (named by its heading) and every goal, say whether the visit meets it; for the counting goals give the count; quote the line that shows it (for a goal not met, the worst line). Judge by the goal alone; for language, judge each visit by its level's line below.\n\n# Goals\n${judged.map((g) => `- ${g.id}: ${g.goal}`).join('\n')}\n\n# The levels\n${LEVELS}\n\n# The visits\n${text}` }], output_config: { format: { type: 'json_schema', schema: qaSchema } } } as Parameters<typeof anthropic.messages.create>[0], { timeout: 900_000 }) as Parameters<typeof logUsage>[1] & Parameters<typeof replyText>[0];
+  const qaRes = await anthropic.messages.create({ model: CLAUDE_MODEL, max_tokens: 32000, messages: [{ role: 'user', content: `You check visits from a spoken game for learning a country's language and culture against the designer's goals. For every visit (named by its heading) and every goal, say whether the visit meets it; for the counting goals give the count; for a goal not met, quote the worst line; for a goal met, leave the quote empty. Judge by the goal alone; for language, judge each visit by its level's line below.\n\n# Goals\n${judged.map((g) => `- ${g.id}: ${g.goal}`).join('\n')}\n\n# The levels\n${LEVELS}\n\n# The visits\n${text}` }], output_config: { format: { type: 'json_schema', schema: qaSchema } } } as Parameters<typeof anthropic.messages.create>[0], { timeout: 900_000 }) as Parameters<typeof logUsage>[1] & Parameters<typeof replyText>[0];
   logUsage('creator-loop-qa', qaRes);
   const qa = JSON.parse(replyText(qaRes)) as { visits: { visit: string; checks: { goal: string; met: boolean; count: number; quote: string }[] }[] };
   // Length by code: the longest turn against the level's limit, the band's top plus one (MAX_SENTENCES)
@@ -97,9 +109,15 @@ for (let n = start; n < start + ROUNDS; n++) {
   if (!existsSync(join(dir, 'instructions.txt'))) throw new Error(`no ${dir}/instructions.txt`);
   console.log(`round ${n}: writing ten visits`);
   // The visits, one child process per country (the content pack is chosen at start-up)
-  for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
+  if (!existsSync(join(dir, 'visits-it.json'))) for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
   const { text, missed } = await judge(dir);
   if (!missed.length) { console.log(`round ${n} passes QA: stopping`); break; }
+  // Keep the best (Josh, 2026-11-30: "Yes to both"): a round that scores below the best so far isn't built on; the genius
+  // rewrites from the best round's instructions, seeing everything including this round
+  const rounds = Array.from({ length: n + 1 }, (_, k) => ({ k, score: score(join(folder, `round-${k}`)) }));
+  const best = rounds.reduce((a, b) => (b.score >= a.score ? b : a));
+  const base = best.k === n ? '' : `\n\nThis round met ${pct(rounds[n].score)} of the goals; your best so far is round ${best.k} (${pct(best.score)}). Start from round ${best.k}'s instructions, not this round's: rewrite those, using what this round showed.`;
+  console.log(`round ${n}: ${pct(rounds[n].score)}; best round ${best.k} (${pct(best.score)})`);
   // The genius: everything so far, free to rewrite as much as it likes
   const history = Array.from({ length: n + 1 }, (_, k) => {
     const d = join(folder, `round-${k}`);
@@ -114,7 +132,7 @@ Below is how you've been making visits, round by round: your instructions, what 
 
 Your instructions are read in full before every visit, and whatever they say shows up in every visit: each added rule tends to become a habit. Keep them as short as the game allows. When you add something, take out something QA shows is no longer needed.
 
-Rewrite your instructions for the next round. Change as much or as little as you think the game needs: rewrite them whole, try a different shape, or go back to something from an earlier round. They must keep what the game is, above. Return them between <instructions> and </instructions>, then between <why> and </why> a few sentences: what you changed, and what you expect the visits to do differently.
+Rewrite your instructions for the next round. Change as much or as little as you think the game needs: rewrite them whole, try a different shape, or go back to something from an earlier round. They must keep what the game is, above.${base} Return them between <instructions> and </instructions>, then between <why> and </why> a few sentences: what you changed, and what you expect the visits to do differently.
 
 ${history}
 

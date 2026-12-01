@@ -265,7 +265,8 @@ export async function writeWholeTree(character: CharacterSheet, step: number, me
     max_tokens: 8000,
     temperature: 1.0,
     ...noThinkingFor(TURN_MODEL),
-    system,
+    // Cached: an experiment writes many visits on one system (the creator loop's ten a round)
+    system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }],
     messages: [{ role: 'user', content: user }],
     output_config: { format: { type: 'json_schema', schema: treeJsonSchema } },
   } as Parameters<typeof anthropic.messages.create>[0], { timeout: 300_000 }) as Anthropic.Message;
