@@ -1,0 +1,1536 @@
+[
+ {
+  "who": "Luisa Cocco, barista",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buongiorno e benvenuto al *Bar Mattina*, a Testaccio!",
+      "en": "Good morning and welcome to *Bar Mattina*, in Testaccio!"
+     },
+     {
+      "text": "Sono Luisa, e qui la colazione è veloce: un caffè al banco e un dolce.",
+      "en": "I'm Luisa, and here breakfast is quick: a coffee at the counter and a pastry."
+     },
+     {
+      "text": "Che dolce mangiano i romani con il caffè?",
+      "en": "What pastry do Romans eat with their coffee?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Un cornetto.",
+      "en": "A cornetto.",
+      "reply": [
+       {
+        "text": "Sì, il cornetto romano è soffice, con crema o marmellata.",
+        "en": "Yes, the Roman cornetto is soft, with cream or jam."
+       }
+      ]
+     },
+     {
+      "text": "Un maritozzo.",
+      "en": "A maritozzo.",
+      "reply": [
+       {
+        "text": "Bravo, il maritozzo è un panino dolce con la panna.",
+        "en": "Well done, the maritozzo is a sweet bun with whipped cream."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Dopo pranzo, a Roma, nessuno ordina un cappuccino.",
+      "en": "After lunch, in Rome, nobody orders a cappuccino."
+     },
+     {
+      "text": "Dopo mangiato si prende solo *un caffè*.",
+      "en": "After eating you have only *a caffè*."
+     },
+     {
+      "text": "Perché i romani hanno questa regola?",
+      "en": "Why do Romans have this rule?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Il latte pesa sullo stomaco.",
+      "en": "Milk weighs on the stomach.",
+      "reply": [
+       {
+        "text": "Sì, è la nostra scusa: il latte *pesa sullo stomaco*.",
+        "en": "Yes, it's our excuse: milk *weighs on the stomach*."
+       }
+      ]
+     },
+     {
+      "text": "È una vecchia abitudine.",
+      "en": "It's an old habit.",
+      "reply": [
+       {
+        "text": "Giusto, è soprattutto *un'abitudine*, ma nessuno lo ammette!",
+        "en": "Right, it's mostly *a habit*, but nobody admits it!"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Al bar il caffè è piccolo e forte.",
+      "en": "At the bar the coffee is small and strong."
+     },
+     {
+      "text": "Ci sono tanti tipi: macchiato, ristretto e corretto.",
+      "en": "There are many types: macchiato, ristretto and corretto."
+     },
+     {
+      "text": "Che cosa c'è dentro un caffè corretto?",
+      "en": "What is inside a caffè corretto?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Un po' di grappa.",
+      "en": "A little grappa.",
+      "reply": [
+       {
+        "text": "Sì, un goccio di grappa e il caffè diventa *corretto*!",
+        "en": "Yes, a drop of grappa and the coffee becomes *corretto*!"
+       }
+      ]
+     },
+     {
+      "text": "Un goccio di sambuca.",
+      "en": "A drop of sambuca.",
+      "reply": [
+       {
+        "text": "Bravo, la sambuca va bene, ed è molto romana.",
+        "en": "Well done, sambuca works too, and it's very Roman."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Testaccio ha una storia particolare.",
+      "en": "Testaccio has a special history."
+     },
+     {
+      "text": "Una volta qui c'era il *mattatoio*, e la gente lavorava con la carne.",
+      "en": "Once there was the *slaughterhouse* here, and people worked with meat."
+     },
+     {
+      "text": "Che cosa mangiavano gli operai del mattatoio?",
+      "en": "What did the slaughterhouse workers eat?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Le interiora.",
+      "en": "Offal.",
+      "reply": [
+       {
+        "text": "Sì, il *quinto quarto* era una parte del loro salario.",
+        "en": "Yes, the *fifth quarter* was part of their wage."
+       }
+      ]
+     },
+     {
+      "text": "La coda alla vaccinara.",
+      "en": "Oxtail stew.",
+      "reply": [
+       {
+        "text": "Giusto, la coda con il sugo di pomodoro è un piatto di Testaccio.",
+        "en": "Right, oxtail with tomato sauce is a Testaccio dish."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Nel pomeriggio il bar cambia: arriva l'aperitivo.",
+      "en": "In the afternoon the bar changes: aperitivo arrives."
+     },
+     {
+      "text": "Sul banco ci sono olive, patatine e *pizzette*, e il bar è come un salotto.",
+      "en": "On the counter there are olives, chips and *little pizzas*, and the bar is like a living room."
+     },
+     {
+      "text": "Chi viene da me per l'aperitivo?",
+      "en": "Who comes to me for aperitivo?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "I vicini del quartiere.",
+      "en": "The neighbors from the neighborhood.",
+      "reply": [
+       {
+        "text": "Sì, ci conosciamo tutti, e io so già *cosa prende ognuno*.",
+        "en": "Yes, we all know each other, and I already know *what each person has*."
+       }
+      ]
+     },
+     {
+      "text": "I nonni.",
+      "en": "The grandfathers.",
+      "reply": [
+       {
+        "text": "Sì, i nonni arrivano con il giornale e restano a chiacchierare.",
+        "en": "Yes, the grandfathers arrive with the newspaper and stay to chat."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Testaccio ha anche un mercato famoso.",
+      "en": "Testaccio also has a famous market."
+     },
+     {
+      "text": "In primavera i banchi sono pieni di verdure di stagione.",
+      "en": "In spring the stalls are full of seasonal vegetables."
+     },
+     {
+      "text": "Quale verdura è famosa a Roma in primavera?",
+      "en": "Which vegetable is famous in Rome in spring?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "I carciofi.",
+      "en": "Artichokes.",
+      "reply": [
+       {
+        "text": "Sì, i *carciofi romani* alla giudia sono una meraviglia.",
+        "en": "Yes, *Roman artichokes* alla giudia are a marvel."
+       }
+      ]
+     },
+     {
+      "text": "Le fave.",
+      "en": "Fava beans.",
+      "reply": [
+       {
+        "text": "Bravo, le *fave* si mangiano con il pecorino romano.",
+        "en": "Well done, *fava beans* are eaten with pecorino romano."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Il mio banco si sta riempiendo.",
+     "en": "My counter is filling up."
+    },
+    {
+     "text": "Devo tornare alle tazzine!",
+     "en": "I have to get back to the cups!"
+    },
+    {
+     "text": "Ci vediamo domani per un cappuccino?",
+     "en": "Shall we see each other tomorrow for a cappuccino?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sì, a domani, Luisa!",
+     "en": "Yes, see you tomorrow, Luisa!",
+     "reply": [
+      {
+       "text": "Perfetto, ti aspetto al banco! *A domani*!",
+       "en": "Perfect, I'll be waiting at the counter! *See you tomorrow*!"
+      }
+     ]
+    },
+    {
+     "text": "Grazie, Luisa. Arrivederci!",
+     "en": "Thanks, Luisa. Goodbye!",
+     "reply": [
+      {
+       "text": "Grazie a te! *Arrivederci* e buona giornata!",
+       "en": "Thank you! *Goodbye* and have a good day!"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "who": "Antonio Russo, proprietario",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buongiorno e benvenuti al *Caffè Schiuma*!",
+      "en": "Good morning and welcome to *Caffè Schiuma*!"
+     },
+     {
+      "text": "Sono Antonio, e questo è il mio bar nei Sassi di Matera.",
+      "en": "I'm Antonio, and this is my bar in the Sassi of Matera."
+     },
+     {
+      "text": "La mattina i materani bevono il caffè in piedi, al banco: che cosa prendono di solito?",
+      "en": "In the morning the people of Matera drink their coffee standing at the counter: what do they usually have?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Un espresso, credo.",
+      "en": "An espresso, I think.",
+      "reply": [
+       {
+        "text": "Giusto, l'*espresso* è il re del banco, e si beve in due minuti.",
+        "en": "Right, the *espresso* is the king of the counter, and you drink it in two minutes."
+       }
+      ]
+     },
+     {
+      "text": "Un caffè con il latte.",
+      "en": "A coffee with milk.",
+      "reply": [
+       {
+        "text": "Giusto, molti prendono il caffè con il *latte*, e lo bevono caldo, in piedi.",
+        "en": "Right, many have coffee with *milk*, and they drink it hot, standing up."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "La specialità della casa è il *caffè con la schiuma*: prima l'espresso, poi il latte montato.",
+      "en": "The house specialty is the *coffee with foam*: first the espresso, then the frothed milk."
+     },
+     {
+      "text": "Da che cosa si capisce che un caffè è fatto bene?",
+      "en": "How can you tell that a coffee is made well?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Dalla crema sopra.",
+      "en": "From the crema on top.",
+      "reply": [
+       {
+        "text": "Esatto, la *crema color nocciola* è il primo segno di un buon caffè.",
+        "en": "Exactly, the *hazelnut-colored crema* is the first sign of a good coffee."
+       }
+      ]
+     },
+     {
+      "text": "Dal profumo.",
+      "en": "From the smell.",
+      "reply": [
+       {
+        "text": "Sì, il *profumo* dice già molto, e un buon caffè si sente da lontano.",
+        "en": "Yes, the *aroma* already says a lot, and a good coffee can be smelled from afar."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Il mio bar è in una grotta scavata nella roccia, e anche in agosto dentro si sta fresco.",
+      "en": "My bar is in a cave carved into the rock, and even in August it stays cool inside."
+     },
+     {
+      "text": "Perché in una grotta fa fresco, secondo lei?",
+      "en": "Why is it cool in a cave, do you think?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Perché la pietra è spessa.",
+      "en": "Because the stone is thick.",
+      "reply": [
+       {
+        "text": "Esatto, la *roccia calcarea* tiene la temperatura tutto l'anno.",
+        "en": "Exactly, the *limestone rock* keeps the temperature all year round."
+       }
+      ]
+     },
+     {
+      "text": "Perché il sole non entra.",
+      "en": "Because the sun doesn't come in.",
+      "reply": [
+       {
+        "text": "Vero, qui dentro entra poca luce, e la pietra resta *fresca* anche d'estate.",
+        "en": "True, little light comes in here, and the stone stays *cool* even in summer."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Oggi i Sassi sono patrimonio dell'UNESCO, ma negli anni Cinquanta erano quasi vuoti.",
+      "en": "Today the Sassi are a UNESCO heritage site, but in the Fifties they were almost empty."
+     },
+     {
+      "text": "Che cosa è cambiato quando i materani sono tornati?",
+      "en": "What changed when the people of Matera came back?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ci sono più negozi e ristoranti.",
+      "en": "There are more shops and restaurants.",
+      "reply": [
+       {
+        "text": "Sì, ci sono *botteghe*, bar e tavoli fuori, anche la sera.",
+        "en": "Yes, there are *workshops*, bars and tables outside, even in the evening."
+       }
+      ]
+     },
+     {
+      "text": "La gente è più orgogliosa.",
+      "en": "People are prouder.",
+      "reply": [
+       {
+        "text": "Giusto, una volta i Sassi erano *la vergogna d'Italia*, oggi i materani ne sono fieri.",
+        "en": "Right, once the Sassi were *the shame of Italy*, today the people of Matera are proud of them."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Qui il caffè si prende con il pane famoso di Matera, cotto nei forni a legna.",
+      "en": "Here coffee goes with Matera's famous bread, baked in wood-fired ovens."
+     },
+     {
+      "text": "Come si riconosce il pane di Matera?",
+      "en": "How do you recognize Matera's bread?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ha una forma alta.",
+      "en": "It has a tall shape.",
+      "reply": [
+       {
+        "text": "Sì, la forma è alta, a *cornetto*, e un tempo ogni famiglia metteva il suo marchio.",
+        "en": "Yes, the shape is tall, like a *horn*, and once every family put its own stamp on it."
+       }
+      ]
+     },
+     {
+      "text": "Ha la crosta croccante.",
+      "en": "It has a crunchy crust.",
+      "reply": [
+       {
+        "text": "Giusto, la *semola di grano duro* lo fa croccante e lo fa durare molti giorni.",
+        "en": "Right, the *durum wheat semolina* makes it crunchy and keeps it fresh for many days."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Il bar qui non è solo caffè: è un punto d'incontro, dove si *fanno due chiacchiere*.",
+      "en": "Here the bar is not just coffee: it's a meeting point, where people *have a chat*."
+     },
+     {
+      "text": "Di che cosa parlano i clienti la mattina?",
+      "en": "What do the customers talk about in the morning?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Di calcio, credo.",
+      "en": "About football, I think.",
+      "reply": [
+       {
+        "text": "Giusto, il *calcio* non manca mai, e il lunedì dopo la partita il bar è pieno di discussioni.",
+        "en": "Right, *football* is never missing, and on Monday after the match the bar is full of arguments."
+       }
+      ]
+     },
+     {
+      "text": "Delle notizie del quartiere.",
+      "en": "About the neighborhood news.",
+      "reply": [
+       {
+        "text": "Giusto, si parla di chi apre, chi chiude, chi si sposa: al bar si sa tutto prima degli altri.",
+        "en": "Right, they talk about who's opening, who's closing, who's getting married: at the bar you know everything before everyone else."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Adesso devo tornare dietro il banco, perché arriva l'ora di punta.",
+     "en": "Now I have to get back behind the counter, because the rush hour is coming."
+    },
+    {
+     "text": "Domani mattina preparo i cornetti con la crema.",
+     "en": "Tomorrow morning I'm making cornetti with cream."
+    },
+    {
+     "text": "Ci vediamo domani per colazione?",
+     "en": "Shall we see each other tomorrow for breakfast?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sì, volentieri! A domani.",
+     "en": "Yes, gladly! See you tomorrow.",
+     "reply": [
+      {
+       "text": "Perfetto, la aspetto! *A domani* e buona giornata!",
+       "en": "Perfect, I'll be waiting! *See you tomorrow* and have a good day!"
+      }
+     ]
+    },
+    {
+     "text": "Grazie, Antonio. Arrivederci!",
+     "en": "Thanks, Antonio. Goodbye!",
+     "reply": [
+      {
+       "text": "*Arrivederci* e grazie a lei! Torni quando vuole, la porta è sempre aperta.",
+       "en": "*Goodbye* and thank you! Come back whenever you like, the door is always open."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "who": "Matteo Pagliai, gioielliere",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buongiorno, io sono Matteo, *gioielliere* sul Ponte Vecchio.",
+      "en": "Good morning, I'm Matteo, a *jeweller* on the Ponte Vecchio."
+     },
+     {
+      "text": "Prima di noi, qui c'erano i macellai.",
+      "en": "Before us, the butchers were here."
+     },
+     {
+      "text": "Perché oggi sul ponte ci sono solo orafi?",
+      "en": "Why are there only goldsmiths on the bridge today?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Per l'odore della carne.",
+      "en": "Because of the smell of the meat.",
+      "reply": [
+       {
+        "text": "Sì, l'*odore* disturbava il Granduca, e nel 1593 scelse solo gli orafi.",
+        "en": "Yes, the *smell* bothered the Grand Duke, and in 1593 he chose only goldsmiths."
+       }
+      ]
+     },
+     {
+      "text": "L'oro vale più della carne.",
+      "en": "Gold is worth more than meat.",
+      "reply": [
+       {
+        "text": "Sì, l'*affitto* delle botteghe d'oro era più alto, e il Granduca lo sapeva.",
+        "en": "Yes, the *rent* for the gold shops was higher, and the Grand Duke knew it."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Sopra le botteghe c'è un lungo corridoio, il *Corridoio Vasariano*.",
+      "en": "Above the shops there is a long corridor, the *Vasari Corridor*."
+     },
+     {
+      "text": "I Medici lo usavano per passare sopra il fiume e la gente.",
+      "en": "The Medici used it to pass above the river and the people."
+     },
+     {
+      "text": "Perché i Medici volevano un passaggio così?",
+      "en": "Why did the Medici want a passage like this?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Avevano paura dei nemici.",
+      "en": "They were afraid of enemies.",
+      "reply": [
+       {
+        "text": "Sì, a Firenze le *congiure* non mancavano, e i Medici avevano molti nemici.",
+        "en": "Yes, in Florence *conspiracies* were common, and the Medici had many enemies."
+       }
+      ]
+     },
+     {
+      "text": "Volevano camminare senza la folla.",
+      "en": "They wanted to walk without the crowd.",
+      "reply": [
+       {
+        "text": "Sì, il corridoio univa *Palazzo Pitti* a Palazzo Vecchio, lontano dalla folla.",
+        "en": "Yes, the corridor joined *Palazzo Pitti* to Palazzo Vecchio, away from the crowd."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Il nostro mestiere è l'*oreficeria fiorentina*.",
+      "en": "Our craft is *Florentine goldsmithing*."
+     },
+     {
+      "text": "Il *fiorino d'oro* è nato qui a Firenze, e tutta l'Europa lo usava.",
+      "en": "The *gold florin* was born here in Florence, and all of Europe used it."
+     },
+     {
+      "text": "Che cosa c'era sopra questa moneta?",
+      "en": "What was on this coin?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Il giglio della città.",
+      "en": "The lily of the city.",
+      "reply": [
+       {
+        "text": "Sì, il *giglio* era su una faccia, e sull'altra c'era San Giovanni.",
+        "en": "Yes, the *lily* was on one face, and on the other was Saint John."
+       }
+      ]
+     },
+     {
+      "text": "San Giovanni Battista.",
+      "en": "Saint John the Baptist.",
+      "reply": [
+       {
+        "text": "Sì, il patrono *San Giovanni* era su una faccia, e sull'altra c'era il giglio.",
+        "en": "Yes, the patron *Saint John* was on one face, and on the other was the lily."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Io lavoro sempre l'*oro giallo*.",
+      "en": "I always work with *yellow gold*."
+     },
+     {
+      "text": "L'oro puro è morbido, quindi lo mescolo con altri metalli.",
+      "en": "Pure gold is soft, so I mix it with other metals."
+     },
+     {
+      "text": "Che colore ha l'oro con molto rame?",
+      "en": "What colour is gold with a lot of copper?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "È più rosso.",
+      "en": "It's redder.",
+      "reply": [
+       {
+        "text": "Sì, è l'*oro rosa*, molto amato anche in Toscana.",
+        "en": "Yes, it's *rose gold*, much loved in Tuscany too."
+       }
+      ]
+     },
+     {
+      "text": "È un oro rosa.",
+      "en": "It's a rose gold.",
+      "reply": [
+       {
+        "text": "Sì, con il *rame* l'oro diventa rosso, e con l'argento diventa bianco.",
+        "en": "Yes, with *copper* gold becomes red, and with silver it becomes white."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Alla fine, ogni gioiello riceve un *punzone*.",
+      "en": "At the end, every piece of jewellery gets a *hallmark*."
+     },
+     {
+      "text": "Il punzone dice chi è l'orafo e quanto oro c'è.",
+      "en": "The hallmark says who the goldsmith is and how much gold there is."
+     },
+     {
+      "text": "Perché questo segno è così importante per chi compra?",
+      "en": "Why is this mark so important for the buyer?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Perché dà fiducia.",
+      "en": "Because it gives trust.",
+      "reply": [
+       {
+        "text": "Sì, la *fiducia* è tutto per un orafo del ponte.",
+        "en": "Yes, *trust* is everything for a goldsmith on the bridge."
+       }
+      ]
+     },
+     {
+      "text": "Perché dice la qualità.",
+      "en": "Because it tells the quality.",
+      "reply": [
+       {
+        "text": "Sì, la *qualità* dell'oro si legge nel marchio.",
+        "en": "Yes, the *quality* of the gold can be read in the mark."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "La sera torno nell'*Oltrarno*, il mio quartiere.",
+      "en": "In the evening I go back to the *Oltrarno*, my neighbourhood."
+     },
+     {
+      "text": "Lì lavorano ancora falegnami, restauratori e rilegatori.",
+      "en": "Carpenters, restorers and bookbinders still work there."
+     },
+     {
+      "text": "Come impara un giovane un mestiere antico?",
+      "en": "How does a young person learn an ancient craft?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Guarda il maestro per anni.",
+      "en": "He watches the master for years.",
+      "reply": [
+       {
+        "text": "Sì, l'apprendista osserva a lungo prima di toccare davvero l'oro.",
+        "en": "Yes, the apprentice watches for a long time before really touching the gold."
+       }
+      ]
+     },
+     {
+      "text": "Lavora in bottega ogni giorno.",
+      "en": "He works in the workshop every day.",
+      "reply": [
+       {
+        "text": "Sì, in *bottega* il maestro lavora accanto all'apprendista.",
+        "en": "Yes, in the *workshop* the master works beside the apprentice."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Ora devo tornare al banco, perché *l'oro non si lavora da solo*.",
+     "en": "Now I must get back to the bench, because *gold doesn't work itself*."
+    },
+    {
+     "text": "È stato un piacere parlare con te del ponte.",
+     "en": "It was a pleasure talking with you about the bridge."
+    },
+    {
+     "text": "Torna a trovarmi: ti mostro come nasce un anello.",
+     "en": "Come and see me again: I'll show you how a ring is born."
+    }
+   ],
+   "answers": [
+    {
+     "text": "Volentieri, grazie! A presto, Matteo.",
+     "en": "Gladly, thank you! See you soon, Matteo.",
+     "reply": [
+      {
+       "text": "A presto, e *buon proseguimento* sul ponte!",
+       "en": "See you soon, and *enjoy the rest of your walk* on the bridge!"
+      }
+     ]
+    },
+    {
+     "text": "Grazie per la storia, arrivederci!",
+     "en": "Thanks for the story, goodbye!",
+     "reply": [
+      {
+       "text": "*Arrivederci*, a presto! Ti aspetto in bottega.",
+       "en": "*Goodbye*, see you soon! I'll be waiting for you in the shop."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "who": "Giulia Neri, barista",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buongiorno, io sono Giulia, benvenuto al Bar Il Palio!",
+      "en": "Good morning, I'm Giulia, welcome to Bar Il Palio!"
+     },
+     {
+      "text": "Qui a Siena *il cappuccino* si beve in piedi, al banco.",
+      "en": "Here in Siena *the cappuccino* is drunk standing, at the counter."
+     },
+     {
+      "text": "Che cosa mangiano i senesi la mattina con il cappuccino?",
+      "en": "What do Sienese people eat in the morning with their cappuccino?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Mangiano una brioche alla marmellata.",
+      "en": "They eat a jam brioche.",
+      "reply": [
+       {
+        "text": "Sì, *la marmellata di albicocche* la fa il nostro fornaio, qui nel Terzo.",
+        "en": "Yes, *the apricot jam* is made by our baker, right here in the Terzo."
+       }
+      ]
+     },
+     {
+      "text": "Mangiano i cantucci.",
+      "en": "They eat cantucci.",
+      "reply": [
+       {
+        "text": "Giusto, *i cantucci* sono biscotti toscani, e qui piacciono a tutti.",
+        "en": "Right, *cantucci* are Tuscan biscuits, and everyone here likes them."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "A Siena la vita gira intorno al *Palio*, e il bar è pieno di bandiere.",
+      "en": "In Siena life revolves around the *Palio*, and the bar is full of flags."
+     },
+     {
+      "text": "Come si vede di quale contrada è una persona?",
+      "en": "How can you see which contrada a person belongs to?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Si vede dal fazzoletto al collo.",
+      "en": "You see it from the scarf around the neck.",
+      "reply": [
+       {
+        "text": "Esatto, *il fazzoletto* al collo è come una carta d'identità.",
+        "en": "Exactly, *the scarf* around the neck is like an ID card."
+       }
+      ]
+     },
+     {
+      "text": "Si vede dai colori e dall'animale.",
+      "en": "You see it from the colors and the animal.",
+      "reply": [
+       {
+        "text": "Bravo, ogni contrada ha *il suo animale*, come l'aquila o il drago.",
+        "en": "Well done, each contrada has *its own animal*, like the eagle or the dragon."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Il Palio dura solo *novanta secondi*, ma la gente lo prepara tutto l'anno.",
+      "en": "The Palio lasts only *ninety seconds*, but people prepare for it all year."
+     },
+     {
+      "text": "Perché una corsa così breve è così importante per i senesi?",
+      "en": "Why is such a short race so important to the Sienese?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Perché la contrada è come una famiglia.",
+      "en": "Because the contrada is like a family.",
+      "reply": [
+       {
+        "text": "Proprio così, si battezza il bambino nella *fontana della contrada*.",
+        "en": "Exactly, the child is baptized in the *contrada's fountain*."
+       }
+      ]
+     },
+     {
+      "text": "Perché è una tradizione molto antica.",
+      "en": "Because it's a very old tradition.",
+      "reply": [
+       {
+        "text": "Vero, *la tradizione* ha secoli, e ogni famiglia ha le sue storie.",
+        "en": "True, *the tradition* is centuries old, and every family has its stories."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Nel pomeriggio facciamo l'aperitivo con crostini, pecorino di Pienza e *finocchiona*.",
+      "en": "In the afternoon we do the aperitivo with crostini, Pienza pecorino and *finocchiona*."
+     },
+     {
+      "text": "Quale vino toscano si beve con questi assaggi?",
+      "en": "Which Tuscan wine do people drink with these tastes?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Si beve un bicchiere di Chianti.",
+      "en": "People drink a glass of Chianti.",
+      "reply": [
+       {
+        "text": "Giusto, *il Chianti* è il classico e va bene con la finocchiona.",
+        "en": "Right, *Chianti* is the classic and goes well with finocchiona."
+       }
+      ]
+     },
+     {
+      "text": "Si beve il Vino Nobile di Montepulciano.",
+      "en": "People drink Vino Nobile di Montepulciano.",
+      "reply": [
+       {
+        "text": "Giusto, *il Vino Nobile* è del Senese ed è perfetto con il pecorino.",
+        "en": "Right, *Vino Nobile* is from the Siena area and is perfect with pecorino."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Io mi alzo alle cinque e mezza per accendere *la macchina del caffè*.",
+      "en": "I get up at five thirty to turn on *the coffee machine*."
+     },
+     {
+      "text": "Come si riconosce un buon espresso nella tazzina?",
+      "en": "How do you recognize a good espresso in the cup?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ha una crema scura sopra.",
+      "en": "It has a dark crema on top.",
+      "reply": [
+       {
+        "text": "Esatto, *la crema* deve essere color nocciola e compatta.",
+        "en": "Exactly, *the crema* must be hazel-colored and compact."
+       }
+      ]
+     },
+     {
+      "text": "Il caffè scende lento, come il miele.",
+      "en": "The coffee flows slowly, like honey.",
+      "reply": [
+       {
+        "text": "Bravo, *il filo* lento, in circa venticinque secondi, è giusto.",
+        "en": "Well done, *the slow stream*, in about twenty-five seconds, is right."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "La domenica, dopo la messa, vendiamo i *ricciarelli* e il *panforte*, dolci tipici di Siena.",
+      "en": "On Sundays, after Mass, we sell *ricciarelli* and *panforte*, typical sweets of Siena."
+     },
+     {
+      "text": "Che cosa c'è dentro questi dolci?",
+      "en": "What is inside these sweets?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ci sono le mandorle e lo zucchero.",
+      "en": "There are almonds and sugar.",
+      "reply": [
+       {
+        "text": "Sì, *i ricciarelli* sono morbidi, con le mandorle e lo zucchero a velo.",
+        "en": "Yes, *ricciarelli* are soft, with almonds and powdered sugar."
+       }
+      ]
+     },
+     {
+      "text": "Ci sono frutta candita, miele e spezie.",
+      "en": "There is candied fruit, honey and spices.",
+      "reply": [
+       {
+        "text": "Sì, *il panforte* viene dal Medioevo, quando le spezie valevano oro.",
+        "en": "Yes, *panforte* comes from the Middle Ages, when spices were worth gold."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Per oggi basta, ti ho raccontato tante cose del Terzo di San Martino.",
+     "en": "That's enough for today, I've told you lots of things about the Terzo di San Martino."
+    },
+    {
+     "text": "Torna il *giorno del Palio*: la piazza è unica!",
+     "en": "Come back on *the day of the Palio*: the square is unique!"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Grazie Giulia, tornerò per il Palio. A presto!",
+     "en": "Thanks Giulia, I'll come back for the Palio. See you soon!",
+     "reply": [
+      {
+       "text": "Che bello, ti aspetto al banco per un caffè, *a presto*!",
+       "en": "How lovely, I'll be waiting for you at the counter for a coffee, *see you soon*!"
+      }
+     ]
+    },
+    {
+     "text": "Grazie di tutto, è stato un piacere. Arrivederci!",
+     "en": "Thanks for everything, it was a pleasure. Goodbye!",
+     "reply": [
+      {
+       "text": "Il piacere è stato mio, *arrivederci* e torna presto!",
+       "en": "The pleasure was mine, *goodbye* and come back soon!"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "who": "Marta Zanon, proprietaria del bar",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buongiorno, sono Marta, la proprietaria del bar Al Timon.",
+      "en": "Good morning, I'm Marta, the owner of Bar Al Timon."
+     },
+     {
+      "text": "Qui a Cannaregio la mattina si beve il caffè *al banco*, in piedi.",
+      "en": "Here in Cannaregio in the morning we drink coffee *at the counter*, standing up."
+     },
+     {
+      "text": "Che cosa ti preparo?",
+      "en": "What can I make you?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Un caffè, per favore.",
+      "en": "A coffee, please.",
+      "reply": [
+       {
+        "text": "*Subito!* Il caffè è pronto in trenta secondi.",
+        "en": "*Right away!* The coffee is ready in thirty seconds."
+       }
+      ]
+     },
+     {
+      "text": "Cosa mi consiglia?",
+      "en": "What do you recommend?",
+      "reply": [
+       {
+        "text": "Io consiglio un *caffè macchiato* con un cornetto, come i gondolieri.",
+        "en": "I recommend a *caffè macchiato* with a cornetto, like the gondoliers."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Qui si beve anche *un'ombra*, un piccolo bicchiere di vino bianco.",
+      "en": "Here we also drink *un'ombra*, a small glass of white wine."
+     },
+     {
+      "text": "A che ora si beve l'ombra, secondo te?",
+      "en": "What time of day do you think people drink an ombra?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "A mezzogiorno.",
+      "en": "At noon.",
+      "reply": [
+       {
+        "text": "Sì, a mezzogiorno va bene, ma c'è chi la beve alle *undici di mattina*!",
+        "en": "Yes, noon is fine, but some people drink it at *eleven in the morning*!"
+       }
+      ]
+     },
+     {
+      "text": "La sera.",
+      "en": "In the evening.",
+      "reply": [
+       {
+        "text": "Sì, la sera, all'*ora dell'aperitivo*, verso le sei.",
+        "en": "Yes, in the evening, at *aperitivo time*, around six."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Con l'ombra si mangiano i *cicchetti*, come le sarde in saor con cipolla e aceto.",
+      "en": "With the ombra we eat *cicchetti*, like sarde in saor with onion and vinegar."
+     },
+     {
+      "text": "Perché si mettono cipolla e aceto sul pesce?",
+      "en": "Why do they put onion and vinegar on the fish?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Per il sapore.",
+      "en": "For the flavor.",
+      "reply": [
+       {
+        "text": "Sì, il *saor* è dolce e aspro insieme, ed è molto veneziano.",
+        "en": "Yes, the *saor* is sweet and sour together, and very Venetian."
+       }
+      ]
+     },
+     {
+      "text": "Per conservare il pesce.",
+      "en": "To preserve the fish.",
+      "reply": [
+       {
+        "text": "Sì, i marinai *conservavano* così il pesce durante i viaggi in mare.",
+        "en": "Yes, sailors *preserved* fish this way during sea voyages."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Il mio bar è un *bacaro*, e si fa il *giro d'ombre* da un bacaro all'altro.",
+      "en": "My bar is a *bacaro*, and people do the *giro d'ombre* from one bacaro to the next."
+     },
+     {
+      "text": "Dove si fa il giro d'ombre a Cannaregio?",
+      "en": "Where do people do the giro d'ombre in Cannaregio?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lungo i canali.",
+      "en": "Along the canals.",
+      "reply": [
+       {
+        "text": "Sì, lungo la *Fondamenta della Misericordia* ci sono tanti bacari.",
+        "en": "Yes, along the *Fondamenta della Misericordia* there are lots of bacari."
+       }
+      ]
+     },
+     {
+      "text": "Nelle calli piccole.",
+      "en": "In the little streets.",
+      "reply": [
+       {
+        "text": "Sì, le *calli* piccole nascondono i bacari più buoni.",
+        "en": "Yes, the small *calli* hide the best bacari."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Cannaregio ha il *Ghetto*, il primo del mondo, nato nel 1516 vicino a una fonderia, il *geto*.",
+      "en": "Cannaregio has the *Ghetto*, the first in the world, born in 1516 near a foundry, the *geto*."
+     },
+     {
+      "text": "Cosa si faceva in una fonderia?",
+      "en": "What was made in a foundry?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Il metallo.",
+      "en": "Metal.",
+      "reply": [
+       {
+        "text": "Sì, si fondeva il metallo, e da *geto* viene la parola *ghetto*.",
+        "en": "Yes, they melted metal, and the word *ghetto* comes from *geto*."
+       }
+      ]
+     },
+     {
+      "text": "I cannoni.",
+      "en": "Cannons.",
+      "reply": [
+       {
+        "text": "Sì, i cannoni per le navi della *Repubblica di Venezia*.",
+        "en": "Yes, cannons for the ships of the *Republic of Venice*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "A Venezia non ci sono automobili: si va a piedi o in barca.",
+      "en": "In Venice there are no cars: you go on foot or by boat."
+     },
+     {
+      "text": "Come si porta la spesa a casa?",
+      "en": "How do you carry your shopping home?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Con un carrello.",
+      "en": "With a trolley.",
+      "reply": [
+       {
+        "text": "Sì, il *carrello* è il compagno di ogni veneziano, anche sui ponti!",
+        "en": "Yes, the *trolley* is every Venetian's companion, even on the bridges!"
+       }
+      ]
+     },
+     {
+      "text": "A mano.",
+      "en": "By hand.",
+      "reply": [
+       {
+        "text": "Sì, a mano, e ci sono tanti *ponti* con gli scalini!",
+        "en": "Yes, by hand, and there are lots of *bridges* with steps!"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Devo tornare al banco, c'è la fila per l'aperitivo.",
+     "en": "I have to get back to the counter, there's a line for the aperitivo."
+    },
+    {
+     "text": "Venerdì ho le *polpette fresche* e il vino nuovo: passi per un'ombra?",
+     "en": "On Friday I have *fresh meatballs* and the new wine: will you stop by for an ombra?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Sì, passo venerdì!",
+     "en": "Yes, I'll come by Friday!",
+     "reply": [
+      {
+       "text": "Perfetto, ti aspetto venerdì: *a presto*!",
+       "en": "Perfect, I'll be waiting for you Friday: *see you soon*!"
+      }
+     ]
+    },
+    {
+     "text": "Grazie, Marta, a presto!",
+     "en": "Thanks, Marta, see you soon!",
+     "reply": [
+      {
+       "text": "Grazie a te, *buona giornata* e a presto!",
+       "en": "Thank you, *have a good day* and see you soon!"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "who": "Sofia Esposito, cameriera",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buongiorno, sono Sofia, benvenuto al *Caffè Gambrinus*!",
+      "en": "Good morning, I'm Sofia, welcome to *Caffè Gambrinus*!"
+     },
+     {
+      "text": "Qui a Napoli il caffè si beve in piedi, al banco, in due minuti.",
+      "en": "Here in Naples coffee is drunk standing up, at the counter, in two minutes."
+     },
+     {
+      "text": "Com'è un buon caffè napoletano, secondo te?",
+      "en": "What is a good Neapolitan coffee like, in your opinion?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "È piccolo e molto forte.",
+      "en": "It's small and very strong.",
+      "reply": [
+       {
+        "text": "Esatto, a Napoli il caffè è piccolo, forte e bollente!",
+        "en": "Exactly, in Naples coffee is small, strong and boiling!"
+       }
+      ]
+     },
+     {
+      "text": "È molto caldo e dolce.",
+      "en": "It's very hot and sweet.",
+      "reply": [
+       {
+        "text": "Sì, spesso lo zucchero è già nella tazzina, e per l'amaro si dice: *\"Amaro, per favore\"*.",
+        "en": "Yes, often the sugar is already in the cup, and for it bitter you say: *\"Bitter, please\"*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "A Napoli c'è il *caffè sospeso*: un caffè pagato in più, per chi non ha soldi.",
+      "en": "In Naples there's the *caffè sospeso*: an extra coffee paid for, for someone who has no money."
+     },
+     {
+      "text": "Perché questa tradizione è nata proprio al bar?",
+      "en": "Why did this tradition start right in the bar?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Al bar tutti si incontrano ogni giorno.",
+      "en": "At the bar everyone meets every day.",
+      "reply": [
+       {
+        "text": "Proprio così, il bar è il cuore del quartiere, e il barista conosce tutti per nome.",
+        "en": "Exactly, the bar is the heart of the neighbourhood, and the barista knows everyone by name."
+       }
+      ]
+     },
+     {
+      "text": "È un gesto di solidarietà tra le persone.",
+      "en": "It's a gesture of solidarity between people.",
+      "reply": [
+       {
+        "text": "Sì, è nato nei tempi duri, e molti bar lo fanno ancora oggi.",
+        "en": "Yes, it began in hard times, and many bars still do it today."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Al Gambrinus facciamo la *sfogliatella*, con ricotta e arancia: c'è la riccia, croccante, e la frolla, morbida.",
+      "en": "At Gambrinus we make the *sfogliatella*, with ricotta and orange: there's the riccia, crunchy, and the frolla, soft."
+     },
+     {
+      "text": "Quale consigli a un turista?",
+      "en": "Which one do you recommend to a tourist?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Consiglio la riccia, perché è croccante.",
+      "en": "I recommend the riccia, because it's crunchy.",
+      "reply": [
+       {
+        "text": "Bella scelta, la riccia è la regina, ha tante sfoglie sottili e lascia briciole dappertutto!",
+        "en": "Nice choice, the riccia is the queen, it has lots of thin layers and leaves crumbs everywhere!"
+       }
+      ]
+     },
+     {
+      "text": "Consiglio la frolla, perché è più morbida.",
+      "en": "I recommend the frolla, because it's softer.",
+      "reply": [
+       {
+        "text": "Anche la frolla è buonissima, e molti napoletani la preferiscono per la pasta morbida.",
+        "en": "The frolla is delicious too, and many Neapolitans prefer it for its soft pastry."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "E poi c'è il *babà*, un dolce morbido bagnato nel rum.",
+      "en": "And then there's the *babà*, a soft cake soaked in rum."
+     },
+     {
+      "text": "Com'è un babà fatto bene?",
+      "en": "What is a well-made babà like?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "È molto soffice e sa di rum.",
+      "en": "It's very soft and tastes of rum.",
+      "reply": [
+       {
+        "text": "Giusto, deve essere soffice e bagnato, ma senza sciogliersi in mano.",
+        "en": "Right, it has to be soft and soaked, but without falling apart in your hand."
+       }
+      ]
+     },
+     {
+      "text": "È dolce e un po' forte.",
+      "en": "It's sweet and a bit strong.",
+      "reply": [
+       {
+        "text": "Sì, il babà è dolce e deciso, e il rum fa parte del gioco!",
+        "en": "Yes, the babà is sweet and bold, and the rum is part of the game!"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Qui a Chiaia la mattina il bar è pieno di gente che va al lavoro.",
+      "en": "Here in Chiaia in the morning the bar is full of people going to work."
+     },
+     {
+      "text": "Che differenza c'è tra il bar della mattina e quello della sera?",
+      "en": "What difference is there between the morning bar and the evening one?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "La mattina è veloce, la sera è più lenta.",
+      "en": "The morning is fast, the evening is slower.",
+      "reply": [
+       {
+        "text": "Verissimo, la mattina si corre, la sera ci si ferma a chiacchierare.",
+        "en": "Very true, in the morning people rush, in the evening they stop to chat."
+       }
+      ]
+     },
+     {
+      "text": "La mattina c'è il lavoro, la sera ci sono gli amici.",
+      "en": "In the morning there's work, in the evening there are friends.",
+      "reply": [
+       {
+        "text": "Proprio così, la sera il bar è un posto per stare insieme, con l'aperitivo e senza orologio.",
+        "en": "Exactly, in the evening the bar is a place to be together, with aperitivo and no clock."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Un'altra regola: il cappuccino si beve solo la mattina, mai dopo pranzo.",
+      "en": "Another rule: cappuccino is only drunk in the morning, never after lunch."
+     },
+     {
+      "text": "Allora, che cosa si beve a Napoli dopo i pasti?",
+      "en": "So, what do people drink in Naples after meals?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Dopo pranzo si beve un caffè.",
+      "en": "After lunch people drink a coffee.",
+      "reply": [
+       {
+        "text": "Esatto, dopo i pasti si beve un caffè, e basta.",
+        "en": "Exactly, after meals you drink a coffee, and that's it."
+       }
+      ]
+     },
+     {
+      "text": "Si beve anche un amaro, un liquore.",
+      "en": "People also drink an amaro, a liqueur.",
+      "reply": [
+       {
+        "text": "Sì, un amaro aiuta a digerire dopo un pranzo lungo, magari quello della domenica!",
+        "en": "Yes, an amaro helps digestion after a long lunch, maybe a Sunday one!"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Adesso devo tornare al banco, perché arriva la gente del pranzo.",
+     "en": "Now I have to get back to the counter, because the lunch crowd is arriving."
+    },
+    {
+     "text": "Torna presto, e ti faccio provare una sfogliatella appena sfornata, va bene?",
+     "en": "Come back soon, and I'll let you try a sfogliatella fresh out of the oven, all right?"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Certo, grazie! A presto.",
+     "en": "Of course, thanks! See you soon.",
+     "reply": [
+      {
+       "text": "Perfetto, ti aspetto qui al Gambrinus, a presto e buona giornata!",
+       "en": "Perfect, I'll be waiting for you here at Gambrinus, see you soon and have a good day!"
+      }
+     ]
+    },
+    {
+     "text": "Volentieri, grazie. Arrivederci!",
+     "en": "Gladly, thanks. Goodbye!",
+     "reply": [
+      {
+       "text": "Grazie a te, arrivederci e a presto!",
+       "en": "Thanks to you, goodbye and see you soon!"
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

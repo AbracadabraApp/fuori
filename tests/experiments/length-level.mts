@@ -66,6 +66,8 @@ versions['L1-L5'] = {
 };
 // L3 undone (Josh, 2026-12-01: "1"): the L1-L5 run's replies turned to bare praise without "then add your own"
 versions['L1-L5 no L3'] = { system: versions['L1-L5'].system.replace('Start from what they just said.', 'Start from what they just said, then add your own.'), schema: oneReply };
+// The long source for the editor (Josh, 2026-12-01: "i thought we were editing level 6")
+if (process.env.ONLY_30C) for (const k of Object.keys(versions)) if (k !== '30c') delete versions[k];
 if (process.env.ONLY_NEW) { delete versions['reply-1']; delete versions['L1-L5']; }
 if (false) versions['line+question'] = { system: versions['level-line'].system, schema: withQuestion };
 
