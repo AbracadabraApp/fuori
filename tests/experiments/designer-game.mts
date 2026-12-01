@@ -19,3 +19,16 @@ ${LEVELS}
 - It's multilingual: the same instructions make the game in every language and country it teaches. The app fills in {language} and {country}.
 - The instructions you write for the visit model fit in at most 1,000 words.
 - The app takes care of the visit's format (the turns, the two answers with a reply to each, the goodbye, every sentence with its English).`;
+
+/** What we've learned we need to make the game great for a learner (Josh, 2026-11-30; his wording for "worth saying"; the last
+ *  answer point is the designer's own addition, approved: "Yes"). Shared with him first (brief-response.md) */
+export const BRIEF = `## What we've learned we need to make the game great for a learner
+1. Specificity of place and cultural content, drawn from the real place the header names. The visit model knows a great deal about real places.
+2. The answers the learner says:
+   - Worth saying: answers an adult would use for a question about something specific and real about the place, its food, people or customs, not a bare yes/no, or a stock compliment.
+   - Carrying the culture: the answer itself holds the cultural content, not only the question.
+   - Reusable with a real person there.
+   - Two real choices: different ideas, each taking the conversation somewhere different.
+   - At the learner's level: short enough to say by ear, in the level table's language.
+   - True where it counts: invented details (a legend, a price, a family story) stay in the character's lines; a cultural claim inside an answer is generally true of the real place or custom, because the learner will say it to real people.
+3. Language and turn length a learner at that level can follow by ear, per the level table.`;

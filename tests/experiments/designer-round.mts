@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import { spawn } from 'node:child_process';
 import { anthropic, CLAUDE_MODEL, logUsage, replyText } from '@/lib/claude';
 import type { TreeTurn, Sentence } from '@/lib/app-tree';
-import { TAUGHT } from './designer-game.mjs';
+import { TAUGHT, BRIEF } from './designer-game.mjs';
 
 const [folder, roundArg] = process.argv.slice(2);
 const n = Number(roundArg);
@@ -43,9 +43,13 @@ const visitsOf = (d: string) => ['visits-es-mx.json', 'visits-it.json'].flatMap(
 // A fresh line (Josh, 2026-11-30: "What about starting from scratch but with output from 5"; "Go"): FRESH_SEED=<a round folder>;
 // its first round sees only that round's visits, not the rules or prompt that made them, and writes new ones from scratch
 const FRESH = process.env.FRESH_SEED;
-const ask2 = 'Read your visits. Is each one an engaging conversation, and could a learner at that level follow it by ear?';
+// The brief (Josh, 2026-11-30): a line with brief-answers.md gets it in front of him every round, with his questions on it
+// and the approved answers, and reads his visits against its three points
+const briefed = existsSync(join(folder, 'brief-answers.md'));
+const brief = briefed ? `\n\n${BRIEF}\n\n## Your questions on it, and the answers\n${r(join(folder, 'brief-response.md'))}\n\n${r(join(folder, 'brief-answers.md'))}` : '';
+const ask2 = briefed ? 'Read your visits. Is each one specific to its place and its culture? Are the answers the learner says worth saying? Could a learner at that level follow it by ear?' : 'Read your visits. Is each one an engaging conversation, and could a learner at that level follow it by ear?';
 const seeded = FRESH && !from ? `\n\n## Visits from an earlier design of yours\n${visitsOf(FRESH).map((v) => `# ${v.tree.header.split('.')[0]} (level ${v.level})\n${show(v.tree)}`).join('\n\n')}\n\n${ask2} Then design the game again from scratch.` : '';
-const before = seeded || (from ? `\n\n## Your design so far\n### Your rules\n${r(join(from, 'rules.md'))}\n\n### Your prompt\n${r(join(from, 'instructions.txt'))}\n\n### The visits your prompt made\n${visitsOf(from).map((v) => `# ${v.tree.header.split('.')[0]} (level ${v.level})\n${show(v.tree)}`).join('\n\n')}\n\nRead your visits. Is each one an engaging conversation, and could a learner at that level follow it by ear?` : '');
+const before = seeded || (from ? `\n\n## Your design so far\n### Your rules\n${r(join(from, 'rules.md'))}\n\n### Your prompt\n${r(join(from, 'instructions.txt'))}\n\n### The visits your prompt made\n${visitsOf(from).map((v) => `# ${v.tree.header.split('.')[0]} (level ${v.level})\n${show(v.tree)}`).join('\n\n')}\n\n${ask2}` : '');
 
 // Edits from round 4 (Josh, 2026-11-30: "He should make edits. He can stop at 1k words. Each turn just allows 1 addition
 // requires 2 deletions"): his prompt is shown numbered by sentence; he returns edits, not a new prompt; code applies them
@@ -129,7 +133,7 @@ const ask = (task: string) => anthropic.messages.stream({ model: CLAUDE_MODEL, m
 ## Your questions, and the answers
 ${r(join(folder, 'questions.md'))}
 
-${r(join(folder, 'answers.md'))}${before}
+${r(join(folder, 'answers.md'))}${brief}${before}
 
 ${task}` }] }, { timeout: 1_200_000 }).finalMessage();
 
