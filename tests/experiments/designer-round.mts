@@ -24,6 +24,16 @@ const show = (t: { header: string; turns: TreeTurn[]; windDown: TreeTurn }) => [
 // The round he continues from: the best-scoring earlier round (QA's share of goals met), out of his sight
 const score = (d: string) => {
   if (!existsSync(join(d, 'qa.json'))) return -1;
+  // The fresh line keeps the best by head-to-head wins against its seed (Josh: "Go"), with a guardrail: questions about the
+  // learner's life at 8 of 10 or better; QA's share breaks ties
+  if (process.env.FRESH_SEED && existsSync(join(d, 'h2h.json'))) {
+    const qv = (JSON.parse(r(join(d, 'qa.json'))) as { visits: { checks: { goal: string; met: boolean }[] }[] }).visits;
+    const personal = qv.filter((v) => v.checks.find((c) => c.goal === 'personal')?.met).length;
+    if (personal < 0.8 * qv.length) return -1;
+    const h = JSON.parse(r(join(d, 'h2h.json'))) as { wins: number; of: number };
+    const c = qv.flatMap((v) => v.checks);
+    return h.wins / h.of + c.filter((x) => x.met).length / c.length / 100;
+  }
   const c = (JSON.parse(r(join(d, 'qa.json'))) as { visits: { checks: { met: boolean }[] }[] }).visits.flatMap((v) => v.checks);
   return c.filter((x) => x.met).length / c.length;
 };
@@ -171,3 +181,4 @@ console.log(`round ${n}: rules ${words(tag(out, 'rules'))} words, prompt ${words
 const run = (args: string[], env: NodeJS.ProcessEnv) => new Promise<void>((ok, fail) => spawn('npx', args, { env, stdio: ['ignore', 'inherit', 'inherit'] }).on('exit', (code) => (code ? fail(new Error(`${args.join(' ')}: exit ${code}`)) : ok())));
 await Promise.all(['es-mx', 'it'].map((country) => run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { ...process.env, COUNTRY: country, DESIGNER: '1', ...(n >= 3 || FRESH ? { NO_TRAITS: '1' } : {}) })));
 await run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-loop.mts', dir, 'judge'], { ...process.env, NO_READER: '1' });
+if (FRESH) await run(['tsx', '--env-file=.env.local', 'tests/experiments/head-to-head.mts', FRESH, dir], { ...process.env });

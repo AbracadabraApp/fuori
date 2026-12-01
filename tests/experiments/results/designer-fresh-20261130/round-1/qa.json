@@ -1,0 +1,594 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Muy bien, *la red* es mi herramienta. Mire, aquí hay muchos *peces* hoy. Hay *pargo* y hay *huachinango*. El pargo es grande, el huachinango es rojo. ¿Cuál le gusta más, *el pargo* o *el huachinango*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Mis amigos se rieron mucho de mí."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Uy, sí, paciencia es lo que *más hace falta* en este oficio. Esta aguja de madera la tallé yo mismo, y con ella voy cerrando cada hoyo, nudo por nudo. Mire, la red tiene tres cosas que importan: el hilo, el nudo y la *malla*. La malla es el cuadrito abierto por donde se cuela el pescado chiquito, para que crezca y vuelva otro día. Un nudo flojo y se va el pescado grande; uno bien apretado y la red aguanta años. Mi papá me enseñó a hacerlos aquí mismo, en este muelle, cuando yo tenía como diez años. Y ahorita que lo pienso, ¿usted cree que fue mejor aprender de mi papá o aprender solo, a golpes y errores?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Y se lo comería con arroz blanco y un poco de pan, para no dejar nada de salsa en el plato."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: ¡Sí, los colores son *muy fuertes*! Los colores vienen de la tierra, como el rojo y el amarillo. Mi herramienta favorita es un pincel muy pequeño. Con él limpio *poco a poco*, porque la pared es muy vieja. Una mala mancha puede dañar la pintura. ¿*Te gusta más* trabajar despacio con un pincel o rápido con una esponja grande?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Un día encontré algo muy raro debajo de la pintura."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 6: ¡Qué elegante, es *una canción para el corazón*! Dicen que Lara la escribió en una sola noche. Mire, aquí en la sala está el piano de Agustín Lara. *Todavía se ve* bonito, con su madera oscura y sus teclas amarillas. Yo lo toco una vez al mes, con permiso del museo. Hoy puedo ensayar con el piano o con la guitarra. ¿Con cuál instrumento cree que suena mejor un bolero?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Si algo así le pasara a usted, ¿cantaría en la oscuridad, o esperaría la luz?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Muy bien, entonces *venga conmigo* a la mesa de las velas. Cada color tiene su *significado*, y la gente lo escoge con mucho cuidado. Mire, las velas son *lo más importante* de mi trabajo. Están las blancas, las amarillas y las *de colores*. Las blancas se prenden para *pedir perdón* o para pedir salud. Y las de colores se usan para *acompañar* otras peticiones. Dígame, ¿cuál escogería usted, una vela *blanca* para la salud o una vela *de color* para una petición?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Entonces le sirvo uno bien frío, de los que prepara mi esposa. Ella le pone un poquito de cacao y queda más rico."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 4: Bene, la serra è *calda e verde*. Guarda questa pianta: è un *limone*. Ha un profumo forte e buono. Qui *la foglia* è piccola e lucida. Quale profumo preferisci, il limone o la lavanda?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Una storia: ieri una *signora* ha chiesto una rosa."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 6: Ah, bella scelta, dal finestrino si vedono *i portici* e le vecchie botteghe. Alla mattina, la luce sui palazzi è la mia parte preferita. Eccoci, siamo partiti, e adesso sentirà il suono del *campanello*. Il tram è molto lento, e la gente a Torino lo ama per questo. Dietro di noi c'è la *linea storica* del tram numero quindici. Se potesse scegliere, per la sua fermata ideale prenderebbe *una piazza grande* o una stradina stretta?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Se venisse con noi, ordinerebbe *un vermouth con ghiaccio* oppure un bicerin, il caffè con cioccolato e crema?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "Bravo, ma si dice *vermut*, all'italiana, e va bene anche con una fetta d'arancia."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Allora hai scelto bene, perché le foto di una volta *fanno impressione*. Cinquant'anni fa tanta gente viveva ancora nelle grotte, con gli animali accanto. Guarda questo scaffale, qui tengo i libri di Carlo Levi. Lui è venuto in Basilicata negli anni trenta e ha scritto *Cristo si è fermato a Eboli*. A Matera questo libro è un po' come un caro parente: tutti lo conoscono, anche chi non l'ha mai letto. Se dovessi regalarne uno a un amico, sceglieresti un romanzo di storie vere come questo o un libro di foto antiche dei Sassi?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Ah, la *colazione* classica, brava scelta! Il cornetto con il cappuccino è perfetto, ma solo la mattina. Guardi la mia *macchina* del caffè: ha più di trenta anni. Ogni giorno la pulisco con *cura*, perché è delicata. Il caffè buono ha bisogno di una macchina buona e di mani pazienti. Lei preferisce il caffè *corto e forte* o il caffè *lungo e leggero*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Una volta è entrato un signore con un *cane* enorme."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Bravo, la carbonara è il piatto di Mario, e *guai a chi* ci mette la panna! Qui si fa solo con guanciale, uova e pecorino, come vuole la tradizione romana. Dunque, ho appena portato i piatti e finalmente respiro un attimo. Questo *grembiule* che porto era di Mario in persona, e me l'ha regalato dopo il mio primo anno qui. Ora ho in mano tre piatti caldi e sto cercando di non versare niente sulle camicie dei clienti. Secondo te, per fare il cameriere è più importante avere una buona memoria o avere il sorriso sempre pronto?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Se tu dovessi cambiare paese domani, ti spaventerebbe di più la lingua nuova o la lontananza dalla tua famiglia?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": false,
+     "count": 0,
+     "quote": "Oppure puoi salire sul Gianicolo al tramonto, dove si vede tutta la città illuminata dalla luce dorata."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}
