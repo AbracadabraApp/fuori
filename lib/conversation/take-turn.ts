@@ -80,6 +80,8 @@ export interface TakeTurnParams {
   beginnerCluster?: Setup[];
   /** The app's hidden switch (x-fuori-engine): 'tree' plays a Beginner's ordinary visit from App Tree (lib/app-tree.ts; docs/app-tree-plan.md) */
   engine?: 'tree';
+  /** The App Tree prompt file from the app's prompt picker (treePromptFile); the current one when not given */
+  treePrompt?: string;
 }
 
 /** This turn as the game played it, for the app's debug panel: nothing here changes play */
@@ -257,7 +259,7 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     ? // App Tree, behind the hidden switch (lib/app-tree.ts): the visit written ahead as a trunk with forks. Its turn comes
       // back as production's raw reply, said at the step and saved like every other turn
       // Its first sentences go to the early voice as they're written, the way runTurn's stream does: a JSON line still open
-      await treeTurn({ learnerId, character, transcript, learnerSaid, memory, addressedAs, step: Math.max(0, CLUSTERS.indexOf(cluster)) + 1, onSay: (line) => p.onText?.(JSON.stringify({ line: `${line} ` }).replace(/"\}$/, '')) }).then((r) => {
+      await treeTurn({ learnerId, character, transcript, learnerSaid, memory, addressedAs, file: p.treePrompt, step: Math.max(0, CLUSTERS.indexOf(cluster)) + 1, onSay: (line) => p.onText?.(JSON.stringify({ line: `${line} ` }).replace(/"\}$/, '')) }).then((r) => {
         treePlayed = true;
         p.onText?.(JSON.stringify({ line: r.line, en: r.en }));
         const treeSetup: Setup = { ...setup, id: r.done ? CLOSE.id : 'two-en', maxAnswers: r.answers.length, vars: undefined };
@@ -318,7 +320,7 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     : welcome
     ? welcomeVersion()
     : treePlayed
-    ? appTreeVersion(Math.max(0, CLUSTERS.indexOf(cluster)) + 1)
+    ? appTreeVersion(Math.max(0, CLUSTERS.indexOf(cluster)) + 1, p.treePrompt)
     : setup
     ? beginner2Version(cluster)
     : promptVersion(level);

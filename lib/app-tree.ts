@@ -15,7 +15,9 @@
  */
 import { anthropic, TURN_MODEL, logUsage, noThinkingFor } from '@/lib/claude';
 import type Anthropic from '@anthropic-ai/sdk';
-import { language } from '@/content';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { language, pack } from '@/content';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import { loadTemplate, relationshipLine, personLine, type RememberedLearner } from '@/lib/prompts/build-turn-prompt';
 import { withDialogueRules, helpNote } from '@/lib/dialogue/rules';
@@ -230,13 +232,27 @@ const keyOf = (learnerId: string | null, characterId: string) => `${learnerId ??
 /** Drop every kept visit (tests) */
 export function clearTreeVisits(): void { visits.clear(); }
 
-function systemPrompt(): string {
-  const f = readPromptFile('app-tree.md');
+/** The App Tree prompt file for a name from the app's prompt picker (x-fuori-engine: tree:<name>): app-tree-<name>.md, or
+ *  app-tree.md (the current one) for no name. Undefined for a name with no file, so the route can refuse it (Josh,
+ *  2026-11-30: "replace 30a in production (as long as 30a is saved) with 30b (behind the prompt picker)") */
+export function treePromptFile(name?: string): string | undefined {
+  if (!name) return 'app-tree.md';
+  if (!/^[a-z0-9-]+$/.test(name)) return undefined;
+  const file = `app-tree-${name}.md`;
+  return existsSync(join(process.cwd(), 'content', pack.id, 'prompts', file)) ? file : undefined;
+}
+
+/** Prompts played with the header's traits: 30a was (30b dropped them, B72), so the picker plays it as it was */
+const WITH_TRAITS = new Set(['app-tree-30a.md']);
+export const playsTraits = (file: string) => WITH_TRAITS.has(file);
+
+function systemPrompt(file = 'app-tree.md'): string {
+  const f = readPromptFile(file);
   return withDialogueRules(fill(f.block('System'), { country: language.card.country, language: language.name }));
 }
 
-export function appTreeVersion(step: number): string {
-  return `app-tree-${readPromptFile('app-tree.md').version}/s${step}`;
+export function appTreeVersion(step: number, file = 'app-tree.md'): string {
+  return `app-tree-${readPromptFile(file).version}/s${step}`;
 }
 
 /** The first message: who the character is, what they know of the learner (production's lines), the level. No traits
@@ -269,7 +285,7 @@ export function treeProblems(whole: { turns: TreeTurn[]; windDown?: TreeTurn }, 
   return out;
 }
 
-function write(visit: Visit, base: number, user: string, setHard: boolean, onSay?: (ss: Sentence[]) => void, expect = 0): Promise<void> {
+function write(visit: Visit, base: number, user: string, setHard: boolean, onSay?: (ss: Sentence[]) => void, expect = 0, file = 'app-tree.md'): Promise<void> {
   const waiting = new Map<number, ((t: TreeTurn | undefined) => void)[]>();
   let ended = false;
   const settle = () => {
@@ -281,7 +297,7 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
     max_tokens: 8000,
     temperature: 1.0,
     ...noThinkingFor(TURN_MODEL),
-    system: systemPrompt(),
+    system: systemPrompt(file),
     messages: [{ role: 'user', content: user }],
     output_config: { format: { type: 'json_schema', schema: treeSchema(expect) } },
   } as Parameters<typeof anthropic.messages.stream>[0], { timeout: 120_000 });
@@ -351,14 +367,17 @@ export async function treeTurn(p: {
   now?: Date;
   /** The opening's (or a rewrite's) first sentences as they're written, for the early voice */
   onSay?: (line: string) => void;
+  /** The prompt file (treePromptFile); the current app-tree.md when not given */
+  file?: string;
 }): Promise<TreeReply> {
+  const file = p.file ?? 'app-tree.md';
   const key = keyOf(p.learnerId, p.character.id);
   const now = p.now ?? new Date();
-  const first = opening(p.character, p.memory, p.addressedAs, p.step, now);
+  const first = opening(p.character, p.memory, p.addressedAs, p.step, now, playsTraits(file));
   if (!p.transcript.length) {
     const visit: Visit = { turns: [], wait: async () => undefined };
     keep(key, visit);
-    const writing = write(visit, 0, first, false, p.onSay && ((ss) => p.onSay!(braced(ss))), TREE_TURNS - 1);
+    const writing = write(visit, 0, first, false, p.onSay && ((ss) => p.onSay!(braced(ss))), TREE_TURNS - 1, file);
     writing.catch(() => undefined);
     const t0 = await visit.wait(0);
     if (!t0) { await writing; throw new Error('The tree ended before its first turn'); }
@@ -379,10 +398,10 @@ export async function treeTurn(p: {
   // Off the tree (or the tree was lost): rewrite the rest of the visit from here
   const left = Math.max(0, TREE_TURNS - 1 - k); // turns before the wind-down
   const help = p.transcript.some((t) => t.who === 'npc' && t.hard) ? `\n\n${helpNote()}` : '';
-  const cont = fill(readPromptFile('app-tree.md').block('Continue'), { said, left: String(left), language: language.name });
+  const cont = fill(readPromptFile(file).block('Continue'), { said, left: String(left), language: language.name });
   const next: Visit = { turns: visit?.turns.slice(0, k) ?? [], wait: async () => undefined };
   keep(key, next);
-  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true, p.onSay && ((ss) => p.onSay!(braced(ss))), left);
+  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true, p.onSay && ((ss) => p.onSay!(braced(ss))), left, file);
   writing.catch(() => undefined);
   const t = await next.wait(k);
   if (!t) { await writing; throw new Error('The rewrite ended before its first turn'); }

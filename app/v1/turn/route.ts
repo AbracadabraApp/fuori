@@ -24,6 +24,7 @@
  * answers to read one out loud) or choose (only one fits), or null. New learners, the first turns of their first conversations
  * (lib/scaffold.ts). `replies` stays for apps that don't read `stage`.
  */
+import { treePromptFile } from '@/lib/app-tree';
 import Anthropic from '@anthropic-ai/sdk';
 import { z } from 'zod';
 import { apiError, apiJson, withLearner } from '@/lib/api';
@@ -126,6 +127,12 @@ export async function POST(request: Request) {
       return apiError('rate_limited', 'Too many turns; wait a minute', 60_000);
     }
     const { conversationId, learnerSaid } = body.data;
+    // The hidden switch: x-fuori-engine is tree (the current App Tree prompt) or tree:<name> (the prompt picker); a name with
+    // no prompt file is refused, so the switch is accurate or an error
+    const engineHeader = request.headers.get('x-fuori-engine') ?? '';
+    const treeAsked = engineHeader === 'tree' || engineHeader.startsWith('tree:');
+    const treePrompt = treeAsked ? treePromptFile(engineHeader.slice(5) || undefined) : undefined;
+    if (treeAsked && !treePrompt) return apiError('bad_request', `No App Tree prompt called ${engineHeader.slice(5)}`);
 
     let transcript: Awaited<ReturnType<typeof loadConversationTurns>> = [];
     if (conversationId) {
@@ -211,7 +218,8 @@ export async function POST(request: Request) {
           // header, x-fuori-beginner, isn't read any more: older apps still send it)
           beginnerCluster: clusterHeaderFrom(request.headers),
           // App Tree (lib/app-tree.ts): the app's hidden switch, Beginner ordinary visits only
-          ...(request.headers.get('x-fuori-engine') === 'tree' ? { engine: 'tree' as const } : {}),
+          // tree, or tree:<name> from the prompt picker (lib/app-tree.ts treePromptFile)
+          ...(treeAsked ? { engine: 'tree' as const, treePrompt } : {}),
           welcome: body.data.welcome,
           lesson: body.data.lesson,
         });

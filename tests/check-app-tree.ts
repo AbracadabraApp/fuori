@@ -3,7 +3,7 @@
 // the opening, answers said back, a line of their own, a request for help, then answers said back to the goodbye.
 //   npm run test:app-tree            COUNTRY=es-mx npm run test:app-tree
 //   npm run test:app-tree -- --live
-import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
+import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, treePromptFile, playsTraits, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
 import { readPromptFile } from '@/lib/prompts/template';
 import { cities, pack } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -41,6 +41,12 @@ check(sayWritten(fixedStream, 0).length === 1 && sayWritten(fixedStream, 1)[0].t
 check(JSON.stringify(toTurns({ t2: fixed(twoReplies), t1: fixed(t1) })[0].say) === JSON.stringify(t1.say), 'toTurns: fixed fields in order t1, t2 whatever order they arrive');
 const sch = treeSchema(6) as { properties: { turns: { required: string[] } } };
 check(sch.properties.turns.required.join() === 't1,t2,t3,t4,t5,t6', 'treeSchema: six turns, all required');
+// The prompt picker: no name is the current prompt, 30a is kept as its own file, an unknown or unsafe name has none
+check(treePromptFile() === 'app-tree.md', 'treePromptFile: no name gives the current prompt');
+check(treePromptFile('30a') === 'app-tree-30a.md', 'treePromptFile: 30a is kept as app-tree-30a.md');
+check(treePromptFile('nope') === undefined && treePromptFile('../x') === undefined, 'treePromptFile: an unknown or unsafe name has no file');
+check(readPromptFile('app-tree-30a.md').version === '2026-11-30a', 'app-tree-30a.md is 30a');
+check(playsTraits('app-tree-30a.md') && !playsTraits('app-tree.md'), 'playsTraits: 30a is played with traits as it was live, the current prompt without (B72)');
 check(braced([{ text: 'Hola, *amigo*.', en: 'Hi, *friend*.' }, { text: ' ', en: '' }]) === '{Hola, *amigo*. | Hi, *friend*.}', 'braced: sentences as {text | en}, blank ones dropped');
 
 // B71: a tree of one turn whose answers have no replies (trial runs, 2026-11-30) is caught; a whole one passes; a

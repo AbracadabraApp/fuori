@@ -15,7 +15,7 @@ const place = city.places.find((p) => p.id === placeId) ?? city.places.find((p) 
 
 (async () => {
   const reg = (await (await fetch(`${base}/v1/auth/device`, { method: 'POST' })).json()) as { learnerId: string; token: string };
-  const headers: Record<string, string> = { Authorization: `Bearer ${reg.token}`, 'Content-Type': 'application/json', 'x-fuori-engine': 'tree', ...(process.env.STEP ? { 'x-fuori-cluster': process.env.STEP } : {}) };
+  const headers: Record<string, string> = { Authorization: `Bearer ${reg.token}`, 'Content-Type': 'application/json', 'x-fuori-engine': process.env.ENGINE ?? 'tree', ...(process.env.STEP ? { 'x-fuori-cluster': process.env.STEP } : {}) };
   let conversationId: string | undefined;
   let answers: string[] = [];
   const problems: string[] = [];
