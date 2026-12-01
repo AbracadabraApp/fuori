@@ -3,7 +3,7 @@
 // the opening, answers said back, a line of their own, a request for help, then answers said back to the goodbye.
 //   npm run test:app-tree            COUNTRY=es-mx npm run test:app-tree
 //   npm run test:app-tree -- --live
-import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
+import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
 import { readPromptFile } from '@/lib/prompts/template';
 import { cities, pack } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -31,6 +31,16 @@ check(sayWritten(stream.slice(0, firstEnd - 1), 0).length === 0, 'sayWritten: no
 check(sayWritten(stream.slice(0, firstEnd), 0).length === 1 && sayWritten(stream.slice(0, firstEnd), 0)[0].text === two.say[0].text, 'sayWritten: the first sentence as soon as it closes, quotes and braces intact');
 check(sayWritten(stream, 0).length === 2, 'sayWritten: both sentences of turn 0, not its reply sentences');
 check(sayWritten(stream, 1).length === 1 && sayWritten(stream, 1)[0].text === 'Tre', 'sayWritten: turn 1 read on its own');
+// Fixed fields (B71): turns t1…tn with answers a and b, each reply's first sentence its own field, read back as TreeTurns
+const fixed = (t: TreeTurn) => ({ say: t.say, answers: { a: { text: t.answers[0].text, en: t.answers[0].en, reply: t.answers[0].reply[0], more: t.answers[0].reply.slice(1) }, b: { text: 'B', en: 'B', reply: { text: 'RB', en: 'RB' }, more: [] } } });
+const twoReplies: TreeTurn = { say: [{ text: 'Uno {x} "y"?', en: 'One?' }], answers: [{ text: 'A', en: 'A', reply: [{ text: 'R1}', en: 'R1' }, { text: 'R2', en: 'R2' }] }, { text: 'B', en: 'B', reply: [{ text: 'RB', en: 'RB' }] }] };
+const fixedStream = JSON.stringify({ hard: false, turns: { t1: fixed(twoReplies), t2: fixed(twoReplies) }, windDown: t2 });
+check(JSON.stringify(closedTurns(fixedStream)[0]) === JSON.stringify(twoReplies) && closedTurns(fixedStream).length === 2, 'closedTurns: fixed fields t1, t2 come back as TreeTurns, reply sentences in order');
+check(closedTurns(fixedStream.slice(0, fixedStream.indexOf('"t2"'))).length === 1, 'closedTurns: fixed fields, t1 as soon as it closes');
+check(sayWritten(fixedStream, 0).length === 1 && sayWritten(fixedStream, 1)[0].text === twoReplies.say[0].text, 'sayWritten: fixed fields, each turn read on its own');
+check(JSON.stringify(toTurns({ t2: fixed(twoReplies), t1: fixed(t1) })[0].say) === JSON.stringify(t1.say), 'toTurns: fixed fields in order t1, t2 whatever order they arrive');
+const sch = treeSchema(6) as { properties: { turns: { required: string[] } } };
+check(sch.properties.turns.required.join() === 't1,t2,t3,t4,t5,t6', 'treeSchema: six turns, all required');
 check(braced([{ text: 'Hola, *amigo*.', en: 'Hi, *friend*.' }, { text: ' ', en: '' }]) === '{Hola, *amigo*. | Hi, *friend*.}', 'braced: sentences as {text | en}, blank ones dropped');
 
 // B71: a tree of one turn whose answers have no replies (trial runs, 2026-11-30) is caught; a whole one passes; a
