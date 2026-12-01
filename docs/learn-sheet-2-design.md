@@ -2,6 +2,8 @@
 
 2026-11-23 · Josh's design, written up by the cloud session at his request ("supply a written design document and the 10 example cards - go into any depth you choose on how you might implement them but be clear the tech design is open").
 
+**Beginners only, once its replacement is built (Josh, 2026-12-01):** "we are working on an intermediate+ after visit card to replace what will now be the beginner after visit card". Intermediate and Advanced get a review card of the visit instead ([learn.md](learn.md) → Magda's review leaves the lesson). Until then every level gets this card.
+
 **Status:** the design below is Josh's, settled in mock-ups. Nothing is built. **The technical design at the end is open:** it is one way this could be made, written to show the design can be supplied from what the game already has. None of it is decided.
 
 How the design got here, round by round, with what was tried and dropped: [learn-sheet-2.md](learn-sheet-2.md). The mock-up page: "Lesson Door Sheet" (https://claude.ai/artifact/XVeopuYsxXoP2ibkiSwunm).
