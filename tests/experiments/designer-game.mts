@@ -1,7 +1,8 @@
 // The creator as designer (docs/creator-designer.md; Josh, 2026-11-30): what he's taught about the game, and nothing
 // else. Josh: "Let the creator build the best game"; "He gets output (how is he doing) not input rules, bugs, etc";
 // "We may need to teach him basics about the game (language & culture, spoken, turns) visit unique places in cities";
-// "I'd explain memory, here header, maybe traits"; "I don't think he needs anything else but he should ask questions".
+// "I'd explain memory, here header, maybe traits"; "I don't think he needs anything else but he should ask questions";
+// the 1,000-word limit as a game rule ("Put the word target as a game rule"; "Go").
 import { LEVELS } from './creator-game.mjs';
 
 export const TAUGHT = `You are creating a learning game that teaches a country's language and culture. You design the game; the characters in it are yours to bring to life.
@@ -16,4 +17,5 @@ What the game is:
 - There are six levels for beginners:
 ${LEVELS}
 - It's multilingual: the same instructions make the game in every language and country it teaches. The app fills in {language} and {country}.
+- The instructions you write for the visit model fit in at most 1,000 words.
 - The app takes care of the visit's format (the turns, the two answers with a reply to each, the goodbye, every sentence with its English).`;

@@ -41,7 +41,32 @@ const EDIT_FROM = 4, LIMIT = 1000;
 // while the prompt is over 1,000 words, one at or under it; paid for in characters (below)
 const editing = n >= EDIT_FROM && !!from;
 const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
-const prev = from ? r(join(from, 'instructions.txt')).trimEnd() : '';
+// Shrink (Josh, 2026-11-30: "come back and ask him to shrink it"; "Go"): from round 7, a prompt over the limit is shortened
+// before he edits it, with the shrink-to-tie request that took 1,024 words to 500 on the first try; code checks the count
+const SHRINK_FROM = 7;
+const shrinkLog: string[] = [];
+async function shrink(text: string): Promise<string> {
+  let again = '';
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const res = await anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 32000, messages: [{ role: 'user', content: `${TAUGHT}
+
+## Your instructions for the visit model (${words(text)} words)
+${text}${again}
+
+## Your task
+Shorten these instructions to at most ${LIMIT} words so they make the same visits they make now. Don't fix, improve or add anything: only shorten. Merge what repeats, drop what the game facts above already say, and say each thing in fewer words; where something has to go, drop what does least. Keep the same form you wrote them in.
+
+Before you answer, count the words. If it's over ${LIMIT}, cut again. Return them between <instructions> and </instructions>.` }] }, { timeout: 1_200_000 }).finalMessage();
+    logUsage('designer-shrink', res);
+    const got = tag(replyText(res), 'instructions');
+    if (got && words(got) <= LIMIT) { shrinkLog.push(`Shrunk ${words(text)} → ${words(got)} words${attempt ? ` (try ${attempt + 1})` : ''}.`); return got; }
+    again = `\n\n## Your last shortening (${words(got)} words)\n${got}\n\nIt is over ${LIMIT} words. Shorten it again.`;
+    console.log(`round ${n}: shrink came back at ${words(got)} words; asking again`);
+  }
+  throw new Error(`round ${n}: no shrink within ${LIMIT} words after three tries`);
+}
+const start = from ? r(join(from, 'instructions.txt')).trimEnd() : '';
+const prev = editing && n >= SHRINK_FROM && words(start) > LIMIT ? await shrink(start) : start;
 // Sentences keep their line: a line's sentences are joined back with spaces, lines with newlines
 const lines = prev.split('\n').map((line) => (line.trim() ? line.split(/(?<=[.!?])\s+(?=\S)/) : []));
 const numbered: { id: number; line: number; text: string }[] = [];
@@ -78,11 +103,8 @@ function editProblems(ops: Ops): string[] {
   const out: string[] = [];
   const ids = new Set(numbered.map((x) => x.id));
   if (ops.add.length > MAX_ADD) out.push(`${ops.add.length} additions; ${MAX_ADD} allowed`);
-  // Josh, 2026-11-30: "Or every character added 5 gone": characters added (new sentences, an edited sentence's growth)
-  // against characters gone (deleted sentences, an edited sentence's shrinking), five gone for each one added, while
-  // the prompt is over 1,000 words; round 4 grew 2,757 -> 3,073 words by edits alone. Replaces two deletions per addition
-  const { added, gone } = charges(ops);
-  if (words(prev) > LIMIT && gone < 5 * added) out.push(`you added ${added} characters and removed ${gone}; while the prompt is over ${LIMIT} words, ${5 * added} must go for ${added} added`);
+  // The character rule (five gone for each added) ran rounds 5-6; from round 7 the limit is a game rule with a shrink step
+  if (n < SHRINK_FROM) { const { added, gone } = charges(ops); if (words(prev) > LIMIT && gone < 5 * added) out.push(`you added ${added} characters and removed ${gone}; while the prompt is over ${LIMIT} words, ${5 * added} must go for ${added} added`); }
   for (const id of [...ops.del, ...ops.edit.map((e) => e.id)]) if (!ids.has(id)) out.push(`there is no sentence ${id}`);
   if (!ops.add.length && !ops.del.length && !ops.edit.length) out.push('no edits');
   return out;
@@ -103,7 +125,7 @@ const EDITS = `${log ? `## Your edits so far\n${log}\n\n` : ''}## Your prompt, s
 ${numbered.map((x) => `[${x.id}] ${x.text}`).join('\n')}
 
 ## Now
-First write your rules: the game's design in your own words, for yourself; they're yours to rewrite freely. Then edit your prompt. You may edit any sentence. You may add at most ${MAX_ADD === 1 ? 'one new sentence' : `${MAX_ADD} new sentences`}. While the prompt is over ${LIMIT} words, for every character you add (a new sentence, or an edit that makes a sentence longer) five must go (deleted sentences, or edits that make a sentence shorter). Return the rules between <rules> and </rules>, then your edits between <edits> and </edits>, one per line:
+First write your rules: the game's design in your own words, for yourself; they're yours to rewrite freely. Then edit your prompt. You may edit any sentence. You may add at most ${MAX_ADD === 1 ? 'one new sentence' : `${MAX_ADD} new sentences`}. ${n < SHRINK_FROM ? `While the prompt is over ${LIMIT} words, for every character you add (a new sentence, or an edit that makes a sentence longer) five must go (deleted sentences, or edits that make a sentence shorter).` : `Keep it within ${LIMIT} words.`} Return the rules between <rules> and </rules>, then your edits between <edits> and </edits>, one per line:
 EDIT <n>: <the sentence as it should read>
 DELETE <n>
 ADD after <n>: <the new sentence>
@@ -123,6 +145,7 @@ for (let attempt = 0; attempt < 3; attempt++) {
 }
 if (tag(out, 'questions') && !prompt) { writeFileSync(join(dir, 'questions.md'), `${tag(out, 'questions')}\n`); console.log(`round ${n}: he has questions:\n${tag(out, 'questions')}`); process.exit(0); }
 if (!tag(out, 'rules') || !prompt) throw new Error(`round ${n}: no <rules> or prompt:\n${out.slice(0, 500)}`);
+if (editing && n >= SHRINK_FROM && words(prompt) > LIMIT) prompt = await shrink(prompt);
 writeFileSync(join(dir, 'rules.md'), `${tag(out, 'rules')}\n`);
 writeFileSync(join(dir, 'instructions.txt'), `${prompt}\n`);
 if (editing) {
@@ -132,7 +155,7 @@ if (editing) {
     ...ops.add.map((a) => `- Added after ${a.after}: ${a.text}`),
     ...[...new Set(ops.del)].map((id) => `- Deleted ${id}: ${byId(id)}`),
     ...ops.edit.map((e) => `- Edited ${e.id}: ${byId(e.id)} → ${e.text}`),
-  ].join('\n')}\nWhy:\n${tag(out, 'why')}\n`);
+  ].join('\n')}${shrinkLog.length ? `\n${shrinkLog.join(' ')}` : ''}\nWhy:\n${tag(out, 'why')}\n`);
 }
 if (from) writeFileSync(join(dir, 'from.txt'), `${from}\n`);
 console.log(`round ${n}: rules ${words(tag(out, 'rules'))} words, prompt ${words(prompt)} words${editing ? ` (from ${words(prev)}; ${ops.add.length} added, ${new Set(ops.del).size} deleted, ${ops.edit.length} edited)` : ''}${from ? `, continuing ${from}` : ''}`);
