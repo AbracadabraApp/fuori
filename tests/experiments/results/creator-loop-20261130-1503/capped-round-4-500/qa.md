@@ -1,0 +1,22 @@
+QA against the designer's goals: 11 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 7 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 6 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 9 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 10 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 9 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 10 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 9 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 9 of 10
+Missed:
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): length (5): "5 sentences, limit 4: Igualmente, aquí todos saludan temprano. Salgo a las cuatro de la mañana. Mi lancha es pequeña, pero fuerte. Aquí decimos *buena pesca* al salir. ¿Qué pescado vendo primero hoy?"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): language: "Aquí decimos *buena pesca* al salir."
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): length (7): "7 sentences, limit 6: ¡Qué buena idea! Esa canción habla del mar y de la gente jarocha de este puerto. Se la canto a la sala llena. Los boleros se cantan despacio, con el corazón en la mano. Agustín Lara nació en la Ciudad de México, pero Veracruz fue su gran amor. Los veracruzanos lo llamamos *el flaco de oro*, con mucho cariño. Ayer dos señores bailaron junto al piano y casi se caen. ¿Dónde está el piano de Agustín Lara dentro de esta casa?"
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): language: "Hoy canto sus canciones en la sala, como cada día."
+- Isabella Galli, 61, botanica (Italy, level 1): length (5): "5 sentences, limit 4: Ah, bene! Oggi l'orto è tranquillo e verde. Ora annaffio le piante. Il sole è forte, e la terra è secca. Qui diciamo: *tanta acqua* per le piante nuove. Quale pianta ha più sete oggi?"
+- Isabella Galli, 61, botanica (Italy, level 1): language: "Il giardiniere mette l'ombra sulle piante delicate."
+- Isabella Galli, 61, botanica (Italy, level 1): culture: "Ora annaffio le piante."
+- Isabella Galli, 61, botanica (Italy, level 1): answers: "Il fiore rosso ha più sete."
+- Diego Quispe, 27, tranviere (Italy, level 3): language: "Per me un tram senza arte è solo ferro che corre, e io voglio che ogni giro sia una piccola poesia."
+- Diego Quispe, 27, tranviere (Italy, level 3): form: "Fra poco devo partire con il tram, ma prima ti insegno una frase, *a dopo*."
+- Sergio Di Simo, 66, proprietario (Italy, level 2): personal (3): "Per te, quando è il momento del prossimo caffè: la mattina o il pomeriggio?"

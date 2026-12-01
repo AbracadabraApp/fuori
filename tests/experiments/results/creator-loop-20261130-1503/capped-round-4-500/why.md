@@ -1,0 +1,3 @@
+I cut the sentence-count restatements the game facts already give, and the checklist at the end. I also cut the long lists of banned question types and answer types, folding them into shorter rules, and dropped the "never open by asking name or origin" line, the "keep time, place and activity consistent" line, the "even level 1 is concrete" line, the "turn 1 has no reply" line and the "teasing" aside. Level descriptions, the Level 6 caution about stacking names and dates, and the examples of good questions were compressed to their core. The count is my own tally and may be off by a few words.
+
+(It counted 491 words.)

@@ -1,0 +1,594 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Igualmente, aquí todos saludan temprano. Salgo a las cuatro de la mañana. Mi lancha es pequeña, pero fuerte. Aquí decimos *buena pesca* al salir. ¿Qué pescado vendo primero hoy?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Aquí decimos *buena pesca* al salir."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Tienes razón, las orillas se rompen primero, y por eso las reviso con calma. Aquí lo que más se pesca es el robalo, y el que sale del río sabe distinto al del mar abierto. Mira, aquí la comida del puerto es el *pescado a la veracruzana*, con jitomate, aceitunas y alcaparras. Mi esposa lo prepara con huachinango, pero yo prefiero el que acabo de sacar del mar. Los domingos, en la barra de la orilla, la gente se junta a comer mariscos y a hablar del tiempo. Yo ya probé de todo, pero ahorita me falta decidir qué llevarle de comer a la lancha mañana. ¿Qué crees que se debe llevar a la lancha para aguantar toda la madrugada?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 5: Es enorme, y cubre tres paredes de la escalera. Rivera pinta el mural con la técnica del *fresco*. Pinta sobre la pared cuando la cal todavía está húmeda. Por eso el color es parte de la pared. Yo uso agua y un pincel muy suave, nada más."
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: ¡Qué buena idea! Esa canción habla del mar y de la gente jarocha de este puerto. Se la canto a la sala llena. Los boleros se cantan despacio, con el corazón en la mano. Agustín Lara nació en la Ciudad de México, pero Veracruz fue su gran amor. Los veracruzanos lo llamamos *el flaco de oro*, con mucho cariño. Ayer dos señores bailaron junto al piano y casi se caen. ¿Dónde está el piano de Agustín Lara dentro de esta casa?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Hoy canto sus canciones en la sala, como cada día."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Las ramas son del monte, y los abuelos dicen que limpian el lugar para los rezos. En este templo, la gente habla de *la ofrenda*, porque cada familia trae algo. Algunos traen velas de colores, y cada color pide una cosa distinta. La vela blanca es para pedir salud, y la vela negra es para pedir protección. Los curanderos también ponen las velas en el suelo, en filas, y rezan muy bajito. Yo vigilo que nadie derrame cera sobre las ramas, porque eso trae problemas. ¿Cuál de estas velas debo mostrarle primero?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Ah, bene! Oggi l'orto è tranquillo e verde. Ora annaffio le piante. Il sole è forte, e la terra è secca. Qui diciamo: *tanta acqua* per le piante nuove. Quale pianta ha più sete oggi?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Il giardiniere mette l'ombra sulle piante delicate."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": false,
+     "count": 0,
+     "quote": "Ora annaffio le piante."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Il fiore rosso ha più sete."
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 6: Ciao, io sono Diego, e questa è *Piazza Castello*. Sono tranviere: guido il tram numero 4, e qui, nel centro di Torino, comincio ogni giro. Stamattina ho bevuto un *bicerin* al bar, come sempre prima del turno. È caffè, cioccolata e crema di latte, in un bicchiere piccolo, e l'hanno inventato proprio qui a Torino. Come si beve il bicerin, mescolato o a strati?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Per me un tram senza arte è solo ferro che corre, e io voglio che ogni giro sia una piccola poesia."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "Fra poco devo partire con il tram, ma prima ti insegno una frase, *a dopo*."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 7: Hai ragione, Levi fu mandato al confino in Basilicata negli anni Trenta e vide Matera con gli occhi di un medico torinese, e quelle pagine hanno fatto conoscere i Sassi a tutta Italia. Qui in negozio accompagno spesso i clienti agli scaffali e poi dico a tutti la stessa cosa: *prendetevi il tempo*, perché un libro scelto di fretta non si legge mai. Di solito, mentre i clienti sfogliano, io preparo il caffè dietro il banco, e a metà mattina il profumo di carta e caffè riempie tutta la sala. Una signora anziana, ogni giovedì, viene a ritirare il giallo che le tengo da parte, e poi resta mezz'ora a raccontarmi del suo quartiere. Secondo te, che cosa dovrei offrire ai clienti che entrano soltanto per ripararsi dal sole d'estate?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 5: Bene, il caffè al banco è la tradizione. Ecco, subito. Qui la gente beve il caffè in piedi, al banco, in due minuti. Il banco costa meno del tavolo. Con il caffè, cosa prendi: un cornetto o un pasticcino?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "Per te, quando è il momento del prossimo caffè: la mattina o il pomeriggio?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Bella idea, la finestra dà proprio sulla via dove passano gli studenti dell'università La Sapienza. Qui si dice che a San Lorenzo si mangia bene e si spende poco, e gli studenti lo sanno da sempre. Va bene, li accompagno e faccio anche in fretta, perché qui nessuno aspetta volentieri. Una cosa che dico sempre ai clienti nuovi è *buon appetito*, perché a Roma si dice prima di cominciare a mangiare. Anche gli sconosciuti al tavolo accanto lo dicono, e all'inizio sembra strano. Ieri un turista ha risposto *grazie, anche a lei*, e tutta la sala ha riso, ma in modo gentile. Per il primo cosa devo portare a un cliente indeciso, i rigatoni all'amatriciana o la carbonara?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}

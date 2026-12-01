@@ -1,0 +1,15 @@
+{"level":"info","event":"claude-usage","call":"creator-loop-genius","model":"claude-sonnet-5-5","inputTokens":8376,"outputTokens":1887,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+capped: 777 words, over 500; asking again
+{"level":"info","event":"claude-usage","call":"creator-loop-genius","model":"claude-sonnet-5-5","inputTokens":8411,"outputTokens":1960,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+capped: 815 words, over 500; asking again
+{"level":"info","event":"claude-usage","call":"creator-loop-genius","model":"claude-sonnet-5-5","inputTokens":8411,"outputTokens":2247,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+capped: 915 words, over 500; a list, heading, bullet or table; asking again
+/Users/josh.petersen/fuori/tests/experiments/creator-loop.mts:146
+  if (bad.length) throw new Error(`no rewrite within the rules after three tries: ${bad.join('; ')}`);
+                        ^
+
+Error: no rewrite within the rules after three tries: 915 words, over 500; a list, heading, bullet or table
+    at <anonymous> (/Users/josh.petersen/fuori/tests/experiments/creator-loop.mts:146:25)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+Node.js v22.23.3
