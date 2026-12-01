@@ -1,0 +1,37 @@
+QA against the designer's goals: 26 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 14 of 20
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 11 of 20
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 19 of 20
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 15 of 20
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 20 of 20
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 20 of 20
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 20 of 20
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 17 of 20
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 18 of 20
+Missed:
+- Juan Carlos Bautista, 31, maestro de danza (Mexico, level 1): length (5): "5 sentences, limit 4: ¡Sí! *Máscaras* de viejitos y bastones de madera. El bastón ayuda con el ritmo. Los viejitos parecen muy cansados, ¡pero bailan *rápido*! Es una broma. Parecen viejitos, pero son jóvenes. ¿Cómo se mueven los pies?"
+- Juan Carlos Bautista, 31, maestro de danza (Mexico, level 1): language: "Los bailarines van *encorvados*, como viejitos de verdad."
+- Juan Carlos Bautista, 31, maestro de danza (Mexico, level 1): answers: "Cuento uno, dos, tres, cuatro."
+- Ximena Ortega, 27, barista (Mexico, level 2): length (6): "6 sentences, limit 5: ¡Claro, una *concha*! La concha es suave y dulce, como el café. Los granos de café vienen de Chiapas y de Veracruz. Primero los tostamos aquí, en la mañana. Después los molemos y hacemos el café. ¿*Cómo* huele el café recién tostado?"
+- Ximena Ortega, 27, barista (Mexico, level 2): language: "Los granos de café vienen de Chiapas y de Veracruz."
+- Ximena Ortega, 27, barista (Mexico, level 2): personal (3): "¿*Dónde* te gusta platicar con amigos en la ciudad?"
+- Don Ignacio Alarcón, 68, jugador de dominó (Mexico, level 2): language: "Antes llegaban barcos de España con *café* y telas."
+- Maribel Velarde, 46, artesana del Carnaval (Mexico, level 3): language: "Siempre falta algo, pero al final todo queda hermoso."
+- Don Chema Barradas, 71, estibador jubilado (Mexico, level 4): personal (2): "¿Qué le parece más interesante: ver llegar los barcos o escuchar las historias del puerto?"
+- Brenda Sarabia, 31, taquillera (Mexico, level 6): form: "¿Cómo les dicen a los autobuses en México, cuando platicas con la gente de aquí?"
+- Lorenzo Peck, 51, responsabile di reparto (Italy, level 1): length (6): "6 sentences, limit 4: *Ottima scelta*, il prosciutto è molto buono. Lo tagliamo a mano, fetta dopo fetta. Qui il banco è molto lungo, guardi. A Milano il risotto giallo è *famoso*. Lo facciamo con lo zafferano e il burro. Che *colore* ha lo zafferano?"
+- Lorenzo Peck, 51, responsabile di reparto (Italy, level 1): language: "È di vitello, con l'osso, e la friggiamo nel burro."
+- Lorenzo Peck, 51, responsabile di reparto (Italy, level 1): personal (2): "*Come* la preferisce, sottile o spessa?"
+- Marta Zanon, 42, proprietaria del bar (Italy, level 1): length (6): "6 sentences, limit 4: Sì! La *crema* è la mia preferita. Qui la facciamo ogni mattina. A Venezia non si beve solo il caffè. Alle sei di sera facciamo l'*aperitivo*. Un bicchiere, e qualcosa da mangiare. Cosa si beve all'aperitivo a Venezia?"
+- Marta Zanon, 42, proprietaria del bar (Italy, level 1): language: "A Venezia il giro dei bar si chiama *il giro d'ombre*."
+- Marta Zanon, 42, proprietaria del bar (Italy, level 1): personal (2): "Quale cicchetto vuoi provare?"
+- Beatrice Amato, 47, libraia (Italy, level 2): length (6): "6 sentences, limit 5: Bene, Camilleri è molto amato qui! I suoi libri sono sullo scaffale vicino alla porta. Guarda questo libro: è *Il Gattopardo*. Lo scrittore è Tomasi di Lampedusa, un principe di Palermo. Il romanzo parla della Sicilia dell'Ottocento. Secondo te, di cosa parla un *romanzo* storico?"
+- Beatrice Amato, 47, libraia (Italy, level 2): language: "Perché, secondo te, la poesia è importante per una *lingua*?"
+- Beatrice Amato, 47, libraia (Italy, level 2): answers: "Serve *tempo* e un posto tranquillo."
+- Antonella Pappalardo, 63, artigiana (Italy, level 2): length (6): "6 sentences, limit 5: Sì, *si scrive* benissimo, anche con l'inchiostro. Molti clienti ci scrivono una lettera o un pensiero. Ecco, guarda questo *segnalibro* di papiro. Costa cinque euro, ed è fatto a mano da me. Per i fogli grandi invece ti consiglio le cartolerie del centro. Quale disegno ti sembra più bello, qui sul tavolo?"
+- Antonella Pappalardo, 63, artigiana (Italy, level 2): language: "A Siracusa, il papiro arriva dall'Egitto, dicono, nel periodo dei Tolomei."
+- Antonella Pappalardo, 63, artigiana (Italy, level 2): form: "Vedi la griglia? Come si chiama questa forma?"
+- Yasmine Trabelsi, 70, professoressa in pensione (Italy, level 3): language: "Quali culture pensi che abbiano lasciato un segno qui?"
+- Marta Puccetti, 40, bigliettaia (Italy, level 4): form: "Come si chiama il posto dove si sale sul treno?"
+- Andrea Gulino, 45, casaro (Italy, level 6): yesno (3): "Ci vieni?"
+- Andrea Gulino, 45, casaro (Italy, level 6): personal (3): "E tu, con che cosa la mangeresti, la ricotta ancora calda?"

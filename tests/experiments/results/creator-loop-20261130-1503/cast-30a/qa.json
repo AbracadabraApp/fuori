@@ -1,0 +1,1184 @@
+{
+ "visits": [
+  {
+   "visit": "Juan Carlos Bautista, 31, maestro de danza (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: ¡Sí! *Máscaras* de viejitos y bastones de madera. El bastón ayuda con el ritmo. Los viejitos parecen muy cansados, ¡pero bailan *rápido*! Es una broma. Parecen viejitos, pero son jóvenes. ¿Cómo se mueven los pies?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Los bailarines van *encorvados*, como viejitos de verdad."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Cuento uno, dos, tres, cuatro."
+    }
+   ]
+  },
+  {
+   "visit": "Ximena Ortega, 27, barista (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: ¡Claro, una *concha*! La concha es suave y dulce, como el café. Los granos de café vienen de Chiapas y de Veracruz. Primero los tostamos aquí, en la mañana. Después los molemos y hacemos el café. ¿*Cómo* huele el café recién tostado?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Los granos de café vienen de Chiapas y de Veracruz."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "¿*Dónde* te gusta platicar con amigos en la ciudad?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Don Ignacio Alarcón, 68, jugador de dominó (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 5: ¡Exacto! Son *las fichas* de dominó, de puntos negros. Son veintiocho fichas, ni una más. Aquí en el Centro jugamos con mucha pasión. El que pierde paga los refrescos, ¡así es la regla! ¿Cuántos jugadores hay en una mesa?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Antes llegaban barcos de España con *café* y telas."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Maribel Velarde, 46, artesana del Carnaval (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 6: ¡Sí! El *rojo y el amarillo* son mis favoritos para el Carnaval. Con ellos las carrozas brillan mucho de noche. Ahora vamos a la mesa de trabajo, donde empieza todo. Primero hacemos un *dibujo* de la carroza, y después el esqueleto de madera. Este dibujo es para una carroza gigante. ¿Qué animal ves aquí?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Siempre falta algo, pero al final todo queda hermoso."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Don Genaro Pacheco, 74, sacristán (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 6: Sí, *prepara el altar* y las flores, muy bien. También toco la campana, y todo el barrio la escucha. Esta ermita es muy antigua; tiene más de trescientos años. Se llama Santa Isabel, y en la entrada hay una piedra con la fecha. ¿Qué *ve usted* ahora en las paredes?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Don Chema Barradas, 71, estibador jubilado (Mexico, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Sí, agua, pero también *un buen café con pan dulce* antes de empezar. El café veracruzano nos daba fuerza para todo el día. Hablando de tomar algo, ¿ve aquel puesto de allá, bajo el toldo? Ahí venden un *torito* de cacahuate muy rico, y también helados de fruta. Los veracruzanos tomamos cosas frías porque aquí el calor no perdona. ¿Qué sabor de helado le parece más fresco para esta tarde?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "¿Qué le parece más interesante: ver llegar los barcos o escuchar las historias del puerto?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Nayeli Trejo, 35, taquillera (Mexico, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Casi, pero hay una ciudad que *le gana*. Es Guadalajara: mucha gente de Zacatecas tiene familia allá. Los camiones a Guadalajara salen *cada hora* en el día, y también hay salidas en la noche. El viaje dura como cinco horas, según el tráfico. Yo siempre les pregunto a los pasajeros qué *asiento* quieren, ventana o pasillo. ¿Qué cree que *prefiere* la mayoría?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Doña Hortensia Guajardo, 67, voluntaria de la basílica (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Sí, así es, la gente enciende una veladora para *pedir un favor o dar gracias*. Cada flama es una oración que sigue ardiendo cuando la persona ya se fue. Hay un orden para todo, y a mí me gusta que se respete. Primero se entra despacio, se hace la *señal de la cruz* con agua bendita y luego se busca un lugar para sentarse. Las veladoras se prenden al final, no al principio. ¿Por qué cree usted que se hace primero la oración y después se enciende la veladora?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Toño Gallardo, 44, churrero (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: ¡Muy bien, *harina, agua y sal*, así de simple! El secreto no está en los ingredientes, sino en las manos y en el aceite. Mira, la masa va en una manga y yo la dejo caer directo al aceite en tiras largas. Se fríen unos tres minutos, hasta que se ponen *doraditos*. Luego van al azúcar con canela, calientitos. ¿Cómo crees que se corta el churro para que todos salgan del mismo tamaño?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Brenda Sarabia, 31, taquillera (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: ¡Eso mismo! Les decimos *camiones*, aunque en otros lugares la palabra es otra. Y si alguien te dice \"voy a tomar el camión\", ya sabes que va a viajar o a la oficina. Mira, aquí en la taquilla hay una cosa que sorprende a la gente. Muchos clientes me piden el boleto y, antes de pagar, me preguntan por el *autobús de primera clase* o el de segunda. El de primera es más cómodo, con aire acondicionado y menos paradas, y el de segunda se detiene en todos los pueblos. ¿Qué crees que prefiere la mayoría de la gente para un viaje largo, de noche?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "¿Cómo les dicen a los autobuses en México, cuando platicas con la gente de aquí?"
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorenzo Peck, 51, responsabile di reparto (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 4: *Ottima scelta*, il prosciutto è molto buono. Lo tagliamo a mano, fetta dopo fetta. Qui il banco è molto lungo, guardi. A Milano il risotto giallo è *famoso*. Lo facciamo con lo zafferano e il burro. Che *colore* ha lo zafferano?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "È di vitello, con l'osso, e la friggiamo nel burro."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "*Come* la preferisce, sottile o spessa?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Marta Zanon, 42, proprietaria del bar (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 4: Sì! La *crema* è la mia preferita. Qui la facciamo ogni mattina. A Venezia non si beve solo il caffè. Alle sei di sera facciamo l'*aperitivo*. Un bicchiere, e qualcosa da mangiare. Cosa si beve all'aperitivo a Venezia?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "A Venezia il giro dei bar si chiama *il giro d'ombre*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "Quale cicchetto vuoi provare?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Amato, 47, libraia (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Bene, Camilleri è molto amato qui! I suoi libri sono sullo scaffale vicino alla porta. Guarda questo libro: è *Il Gattopardo*. Lo scrittore è Tomasi di Lampedusa, un principe di Palermo. Il romanzo parla della Sicilia dell'Ottocento. Secondo te, di cosa parla un *romanzo* storico?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Perché, secondo te, la poesia è importante per una *lingua*?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Serve *tempo* e un posto tranquillo."
+    }
+   ]
+  },
+  {
+   "visit": "Antonella Pappalardo, 63, artigiana (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Sì, *si scrive* benissimo, anche con l'inchiostro. Molti clienti ci scrivono una lettera o un pensiero. Ecco, guarda questo *segnalibro* di papiro. Costa cinque euro, ed è fatto a mano da me. Per i fogli grandi invece ti consiglio le cartolerie del centro. Quale disegno ti sembra più bello, qui sul tavolo?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "A Siracusa, il papiro arriva dall'Egitto, dicono, nel periodo dei Tolomei."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "Vedi la griglia? Come si chiama questa forma?"
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Michele Pezzotta, 51, macchinista della funicolare (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 6: Esatto, le *mura veneziane* sono qui da quasi cinquecento anni. Sono patrimonio dell'UNESCO, ne siamo molto orgogliosi. La funicolare parte ogni dieci minuti, e io sono sempre *puntuale*. Ci sono due cabine: una sale mentre l'altra scende. Come funzionano, secondo te, le due cabine insieme?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Yasmine Trabelsi, 70, professoressa in pensione (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 6: Giusto, a Palermo l'ironia è una *tradizione*. Un soprannome buono resiste più di un nome ufficiale. Vedi quella chiesa con la cupola rossa, lì accanto? Si chiama San Cataldo, ed è di stile arabo-normanno. A Palermo molti stili convivono nello stesso posto. Quali culture pensi che abbiano lasciato un segno qui?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Quali culture pensi che abbiano lasciato un segno qui?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Marta Puccetti, 40, bigliettaia (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 7: Sì, *Firenze* è una meta classica, in un'ora ci sei. Ma il sabato molti scelgono anche il mare. Qui in biglietteria la gente chiede sempre le stesse cose. Per esempio, molti vogliono un biglietto *andata e ritorno* per Pisa. Il treno per Pisa parte ogni mezz'ora circa. Come si chiama il posto dove si sale sul treno?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "Come si chiama il posto dove si sale sul treno?"
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Giuseppe Roscini, 61, macchinista della funicolare (Italy, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 7: Esatto, *sulla rupe di tufo*, dove c'è il centro storico. Con la funicolare si sale in pochi minuti, e senza fatica. La nostra funicolare è nata nel 1888 e, con il tempo, è diventata un pezzo della storia di Orvieto. Funziona con due cabine, una sale mentre l'altra *scende*. Secondo lei, come fanno le due cabine a muoversi insieme, senza fermarsi?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Serena Lupi, 36, archeologa (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 7: Bella idea, ma l'arena era di legno, coperta di sabbia, quindi oggi non c'è più. Per questo preferisco *i sotterranei*: lì la struttura è rimasta quasi intatta. I gladiatori e le belve salivano dal basso e comparivano all'improvviso, in mezzo alla sabbia. Gli spettatori restavano a bocca aperta: era *un vero effetto speciale*. Come pensi che il pubblico sapesse dove sedersi, senza biglietti elettronici?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Andrea Gulino, 45, casaro (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 7: Bravissimo, hai un palato da casaro: prima *il pepe che punge*, poi il latte che resta in bocca! Il latte arriva ogni mattina presto da un pastore dei Monti Iblei. Vedi questo tavolo di acciaio? Qui *si taglia la cagliata* con la spino, poi la spezzo in pezzetti piccolissimi, grandi come chicchi di riso. Dopo la cagliata, il siero caldo diventa ricotta, e niente si butta via. Secondo te, che cosa serve per far coagulare il latte?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": false,
+     "count": 3,
+     "quote": "Ci vieni?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "E tu, con che cosa la mangeresti, la ricotta ancora calda?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}

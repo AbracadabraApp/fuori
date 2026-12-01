@@ -1,0 +1,28 @@
+es-mx: visits written
+it: visits written
+{"level":"info","event":"claude-usage","call":"creator-loop-reader","model":"claude-sonnet-5-5","inputTokens":63615,"outputTokens":22235,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":64622,"outputTokens":44311,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+QA against the designer's goals: 26 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 14 of 20
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 11 of 20
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 19 of 20
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 15 of 20
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 20 of 20
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 20 of 20
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 20 of 20
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 17 of 20
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 18 of 20
+tests/experiments/results/creator-loop-20261130-1503/cast-30a: 86%
+{"level":"info","event":"claude-usage","call":"creator-loop-reader","model":"claude-sonnet-5-5","inputTokens":64268,"outputTokens":20192,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":65275,"outputTokens":41245,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+QA against the designer's goals: 26 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 8 of 18
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 15 of 18
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 18 of 18
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 10 of 18
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 17 of 18
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 18 of 18
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 18 of 18
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 17 of 18
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 15 of 18
+tests/experiments/results/creator-loop-20261130-1503/cast-500: 84%

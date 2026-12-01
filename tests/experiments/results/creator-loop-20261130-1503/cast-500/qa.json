@@ -1,0 +1,1066 @@
+{
+ "visits": [
+  {
+   "visit": "Ximena Ortega, 27, barista (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: ¡Muy bien, es el café de la casa! Lo hago en una olla de barro con piloncillo. Aquí en Guadalupe hay muchas bodas y fotos en la calle. La gente llega con ganas de un café y un pan dulce. Mi pan favorito es la concha, con su azúcar encima. ¿Qué pan dulce llevo a la mesa?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 4,
+     "quote": "¿Cómo dicen eso en tu casa?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Don Ignacio Alarcón, 68, jugador de dominó (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Mucho gusto, Laura, bienvenida a mi mesa. Este fuerte es el Baluarte de Santiago, y es muy viejo. Los piratas llegan al puerto hace mucho tiempo. Por eso hay muros gruesos y cañones aquí. Los muros dan sombra, y la sombra es buena para el dominó. ¿Qué quiere ver primero en el Baluarte?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "¿Cómo se llama usted?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Maribel Velarde, 46, artesana del Carnaval (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: ¡Azules y verdes! Parecen el mar de verdad. Hoy corté papel brillante para las escamas nuevas. Mañana las pego y la sirena brilla mucho más. Cuando hay desfile, las carrozas salen despacio por las calles del Centro. Seis hombres empujan cada carroza, y yo camino al lado con pegamento. Si algo se cae, lo pego rápido y sigo caminando. ¿Qué llevo en la bolsa para el desfile?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Don Genaro Pacheco, 74, sacristán (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Sí, allí se ven mejor, justo frente a los santos. Además, el olor sube hasta el techo de madera. Esta ermita es antigua y viene de otro tiempo. Hace muchos años, la gente venía a pie desde lejos. Tocaban la campana pequeña para anunciar la misa. Hoy yo la toco, y suena como entonces, ¿verdad? ¿Cuándo toco la campana hoy, antes o después de la misa?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Don Chema Barradas, 71, estibador jubilado (Mexico, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: ¡Qué buen ojo tiene, ese barco trae toneladas de fruta cada semana! En el puerto decimos *échale ganas* cuando hay que cargar pesado. Cuando yo era joven, los estibadores cargábamos los sacos de café en la espalda. Cada saco pesaba sesenta kilos, y a mediodía el sol quemaba sin piedad. Para aguantar, el jefe gritaba *échale ganas* y todos seguíamos caminando. Hoy las grúas hacen casi todo ese trabajo, y a mí me parece muy aburrido. ¿Cómo cree que se sentían los hombres que cargaban esos sacos pesados?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Nayeli Trejo, 35, taquillera (Mexico, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Guadalajara es un viaje de unas cinco horas, y casi siempre sale lleno. Ayer vendí el último asiento junto a la ventana a las cuatro. Aquí, para pedir un boleto, se dice *un boleto, por favor*, y el destino. Antes la gente compraba en ventanilla y pagaba con billetes, pero ahora muchos usan tarjeta. Yo prefiero que paguen en efectivo, porque la terminal de la tarjeta a veces se cae. Zacatecas está en la sierra, y por eso en invierno los autobuses salen con el parabrisas congelado. ¿Qué prefiere para su viaje, salir temprano en la mañana o salir por la noche?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "¿Qué prefiere para su viaje, salir temprano en la mañana o salir por la noche?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Doña Hortensia Guajardo, 67, voluntaria de la basílica (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Qué bueno, la Macroplaza queda muy cerca de aquí. Muchas personas llegan así, porque el Centro se recorre fácil a pie. Aquí no entramos de cualquier manera, porque esto es una casa de oración. Mire, los fieles se persignan en la puerta con agua bendita. Yo siempre les recuerdo que la misa de la tarde empieza puntual. Además, los lunes se reza el rosario en voz baja junto al altar. ¿Qué le parece más importante cuidar en un templo antiguo como este?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Toño Gallardo, 44, churrero (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 8,
+     "quote": "8 sentences, limit 7: Ese es el clásico de la casa: espeso como una crema, casi se come con cuchara. Los turistas lo piden mucho, pero los vecinos del barrio lo piden más. Entonces cada quien tiene su favorito, y yo no me meto en esas peleas. Mi trabajo es que los churros salgan bien, y para eso hay que *echarle ganas*. Mi abuelo decía eso siempre, y por eso me quedé con la frase. La masa sale por una manga grande, cae en el aceite muy caliente y se dora en un minuto. Luego va al azúcar con canela, y de ahí directo a la mesa. ¿Qué le puedo recomendar a quien viene con mucha hambre pero tiene poco tiempo?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Brenda Sarabia, 31, taquillera (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: ¡Qué buena elección! La torta ahogada es un bolillo relleno de carne de cerdo y bañado en salsa picante. Desde aquí son como siete horas y media de camino. Mira, si de verdad quieres ir, yo te recomiendo comprar el boleto con anticipación. En Semana Santa y en diciembre la taquilla se llena y los autobuses salen casi completos. Por mi ventanilla pasa gente de todo tipo: turistas con maletas enormes, familias que van a visitar a los abuelos, estudiantes que regresan a casa. Y en la sala de espera se vende de todo, pero a mí me gusta más la paletería de la esquina. ¿Qué sabor de paleta crees que me conviene pedir con este calor?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "¿Adónde te gustaría viajar tú después de ver Mazatlán?"
+    },
+    {
+     "goal": "place",
+     "met": false,
+     "count": 0,
+     "quote": "La torta ahogada es un bolillo relleno de carne de cerdo y bañado en salsa picante."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorenzo Peck, 51, responsabile di reparto (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 4: Bene, al banco c'è sempre posto. Dopo il pranzo c'è il dolce. Il *panettone* è il dolce di Milano. È alto, morbido, con uvetta e arancia. Per Natale la gente compra il panettone qui. Quale panettone devo mettere nella scatola?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Per Natale la gente compra il panettone qui."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "Dove vuole mangiare il risotto?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Porti la scatola alla cassa, a destra."
+    }
+   ]
+  },
+  {
+   "visit": "Marta Zanon, 42, proprietaria del bar (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Bravo, un'ombra per te! Il bar sta sull'acqua, vedi? Prima l'*ombra*, poi un cicchetto. Il cicchetto è un panino piccolo, o un assaggio. Quale cicchetto preferisci?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Il cicchetto è un panino piccolo, o un assaggio."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Porta l'acqua per primo."
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Amato, 47, libraia (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 5: Bene, qui ho molti libri sulla storia della città. Nella Kalsa vivo e lavoro da tanti anni. Questo quartiere è molto vicino al porto e al mare. Il nome *Kalsa* viene dall'arabo e vuole dire *la scelta*. Quale libro secondo te racconta bene la Kalsa?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "Dove vuoi leggere, in piazza o sul mare?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Scegli la barca, per favore."
+    }
+   ]
+  },
+  {
+   "visit": "Antonella Pappalardo, 63, artigiana (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Prima taglio la pianta in strisce sottili. Poi le metto una sopra l'altra, in croce. Il papiro non è carta, è una pianta. Io non uso colla: la pianta tiene tutto insieme da sola. Prima metto le strisce sotto un panno, poi premo forte. Quanto tempo devo premere il foglio?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Michele Pezzotta, 51, macchinista della funicolare (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Esatto, la salita è ripida e in estate fa molto caldo. Con la funicolare la gente sale in pochi minuti e arriva fresca. La nostra funicolare funziona dal 1887, e per questo siamo orgogliosi. Ci sono due cabine: una sale e l'altra scende nello stesso momento. Si incontrano a metà strada, e io saluto sempre il collega. Il viaggio dura circa cinque minuti, mai di più. Perché le due cabine hanno bisogno di un solo cavo?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Yasmine Trabelsi, 70, professoressa in pensione (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Quasi: la gente la chiama *la fontana della Vergogna*. Le statue sono nude, e le suore del convento qui vicino si sono scandalizzate. Prima di tutto, una frase utile: dico spesso *che bello*, quando guardo la piazza. Ma dobbiamo capire bene perché la gente dice \"vergogna\". Quando la fontana è arrivata a Palermo dalla Toscana, ha avuto tante polemiche. I palermitani hanno guardato le statue e hanno detto: troppo nude! Chi ha comprato questa fontana, secondo voi?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "Prima di tutto, una frase utile: dico spesso *che bello*, quando guardo la piazza."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Marta Puccetti, 40, bigliettaia (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Giusto, le mura sono larghe e piene di alberi, e la gente ci va a piedi o in bicicletta. Sono lunghe più di quattro chilometri e ci si fa un giro intero senza uscire dalla città. Da noi si dice *con calma*, quando nessuno ha fretta. Sulle mura la gente cammina proprio così, e anch'io lavoro così. Ieri un signore ha chiesto un biglietto per Pisa e poi ha parlato dieci minuti dei suoi nipoti. Da Lucca a Pisa il treno ci mette circa trenta minuti, ed è la corsa più richiesta. Secondo voi, dove va la maggior parte dei viaggiatori dopo Pisa?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "Per voi, quale parte della giornata è la più bella a Lucca?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Giuseppe Roscini, 61, macchinista della funicolare (Italy, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Il *Duomo* è la nostra gloria, e dalla piazza della funicolare ci vogliono pochi minuti a piedi. Con il sole del pomeriggio la facciata sembra davvero d'oro. Sapete, la *funicolare* esiste dal 1888, ma la prima versione andava a vapore. Poi negli anni Cinquanta l'hanno cambiata, e adesso funziona con l'elettricità. Io non perdo mai una corsa e non arrivo mai in ritardo, neanche con la nebbia. Il capolinea in cima è vicino al parcheggio, perché molti lasciano la macchina giù, alla stazione. Secondo voi, perché tanta gente preferisce salire in funicolare e non in macchina?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "x"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Andrea Gulino, 45, casaro (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Ottima scelta, ancora tiepido è un'altra cosa, sa di latte e di burro. Quando è così fresco, in Sicilia lo si mangia a fette sottili, con un filo d'olio e un pizzico di pepe. Eccolo qui, assaggi, assaggi senza fretta, tanto io intanto continuo a lavorare. Vede quella ricotta nel cestello? A Ortigia non si butta via niente: dal siero della tuma facciamo la ricotta, e qui la mangiamo ancora calda, *appena fatta*, con un po' di miele. I clienti di una volta ci portavano il pane e mangiavano in piedi, proprio qui davanti al banco. Secondo lei, con quale piatto siciliano dovrei abbinare questa ricotta oggi?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "Quale di questi formaggi stagionati vuole che le tagli, secondo lei?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}
