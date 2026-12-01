@@ -38,7 +38,7 @@ const before = from ? `\n\n## Your design so far\n### Your rules\n${r(join(from,
 // are free. Every round's additions, deletions and edits are logged (edits.md) and he sees the log of earlier rounds.
 const EDIT_FROM = 4, LIMIT = 1000;
 // From round 5 (Josh, 2026-11-30: "Should he be able to edit more per test 3 adds 6 deletes"; "Go"): three additions
-// while the prompt is over 1,000 words, one at or under it; each addition still costs two deletions
+// while the prompt is over 1,000 words, one at or under it; paid for in characters (below)
 const editing = n >= EDIT_FROM && !!from;
 const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
 const prev = from ? r(join(from, 'instructions.txt')).trimEnd() : '';
@@ -68,11 +68,21 @@ function apply(ops: Ops): string {
   for (const a of ops.add.filter((x) => x.after === 0)) out[0].unshift(a.text);
   return out.map((ss, i) => (lines[i].length ? ss.join(' ') : '')).filter((line, i) => line || !lines[i].length).join('\n').replace(/\n{3,}/g, '\n\n').trim();
 }
+function charges(ops: Ops): { added: number; gone: number } {
+  const len = (id: number) => numbered.find((x) => x.id === id)?.text.length ?? 0;
+  let added = ops.add.reduce((a, x) => a + x.text.length, 0), gone = [...new Set(ops.del)].reduce((a, id) => a + len(id), 0);
+  for (const e of ops.edit) { if (ops.del.includes(e.id)) continue; const d = e.text.length - len(e.id); if (d > 0) added += d; else gone -= d; }
+  return { added, gone };
+}
 function editProblems(ops: Ops): string[] {
   const out: string[] = [];
   const ids = new Set(numbered.map((x) => x.id));
   if (ops.add.length > MAX_ADD) out.push(`${ops.add.length} additions; ${MAX_ADD} allowed`);
-  if (new Set(ops.del).size < 2 * ops.add.length) out.push(`${ops.add.length} additions need ${2 * ops.add.length} deletions; you deleted ${new Set(ops.del).size}`);
+  // Josh, 2026-11-30: "Or every character added 5 gone": characters added (new sentences, an edited sentence's growth)
+  // against characters gone (deleted sentences, an edited sentence's shrinking), five gone for each one added, while
+  // the prompt is over 1,000 words; round 4 grew 2,757 -> 3,073 words by edits alone. Replaces two deletions per addition
+  const { added, gone } = charges(ops);
+  if (words(prev) > LIMIT && gone < 5 * added) out.push(`you added ${added} characters and removed ${gone}; while the prompt is over ${LIMIT} words, ${5 * added} must go for ${added} added`);
   for (const id of [...ops.del, ...ops.edit.map((e) => e.id)]) if (!ids.has(id)) out.push(`there is no sentence ${id}`);
   if (!ops.add.length && !ops.del.length && !ops.edit.length) out.push('no edits');
   return out;
@@ -93,7 +103,7 @@ const EDITS = `${log ? `## Your edits so far\n${log}\n\n` : ''}## Your prompt, s
 ${numbered.map((x) => `[${x.id}] ${x.text}`).join('\n')}
 
 ## Now
-First write your rules: the game's design in your own words, for yourself; they're yours to rewrite freely. Then edit your prompt. You may edit any sentence. You may add at most ${MAX_ADD === 1 ? 'one new sentence' : `${MAX_ADD} new sentences`}, and each addition costs two deletions. Return the rules between <rules> and </rules>, then your edits between <edits> and </edits>, one per line:
+First write your rules: the game's design in your own words, for yourself; they're yours to rewrite freely. Then edit your prompt. You may edit any sentence. You may add at most ${MAX_ADD === 1 ? 'one new sentence' : `${MAX_ADD} new sentences`}. While the prompt is over ${LIMIT} words, for every character you add (a new sentence, or an edit that makes a sentence longer) five must go (deleted sentences, or edits that make a sentence shorter). Return the rules between <rules> and </rules>, then your edits between <edits> and </edits>, one per line:
 EDIT <n>: <the sentence as it should read>
 DELETE <n>
 ADD after <n>: <the new sentence>
@@ -117,7 +127,8 @@ writeFileSync(join(dir, 'rules.md'), `${tag(out, 'rules')}\n`);
 writeFileSync(join(dir, 'instructions.txt'), `${prompt}\n`);
 if (editing) {
   const byId = (id: number) => numbered.find((x) => x.id === id)?.text ?? '?';
-  writeFileSync(join(dir, 'edits.md'), `### Round ${n} (${words(prev)} → ${words(prompt)} words)\n${[
+  const ch = charges(ops);
+  writeFileSync(join(dir, 'edits.md'), `### Round ${n} (${words(prev)} → ${words(prompt)} words; ${ch.added} characters added, ${ch.gone} gone)\n${[
     ...ops.add.map((a) => `- Added after ${a.after}: ${a.text}`),
     ...[...new Set(ops.del)].map((id) => `- Deleted ${id}: ${byId(id)}`),
     ...ops.edit.map((e) => `- Edited ${e.id}: ${byId(e.id)} → ${e.text}`),
