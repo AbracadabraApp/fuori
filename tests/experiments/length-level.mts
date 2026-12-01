@@ -42,6 +42,28 @@ turnDef.required = ['lead', 'question', 'answers'];
 // the next turn fills the band's top after the reply and the question ("limit-reply+queestion")
 const fill1 = SAY[HI - 1];
 versions['reply-1'] = { system: base.replace('Speak briefly.', `After they answer, they hear your reply and then your next turn together. Your reply is one sentence that responds to what they said; a short expression before it is fine. Each turn after the first is then ${fill1} short ${HI - 1 === 1 ? 'sentence' : 'sentences'} and its question. The first turn is ${SAY[HI]} short sentences and its question.`) };
+// L1–L5 together (docs/app-tree-edits.md; Josh, 2026-12-01: "ok - go"): L1 the line above; L2 the reply one sentence by
+// format (no "more"); L3 "then add your own" out; L4 and L5 beside the answers
+const oneReply = JSON.parse(JSON.stringify(treeSchema(TREE_TURNS - 1)));
+const trim = (o: unknown): void => {
+  if (!o || typeof o !== 'object') return;
+  const x = o as { properties?: Record<string, { description?: string }>; required?: string[] };
+  if (x.properties?.reply && x.properties?.more) {
+    delete x.properties.more;
+    x.required = x.required?.filter((r) => r !== 'more');
+    x.properties.reply.description = 'The character\'s reply to this answer: one sentence; a short expression before it is fine';
+  }
+  Object.values(o).forEach(trim);
+};
+trim(oneReply);
+if (JSON.stringify(oneReply).includes('"more"')) throw new Error('more still in the schema');
+const L1 = versions['reply-1'].system;
+for (const s of ['Start from what they just said, then add your own.', "never state a fact about their life you don't know."]) if (!L1.includes(s)) throw new Error(`30c no longer says: ${s}`);
+versions['L1-L5'] = {
+  system: L1.replace('Start from what they just said, then add your own.', 'Start from what they just said.')
+    .replace("never state a fact about their life you don't know.", "never state a fact about their life you don't know. Both answers are right; your reply never tells them otherwise. Neither reply gives away what the next turn asks, and later turns use only what both replies said."),
+  schema: oneReply,
+};
 if (false) versions['line+question'] = { system: versions['level-line'].system, schema: withQuestion };
 
 // One character from each of the first N shown cities, the first place that has one
