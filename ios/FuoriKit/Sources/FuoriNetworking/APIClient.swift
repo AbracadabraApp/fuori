@@ -247,7 +247,7 @@ public actor APIClient {
             switch try TurnStreamEvent.parse(line) {
             case .first(let first, let parts): onFirst(first, parts)
             case .reply(let reply):
-                if var error = Self.engineMismatch(reply, treeOn: UserDefaults.standard.bool(forKey: Self.engineTreeKey), ordinaryVisit: welcome != true && lesson == nil) {
+                if var error = Self.engineMismatch(reply, treeOn: Self.engineHeader(UserDefaults.standard) != nil, ordinaryVisit: welcome != true && lesson == nil) {
                     error.requestId = requestId
                     throw error
                 }
@@ -748,7 +748,7 @@ public actor APIClient {
         // A step set on the hidden stepper (Josh's override); otherwise the server uses the learner's stored step
         if let step = Self.stepHeader(UserDefaults.standard) { req.setValue(step, forHTTPHeaderField: "x-fuori-cluster") }
         // App Tree, the trial engine for Beginner visits, set on the hidden panel (lib/app-tree.ts; docs/app-tree-plan.md)
-        if UserDefaults.standard.bool(forKey: Self.engineTreeKey) { req.setValue("tree", forHTTPHeaderField: "x-fuori-engine") }
+        if let engine = Self.engineHeader(UserDefaults.standard) { req.setValue(engine, forHTTPHeaderField: "x-fuori-engine") }
         return req
     }
 
@@ -764,8 +764,20 @@ public actor APIClient {
         return (1...6).contains(step) ? String(step) : nil
     }
 
-    /// Settings → touch and hold Version → App Tree: Beginner visits from the trial engine beside production
+    /// Settings → touch and hold Version → App Tree: Beginner visits from the trial engine beside production (the old
+    /// on/off switch, read only when the Engine picker hasn't been set)
     public static let engineTreeKey = "settings.engineTree"
+
+    /// Settings → touch and hold Version → Engine: production (""), App Tree's current prompt ("tree") or a kept one by
+    /// name ("tree:30a"; lib/app-tree.ts treePromptFile), to play them side by side (Josh, 2026-11-30: "I will test
+    /// production, 30a and 30c")
+    public static let engineKey = "settings.engine"
+
+    /// The x-fuori-engine header the picker sends, or nil for production
+    public static func engineHeader(_ defaults: UserDefaults) -> String? {
+        let engine = defaults.string(forKey: engineKey) ?? (defaults.bool(forKey: engineTreeKey) ? "tree" : "")
+        return engine.isEmpty ? nil : engine
+    }
 
     /// The app's version (CFBundleShortVersionString); nil when not running in the app (tests)
     static let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String

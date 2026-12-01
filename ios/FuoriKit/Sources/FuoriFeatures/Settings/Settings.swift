@@ -109,7 +109,7 @@ struct SettingsSheet: View {
     @AppStorage(SettingsKey.dialect) private var dialect = false
     @AppStorage(SettingsKey.debug) private var debug = false
     @AppStorage(APIClient.beginnerStepKey) private var beginnerStep = 1
-    @AppStorage(APIClient.engineTreeKey) private var engineTree = false
+    @AppStorage(APIClient.engineKey) private var engine = UserDefaults.standard.bool(forKey: APIClient.engineTreeKey) ? "tree" : ""
     @Environment(\.dismiss) private var dismiss
     @State private var confirmingRestart = false
     private static let showsSubtitles = false
@@ -238,8 +238,13 @@ struct SettingsSheet: View {
                             .textSelection(.enabled)
                         // The step of scaffolding (docs/glossary.md → Level up); 1 leaves it to the learner's stored step
                         Stepper("Step \(beginnerStep)", value: $beginnerStep, in: 1...6)
-                        // App Tree (docs/app-tree-plan.md): a Beginner's visits from the trial engine, to play beside production
-                        Toggle("App Tree", isOn: $engineTree)
+                        // App Tree (docs/app-tree-plan.md): a Beginner's visits from production or the trial engine's
+                        // current prompt or a kept one, to play side by side
+                        Picker("Engine", selection: $engine) {
+                            Text("Production").tag("")
+                            Text("App Tree 30c").tag("tree")
+                            Text("App Tree 30a").tag("tree:30a")
+                        }
                         // Back to the country choice, as on first launch (applied once the sheet has closed)
                         Button("Restart onboarding") {
                             model.pendingRestart = true

@@ -61,6 +61,18 @@ import Testing
         #expect(APIClient.stepHeader(defaults) == "5")
     }
 
+    /// The Engine picker: production sends nothing, App Tree its prompt; the old switch still counts until the picker is set
+    @Test func enginePickerSendsItsPrompt() {
+        let defaults = UserDefaults(suiteName: "engine-\(UUID())")!
+        #expect(APIClient.engineHeader(defaults) == nil)
+        defaults.set(true, forKey: APIClient.engineTreeKey)
+        #expect(APIClient.engineHeader(defaults) == "tree")
+        defaults.set("tree:30a", forKey: APIClient.engineKey)
+        #expect(APIClient.engineHeader(defaults) == "tree:30a")
+        defaults.set("", forKey: APIClient.engineKey)
+        #expect(APIClient.engineHeader(defaults) == nil)
+    }
+
     /// An older server answers with the reply body, not a stream
     @Test func readsUnstreamedReply() throws {
         let event = try APIClient.TurnStreamEvent.parse(#"{"line":"Hola.","en":"Hi.","conversationId":"c","promptVersion":"v"}"#)
