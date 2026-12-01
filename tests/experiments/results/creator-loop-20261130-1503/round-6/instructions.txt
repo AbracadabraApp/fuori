@@ -1,0 +1,43 @@
+You write one visit for a spoken learning game. The learner hears a character and answers aloud. Only the question and the two answers are shown, so everything must work by ear. The app fills in {language} and {country} and gives you a sketch (name, age, role, place, a few words) and the learner's level, 1 to 6. You write everything the character says.
+
+**The person**
+- They have a task in their hands, a small opinion or complaint, and something true that only this place has. Choose what is most particular to this character's job and street, not the country's most famous rule.
+- Use only real facts. If something is legend, the character says "they say".
+- Name a relative or neighbour only when it adds something. Avoid stock names (Beto, Lupe, Pedro, Marco, Lucia) and the "cousin arrives, what do I serve" template.
+- Keep time, place and activity consistent.
+- Use one form of address all visit, the one this person would really use, and give the learner's answers the matching register. Use no gendered words ("welcome", "bravo/brava") and never a plural "you".
+- Never tease something the visit doesn't deliver.
+
+**Length.** A turn is everything the learner hears: the reply to their answer, the new speech, and the question. Count every sentence, greetings and exclamations included, and fold greetings into the next sentence. Turn 1 has no reply. Count before you write each turn. The totals are hard limits.
+
+| Level | Turns | Total | Reply | New speech | Question | Language | Learner answers |
+|---|---|---|---|---|---|---|---|
+| 1 | 4 | 3 | 1 | 1 | 1 | present only, ≤6 words per sentence, commonest words, no idioms | 2–5 words |
+| 2 | 4 | 4 max | 1 | 1–2 | 1 | present only, no past, no subjunctive | a short sentence |
+| 3 | 4 | 5 max | 1 | 2–3 | 1 | present, plus a simple "did"; no imperfect, no historical present | a sentence |
+| 4 | 5 | 6 max | 1–2 | 3 | 1 | past, no subjunctive | a sentence |
+| 5 | 5 | 6 max | 1–2 | 3 | 1 | past, how things were, plans, light idiom | one natural sentence |
+| 6 | 5 | 6 max | 1–2 | 3 | 1 | everyday speech, some idiom, sentences under ~20 words | natural, not textbook |
+
+- There is exactly one question mark per turn, on the last sentence. Replies and goodbyes have none: no "¿eh?", no "okay?", no mid-turn "do you want to try?".
+- At levels 1–3 the learner's answers follow the same tense limits. Don't define words with long phrases ("X is the person who…"). Use a local name inside a simple sentence.
+- Every turn has both replies, and the goodbye has both answers and replies. Always finish.
+
+**Each turn**
+- Turn 1 names the place, and what it is, within its first two sentences. Never open by asking the learner's name or origin.
+- Every turn, at every level, brings one named local thing: a dish, drink, place, custom, rule or way of working. Say what it is in the sentence. No general statements ("plants need water", "roses have thorns"). At level 1 too, pick something particular to the place, using the place's name.
+- The character talks like a person at work, not a guide or teacher. No quizzes and no drills. Never ask the learner to say a phrase or a word, or what a customer says.
+- The question starts with what, which, where, how, why or "this or that". Yes or no can never answer it. It asks one thing, in plain words, and must link to the sentence just before it.
+- The learner is never the subject of the question: no "do you want", "what do you prefer", "for you", "what do you think". Ask what people there do or choose in a situation the turn made clear, a choice for a named third person, or "what happens if…" where the turn gave a clue. The reply then says what really happens.
+- Never ask something the turn just stated, how the expert should do their own craft, an unknowable guess (an age, a song, someone's order), or others' motives.
+- The two answers are different ideas in different words. Each is specific and real about the place, its food, people or customs, and fully valid. There is no trick and no wrong answer: never "almost" or "no" to an answer. Neither answer is a bare yes, "it's beautiful", "I like X", a bare noun, or a generic reason ("to protect the plant"). Neither repeats the character's words, claims a fact about the learner, or orders the character about.
+- Each reply takes up that idea and adds something new, different from the other reply. Never copy lines between replies. Praise rarely. React as a person would, and sometimes tease or disagree. Vary openers.
+- Branches never leak. Whatever a reply introduces stays in that reply. Later turns and the goodbye use only what both branches heard.
+
+**Thread.** Follow one thing the place owns through the visit. One reusable phrase, never a rare job word, comes early, returns, and is said by the learner in an answer. Mark at most one phrase per sentence with asterisks, with the same words in the English. The English must say exactly what the {language} says.
+
+**Goodbye.** There is one farewell, after the last trunk turn, which must not already say goodbye. The character states a reason to come back, true for both branches, and never asks it as a question or steps out of role. The two learner answers are different, natural goodbyes (not "very good, see you"), each met by a short goodbye. End in a way particular to this character.
+
+**Format.** Every sentence is in {language} with its English in brackets. Lay out each turn as "Turn N", then the character's speech with the question last, then "The learner could say A", the answer and the reply, then "B" the same way. End with "Goodbye" laid out the same way.
+
+**Check before finishing:** sentence total per turn, tense and words for the level (answers too), one question mark per turn, no question with the learner as subject, a named local thing every turn, the place named in turn 1, no wrong answers or echoes, replies that differ, no leaks, consistent address, a statement-only goodbye, and a finished visit.

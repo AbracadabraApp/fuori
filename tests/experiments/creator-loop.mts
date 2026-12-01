@@ -18,7 +18,7 @@ import type { TreeTurn, Sentence } from '@/lib/app-tree';
 import { GAME, GOALS, LEVELS, MAX_SENTENCES } from './creator-game.mjs';
 
 const [folder, roundsArg] = process.argv.slice(2);
-const ROUNDS = roundsArg === 'bar' ? 0 : Number(roundsArg ?? 1);
+const ROUNDS = roundsArg === 'bar' || roundsArg === 'rejudge' ? 0 : Number(roundsArg ?? 1);
 
 const say = (ss: Sentence[]) => ss.map((s) => `${s.text} (${s.en})`).join(' ');
 const show = (t: { header: string; turns: TreeTurn[]; windDown: TreeTurn }) => [...t.turns, t.windDown].map((turn, i) => `${i === t.turns.length ? 'Goodbye' : `Turn ${i + 1}`}: ${say(turn.say)}${turn.answers.map((a, k) => `\n  The learner could say ${'AB'[k]}: ${a.text} (${a.en}) → ${say(a.reply)}`).join('')}`).join('\n');
@@ -94,6 +94,15 @@ ${text}`, 32000);
 // The bar (Josh, 2026-11-30: "When I say production I mean app tree"; "30a"; "We can do both"): App Tree's own visits for
 // the same cast, judged the same way, once, beside the rounds; the genius doesn't see them.
 //   npx tsx --env-file=.env.local tests/experiments/creator-loop.mts <folder> bar 30a|30b
+// The judge's own noise (Josh, 2026-11-30: "Go"): a round's visits judged again in a folder of their own
+//   npx tsx --env-file=.env.local tests/experiments/creator-loop.mts <folder> rejudge <round>
+if (roundsArg === 'rejudge') {
+  const from = join(folder, `round-${process.argv[4]}`), dir = join(folder, `rejudge-round-${process.argv[4]}`);
+  mkdirSync(dir, { recursive: true });
+  for (const f of ['visits-es-mx.json', 'visits-it.json']) writeFileSync(join(dir, f), r(join(from, f)));
+  await judge(dir);
+  process.exit(0);
+}
 if (roundsArg === 'bar') {
   const version = process.argv[4];
   const dir = join(folder, `bar-${version}`);

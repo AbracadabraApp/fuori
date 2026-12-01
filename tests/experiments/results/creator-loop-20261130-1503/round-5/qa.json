@@ -1,0 +1,594 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 4: Sí, con tomate, aceitunas y chile. Yo salgo a pescar muy temprano. Salgo a las cuatro, con la *lancha*. ¿A qué hora llega el pescado fresco al mercado?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "El huachinango es famoso en Veracruz. ¿Cómo lo comen aquí?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Eso influye, sí, pero no es lo principal. Lo que pasa es que de madrugada el mar está más tranquilo y los peces se acercan a la orilla a comer. Mira, esta red se rompe cada semana con las rocas, y yo la arreglo con hilo de nailon. Aquí en Veracruz lo más famoso es el huachinango a la veracruzana, con jitomate, aceitunas, alcaparras y chiles güeros. Pero yo le digo a la gente que lo pidan *con el pescado del día*, porque no hay pescado malo si lo preparas rápido. Mi mamá lo hacía con todo y cabeza, y decía que ahí estaba el sabor. Si te llevas un huachinango entero a casa, ¿qué crees que hace la gente de aquí con la cabeza?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Se llama caldo de cabeza, lleva ajo, cilantro y un chile, y en las mañanas frescas cura cualquier cruda."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Sí, es el *fresco*: el yeso mojado guarda el color para siempre. Por eso Rivera pinta un pedazo cada día. Cada día Rivera cubre solo un pedazo de pared con yeso nuevo. Ese pedazo se llama *jornada*, porque es el trabajo de un día. Yo busco las líneas entre las jornadas con una lupa. ¿Por qué el pintor termina cada pedazo en un día?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Entonces el pintor corta lo que no termina y empieza otra vez."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Claro, ¡Lara es el corazón de Veracruz! Con sus boleros, el jarocho se siente cerca del mar. El jarocho es la persona nacida en el puerto de Veracruz. Mira, en esta sala está el piano de Lara. Él escribió \"*Solamente una vez*\" aquí, en su casa. Dicen que la compuso para una mujer, pero nadie sabe cuál. ¿Cuándo se canta un bolero en Veracruz?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "El jarocho es la persona nacida en el puerto de Veracruz."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Exacto, la gallina se pasa sobre el enfermo y el curandero ruega por su *salud*, así se hace aquí. El refresco, en cambio, es para eructar: dicen que así sale el mal del cuerpo, y yo, con mi cara seria, no me río. Mire las velas del suelo: cada color dice algo distinto, y por eso las ordeno con cuidado. La vela blanca es para pedir cosas buenas, la negra para quitar un mal y la amarilla para los difuntos. Una señora trajo veinte velas y las pegó en el suelo con su propia cera, una por una, sin prisa. Yo la dejo, porque cada quien tiene su manera de hablar con los santos. ¿Qué color de vela elige alguien que quiere pedir un buen año de cosecha?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Mi abuela decía que más velas no hacen más milagros, pero tampoco hacen daño, y ella encendía siete."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 4: Sì, le spine difendono la rosa dagli animali. Nel nostro orto c'è un limone. A San Martino fa freddo d'inverno. Dove va il limone quando fa freddo?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Quando fa l'acqua, la pianta rara?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": false,
+     "count": 0,
+     "quote": "Questa è una rosa: perché ha spine?"
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Per difendere la pianta."
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Il bicerin, bravo, è caffè, cioccolata e crema di latte in un bicchierino. Lo inventano qui a Torino, nei caffè antichi del centro. Io lo bevo il sabato, quando non guido il tram. Sotto il mio tram corre un binario che si vede bene sotto la pioggia. Poi ci sono i portici: a Torino sono lunghi più di dieci chilometri. Il re Vittorio Emanuele li fa costruire per camminare all'asciutto. Quando piove, dove cammina la gente in centro?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Il re Vittorio Emanuele li fa costruire per camminare all'asciutto."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Ecco, anch'io lo consiglio *prima di partire*, perché i Sassi cambiano davanti ai tuoi occhi. Levi descrive le case scavate nel tufo come una vita che nessuno in Italia voleva guardare in faccia. Un'altra cosa: qui a Matera il pane è una cosa seria, e ha perfino un marchio, il *pane di Matera*. Si fa con semola di grano duro e un lievito madre, e ha una crosta spessa che dura giorni. Una volta le famiglie lo portavano al forno comune del vicinato, dopo averlo segnato con un timbro di legno. Perché secondo te segnavano ogni pane con un timbro?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Esatto, è un caffè veloce, un gesto di due minuti. Al banco costa meno, ma al tavolo il prezzo sale. A colazione vendo molti cornetti caldi, ma io lo dico *con calma*. Il cappuccino è per la mattina, mai dopo pranzo. Il mio cliente entra alle tre del pomeriggio. Che cosa ordina, secondo te, a quell'ora?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "A colazione vendo molti cornetti caldi, ma io lo dico *con calma*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "Che cosa dico io a un cliente che ha fretta e vuole il caffè?"
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 8,
+     "quote": "8 sentences, limit 7: Esatto, la pasta costa poco e riempie lo stomaco, quindi qui vince sempre. L'*amatriciana* viene dal paese di Amatrice, e si fa con guanciale, pecorino e pomodoro. Allora, ogni giorno la lavagna cambia, e io la scrivo con un gessetto rotto. A Roma, il *piatto del giorno* segue la tradizione dei giorni della settimana. Il giovedì si mangia gli gnocchi, il venerdì il pesce e il sabato la trippa. Questa regola è antica e i vecchi clienti la rispettano ancora. Un cliente anziano entra un giovedì, e la lavagna dice gnocchi. Che cosa ordina, secondo te, quel cliente?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Un cliente anziano entra un giovedì, e la lavagna dice gnocchi."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+QA against the designer's goals: 17 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 5 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 1 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 10 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 10 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 9 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 10 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 9 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 9 of 10
+Missed:
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): language: "El huachinango es famoso en Veracruz. ¿Cómo lo comen aquí?"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 6): language: "Se llama caldo de cabeza, lleva ajo, cilantro y un chile, y en las mañanas frescas cura cualquier cruda."
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): length (6): "6 sentences, limit 5: Sí, es el *fresco*: el yeso mojado guarda el color para siempre. Por eso Rivera pinta un pedazo cada día. Cada día Rivera cubre solo un pedazo de pared con yeso nuevo. Ese pedazo se llama *jornada*, porque es el trabajo de un día. Yo busco las líneas entre las jornadas con una lupa. ¿Por qué el pintor termina cada pedazo en un día?"
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): language: "Entonces el pintor corta lo que no termina y empieza otra vez."
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): length (7): "7 sentences, limit 6: Claro, ¡Lara es el corazón de Veracruz! Con sus boleros, el jarocho se siente cerca del mar. El jarocho es la persona nacida en el puerto de Veracruz. Mira, en esta sala está el piano de Lara. Él escribió "*Solamente una vez*" aquí, en su casa. Dicen que la compuso para una mujer, pero nadie sabe cuál. ¿Cuándo se canta un bolero en Veracruz?"
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): language: "El jarocho es la persona nacida en el puerto de Veracruz."
+- Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5): language: "Mi abuela decía que más velas no hacen más milagros, pero tampoco hacen daño, y ella encendía siete."
+- Isabella Galli, 61, botanica (Italy, level 1): language: "Quando fa l'acqua, la pianta rara?"
+- Isabella Galli, 61, botanica (Italy, level 1): culture: "Questa è una rosa: perché ha spine?"
+- Isabella Galli, 61, botanica (Italy, level 1): answers: "Per difendere la pianta."
+- Diego Quispe, 27, tranviere (Italy, level 3): length (7): "7 sentences, limit 6: Il bicerin, bravo, è caffè, cioccolata e crema di latte in un bicchierino. Lo inventano qui a Torino, nei caffè antichi del centro. Io lo bevo il sabato, quando non guido il tram. Sotto il mio tram corre un binario che si vede bene sotto la pioggia. Poi ci sono i portici: a Torino sono lunghi più di dieci chilometri. Il re Vittorio Emanuele li fa costruire per camminare all'asciutto. Quando piove, dove cammina la gente in centro?"
+- Diego Quispe, 27, tranviere (Italy, level 3): language: "Il re Vittorio Emanuele li fa costruire per camminare all'asciutto."
+- Sergio Di Simo, 66, proprietario (Italy, level 2): length (6): "6 sentences, limit 5: Esatto, è un caffè veloce, un gesto di due minuti. Al banco costa meno, ma al tavolo il prezzo sale. A colazione vendo molti cornetti caldi, ma io lo dico *con calma*. Il cappuccino è per la mattina, mai dopo pranzo. Il mio cliente entra alle tre del pomeriggio. Che cosa ordina, secondo te, a quell'ora?"
+- Sergio Di Simo, 66, proprietario (Italy, level 2): language: "A colazione vendo molti cornetti caldi, ma io lo dico *con calma*."
+- Sergio Di Simo, 66, proprietario (Italy, level 2): form: "Che cosa dico io a un cliente che ha fretta e vuole il caffè?"
+- Ardit Hoxha, 44, cameriere (Italy, level 4): length (8): "8 sentences, limit 7: Esatto, la pasta costa poco e riempie lo stomaco, quindi qui vince sempre. L'*amatriciana* viene dal paese di Amatrice, e si fa con guanciale, pecorino e pomodoro. Allora, ogni giorno la lavagna cambia, e io la scrivo con un gessetto rotto. A Roma, il *piatto del giorno* segue la tradizione dei giorni della settimana. Il giovedì si mangia gli gnocchi, il venerdì il pesce e il sabato la trippa. Questa regola è antica e i vecchi clienti la rispettano ancora. Un cliente anziano entra un giovedì, e la lavagna dice gnocchi. Che cosa ordina, secondo te, quel cliente?"
+- Ardit Hoxha, 44, cameriere (Italy, level 4): language: "Un cliente anziano entra un giovedì, e la lavagna dice gnocchi."
