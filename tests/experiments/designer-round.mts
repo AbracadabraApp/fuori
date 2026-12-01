@@ -49,5 +49,5 @@ writeFileSync(join(dir, 'rules.md'), `${tag(out, 'rules')}\n`);
 writeFileSync(join(dir, 'instructions.txt'), `${tag(out, 'prompt')}\n`);
 if (from) writeFileSync(join(dir, 'from.txt'), `${from}\n`);
 console.log(`round ${n}: rules ${tag(out, 'rules').split(/\s+/).length} words, prompt ${tag(out, 'prompt').split(/\s+/).length} words${from ? `, continuing ${from}` : ''}`);
-for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country, DESIGNER: '1' }, stdio: ['ignore', 'inherit', 'inherit'] });
+for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country, DESIGNER: '1', ...(n >= 3 ? { NO_TRAITS: '1' } : {}) }, stdio: ['ignore', 'inherit', 'inherit'] });
 execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-loop.mts', dir, 'judge'], { stdio: ['ignore', 'inherit', 'inherit'] });

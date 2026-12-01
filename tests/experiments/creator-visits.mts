@@ -24,7 +24,8 @@ const one = async ([country, where, level]: (typeof mine)[number]) => {
   // B71: a short visit (a turn missing, an answer with no reply) is written again, up to twice, so the reader and the
   // genius never judge an engine fault as the instructions' (round 0 had three one-turn visits)
   for (let attempt = 0; ; attempt++) {
-    const tree = await writeWholeTree(sheet, level, undefined, new Date(), system, true);
+    // NO_TRAITS (Josh, 2026-11-30: "Do 3"): the header as the engine sends it since 30b, no traits (B72)
+    const tree = await writeWholeTree(sheet, level, undefined, new Date(), system, !process.env.NO_TRAITS);
     const problems = treeProblems(tree, 3); // at least three turns: the genius may set fewer turns at low levels, but never one
     if (!problems.length || attempt >= 2) return { country, where, level, tree, ...(problems.length ? { problems } : {}) };
     console.error(`${where} level ${level}: rewriting a short visit (${problems.join('; ')})`);
