@@ -3,7 +3,7 @@
 Josh: "Let the creator build the best game. He gets output (how is he doing) not input rules, bugs, etc"; "Maybe he
 never sees 4" (the scores); "Maybe he should write rules before the prompt"; "We may need to teach him basics about
 the game (language & culture, spoken, turns) visit unique places in cities"; "I'd explain memory, here header, maybe
-traits". Not built.
+traits"; "he should ask questions if he needs info". Not built.
 
 ## What he's taught (fixed, the game he's designing for)
 - **What it's for:** learning a country, its language and its culture (food, traditions, history, geography), so the
@@ -25,6 +25,12 @@ traits". Not built.
   the country.
 - **What the app needs:** the visit's format (turns, two answers each with a reply, the goodbye, every sentence with its
   English). The format is enforced by the app; he doesn't write it.
+
+Nothing else is taught (Josh: "I don't think he needs anything else but he should ask questions if he needs info").
+
+## His questions
+Before he writes his rules, and in any round after, he can ask what he needs to know about the game. The loop stops
+there; the questions are answered and the answers kept, so every later round sees them.
 
 ## Each round
 1. **His rules:** he writes the game's design in his own words: what a visit is, what makes one good, how the levels
