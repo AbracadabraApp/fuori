@@ -182,3 +182,6 @@ const run = (args: string[], env: NodeJS.ProcessEnv) => new Promise<void>((ok, f
 await Promise.all(['es-mx', 'it'].map((country) => run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { ...process.env, COUNTRY: country, DESIGNER: '1', ...(n >= 3 || FRESH ? { NO_TRAITS: '1' } : {}) })));
 await run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-loop.mts', dir, 'judge'], { ...process.env, NO_READER: '1' });
 if (FRESH) await run(['tsx', '--env-file=.env.local', 'tests/experiments/head-to-head.mts', FRESH, dir], { ...process.env });
+// Did this round beat the best before it? The churn stops after two rounds that don't (Josh, 2026-11-30: "Go")
+const bestBefore = Math.max(-1, ...earlier.map(score));
+console.log(score(dir) > bestBefore ? `IMPROVED on the best earlier round` : `NOT IMPROVED on the best earlier round`);
