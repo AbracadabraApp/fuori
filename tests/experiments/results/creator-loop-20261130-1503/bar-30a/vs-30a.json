@@ -1,0 +1,202 @@
+[
+ {
+  "dir": "tests/experiments/results/designer-20261130/round-5",
+  "n": 6,
+  "place": 4,
+  "answers": 3,
+  "results": [
+   {
+    "where": "ciudad-de-mexico/murales-palacio-nacional",
+    "level": 2,
+    "place": true,
+    "answers": false,
+    "why": "Y brings in the place's real food and customs (café de olla with piloncillo, tamales and atole at the Centro's street corners, the assistant's hidden signature), while X stays mostly on generic restoration and mural talk; but X's answers are fuller, reasoned replies to specific questions about tools, fresco, care and the murals, whereas Y's are bare either/or picks like 'Me gusta el cielo' or 'Prefiero un café de olla'."
+   },
+   {
+    "where": "veracruz/casita-blanca-agustin-lara",
+    "level": 3,
+    "place": true,
+    "answers": true,
+    "why": "Y keeps tying the visit to real Veracruz details (café and ron, the lechero with its golpecito of sugar, Boca del Río humidity, the danzón group, the white piano), and its choices are concrete things an adult would actually say, whereas X drifts into generic questions (old piano, day or night, guitar or piano) and offers weaker answers like 'No sé', 'muy original' and a plain yes."
+   },
+   {
+    "where": "san-cristobal-de-las-casas/templo-de-san-juan-chamula",
+    "level": 5,
+    "place": false,
+    "answers": false,
+    "why": "X is more specific to Chamula: the photography ban, candle colors, healings with soda and a chicken, the unpaid one-year cargo, black wool and cochineal dye, and Carnaval. Its answers are full, reasoned guesses about real customs, whereas Y mostly offers short either/or preferences such as 'Me huele más a copal', which are not the kind of answer an adult would give to a substantive question."
+   },
+   {
+    "where": "lucca/orto-botanico",
+    "level": 1,
+    "place": true,
+    "answers": true,
+    "why": "Y is rooted in Genoa and Ligurian culture (pesto, focaccia, sea air, the 11 o'clock coffee break, the gelato stop), while X is mostly generic plant talk, and Y's answers are full adult-style statements of real choices (\"Preferisco la focaccia\", \"Bevo un caffè\") whereas X's answers are plain descriptions like \"Il limone è giallo\" or odd ones like \"Le metto in tasca\"."
+   },
+   {
+    "where": "matera/libreria-matera",
+    "level": 6,
+    "place": true,
+    "answers": false,
+    "why": "X is rooted in Matera's concrete life (Sassi caves, the grandmother born in one, the dark-crusted bread with peperoni cruschi, the Piano neighbourhood, the dialect poems), while Y leans on literary and civic facts (Levi, Scotellaro, UNESCO) that are real but more general; however, Y's answers are full, adult, reasoned sentences that respond to open questions, whereas X's answers are mostly short choice-picking replies like 'Prendo il libro di poesie, grazie' and 'Mi sembra una storia più triste'."
+   },
+   {
+    "where": "firenze/trattoria-mario-nuova",
+    "level": 4,
+    "place": false,
+    "answers": true,
+    "why": "X is rooted in Rome and San Lorenzo (gricia and the four Roman pastas, scarpetta, coperto, the 1943 bombing), while Y is mostly a waiter's personal chatter; but Y's answers are all concrete, adult choices about real dishes, wine and customs, whereas X has stock or vague replies like 'Grazie di tutto, a presto!' and 'molto morbido e saporito'."
+   }
+  ]
+ },
+ {
+  "dir": "tests/experiments/results/designer-fresh-20261130/round-2",
+  "n": 6,
+  "place": 3,
+  "answers": 5,
+  "results": [
+   {
+    "where": "ciudad-de-mexico/murales-palacio-nacional",
+    "level": 2,
+    "place": true,
+    "answers": true,
+    "why": "Y brings in more real Mexico City culture (nopal as symbol and food, the Templo Mayor and the Coyolxauhqui stone, Bellas Artes, the colonia Roma, and the Rivera mural's staircase), and its answers are full reasoned sentences about specific things, whereas X's are short fragments and include stock lines like 'Es hermoso e inmenso' and 'Gracias por todo'."
+   },
+   {
+    "where": "veracruz/casita-blanca-agustin-lara",
+    "level": 3,
+    "place": true,
+    "answers": true,
+    "why": "Y brings in real local specifics like arroz a la tumbada, the Gran Café de la Parroquia spoon-tapping custom, son jarocho nights, the malecón and Boca del Río life, and its learner answers choose between real local foods and activities, whereas X stays on Lara's songs and has weaker answers such as \"No sé\", \"No conozco otros apodos\" and a stock compliment about a nickname."
+   },
+   {
+    "where": "san-cristobal-de-las-casas/templo-de-san-juan-chamula",
+    "level": 5,
+    "place": false,
+    "answers": true,
+    "why": "X is more place-specific, with details like curaciones with candles, soda and a chicken, cochineal dyes, the unpaid cargo system and the no-photos rule, whereas Y's answers are fuller, adult-sounding preferences with reasons about real things (pox vs pozol, candles vs flowers, textile vs tamales), while X's answers are mostly hedged guesses ('Tal vez...', 'No sé bien') and the goodbye in X is a stock polite farewell."
+   },
+   {
+    "where": "lucca/orto-botanico",
+    "level": 1,
+    "place": true,
+    "answers": true,
+    "why": "Y brings in real Genoese culture (pesto, trofie, grandmother's garden in Genoa, the port and Aquarium, the lift for the view) and gives full-sentence opinion answers about them, whereas X stays generic (plants, colors, hands near roses) with only brief mentions of basil and Liguria and mostly simple descriptive replies."
+   },
+   {
+    "where": "matera/libreria-matera",
+    "level": 6,
+    "place": false,
+    "answers": false,
+    "why": "Y is steeped in real Matera specifics (Carlo Levi's confino, Scotellaro as mayor of Tricarico, the Sassi's 1950s shame and 1993 UNESCO listing, the 2019 Capital of Culture, Aglianico del Vulture), and its level-6 answers are adult, reasoned opinions on those themes, whereas X mixes real touches (the Bruna, cialledda) with generic bookshop chat and gives simple 'I prefer X because...' answers, with a bare 'I'm hungry' or 'I want photos' level of reasoning."
+   },
+   {
+    "where": "firenze/trattoria-mario-nuova",
+    "level": 4,
+    "place": false,
+    "answers": true,
+    "why": "X is more rooted in the place, with San Lorenzo's 1943 bombing, the Roman first courses, the coperto, scarpetta, maritozzo and guanciale from Amatrice, while Y gives better answers because its learner replies are full reasoned sentences about specific Roman food and neighborhood choices, whereas X's replies are often short or generic (\"Un tiramisù, con un caffè\", \"Grazie di tutto, a presto!\")."
+   }
+  ]
+ },
+ {
+  "dir": "tests/experiments/results/designer-brief-20261130/round-3",
+  "n": 6,
+  "place": 5,
+  "answers": 3,
+  "results": [
+   {
+    "where": "ciudad-de-mexico/murales-palacio-nacional",
+    "level": 2,
+    "place": true,
+    "answers": true,
+    "why": "Y keeps the visit rooted in this place (Moctezuma's palace, the Tlatelolco market, café de olla, atole, the Templo Mayor, Moneda street, the Zócalo), while X mostly stays with restoration work that could happen in any museum; Y's answers also name real specific things, whereas X's often fall back on generic lines like 'con mucho cuidado y despacio', 'hermoso e inmenso' or 'Gracias por todo'."
+   },
+   {
+    "where": "veracruz/casita-blanca-agustin-lara",
+    "level": 3,
+    "place": true,
+    "answers": true,
+    "why": "Visit Y is grounded in Boca del Río and Veracruz specifics (café lechero served by tapping the glass, La Parroquia, arroz a la tumbada, María Félix, the carnival, Thursday trio rehearsals) and its answers pick real local things like dishes and songs, whereas X leans on generic bolero sentiment and offers stock replies such as 'No sé', 'muy bonito y triste' and a plain goodbye."
+   },
+   {
+    "where": "san-cristobal-de-las-casas/templo-de-san-juan-chamula",
+    "level": 5,
+    "place": false,
+    "answers": false,
+    "why": "X draws on specific Chamula details such as candle colors, healing rituals, the photo ban unpaid cargo posts, and lamb broth at Carnaval, while Y leans on generic items like tamales, atole and flowers, and X's answers are reasoned guesses about those specifics rather than Y's simple either/or preferences."
+   },
+   {
+    "where": "lucca/orto-botanico",
+    "level": 1,
+    "place": true,
+    "answers": true,
+    "why": "Y is rooted in Genoa and its culture (pesto with trofie, Ligurian oil, focaccia at breakfast, coffee standing at the bar, the Acquario, San Martino, the garden's university history), while X stays with generic botany (plants, a rose's thorns, lemon color) that could be said in any garden; and Y's answers are full, real choices like 'Mi piace il pesto con le trofie' or 'Vorrei un tè alla menta, grazie', whereas X's answers are bare, generic statements ('Ha un profumo buono', 'Non so. La terra?') and its 'in tasca' or 'dietro la schiena' answers to the rose question are odd."
+   },
+   {
+    "where": "firenze/trattoria-mario-nuova",
+    "level": 4,
+    "place": true,
+    "answers": false,
+    "why": "Y is more specific to the place, with the Verano cemetery, La Sapienza, the Castelli Romani wine, visciole tart, abbacchio at Easter and Ardit's own Albanian-to-Rome story, while X's answers are the stronger ones because the learner gives opinions and reasons about real dishes and customs (scarpetta, gricia, maritozzo, the 1943 bombing), whereas Y mostly offers either/or menu picks and ends with stock replies like 'Un gelato, grazie'."
+   },
+   {
+    "where": "matera/libreria-matera",
+    "level": 6,
+    "place": true,
+    "answers": false,
+    "why": "X is packed with Matera specifics (the Piano and Sassi, Caveoso and Barisano, peperoni cruschi, the bread stamps, Aglianico del Vulture, amaro lucano, the rock churches), while Y stays mostly with Levi and Scotellaro; but X's answers are mostly 'I'd like / I prefer' picks between two items, whereas Y asks open questions that let the learner give adult opinions and reasoning about the place's history and culture."
+   }
+  ]
+ },
+ {
+  "dir": "tests/experiments/results/designer-brief-20261130/round-6",
+  "n": 6,
+  "place": 4,
+  "answers": 4,
+  "results": [
+   {
+    "where": "ciudad-de-mexico/murales-palacio-nacional",
+    "level": 2,
+    "place": true,
+    "answers": true,
+    "why": "Y is rooted in this real place and its culture, with tamales de mole, café de olla with piloncillo, the Dolores bell, Moctezuma and Cortés, colonia Guerrero and the Tlatelolco market mural, while X stays on generic restoration talk. Y's questions also lead to answers an adult would give about specific real things (tamales, the bell, the Conquest mural), whereas X's include stock compliments like 'Es hermoso e inmenso' and generic replies like 'Con mucho cuidado y despacio'."
+   },
+   {
+    "where": "veracruz/casita-blanca-agustin-lara",
+    "level": 3,
+    "place": true,
+    "answers": true,
+    "why": "Y is rooted in real Veracruz specifics (lechero coffee tapped with a spoon, arroz a la tumbada, pescado a la veracruzana, the Jamapa river, the portales and marimbas) and its answers are full adult sentences that choose between concrete real things, whereas X stays on generic bolero talk with some answers that are vague opinions, \"No sé\" or stock compliments like \"muy original\" and \"elegante\"."
+   },
+   {
+    "where": "san-cristobal-de-las-casas/templo-de-san-juan-chamula",
+    "level": 5,
+    "place": false,
+    "answers": false,
+    "why": "X stays on Chamula's specific practices (candle colors, healings with soda and chicken, the no-photo rule, unpaid cargos, cochineal dyes) and has the learner offer reasoned guesses an adult would give, while Y mostly offers generic either/or preference choices (pox or caldo, jacket or blouse, plaza or coffee) with many answers that are simple preferences or compliments."
+   },
+   {
+    "where": "lucca/orto-botanico",
+    "level": 1,
+    "place": true,
+    "answers": true,
+    "why": "Y is rooted in Genoa and Liguria (focaccia, pansoti with walnut sauce, pesto basil, San Martino, canestrello, the sea from the viewpoint), while X's botanical-garden talk about trees, soil and thorns could be set in any garden, and Y's answers are full-sentence choices about real specifics of the place, whereas X's answers are mostly bare descriptions or generic facts (a plant drinks water, the lemon is yellow, hands in pocket)."
+   },
+   {
+    "where": "firenze/trattoria-mario-nuova",
+    "level": 4,
+    "place": false,
+    "answers": true,
+    "why": "X is more place-specific, with the 1943 bombing of San Lorenzo, the monument near the basilica, the four Roman pasta dishes, the scarpetta, the cover charge and the maritozzo, while Y mostly offers generic Roman menu choices (some of its claims, like the cattle market, belong to Testaccio rather than San Lorenzo); but Y's answers are better because each is a full, adult-sounding reply that states a real choice with a reason about specific dishes and drinks (scottadito, coda alla vaccinara, vino dei Castelli), whereas X's answers are often bare orders, stock phrases like 'Grazie di tutto, a presto!' and vague guesses."
+   },
+   {
+    "where": "matera/libreria-matera",
+    "level": 6,
+    "place": true,
+    "answers": false,
+    "why": "X is rooted in Matera through the Piano, peperoni cruschi, IGP Matera bread, the rock churches and the sunset viewpoint, while Y stays mostly on literature; but Y's open questions about Levi, Scotellaro and the Sassi's change from shame to pride draw fuller, more adult opinions, whereas X's answers are mostly simple preferences like 'I like old things'."
+   }
+  ]
+ }
+]
