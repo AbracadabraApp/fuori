@@ -30,7 +30,8 @@ Nothing else is taught (Josh: "I don't think he needs anything else but he shoul
 
 ## His questions
 Before he writes his rules, and in any round after, he can ask what he needs to know about the game. The loop stops
-there; the questions are answered and the answers kept, so every later round sees them.
+there. Claude drafts each answer from the docs and the code, Josh approves or rewrites it (Josh: "2"), and the
+answers are kept, so every later round sees them.
 
 ## Each round
 1. **His rules:** he writes the game's design in his own words: what a visit is, what makes one good, how the levels
