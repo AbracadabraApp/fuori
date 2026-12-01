@@ -48,7 +48,7 @@ const shrinkLog: string[] = [];
 async function shrink(text: string): Promise<string> {
   let again = '';
   for (let attempt = 0; attempt < 3; attempt++) {
-    const res = await anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 32000, messages: [{ role: 'user', content: `${TAUGHT}
+    const res = await anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 64000, messages: [{ role: 'user', content: `${TAUGHT}
 
 ## Your instructions for the visit model (${words(text)} words)
 ${text}${again}
@@ -56,7 +56,9 @@ ${text}${again}
 ## Your task
 Shorten these instructions to at most ${LIMIT} words so they make the same visits they make now. Don't fix, improve or add anything: only shorten. Merge what repeats, drop what the game facts above already say, and say each thing in fewer words; where something has to go, drop what does least. Keep the same form you wrote them in.
 
-Before you answer, count the words. If it's over ${LIMIT}, cut again. Return them between <instructions> and </instructions>.` }] }, { timeout: 1_200_000 }).finalMessage();
+Return them between <instructions> and </instructions>.` }] }, { timeout: 1_200_000 }).finalMessage();
+    // No "count the words" (round 7's shrink spent all 32,000 tokens thinking, counting, and wrote nothing; Josh: "Prompts don't
+    // count well"): code counts, and a rewrite over the limit goes back with its count
     logUsage('designer-shrink', res);
     const got = tag(replyText(res), 'instructions');
     if (got && words(got) <= LIMIT) { shrinkLog.push(`Shrunk ${words(text)} → ${words(got)} words${attempt ? ` (try ${attempt + 1})` : ''}.`); return got; }
