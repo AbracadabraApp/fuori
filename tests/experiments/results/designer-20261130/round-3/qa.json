@@ -1,0 +1,594 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: El pargo es mi favorito, tiene la piel roja. Mire, esta mañana saqué *tres pargos* grandes. Yo pesco aquí desde niño. Salgo muy temprano, antes de que salga el sol. ¿Qué prefiere, la lancha o la red?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Mire, esta mañana saqué *tres pargos* grandes."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": false,
+     "count": 0,
+     "quote": "Buenos días, hoy el mar está tranquilo."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 8,
+     "quote": "8 sentences, limit 7: Con *ese café* hasta la red pesa menos, se lo juro. A esa hora el puerto todavía duerme y uno oye puro motor lejano. Los pelícanos son los únicos que ya están despiertos con uno. Fíjese que en el puerto de Veracruz, *hacer el caldo* de pescado es casi una religión. Mi mamá lo hacía con tomate, cebolla, chile y un poco de hierbas del patio. Decía que el secreto era no dejar que hirviera demasiado, porque el pescado se pone duro. Otros lo hacen con más chile y mucho limón, y ahí cada quien defiende el suyo. ¿Usted qué prefiere para empezar, el caldo suave de mi madre o el caldo bien picoso?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 4,
+     "quote": "Si usted tuviera que escoger, ¿se iría de madrugada con café o esperaría al mediodía con una cerveza fría?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: El cielo es difícil, pero *el azul* sale bonito. Un error ahí se ve desde lejos. Mi abuela vendía tamales aquí cerca. Yo de niña miraba este mural todos los días. Hoy estoy muy cerca de la pared. ¿Qué tamal prefieres, el verde o el de mole?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Mi abuela vendía tamales aquí cerca."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 8,
+     "quote": "8 sentences, limit 6: Con el piano empiezo yo también cada tarde. Lo toco muy despacio, como se toca un bolero. Aquí cada tecla tiene su historia. Lara nació en Ciudad de México, pero el puerto lo enamoró. Aquí en Veracruz le dicen el flaco de oro. Yo canto sus boleros desde niña. Mi canción favorita es Solamente una vez. ¿*Cuál le gusta más*, una canción *triste* o una *alegre*?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "¿*Cuándo prefiere* usted *escuchar música*, de *noche* o de *tarde*?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 9,
+     "quote": "9 sentences, limit 7: Ese humo es la oración que sube hasta los santos. Mi abuelo decía que cuando el copal arde parejo, la familia que reza va a estar tranquila. Hoy, en esa esquina, arde despacito y bonito. Aquí cada color de vela tiene su significado y su momento. Mire, aquella familia acaba de sentarse en el suelo con sus velas. Todas las velas se acomodan en filas, y la familia las coloca con mucho cuidado. A veces rezan un buen rato en voz baja, y nadie los apura. Aquí cada familia tiene derecho a su tiempo. ¿Prefiere quedarse mirando de lejos o acercarse un poquito al fondo?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "Y usted, ¿preferiría rezar en voz baja o quedarse callado, mirando las velas?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Il limone è proprio qui, è il mio albero. Ha un fiore bianco e un odore forte. Io lavoro qui ogni giorno con *le piante*. Oggi la lavanda è molto bella e il basilico è piccolo. Che cosa tocchi per prima, la lavanda o il basilico?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": false,
+     "count": 0,
+     "quote": "Oggi la lavanda è molto bella e il basilico è piccolo."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 9,
+     "quote": "9 sentences, limit 6: Sì, è proprio *color miele*. Il legno dentro è più chiaro delle altre linee. I vecchi tram di Torino sono famosi in tutta Italia. Per me sono *il cuore della città*. Qui in piazza c'è il palazzo dei Savoia. I miei turisti fanno sempre mille foto. Ma io guardo l'orologio e parto in orario. Alle due *c'è sempre una pausa*, così bevo qualcosa. Alla pausa, prendi un caffè o un bicerin?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 8,
+     "quote": "8 sentences, limit 7: Ah, il pane, mi ricorda mia nonna che *teneva i quaderni* nel cassetto con la farina. Io lo dico sempre, la carta nuova è una promessa che deve ancora essere letta. Per questo apro gli scatoloni di mattina, quando la bottega è ancora silenziosa. Sa, in questo scatolone c'è anche un romanzo che aspettavo da mesi, e sto aspettando il momento giusto per aprirlo. Il mio vicino, che ha la pescheria qui di fronte, viene sempre a chiedermi un libro per sua moglie. Lui dice che lei legge troppo e che in casa non si trova più un posto dove sedersi. Io gli rispondo che *è un problema* bellissimo, e che dovrebbe ringraziare il cielo. *Se dovesse scegliere* un libro per lei, un giallo con un delitto o una storia d'amore sul mare?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 4,
+     "quote": "Lei *a chi lo regalerebbe*, un libro così, a un nonno oppure a un amico curioso?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Il lungo dura di più, è vero. Ecco, il caffè è pronto, e senza rumore! Qui a Roma si beve il caffè in piedi. Dopo cena nessuno prende il cappuccino. Ma la mattina è diverso, il cappuccino va bene. Con il caffè, vuole *un bicchiere d'acqua*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Mio padre apriva il bar alle cinque."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Giusto, da quel tavolo *si vede passare tutto il quartiere*. Gli studenti dell'università arrivano sempre alle nove, affamati e senza soldi. Allora, le porto subito un po' di pane e l'olio. Il padrone, il signor Mario, è morto, ma tutti dicono ancora *il locale è di Mario*. Qui il cacio e pepe lo fanno con il pecorino romano e con tanto pepe nero. A Roma la pasta si mantecava in padella, mai nel piatto. Per cominciare preferisce i carciofi fritti oppure i fiori di zucca?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}
