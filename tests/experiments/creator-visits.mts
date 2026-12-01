@@ -12,7 +12,10 @@ import { GAME, CAST } from './creator-game.mjs';
 
 const dir = process.argv[2];
 const values = { country: language.card.country, language: language.name };
-const system = withDialogueRules(fill(`${GAME}\n\n${readFileSync(join(dir, 'instructions.txt'), 'utf8')}`, values));
+// The designer's prompt is the whole system (docs/creator-designer.md): the creator loop's game facts went in front of
+// the genius's instructions; the designer was taught the game and writes the visit model's instructions himself
+const own = readFileSync(join(dir, 'instructions.txt'), 'utf8');
+const system = withDialogueRules(fill(process.env.DESIGNER ? own : `${GAME}\n\n${own}`, values));
 const mine = CAST.filter(([c]) => c === pack.id);
 const one = async ([country, where, level]: (typeof mine)[number]) => {
   const [cityId, placeId] = where.split('/');

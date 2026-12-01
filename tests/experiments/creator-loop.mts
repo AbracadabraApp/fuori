@@ -18,7 +18,7 @@ import type { TreeTurn, Sentence } from '@/lib/app-tree';
 import { GAME, GOALS, LEVELS, MAX_SENTENCES } from './creator-game.mjs';
 
 const [folder, roundsArg] = process.argv.slice(2);
-const ROUNDS = ['bar', 'rejudge', 'capped', 'cast'].includes(roundsArg) ? 0 : Number(roundsArg ?? 1);
+const ROUNDS = ['bar', 'rejudge', 'capped', 'cast', 'judge'].includes(roundsArg) ? 0 : Number(roundsArg ?? 1);
 
 const say = (ss: Sentence[]) => ss.map((s) => `${s.text} (${s.en})`).join(' ');
 const show = (t: { header: string; turns: TreeTurn[]; windDown: TreeTurn }) => [...t.turns, t.windDown].map((turn, i) => `${i === t.turns.length ? 'Goodbye' : `Turn ${i + 1}`}: ${say(turn.say)}${turn.answers.map((a, k) => `\n  The learner could say ${'AB'[k]}: ${a.text} (${a.en}) → ${say(a.reply)}`).join('')}`).join('\n');
@@ -171,6 +171,13 @@ Before you answer, count the words of your rewrite. If it's over ${words}, cut a
     for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
   }));
   for (const dir of [again, capped]) { if (!existsSync(join(dir, 'qa.json'))) await judge(dir); console.log(`${dir}: ${pct(score(dir))}`); }
+  process.exit(0);
+}
+// Judge any folder of visits (the designer's rounds: tests/experiments/designer-round.mts)
+//   npx tsx --env-file=.env.local tests/experiments/creator-loop.mts <dir> judge
+if (roundsArg === 'judge') {
+  await judge(folder);
+  console.log(`${folder}: ${pct(score(folder))}`);
   process.exit(0);
 }
 if (roundsArg === 'rejudge') {

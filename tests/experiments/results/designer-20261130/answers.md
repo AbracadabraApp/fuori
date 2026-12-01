@@ -1,4 +1,4 @@
-# Answers to the designer's questions: Claude's draft, for Josh to approve or rewrite
+# Answers to the designer's questions (Claude's draft; Josh: "Approve", 2026-11-30)
 
 Each answer says where it comes from. "Not settled" means Josh hasn't decided it; the draft leaves it to the designer.
 
