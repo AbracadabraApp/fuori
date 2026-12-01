@@ -1,0 +1,594 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 4: Sí, y el camarón es muy bueno aquí. Mi barca es azul y pequeña. Sin red no hay *pescado*. ¿Qué pasa con la red rota?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Muy bien, ya sabes más que muchos que vienen de visita. Pero lo que de verdad lo hace es que el pescado esté *recién sacado*, porque con pescado cansado no hay salsa que lo salve. Ahora lo que más me preocupa es el clima, porque cuando entra un norte, el mar se pone bravo y nadie sale. Un norte es ese viento frío que baja del Golfo en invierno y puede durar tres o cuatro días. Entonces *no hay pesca*, los precios suben y los clientes se quejan conmigo, como si yo mandara en el viento. Mi abuelo decía que cuando las gaviotas se meten tierra adentro, ese día mejor ni mojar la lancha. ¿Qué hace un pescador un día de norte cuando no puede salir al mar?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Sí, son miles de años en una sola pared. Arriba hay una *gran águila*, el símbolo del país. Rivera pinta con la técnica del *fresco*. Pinta sobre la pared cuando la cal todavía está húmeda. Por eso el color se hace parte del muro. ¿Qué pasa si el pintor llega tarde y la cal ya está seca?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 6: Sí, amor y tristeza: el bolero *duele y consuela* a la vez. Por eso lo cantamos con la mano en el corazón. Mi bolero favorito es *Solamente una vez*, de Lara. Dice que el amor verdadero llega solamente una vez en la vida. Ayer lo canté aquí para un grupo de turistas, y una señora lloró. Lara no era de Veracruz, pero quería mucho este puerto y escribió sobre él; ¿cómo se dice ese puerto en la canción?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Los cantantes de antes fumaban y bebían"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "No sé. Tú me dices, por favor."
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Sí, cada color tiene su sentido. La vela blanca es para la salud, y la negra es para alejar el mal. Ahora ya sabes que aquí las velas dicen mucho. Antes de entrar, la gente trae sus velas desde el mercado. Yo reviso que nadie encienda las velas en un lugar prohibido. *Con permiso*, dicen los visitantes cuando pasan entre las familias. ¿Dónde se pone usted cuando quiere ver sin estorbar?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "¿Cómo va a recordar usted lo que vio en este templo?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "Bueno, ya hablamos de velas, de huevos y de pox."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 4: Bene, il *rosmarino* ama il sole e poca acqua. Ecco, una pianta ha *sete*. Ma qui l'acqua è poca, la porto con un secchio. Che cosa uso per l'acqua, il secchio o la pioggia?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": false,
+     "count": 0,
+     "quote": "Bene, la salvia nel burro è un classico d'Italia."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Bella idea, le finestre alte sono difficili ma mi piacciono. A Torino i palazzi del centro hanno tanti dettagli nascosti. Allora, ho il caffè nel termos, perché al bar costa troppo. Qui a Torino il caffè è una cosa seria, c'è perfino il *bicerin*. Il bicerin è una bevanda calda con caffè, cioccolato e crema di latte. Ieri ho provato a farlo a casa, ma ho bruciato il cioccolato. Cosa devo mettere sopra, per fare un bicerin come si deve?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Hai ragione, è la scelta più coraggiosa: un libro del genere merita un po' di sole. Qui da noi, tra l'altro, il sole d'estate scolorisce le copertine in una settimana. Comunque, quando qualcuno entra e mi dice \"*mi consiglia un libro?*\", io non rispondo subito. Prima gli chiedo che cosa ha letto di recente, perché un consiglio è come un abito su misura. Vedi quel tavolo vicino alla finestra, con le matite e i quaderni a quadretti? Lì ogni martedì viene un vecchio pastore in pensione, e si legge un capitolo con calma. Se un turista straniero mi chiede un solo libro su Matera, quale gli consiglio: un romanzo o una guida?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 5: Sì, *al banco*, come a casa mia. Costa meno, e il barista ti saluta per nome. Io lavoro qui da quarant'anni. Ogni cliente ha un caffè preferito. La signora Gina prende sempre un *caffè macchiato*. Il macchiato ha il caffè con un po' di latte. Perché la signora Gina chiede il macchiato?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Bravo, hai scelto bene: da noi la fanno con l'uovo e il pepe, e basta. Il cuoco ti guarda già con simpatia, e per lui è un record. Perfetto, lo dico subito in cucina, e intanto ti ho messo il pane sul tavolo. Qui a San Lorenzo c'è anche l'università, quindi a pranzo la trattoria è piena di studenti. Molti hanno pochi soldi, e per questo il nostro *piatto del giorno* costa poco. Oggi il piatto del giorno è la trippa alla romana, con la menta e il pecorino sopra. Gli studenti la prendono sempre, ma gli stranieri hanno un po' paura, che cosa devo dire loro?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Si racconta che da giovane abbia nascosto un barile di vino sotto il pavimento durante la guerra."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "dimmi, che cosa mangi, la carbonara o la amatriciana?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,594 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 4: Casi, pero hoy no hay pulpo. El pulpo viene en otra temporada. En Veracruz comemos pescado *a la veracruzana*. Lleva jitomate, aceitunas y alcaparras. Mi mamá lo hace los domingos. ¿Qué lleva el plato: pescado o carne?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Con carne, mi mamá me regaña."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Lleva *pescado* fresco."
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 8,
+     "quote": "8 sentences, limit 7: Pues sí, le atinó, la jaiba no ve bien y se mueve igual con el agua turbia. Yo pongo las trampas al amanecer y las levanto cuando el sol ya pega fuerte. Mire, aquí no se dice \"buena pesca\", se dice *que se dé*, y uno contesta \"con permiso de Dios\". Se lo dice uno a otro antes de soltar la lancha, y nadie sale sin oírlo. Mi lancha es de fibra de vidrio y le puse de nombre Doña Chela, por mi mamá. A la tripulación le pago por partes, y lo que sale se reparte parejo entre todos. A mediodía llegan los compradores del mercado y yo ya tengo el hielo listo. ¿Para qué cree que sirve más el hielo en el muelle, para el pescado o para el comprador?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 5: SĂ­, de lejos ves la historia completa, como una gran pelĂ­cula. El mural grande se llama *Epopeya del pueblo mexicano*. Está en la escalera principal del palacio. Rivera pintó ahí la historia de México, desde los aztecas hasta hoy. ÂżQuĂ© parte de la historia crees que pintĂł primero, la antigua o la moderna?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Rivera pintó ahí la historia de México, desde los aztecas hasta hoy."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Qué buena idea, el bolero nació para llorar de amor. Agustín Lara escribió *Solamente una vez* en una noche de tristeza. Mire, aquí en la sala está el piano de Agustín Lara. Lo tocaba de noche, con un cigarro en la mano. Le decían *el Flaco de Oro*, por su voz y su talento. Yo limpio las teclas cada mañana, con mucho cuidado. ¿Por qué creen los visitantes que Lara tocaba de noche?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Casi, el olor ayuda, pero el pino es verde y por eso es *ramas de pino* sagradas. Para nosotros lo verde es la vida, y la vida se pisa con respeto. Ahora le cuento de las velas, que es mi tarea más seria. Cada familia pone sus velas en filas, y cada color pide algo distinto. La vela blanca es para la salud, y la negra es para pedir que un mal se vaya. Yo las vigilo para que ninguna *se apague* antes de tiempo. ¿Qué color de vela cree que se usa para pedir *buena cosecha*?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Gracias, Mariano, me gustó mucho su templo. ¡Hasta pronto!"
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Sì, l'ulivo è vecchio e forte. Ecco, guarda: questa è la salvia. Qui, la salvia cresce vicino al muro. Il muro è caldo, e lei *sta bene*. Dove metto un'altra salvia: al sole o all'ombra?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "L'acqua è poca, e *non sprechiamo niente*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Giusto, di sera la collina è piena di luci. A Torino si dice che i portici sono lunghi *diciotto chilometri*. Sì, *diciotto chilometri* di portici, così quando piove nessuno si bagna. Io non uso mai l'ombrello, cammino sempre sotto i portici. Sotto i portici ci sono anche i caffè storici della città. Ieri ho bevuto un *bicerin* con un amico pittore. Secondo te, che cosa c'è nel bicerin: caffè, cioccolato e crema di latte, o tè, miele e limone?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Sì, hai ragione: i turisti cercano subito *le foto dei Sassi* e la storia della città. Ma i materani passano dritti ai romanzi, e li vedo sempre sorridere. Una cosa curiosa: qui il pane di Matera si compra ancora a pezzi enormi. Il pane ha la crosta spessa e dura giorni, e per i libri è una buona scusa. Molti clienti passano dal forno, poi vengono qui con il pane sotto il braccio. Io dico sempre che *un libro e il pane* sono una colazione completa. Chi ne ha più bisogno la mattina, uno studente che parte presto o un pastore che torna a casa?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Bravo, un vero italiano, perché l'espresso si beve subito, caldo. Ora ti dico una cosa: al banco il caffè costa poco. Se ti siedi al tavolo, il prezzo è più alto. Per questo i miei clienti stanno quasi sempre *al banco*. Ogni mattina leggono il giornale e parlano con me. Perché il banco costa meno del tavolo, secondo te?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Qui il caffè piccolo e forte si chiama *espresso*: lo bevi al banco, in piedi, in due minuti."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "Se vuoi un caffè lungo, dici *un caffè lungo, per favore*."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Bravo, quasi sempre carbonara, e ogni volta mi chiedono *la panna*. Io rispondo di no: a Roma la carbonara vera si fa con uovo, guanciale e pecorino, e basta. Ora ti racconto una cosa sul menù. Il venerdì i romani mangiano il pesce, e qui è una vecchia tradizione che si chiama *il baccalà*. Il baccalà è merluzzo salato, che si dissalava in acqua per due giorni. Mia moglie dice che il mio baccalà è buono, ma lei è gentile. Secondo te, come lo preferiscono i romani, fritto o in umido?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Credo che lo preferiscano fritto, croccante e caldo."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}

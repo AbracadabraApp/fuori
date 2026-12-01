@@ -106,7 +106,10 @@ if (roundsArg === 'capped') {
   mkdirSync(again, { recursive: true });
   mkdirSync(capped, { recursive: true });
   writeFileSync(join(again, 'instructions.txt'), r(join(from, 'instructions.txt')));
-  const out = await ask('creator-loop-genius', `${GAME}
+  // The cap is checked by code (the first try, asked for 500, came back at 959): over it, asked again with the count
+  let out = '', over = '';
+  for (let attempt = 0; attempt < 3; attempt++) {
+  out = await ask('creator-loop-genius', `${GAME}
 
 The designer's goals for every visit, which QA checks:
 ${GOALS.map((g) => `- ${g.goal}`).join('\n')}
@@ -120,16 +123,22 @@ ${r(join(from, 'instructions.txt'))}
 ${r(join(from, 'reader.md'))}
 
 ## QA
-${r(join(from, 'qa.md'))}`, 16000);
+${r(join(from, 'qa.md'))}${over}`, 16000);
+    const got = tag(out, 'instructions').split(/\s+/).filter(Boolean).length;
+    if (got <= Number(words)) break;
+    over = `\n\nYour last rewrite was ${got} words. The limit is ${words} words: rewrite it again within the limit.`;
+    console.log(`capped: ${got} words, over the cap; asking again`);
+  }
   const next = tag(out, 'instructions');
+  if (next.split(/\s+/).filter(Boolean).length > Number(words)) throw new Error(`no rewrite within ${words} words after three tries`);
   if (!next) throw new Error(`no <instructions>:\n${out.slice(0, 500)}`);
   writeFileSync(join(capped, 'instructions.txt'), `${next}\n`);
   writeFileSync(join(capped, 'why.md'), `${tag(out, 'why')}\n`);
   console.log(`capped: ${next.split(/\s+/).filter(Boolean).length} words`);
-  await Promise.all([again, capped].map(async (dir) => {
+  await Promise.all([again, capped].filter((dir) => !existsSync(join(dir, 'visits-it.json'))).map(async (dir) => {
     for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
   }));
-  for (const dir of [again, capped]) { await judge(dir); console.log(`${dir}: ${pct(score(dir))}`); }
+  for (const dir of [again, capped]) { if (!existsSync(join(dir, 'qa.json'))) await judge(dir); console.log(`${dir}: ${pct(score(dir))}`); }
   process.exit(0);
 }
 if (roundsArg === 'rejudge') {

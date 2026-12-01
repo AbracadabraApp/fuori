@@ -1,0 +1,60 @@
+{"level":"info","event":"claude-usage","call":"creator-loop-genius","model":"claude-sonnet-5-5","inputTokens":8314,"outputTokens":2105,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+capped: 959 words
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":83,"outputTokens":1408,"cacheReadTokens":0,"cacheWriteTokens":4449,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":93,"outputTokens":2267,"cacheReadTokens":4449,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":85,"outputTokens":2638,"cacheReadTokens":4449,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":84,"outputTokens":3335,"cacheReadTokens":4449,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":83,"outputTokens":4025,"cacheReadTokens":4449,"cacheWriteTokens":0,"stop":"end_turn"}
+es-mx: 5 visits
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":58,"outputTokens":1633,"cacheReadTokens":0,"cacheWriteTokens":4443,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":79,"outputTokens":568,"cacheReadTokens":4443,"cacheWriteTokens":0,"stop":"end_turn"}
+firenze/trattoria-mario-nuova level 4: rewriting a short visit (1 of 3 turns; turn 1, answer 1 has no reply; turn 1, answer 2 has no reply)
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":79,"outputTokens":976,"cacheReadTokens":4443,"cacheWriteTokens":0,"stop":"end_turn"}
+firenze/trattoria-mario-nuova level 4: rewriting a short visit (1 of 3 turns; turn 1, answer 1 has no reply; turn 1, answer 2 has no reply)
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":73,"outputTokens":2319,"cacheReadTokens":4443,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":69,"outputTokens":3112,"cacheReadTokens":4443,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":72,"outputTokens":3893,"cacheReadTokens":4443,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":79,"outputTokens":3654,"cacheReadTokens":4443,"cacheWriteTokens":0,"stop":"end_turn"}
+it: 5 visits
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":83,"outputTokens":1949,"cacheReadTokens":0,"cacheWriteTokens":4302,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":84,"outputTokens":546,"cacheReadTokens":4302,"cacheWriteTokens":0,"stop":"end_turn"}
+san-cristobal-de-las-casas/templo-de-san-juan-chamula level 5: rewriting a short visit (1 of 3 turns; turn 1, answer 1 has no reply; turn 1, answer 2 has no reply; no wind-down)
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":93,"outputTokens":2150,"cacheReadTokens":4302,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":85,"outputTokens":3030,"cacheReadTokens":4302,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":84,"outputTokens":3733,"cacheReadTokens":4302,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":83,"outputTokens":4200,"cacheReadTokens":4302,"cacheWriteTokens":0,"stop":"end_turn"}
+es-mx: 5 visits
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":58,"outputTokens":1801,"cacheReadTokens":0,"cacheWriteTokens":4295,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":69,"outputTokens":1768,"cacheReadTokens":4295,"cacheWriteTokens":0,"stop":"end_turn"}
+torino/piazza-castello level 3: rewriting a short visit (turn 3, answer 1 has no reply; turn 3, answer 2 has no reply; no wind-down)
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":73,"outputTokens":2456,"cacheReadTokens":4295,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":79,"outputTokens":3366,"cacheReadTokens":4295,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":72,"outputTokens":3683,"cacheReadTokens":4295,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":69,"outputTokens":2794,"cacheReadTokens":4295,"cacheWriteTokens":0,"stop":"end_turn"}
+it: 5 visits
+{"level":"info","event":"claude-usage","call":"creator-loop-reader","model":"claude-sonnet-5-5","inputTokens":24844,"outputTokens":15025,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":25851,"outputTokens":17210,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+QA against the designer's goals: 10 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 7 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 8 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 8 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 9 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 10 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 10 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 9 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 9 of 10
+tests/experiments/results/creator-loop-20261130-1503/again-round-4: 89%
+{"level":"info","event":"claude-usage","call":"creator-loop-reader","model":"claude-sonnet-5-5","inputTokens":25655,"outputTokens":14727,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":26662,"outputTokens":16166,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+QA against the designer's goals: 14 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 4 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 5 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 10 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 10 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 10 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 10 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 9 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 8 of 10
+tests/experiments/results/creator-loop-20261130-1503/capped-round-4-500: 84%

@@ -1,0 +1,21 @@
+QA against the designer's goals: 10 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 7 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 8 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 8 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 9 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 10 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 10 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 9 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 9 of 10
+Missed:
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): length (6): "6 sentences, limit 5: Sí, son miles de años en una sola pared. Arriba hay una *gran águila*, el símbolo del país. Rivera pinta con la técnica del *fresco*. Pinta sobre la pared cuando la cal todavía está húmeda. Por eso el color se hace parte del muro. ¿Qué pasa si el pintor llega tarde y la cal ya está seca?"
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): language: "Los cantantes de antes fumaban y bebían"
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): answers: "No sé. Tú me dices, por favor."
+- Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5): personal (2): "¿Cómo va a recordar usted lo que vio en este templo?"
+- Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5): form: "Bueno, ya hablamos de velas, de huevos y de pox."
+- Isabella Galli, 61, botanica (Italy, level 1): place: "Bene, la salvia nel burro è un classico d'Italia."
+- Diego Quispe, 27, tranviere (Italy, level 3): length (7): "7 sentences, limit 6: Bella idea, le finestre alte sono difficili ma mi piacciono. A Torino i palazzi del centro hanno tanti dettagli nascosti. Allora, ho il caffè nel termos, perché al bar costa troppo. Qui a Torino il caffè è una cosa seria, c'è perfino il *bicerin*. Il bicerin è una bevanda calda con caffè, cioccolato e crema di latte. Ieri ho provato a farlo a casa, ma ho bruciato il cioccolato. Cosa devo mettere sopra, per fare un bicerin come si deve?"
+- Sergio Di Simo, 66, proprietario (Italy, level 2): length (7): "7 sentences, limit 5: Sì, *al banco*, come a casa mia. Costa meno, e il barista ti saluta per nome. Io lavoro qui da quarant'anni. Ogni cliente ha un caffè preferito. La signora Gina prende sempre un *caffè macchiato*. Il macchiato ha il caffè con un po' di latte. Perché la signora Gina chiede il macchiato?"
+- Ardit Hoxha, 44, cameriere (Italy, level 4): language: "Si racconta che da giovane abbia nascosto un barile di vino sotto il pavimento durante la guerra."
+- Ardit Hoxha, 44, cameriere (Italy, level 4): personal (2): "dimmi, che cosa mangi, la carbonara o la amatriciana?"

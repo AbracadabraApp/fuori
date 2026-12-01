@@ -1,0 +1,25 @@
+QA against the designer's goals: 14 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 4 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 5 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 10 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 10 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 10 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 10 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 9 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 8 of 10
+Missed:
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): length (6): "6 sentences, limit 4: Casi, pero hoy no hay pulpo. El pulpo viene en otra temporada. En Veracruz comemos pescado *a la veracruzana*. Lleva jitomate, aceitunas y alcaparras. Mi mamá lo hace los domingos. ¿Qué lleva el plato: pescado o carne?"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): language: "Con carne, mi mamá me regaña."
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): answers: "Lleva *pescado* fresco."
+- Lalo Hernández Vela, 47, pescador (Mexico, level 6): length (8): "8 sentences, limit 7: Pues sí, le atinó, la jaiba no ve bien y se mueve igual con el agua turbia. Yo pongo las trampas al amanecer y las levanto cuando el sol ya pega fuerte. Mire, aquí no se dice "buena pesca", se dice *que se dé*, y uno contesta "con permiso de Dios". Se lo dice uno a otro antes de soltar la lancha, y nadie sale sin oírlo. Mi lancha es de fibra de vidrio y le puse de nombre Doña Chela, por mi mamá. A la tripulación le pago por partes, y lo que sale se reparte parejo entre todos. A mediodía llegan los compradores del mercado y yo ya tengo el hielo listo. ¿Para qué cree que sirve más el hielo en el muelle, para el pescado o para el comprador?"
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): language: "Rivera pintó ahí la historia de México, desde los aztecas hasta hoy."
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): length (7): "7 sentences, limit 6: Qué buena idea, el bolero nació para llorar de amor. Agustín Lara escribió *Solamente una vez* en una noche de tristeza. Mire, aquí en la sala está el piano de Agustín Lara. Lo tocaba de noche, con un cigarro en la mano. Le decían *el Flaco de Oro*, por su voz y su talento. Yo limpio las teclas cada mañana, con mucho cuidado. ¿Por qué creen los visitantes que Lara tocaba de noche?"
+- Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5): answers: "Gracias, Mariano, me gustó mucho su templo. ¡Hasta pronto!"
+- Isabella Galli, 61, botanica (Italy, level 1): length (5): "5 sentences, limit 4: Sì, l'ulivo è vecchio e forte. Ecco, guarda: questa è la salvia. Qui, la salvia cresce vicino al muro. Il muro è caldo, e lei *sta bene*. Dove metto un'altra salvia: al sole o all'ombra?"
+- Isabella Galli, 61, botanica (Italy, level 1): language: "L'acqua è poca, e *non sprechiamo niente*."
+- Diego Quispe, 27, tranviere (Italy, level 3): length (7): "7 sentences, limit 6: Giusto, di sera la collina è piena di luci. A Torino si dice che i portici sono lunghi *diciotto chilometri*. Sì, *diciotto chilometri* di portici, così quando piove nessuno si bagna. Io non uso mai l'ombrello, cammino sempre sotto i portici. Sotto i portici ci sono anche i caffè storici della città. Ieri ho bevuto un *bicerin* con un amico pittore. Secondo te, che cosa c'è nel bicerin: caffè, cioccolato e crema di latte, o tè, miele e limone?"
+- Sergio Di Simo, 66, proprietario (Italy, level 2): length (6): "6 sentences, limit 5: Bravo, un vero italiano, perché l'espresso si beve subito, caldo. Ora ti dico una cosa: al banco il caffè costa poco. Se ti siedi al tavolo, il prezzo è più alto. Per questo i miei clienti stanno quasi sempre *al banco*. Ogni mattina leggono il giornale e parlano con me. Perché il banco costa meno del tavolo, secondo te?"
+- Sergio Di Simo, 66, proprietario (Italy, level 2): language: "Qui il caffè piccolo e forte si chiama *espresso*: lo bevi al banco, in piedi, in due minuti."
+- Sergio Di Simo, 66, proprietario (Italy, level 2): form: "Se vuoi un caffè lungo, dici *un caffè lungo, per favore*."
+- Ardit Hoxha, 44, cameriere (Italy, level 4): language: "Credo che lo preferiscano fritto, croccante e caldo."
