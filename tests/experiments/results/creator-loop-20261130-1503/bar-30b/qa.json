@@ -1,0 +1,594 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 3,
+     "quote": "3 sentences, limit 4: Sí, es un *huachinango* grande. Salgo al mar muy temprano. ¿A qué hora sale un *pescador*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "¡Buenos días! Soy Lalo, soy *pescador*. Hoy hay pescado fresco. ¿Qué *pescado* ves aquí?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "¿Vienes *mañana* al muelle?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "¿Cuántos *kilos* quieres?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Vendo el pescado aquí, en el muelle, a la gente del puerto."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí en Boca del Río comemos *pescado a la veracruzana*."
+    },
+    {
+     "goal": "where",
+     "met": false,
+     "count": 0,
+     "quote": "Hoy hay pescado fresco. ¿Qué *pescado* ves aquí?"
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "¿Dónde está la *lancha* de Lalo?"
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Lleva tomate y chile."
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 3,
+     "quote": "3 sentences, limit 7: Pescamos *huachinango*, sierra y unos cuantos robalos, todo fresquecito. Aquí en Boca del Río el pescado se vende *directo del muelle* a los restaurantes de la orilla. Mi favorito para cocinar es el pescado a la veracruzana, con jitomate, aceitunas y alcaparras."
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "¡Buenas! Soy Lalo, y llevo treinta años *pescando en este muelle*. Hoy salimos a las cuatro de la mañana y ya volvimos con la lancha llena."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Vuelva mañana temprano, cuando llegue la lancha, y le enseño a escoger un buen pescado."
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "Vuelva mañana temprano, cuando llegue la lancha, y le enseño a escoger un buen pescado."
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Mi compadre toca la jarana y *canta La Bamba* cuando hay cerveza fría."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Mi lancha se llama *La Jarocha*, como las mujeres de Veracruz, que son bien bravas."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "¡Buenas! Soy Lalo, y llevo treinta años *pescando en este muelle*."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Se le mira el ojo: si está *claro y brillante*, el pescado es de hoy."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Lleva *chile güero*, ajo, cebolla y un poquito de laurel, y se cuece despacito."
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 5: Me alegra. Aquí hay *murales muy grandes*. Los murales son de *Diego Rivera*. Cuentan la historia de México. ¿Qué pinturas ves en la pared?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Los murales son de *Diego Rivera*. Cuentan la historia de México. ¿Qué pinturas ves en la pared?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿Qué pinturas ves en la pared?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "¿Qué quieres buscar en un mercado?"
+    },
+    {
+     "goal": "place",
+     "met": false,
+     "count": 0,
+     "quote": "¿Qué comida típica de México conoces?"
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Los murales son de *Diego Rivera*. Cuentan la historia de México."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Trabajo en el Palacio Nacional, en el Centro Histórico."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Casi. A veces uso *un pincel pequeño*."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Conozco los tamales y el mole."
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 6: ¡Qué bonita! *Solamente una vez* es famosísima en todo el mundo. Agustín Lara escribió *Veracruz* y *Granada*. El bolero es la música del *corazón*. ¿Cómo se llama el *instrumento* que él tocaba?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Entonces cantaré *mi favorita*, con todo el corazón."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "¿Vienes al *concierto*?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "¿Cuál bolero quieres que *cante primero*?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Los domingos hay música en el *malecón*."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí en Veracruz, la gente baila *el danzón* y escucha boleros."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "¡Bienvenido a la *Casa Museo Agustín Lara*! Yo soy Lorena, canto boleros aquí en Boca del Río."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Casi, pero él tocaba *el piano*, y muy bonito."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Con *un café lechero*, ¿verdad?"
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 7: Así es, cada *color de vela* lleva un mensaje distinto para los santos. La gente reza en tzotzil y en español, y los rezos suenan como un canto continuo. Una familia sentada en el suelo sostiene un *huevo* sobre el cuerpo de un niño. ¿Para qué piensas que usan un huevo en una limpia?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "La gente reza en tzotzil y en español, y los rezos suenan como un canto continuo. Una familia sentada en el suelo sostiene un *huevo* sobre el cuerpo de un niño. ¿Para qué piensas que usan un huevo en una limpia?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿Para qué piensas que usan un huevo en una limpia?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "¿Qué te gustaría saber más sobre la vida en nuestro pueblo?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "En febrero celebramos el *Carnaval*, con tres días de baile, música y banderas."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Los santos aquí llevan espejos en el pecho y ropa de lana hecha a mano."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Bienvenido al templo de San Juan Chamula, yo soy Mariano, el *mayordomo*."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Mi trabajo es cuidar las *fiestas* y organizar a los cargueros del pueblo."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Quizás el huevo absorbe la enfermedad o la mala energía del niño."
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 3,
+     "quote": "3 sentences, limit 4: Sì, qui ci sono *tante piante*. Guarda, questa è una *pianta* di limone. Di che colore è il limone?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Guarda, questa è una *pianta* di limone. Di che colore è il limone?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Dove ti siedi, sotto un albero o vicino ai fiori?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "Dove ti siedi, sotto un albero o vicino ai fiori?"
+    },
+    {
+     "goal": "place",
+     "met": false,
+     "count": 0,
+     "quote": "Bravissimo, l'*olio* d'oliva è il cuore della cucina italiana."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Ecco il basilico, l'erba della *pizza*!"
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Buongiorno! Sono Isabella, la *botanica*. Questo è l'Orto Botanico."
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "Di che colore è il limone?"
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Che bello!"
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 6: Va bene, la più famosa è il *tram numero 15*, quello verde e arancione. Dal mio tram vedo il *Palazzo Reale*, qui dietro la piazza. I Savoia hanno governato da qui per secoli. Che cosa pensi che facessero i re in questo palazzo?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Che cosa pensi che facessero i re in questo palazzo?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": "Sai che cosa è il *bicerin*?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "Con che cosa si accompagna di solito *un aperitivo*?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Il sabato pomeriggio la gente va al *mercato di Porta Palazzo*."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "È una bevanda calda con *caffè, cioccolato e crema di latte*, tipica di Torino."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Siamo in Piazza Castello, il centro della città."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Qui a Torino il caffè è una cosa seria."
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "No, non so che cosa sia."
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 3,
+     "quote": "3 sentences, limit 7: Bravo, è proprio il libro che *racconta la Basilicata* di una volta, e la gente di qui lo ama ancora. Vedi quella pila vicino alla cassa? Sono libri sui Sassi, con le foto delle case scavate nella roccia. Come immagini la vita in una casa così, senza finestre sulla strada?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Benvenuti nella mia libreria, qui a Matera: vendiamo libri, ma anche tante storie dei Sassi. Sulla mia scrivania ho un romanzo di Carlo Levi: quale libro del Sud conosci tu?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "Prima di salutarci, vuoi un consiglio di lettura o preferisci guardare in giro da solo?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "Che tipo di evento ti piacerebbe vedere in una libreria come questa?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Nel 1993 i Sassi sono diventati Patrimonio dell'Umanità UNESCO, e da allora tutto è cambiato."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "A Matera abbiamo anche il pane famoso, quello con la crosta dura e la mollica gialla."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Benvenuti nella mia libreria, qui a Matera: vendiamo libri, ma anche tante storie dei Sassi."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "I bambini di qui crescono tra le grotte e le chiese rupestri, e tanti vengono a cercare fumetti e libri illustrati."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Immagino che dentro fosse buio, umido e molto affollato."
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 3,
+     "quote": "3 sentences, limit 5: Dici solo *un caffè, per favore*, e arriva subito. Qui nel Centro Storico la mattina tutti prendono *cappuccino e cornetto*. Dopo pranzo il cappuccino non si beve mai."
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Ecco il cornetto: è caldo, con la *marmellata* dentro. Il mio è il più buono del quartiere."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Torna presto, ti preparo il caffè migliore!"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "Torna presto, ti preparo il caffè migliore!"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "A mezzogiorno il bar si riempie: arrivano gli *impiegati* del centro."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Alle sei c'è l'*aperitivo*: un bicchiere di vino o uno spritz."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Buongiorno! Questo è il mio bar, il *Caffè Di Simo*."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Dici solo *un caffè, per favore*, e arriva subito."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Cosa c'è nello spritz?"
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 7: Quasi! La carbonara va forte, ma qui il *re* è un altro piatto. I romani amano la pasta con il *guanciale*, non con la pancetta. Il guanciale viene dalla guancia del maiale, è più saporito. Che pasta si usa di solito per la carbonara?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "I romani amano la pasta con il *guanciale*, non con la pancetta. Il guanciale viene dalla guancia del maiale, è più saporito. Che pasta si usa di solito per la carbonara?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Che pasta si usa di solito per la carbonara?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "Di cosa parlano di solito i romani durante la cena?"
+    },
+    {
+     "goal": "place",
+     "met": false,
+     "count": 0,
+     "quote": "Dopo il pranzo i romani non bevono il *cappuccino*, è una regola."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Il sabato sera la trattoria si riempie di *famiglie* e di amici."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Benvenuti da Mario, io sono Ardit, il *cameriere*. Qui a San Lorenzo la trattoria è sempre piena a pranzo."
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "Secondo te, cosa dà quel colore giallo alla salsa?"
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Sono le uova, soprattutto i tuorli."
+    }
+   ]
+  }
+ ]
+}

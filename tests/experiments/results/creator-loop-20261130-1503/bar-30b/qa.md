@@ -1,0 +1,27 @@
+QA against the designer's goals: 16 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 10 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 4 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 9 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 7 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 10 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 9 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 7 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 8 of 10
+Missed:
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): language: "¡Buenos días! Soy Lalo, soy *pescador*. Hoy hay pescado fresco. ¿Qué *pescado* ves aquí?"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): where: "Hoy hay pescado fresco. ¿Qué *pescado* ves aquí?"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): form: "¿Dónde está la *lancha* de Lalo?"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 6): language: "¡Buenas! Soy Lalo, y llevo treinta años *pescando en este muelle*. Hoy salimos a las cuatro de la mañana y ya volvimos con la lancha llena."
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): place: "¿Qué comida típica de México conoces?"
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): language: "Entonces cantaré *mi favorita*, con todo el corazón."
+- Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5): language: "La gente reza en tzotzil y en español, y los rezos suenan como un canto continuo. Una familia sentada en el suelo sostiene un *huevo* sobre el cuerpo de un niño. ¿Para qué piensas que usan un huevo en una limpia?"
+- Isabella Galli, 61, botanica (Italy, level 1): place: "Bravissimo, l'*olio* d'oliva è il cuore della cucina italiana."
+- Isabella Galli, 61, botanica (Italy, level 1): form: "Di che colore è il limone?"
+- Isabella Galli, 61, botanica (Italy, level 1): answers: "Che bello!"
+- Diego Quispe, 27, tranviere (Italy, level 3): language: "Che cosa pensi che facessero i re in questo palazzo?"
+- Diego Quispe, 27, tranviere (Italy, level 3): answers: "No, non so che cosa sia."
+- Beatrice Loperfido, 36, libraia (Italy, level 6): language: "Benvenuti nella mia libreria, qui a Matera: vendiamo libri, ma anche tante storie dei Sassi. Sulla mia scrivania ho un romanzo di Carlo Levi: quale libro del Sud conosci tu?"
+- Beatrice Loperfido, 36, libraia (Italy, level 6): personal (3): "Che tipo di evento ti piacerebbe vedere in una libreria come questa?"
+- Ardit Hoxha, 44, cameriere (Italy, level 4): place: "Dopo il pranzo i romani non bevono il *cappuccino*, è una regola."
+- Ardit Hoxha, 44, cameriere (Italy, level 4): form: "Secondo te, cosa dà quel colore giallo alla salsa?"

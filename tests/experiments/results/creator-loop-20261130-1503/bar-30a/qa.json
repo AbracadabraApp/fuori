@@ -1,0 +1,535 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 4: ¡Buena elección! El *huachinango* es rojo y muy rico. Yo salgo a pescar muy *temprano*. Salgo a las *cuatro* de la mañana. ¿A qué hora crees que llegan los *pescadores*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "¡Buena elección! El *huachinango* es rojo y muy rico."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿A qué hora crees que llegan los *pescadores*?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "¿Qué *pescado* quieres ver?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Mi barca se llama *La Gaviota*."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí en Veracruz comemos *pescado a la veracruzana*."
+    },
+    {
+     "goal": "where",
+     "met": false,
+     "count": 0,
+     "quote": "Aquí en Veracruz comemos *pescado a la veracruzana*."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "¡Ándale! Ya sabes cómo se come aquí, *como jarocho*."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Con plátano frito y tortillas."
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Sí, usamos *pinceles muy pequeños*, y también algodón. Todo es despacio, porque cada detalle importa. Diego Rivera pintó estos murales con *fresco*. Pintaba sobre la pared mojada, y el color se quedaba para siempre. El mural más famoso aquí cuenta la historia de México. ¿Qué *personaje* buscas tú primero en la pared?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Diego Rivera pintó estos murales con *fresco*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿Qué *parte* del mural crees que es más difícil de cuidar?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 4,
+     "quote": "¿Cómo *cuidas* tú algo muy viejo y muy delicado?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Cada mañana reviso la pared con una *luz especial*."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Rivera pintaba a los campesinos y a los obreros con mucho respeto."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Trabajo en el Palacio Nacional, en el Centro Histórico."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Me gusta mucho explicar el trabajo con palabras simples."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "¿Un pincel muy pequeño?"
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 6: ¡Qué *elegante*! Es la canción más famosa del maestro. La cantan en todo el mundo, pero aquí suena distinta. Un bolero se canta *con el alma*. Aquí en el museo está el *piano* de Agustín Lara. Él tocaba de noche, con una luz muy suave. ¿Cómo suena un *piano* tan antiguo, crees?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "¡Exacto! Un bolero es *bonito y triste* a la vez."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "¿Vienes a escucharme otra vez?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 5,
+     "quote": "¿Con qué *instrumento* te gustaría acompañar un bolero?"
+    },
+    {
+     "goal": "place",
+     "met": false,
+     "count": 0,
+     "quote": "A Pedro Infante lo llamaban *El Ídolo de Guamúchil*."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Veracruz es puerto de música: bolero, danzón y *son jarocho*."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "¡Bienvenido a la *Casa Museo Agustín Lara*!"
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Con gusto, *te recomiendo* la más romántica."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Prefiero una historia sobre *el mar* de Veracruz."
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 7: Casi todo bien: se sientan, rezan y encienden velas de colores, cada color con su razón. Usted aprende rápido; eso me gusta en un visitante. Las velas se *ordenan por color*: blancas, negras, verdes, amarillas, cada una con su petición. Una familia prende filas de velas en el piso y reza en voz baja, en tsotsil. ¿Cuál *color de vela* cree que se usa para pedir salud?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Los chamulas vestimos de *lana negra*, y los cargos del pueblo llevan listones de colores."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "¿Regresará usted para ver la *fiesta* de San Juan?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "¿Regresará usted para ver la *fiesta* de San Juan?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "En la iglesia no se permite tomar *fotografías*; es una regla muy seria."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Las velas se *ordenan por color*: blancas, negras, verdes, amarillas, cada una con su petición."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Soy Mariano, *mayordomo* del Templo de San Juan Chamula."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Así es: cumplir el *cargo* te da respeto y lugar entre los mayores."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Imagino que sacrifican un borrego y lo comen en comunidad."
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Sì, *l'albero* è molto vecchio! Ha più di cento anni. Io *curo* le piante ogni mattina. Do loro l'acqua e un po' di terra buona. Che cosa mangia una pianta?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Sì, *l'albero* è molto vecchio!"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Che cosa mangia una pianta?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "Dove metti le mani, vicino ai fiori?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Là c'è *la serra*. Fa caldo dentro."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "In Italia lo mettiamo nella pasta."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Sono botanica, qui all'Orto Botanico."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Di che colore è un limone?"
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Il limone è giallo."
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 6: Per me è il *quindici*, perché passa lungo il Po. Dal finestrino vedi l'acqua e le colline, è come un *quadro*. Alla mattina io comincio presto, alle *cinque e mezza*. Prima di tutto controllo il tram nel *deposito*, poi saluto i colleghi. Secondo te, cosa beve un tranviere come me per *svegliarsi*?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Ogni anno a gennaio c'è una grande festa di *luci* in città."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "Ci vediamo alla *prossima* corsa?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "Che cosa ti sembra più *bello* da disegnare in una piazza?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Il mio tram parte da *Piazza Castello*, proprio davanti a Palazzo Madama."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Qui a Torino, il *vermouth* è nato proprio nella nostra città."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Ciao, io sono Diego e faccio il *tranviere* qui a Torino."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Hai un occhio da *artista*! La gente racconta tante storie."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Forse un bicerin, è di Torino."
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 7: Hai ragione, qui il tempo scorre piano e le storie *si tramandano* di casa in casa. Levi fu mandato qui al *confino*, cioè in esilio, perché era contro il fascismo. In realtà era anche pittore e medico, e nel libro si sente lo sguardo di chi osserva con calma. Ai Sassi, nelle grotte, molte famiglie vivevano ancora con gli animali, e lui lo descrisse senza giudicare. Come si racconta, secondo te, un posto difficile *senza giudicarlo*?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Quando consiglio un libro a qualcuno, cerco sempre di capire prima *che cosa gli manca*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "Vuoi che ti tenga da parte *un libro* per quella sera?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "Se dovessi scrivere tu un cartoncino per un libro, che *frase* ci metteresti?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Qui scrivono molti poeti, forse perché i paesaggi di Matera *invitano al silenzio*."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Poi, nel 1993, sono diventati Patrimonio dell'Umanità UNESCO, e nel 2019 Matera è stata *Capitale europea della cultura*."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Buongiorno, benvenuto nella mia libreria, qui a *Matera*."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Ecco perché non ho una classifica dei più venduti in vetrina: preferisco un cartoncino scritto a mano."
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Porterei una pagina sul paesaggio, perché si può quasi vedere mentre la si ascolta."
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 5: Esatto, il *cappuccino* è il rito del mattino. Ma dopo mezzogiorno, per noi, è quasi un'offesa! Con il cappuccino arriva sempre qualcosa di dolce. Questa è una *brioche* appena sfornata, ancora calda. Qui in Italia, con che cosa si riempie la brioche?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Bravo, la *crema pasticcera*, fatta in casa."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Di che cosa parlano di solito, al bar?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "Quanto costa un caffè al banco, secondo te?"
+    },
+    {
+     "goal": "place",
+     "met": false,
+     "count": 0,
+     "quote": "Che cosa si beve di solito la mattina in Italia?"
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Qui il caffè si prende *al banco*, in piedi, come da tradizione."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Buongiorno, benvenuto al Caffè Di Simo!"
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "Non c'è problema! Si dice *barista*."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Si beve il cappuccino."
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 7: Bene, *un antipasto* misto arriva subito. Ma attento, qui le porzioni non scherzano. I primi sono una cosa seria a Roma: *carbonara, amatriciana, gricia e cacio e pepe*. Sono quattro piatti, e ogni romano giura che il suo è quello giusto. Secondo te, quale di questi *ha la salsa più semplice*?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Ma ha anche una storia dura, perché nel 1943 fu *bombardato* durante la guerra."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Come *immagini* un piatto che salta in bocca?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "Quale *dolce* ti sembra più adatto dopo una cena così?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Qui a San Lorenzo, di sera, il locale si riempie in fretta, e il primo che arriva ha il tavolo migliore."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "I primi sono una cosa seria a Roma: *carbonara, amatriciana, gricia e cacio e pepe*."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Buonasera, io sono Ardit, il cameriere della *Trattoria Mario*."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Qualcuno la chiama la nonna della carbonara."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Serve per fare la scarpetta nel sugo."
+    }
+   ]
+  }
+ ]
+}

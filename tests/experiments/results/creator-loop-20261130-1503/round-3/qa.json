@@ -1,0 +1,594 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Sí, el huachinango es rojo y grande. Aquí lo comemos con ajo y chile. Aquí en Veracruz, el pescado del día es *fresco*. Mi pescado nunca es de ayer. ¿Cuál es mejor, pescado *fresco* o pescado congelado?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Yo salgo al mar a las cuatro de la mañana."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿Cuál es mejor, pescado *fresco* o pescado congelado?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "¿Dónde se come mejor, en un restaurante o en una casa?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí en Veracruz, el pescado del día es *fresco*."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí cerca hay un plato famoso: el *pescado a la veracruzana*."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Soy Lalo, pescador del *muelle de Boca del Río*."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Mi pescado nunca es de ayer."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Veo huachinango."
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Pues sí, a esa hora el agua está quieta y solo se oyen las gaviotas, ¡se *la llevan tranquila*! Pero el silencio no llena la hielera, y por eso también me emociona el primer pescado. Bueno, lo que sí le digo es que aquí no se pesca en cualquier lancha. Mi lancha es chica, de fibra de vidrio, con motor fuera de borda, y la saco al amanecer. En Veracruz se come mucho el huachinango a la veracruzana, con tomate, aceitunas y alcaparras. A mí me gusta más asado, nomás con limón y sal, porque así se *siente el sabor del mar*. ¿Cuál cree que gusta más a los turistas, el huachinango a la veracruzana o el pescado asado?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Mi lancha es chica, de fibra de vidrio, con motor fuera de borda, y la saco al amanecer."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿Qué cree que hago yo en un día de norte, además de remendar redes?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "¿Qué le parece más importante al escoger un pescado, los ojos o las agallas?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Oiga, fíjese que el mar aquí en el Golfo cambia mucho con los nortes."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "En Veracruz se come mucho el huachinango a la veracruzana, con tomate, aceitunas y alcaparras."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "yo estoy aquí en el *muelle de pescadores* de Boca del Río desde las cuatro de la mañana."
+    },
+    {
+     "goal": "form",
+     "met": false,
+     "count": 0,
+     "quote": "¿cómo se despide uno de un pescador?"
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Yo creo que juega dominó con sus compañeros."
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 8,
+     "quote": "8 sentences, limit 5: Sí, la pintura, pero también la pared que la sostiene. Con un pincel y poca agua quito el polvo de muchos años. Rivera pinta *al fresco*, sobre la pared húmeda. Por eso el color y el muro son una sola cosa. El mural grande de Rivera está en la escalera del palacio. Se llama *la historia de México*, y cuenta muchos siglos. Hay pueblos antiguos, soldados, campesinos y gente famosa. ¿Qué cuenta un mural: la historia de pocos o de todo un pueblo?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Hoy limpio una parte muy pequeña de la pared con un pincel suave."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿Qué cuida una restauradora: la pared o la pintura?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "¿Por qué usa Rivera colores de tierra: por el pueblo o por el calor?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "El mural grande de Rivera está en la escalera del palacio."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Se llama *la historia de México*, y cuenta muchos siglos."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Estoy en el *Palacio Nacional*, en el Centro Histórico."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "No tengo prisa, porque este mural tiene cien años."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Cuida la pintura, con mucha paciencia."
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Ay, qué buen gusto, ese piano es un tesoro. Dicen que el maestro tocaba aquí cuando buscaba una melodía nueva. Agustín Lara escribió canciones muy famosas, como *Solamente una vez*. Esa canción habla de un amor que llega una sola vez en la vida. Yo la canto despacio, con la mano en el corazón. Cuando la canto, la gente cierra los ojos. ¿Por qué cree que cierran los ojos?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Agustín Lara escribió canciones muy famosas, como *Solamente una vez*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": "Aquí todo huele a nostalgia, ¿verdad?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "¿Qué prefiere para escuchar boleros: la noche o la tarde?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Boca del Río está junto al mar, y el maestro Lara amaba el puerto de Veracruz."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "El bolero es lento y habla del amor, de los celos y de la nostalgia."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Bienvenido a la *Casa Museo Agustín Lara*, aquí en Boca del Río."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Yo siempre digo: *con calma*, que el amor no tiene prisa."
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Abren las ventanas porque les gusta su voz."
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 9,
+     "quote": "9 sentences, limit 7: Así es: cada vela lleva una petición, por la salud, por la cosecha o por un hijo. El color también importa, y *eso lo cuido yo*. Las velas blancas son para pedir, y las negras son para quitar un mal. Aquí las ponen siempre en filas, una por cada persona de la familia. Ahora le cuento otra cosa que solo se ve aquí: junto a las velas, muchas familias traen un huevo y un pollo vivo. El curandero pasa el huevo por el cuerpo del enfermo para sacar la enfermedad. Y con el pollo hace una ofrenda, porque la sangre es una forma de *dar las gracias* al santo. Los turistas se asustan, pero para nosotros es tan normal como rezar. Entonces, ¿qué cree que pide una familia cuando trae un pollo, salud o buena cosecha?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí no hay bancas, como ve, y el piso está cubierto de ramas de pino y de cientos de velas encendidas."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "¿Por qué cree que la gente toma refresco y no agua dentro del templo?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": "¿Qué cree que hace un visitante cuando alguien le quita el teléfono, se enoja o se ríe?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Hay algo más que huele aquí: el copal, que se quema todo el día en unos braseros de barro."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "El curandero pasa el huevo por el cuerpo del enfermo para sacar la enfermedad."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Buenas tardes, bienvenido al *templo de San Juan Chamula*."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Aquí no se pueden sacar fotos, ni una, porque los santos no quieren que los miren por una pantalla."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Yo diría que piden salud para un enfermo."
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 4: Sì, i fiori sono belli, ma sono delicati. Io li guardo ogni mattina. Nel giardino abbiamo tante piante da molti paesi. Per curarle, ci vuole *pazienza*. Una pianta cresce piano, non in fretta. Che cosa serve di più a una pianta: acqua o sole?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Oggi curo le piante piccole: le acqua con calma."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Che cosa serve di più a una pianta: acqua o sole?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "Dove vai prima: tra gli alberi o tra i fiori?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Nel giardino abbiamo tante piante da molti paesi."
+    },
+    {
+     "goal": "culture",
+     "met": false,
+     "count": 0,
+     "quote": "Una pianta cresce piano, non in fretta."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Buongiorno, sono Isabella, e questo è l'*Orto Botanico*."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Per curarle, ci vuole *pazienza*."
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Vedo i fiori."
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Bravo, anche per me è la scelta giusta! Il castello al centro della piazza ha una storia molto lunga. A Torino i tram sono una tradizione, e il mio è un vecchio tram verde. Il suo numero è il *quindici*, e passa in tutto il centro. Il sedile di legno fa un rumore dolce, e io amo quel rumore. Per me guidare il tram è come fare un piccolo viaggio ogni giorno. Perché la gente ama tanto i tram vecchi, secondo te?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Prima ho fatto un disegno del Palazzo Madama con i colori caldi."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Perché la gente ama tanto i tram vecchi, secondo te?"
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "Quale preferisci per il bicerin: un bicchiere piccolo o una tazza grande?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Dopo il lavoro mi piace camminare sotto i portici di Torino."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "A Torino il caffè è famoso, e il mio preferito è il *bicerin*."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Qui è *Piazza Castello*, in centro a Torino, e io sono Diego, il tranviere."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Per me guidare il tram è come fare un piccolo viaggio ogni giorno."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Un bicchiere piccolo."
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Bella scelta, perché il Cristo si è fermato a Eboli di Carlo Levi racconta proprio quella vita. Levi fu mandato qui al confino negli anni Trenta, e quello che scrisse sulle grotte e sulla povertà fece scandalo in tutta Italia. Tornando al lavoro, ti dico una cosa: nel nostro dialetto, quando uno legge troppo, dicono che *si mangia i libri*. A me lo dicevano da bambina, e non l'ho mai preso come un'offesa. Intanto sto mettendo da parte un libro per un cliente che passa a ritirarlo a mezzogiorno. Qui in libreria i clienti fedeli hanno una mensola tutta loro, con il nome scritto a matita sul dorso. Secondo te, perché a una persona piace tanto avere una mensola con il suo nome?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Qui in libreria i clienti fedeli hanno una mensola tutta loro, con il nome scritto a matita sul dorso."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Cosa pensi che facesse quella cartolina dentro un libro?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "cosa ti incuriosisce di più, di queste tre cose?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Una volta ho trovato dentro un libro una cartolina dei Sassi del 1960, con scritto soltanto *mi manchi*."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Levi fu mandato qui al confino negli anni Trenta, e quello che scrisse sulle grotte e sulla povertà fece scandalo in tutta Italia."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "questa è la *Libreria Matera*, e sto proprio sistemando i libri nuovi sul banco."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Ti do del tu, qui in libreria siamo tutti un po' di famiglia."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Forse chi l'ha scritta non l'ha mai spedita, e l'ha nascosta lì."
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 8,
+     "quote": "8 sentences, limit 5: Perché è veloce e costa meno. Al tavolo il prezzo è più alto. Il bancone è il posto dei clienti di ogni giorno. La mattina molta gente prende *un caffè*, e basta. Qui non diciamo \"espresso\": diciamo solo \"un caffè\". Il caffè è piccolo, forte e caldo. Il cappuccino invece è per la colazione, mai dopo pranzo. Perché, secondo te, non si beve dopo pranzo?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Il segreto è anche l'acqua, e l'acqua qui è buona."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": "Allora, ci vediamo domani?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "Allora, ci vediamo domani?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "Qui il caffè si beve in piedi, al bancone: è la tradizione."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Il cappuccino invece è per la colazione, mai dopo pranzo."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Benvenuto al *Caffè Di Simo*, nel centro storico."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Qui li chiamiamo *cornetti*, non croissant."
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Che bel bar!"
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Scelta giusta, la carbonara non aspetta mai, si mangia subito, calda. Se si raffredda, le uova diventano troppo dure e il cuoco mi guarda male. Il cuoco ha già messo la pasta in acqua, quindi *ci vuole poco* e arrivano i piatti. A San Lorenzo, un quartiere vicino all'università, i clienti sono quasi tutti studenti e professori. Gli studenti ordinano sempre il mezzo litro di vino della casa e lo dividono in quattro. Io dico loro che a Roma si ordina il vino della casa con un'espressione precisa, ma non la dico mai a voce alta. Secondo te, perché un quartiere universitario ha sempre trattorie così piene?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": "Il cuoco ha già messo la pasta in acqua, quindi *ci vuole poco* e arrivano i piatti."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": "Adesso la porto o ti saluto prima?"
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": "Per te, dopo un pasto così, cosa è meglio, un caffè o un amaro?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": "A San Lorenzo, un quartiere vicino all'università, i clienti sono quasi tutti studenti e professori."
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": "Il nostro piatto più famoso è la *carbonara*: uova, guanciale, pecorino e pepe, niente panna."
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": "Benvenuto a *Trattoria Mario*, siamo a San Lorenzo, qui a Roma."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": "Se qualcuno chiede la panna, io faccio finta di non sentire."
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": "Perché gli studenti non hanno molti soldi e qui si mangia bene."
+    }
+   ]
+  }
+ ]
+}
