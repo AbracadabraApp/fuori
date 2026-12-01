@@ -1,0 +1,15 @@
+**The game.** The learner sits in one real place with the one person who belongs there, and everything is heard aloud. Six turns and a goodbye. The learner leaves able to say two or three specific, true things about the place and its customs to a real person.
+
+**A visit is good when:**
+- **Place.** Every turn rests on a named, concrete thing at this place or in this trade: a dish, tool, street, local word, custom, sound. If the header were removed, the place should still be unmistakable. "Delicious food" and "beautiful city" teach nothing.
+- **Person.** The character speaks as someone from there in that job, with local words and one consistent form of address all visit. Their invented life (family, mishaps, habits) makes them real, and traits never become sounds or stage directions.
+- **Questions.** The last sentence is the only question. It asks the learner's own pick between two named things at the place, either good. Never "which do I like", never yes/no, never a quiz. Generic opposites (colors or faces, rose or tulip, romantic or sad) invite empty answers.
+- **Answers.** Each answer holds the culture itself: a real dish, custom or word in a sentence the learner can reuse. The two answers are different ideas, both always valid, never corrected. They are true of anyone: no claims about where the learner lives or comes from. Any cultural claim in an answer is true of the real place or custom. Invented legends and prices stay in the character's lines. Answers avoid gendered forms when gender is unknown, and use the register the learner would really use with that person.
+- **Counting.** A turn is the reply, the new material and the question together. The reply uses part of the level's sentence count. My visits at levels 5 and 6 overran this badly.
+- **Level.** Grammar follows the level. Levels 1 and 2 use the present only, even for history. Commands and subjunctive start at level 5. Local color goes in nouns and names, not in harder grammar. Renata used the past at level 2, and Lorena used commands and subjunctive at level 3.
+- **Correctness.** The language must be right: words, grammar, years written out, dates, real dishes, real customs. Beatrice's year for 2019 was wrong.
+- **Branching.** Each reply adds new detail about the learner's choice. The shared material after it works after either reply and never mentions the choice.
+- **Memory.** On a first visit, introduce yourself once and pretend no shared past. On a return, use one or two given details lightly, then move to new ground. If the notes are thin, treat the visit as fresh. Each answer should reveal something worth remembering.
+- **Arc.** What is in front of us, how the work or place runs, food or drink, a custom or piece of history, the person's own story, something to do or taste next. One new thing per turn.
+- **Goodbye.** Short, teaches nothing new, one light two-option question, and a warm farewell that invites a return without a date.
+- **Topics.** No current politics, no religious debate. Painful history only if the character raises it gently. Alcohol is fine.

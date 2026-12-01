@@ -1,0 +1,358 @@
+{
+ "visits": [
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: Qué bien, aquí hay *historia* en cada pared. En el mural hay *el mercado de Tlatelolco*. Hay mucha gente con frutas, flores y cerámica. Mi parte favorita es *la comida*. Veo maíz, cacao y chiles en las canastas. ¿Qué quieres probar después: *un chocolate caliente* o *un elote*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Rivera usó la técnica del *fresco*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 6: Es muy elegante, ¿verdad? *Ahí compuso* muchas de sus canciones. Agustín Lara escribió *Veracruz* y también *Solamente una vez*. Los turistas llegan y *me piden* siempre *Granada*. Yo canto aquí, en la sala, con el piano al lado. A veces cierro los ojos y casi lo escucho. Hoy puedo cantarle *Granada* o *Solamente una vez*, ¿cuál prefiere?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Sí, las velas dan una luz muy bonita, y en este templo hay cientos de ellas. Cada color de vela tiene su significado, y la gente lo sabe bien. La vela blanca es para pedir salud o para agradecer. La vela negra se usa para quitar un mal o una envidia. Antes de entrar, muchas familias compran sus velas aquí afuera, en la plaza. Cuando alguien enciende una vela, la pone en el piso y reza en tzotzil. ¿Qué prefiere, que le cuente de las velas de colores o de los santos del templo?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Bene, il basilico è *buonissimo* per il pesto! Io lavoro qui *ogni giorno*. La mattina io *annaffio le piante*. Il lavoro è bello, ma ci vuole pazienza. Preferisci l'annaffiatoio o il sécateur?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Da bambina io *aiutavo* lei ogni domenica."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Ottima scelta, la nostra carbonara si fa solo con *guanciale, uova e pecorino*, senza panna. Il mio lavoro comincia presto, perché Mario vuole tutto pronto prima delle sette. Io *apparecchio i tavoli* con le tovaglie a quadretti e il pane fresco. La sera, quando arrivano gli studenti della Sapienza, il locale diventa una festa. Alcuni clienti vengono qui da vent'anni e ordinano sempre lo stesso piatto. Voi volete il vino della casa, *rosso* o *bianco*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "il giovedì si mangia *il gnocchi*, il venerdì il pesce e il sabato la trippa."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Scelta giusta, perché Levi racconta il confino ad Aliano, un paese a un'ora da qui, e ci mette dentro tutta la vita dei contadini lucani. Dietro al banco dell'ingresso c'è la mia scrivania, e il lunedì mattina è lì che comincia tutto. Arrivano le scatole dei corrieri, io le apro con il taglierino e ogni volta mi sembra Natale. Poi guardo cosa è finito e riordino gli scaffali per argomento, perché i clienti chiedono sempre prima la storia locale. Il sabato, invece, tengo aperto fino alle otto, perché dopo cena il centro si riempie di passeggiatori. Per voi è più utile la sezione di narrativa lucana o quella di cucina materana?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}

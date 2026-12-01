@@ -1,0 +1,5 @@
+round 6: round 6: you added 130 characters and removed 550; while the prompt is over 1000 words, 650 must go for 130 added; asking again | 89%
+round 7 failed:     throw new Error(`Claude returned no text (blocks: ${types}; stop: ${response.stop_reason ?? 'unknown'})`);
+round 7 failed:   throw new Error(`round ${n}: no shrink within ${LIMIT} words after three tries`);
+round 7 failed:   throw new Error(`round ${n}: no shrink within ${target} words after three tries`);
+round 7 failed:     throw new Error(`Claude returned no text (blocks: ${types}; stop: ${response.stop_reason ?? 'unknown'})`);

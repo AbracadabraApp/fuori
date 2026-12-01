@@ -1,0 +1,47 @@
+{"level":"info","event":"claude-usage","call":"designer-round","model":"claude-sonnet-5-5","inputTokens":32334,"outputTokens":7914,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+round 4: rules 531 words, prompt 989 words (from 980; 0 added, 2 deleted, 11 edited), continuing tests/experiments/results/designer-brief-20261130/round-1
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":53,"outputTokens":2735,"cacheReadTokens":0,"cacheWriteTokens":4716,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":77,"outputTokens":2917,"cacheReadTokens":0,"cacheWriteTokens":4719,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":68,"outputTokens":3572,"cacheReadTokens":4719,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":69,"outputTokens":4655,"cacheReadTokens":4719,"cacheWriteTokens":0,"stop":"end_turn"}
+es-mx: 3 visits
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":63,"outputTokens":4678,"cacheReadTokens":4716,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":58,"outputTokens":5827,"cacheReadTokens":4716,"cacheWriteTokens":0,"stop":"end_turn"}
+it: 3 visits
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":6576,"outputTokens":929,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":3524,"outputTokens":1255,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":3710,"outputTokens":1365,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":5427,"outputTokens":1561,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":5362,"outputTokens":1955,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":4344,"outputTokens":2377,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+QA against the designer's goals: 5 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 4 of 6
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 3 of 6
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 6 of 6
+- personal (Fewer than 2 questions in the visit about the learner's own life outside this place: where they're from, their home, family, job, or habits back home. Offering a choice of what's here (what to try, how they take it, which one they'd pick) is fine and not counted.): met in 6 of 6
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 6 of 6
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 6 of 6
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 6 of 6
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 6 of 6
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 6 of 6
+tests/experiments/results/designer-brief-20261130/round-4: 91%
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":4276,"outputTokens":159,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":4312,"outputTokens":165,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":4815,"outputTokens":141,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":9946,"outputTokens":202,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":7289,"outputTokens":160,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":5800,"outputTokens":194,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":4802,"outputTokens":165,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":7253,"outputTokens":188,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":7476,"outputTokens":128,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":9933,"outputTokens":116,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":4263,"outputTokens":128,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":5751,"outputTokens":120,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":7240,"outputTokens":104,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":9982,"outputTokens":215,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":4851,"outputTokens":180,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":5764,"outputTokens":166,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":7489,"outputTokens":176,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"head-to-head","model":"claude-sonnet-5-5","inputTokens":7525,"outputTokens":218,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+tests/experiments/results/designer-brief-20261130/round-4: head to head Brief: place 5/6, answers 5/6, by ear 2/6. Held: broken length 4/6 vs 6/6 (against designer-20261130/round-5)
+NOT IMPROVED on the best earlier round

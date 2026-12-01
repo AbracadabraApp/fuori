@@ -1,0 +1,13 @@
+{"level":"info","event":"claude-usage","call":"designer-shrink","model":"claude-sonnet-5-5","inputTokens":5166,"outputTokens":3849,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+round 7: shrunk 2387 → 1745 words
+{"level":"info","event":"claude-usage","call":"designer-round","model":"claude-sonnet-5-5","inputTokens":48713,"outputTokens":32000,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"max_tokens"}
+/Users/josh.petersen/fuori/lib/claude.ts:148
+    throw new Error(`Claude returned no text (blocks: ${types}; stop: ${response.stop_reason ?? 'unknown'})`);
+          ^
+
+Error: Claude returned no text (blocks: thinking; stop: max_tokens)
+    at replyText (/Users/josh.petersen/fuori/lib/claude.ts:148:11)
+    at <anonymous> (/Users/josh.petersen/fuori/tests/experiments/designer-round.mts:137:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+Node.js v22.23.3
