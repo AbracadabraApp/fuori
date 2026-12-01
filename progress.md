@@ -1,5 +1,16 @@
 # Fuori Development Progress
 
+## 2026-11-30 (laptop), evening: the creator loop measured against App Tree; keep the best; best vs capped
+
+- **Length counted by code** (Josh's bands, "Use your numbers"): everything heard before the learner's turn (reply, what comes next, question) against level 1: 2-3, 2: 3-4, 3: 4-5, 4-6: 5-6 sentences, one over allowed. QA had judged length unevenly. QA now judges language fit separately.
+- **The bar is App Tree** (Josh: "When I say production I mean app tree"; 30a and 30b): its own visits for the same cast, judged the same way. All goals: 30a 78%, 30b 82%; loop round 2 88%, round 3 82%, round 4 89%, round 5 81%. The loop beats App Tree on questions about the learner, place, where and form; 30b alone keeps every visit inside its length.
+- **Keep the best** (Josh: "Yes"): a round scoring below the best isn't built on; set-aside round 4 from round 3 kept in the folder. **QA quotes only misses, the visit prompt is cached** (14 of 16 calls read it). **Broken visits left out** of the reader, QA and genius. No batching (Josh: "Skip batch").
+- **The judge is steady:** round 4 judged twice, 2 of 72 checks flipped. Swings between rounds come from writing visits. Language fit is hard for every version (1-8 of 10).
+- **Broken trees** (first turn whole, then empty replies, as if waiting for the learner): about one visit in five needs a rewrite, App Tree 30a included. Live 30a serves them as they are; main (30b) logs and rewrites from the next turn. Structured outputs can't require an array length; the fix is fixed-field turns, which changes the streaming parser.
+- **Running:** best vs capped (round 4's instructions condensed to 500 words, and round 4's written again); Josh compares the cap with round 4's existing visits ("I meant 1").
+- **Josh: before any deployment,** the best instructions run on new characters, and the fixed-field tree format.
+- Results: `tests/experiments/results/creator-loop-20261130-1503/` (rounds, `bar-30a`, `bar-30b`, `rejudge-round-4`, `again-round-4`, `capped-round-4-500`).
+
 ## 2026-11-30 (laptop), late: handoff for a fresh session
 
 Josh ended the session on "Should we clear your memory? You are struggling" → "Yes - and make sure I have restart info". Facts below checked against git and the files; Josh's words quoted.
