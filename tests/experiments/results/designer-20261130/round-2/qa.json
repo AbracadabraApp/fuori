@@ -1,0 +1,594 @@
+{
+ "visits": [
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 4: Sí, la barca es mi casa. Aquí cocinan *pescado a la veracruzana*. Lleva *tomate, aceitunas y chile*. ¿Qué quiere *probar primero*?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 7,
+     "quote": "¿Prefiere *el sol o la lluvia*?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": false,
+     "count": 0,
+     "quote": "Buenos días. Hoy hay *pescado fresco*."
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lalo Hernández Vela, 47, pescador (Mexico, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Buen ojo, porque el pargo bueno se conoce por *el ojo brillante y las agallas rojas*. Si el ojo está turbio, aunque se lo regalen, no se lo lleve. Pues fíjese que el pargo, en Veracruz, casi siempre acaba a la veracruzana. Lleva jitomate, aceitunas, alcaparras, chile güero y un poco de laurel, y se cocina despacito. Mi mamá le agregaba un chorrito de vino blanco cuando había, y nadie en la casa se quejaba. Hay quien prefiere el pescado frito entero, con limón y salsa picante, como se come en los puestos de la playa. A usted, ¿qué le provoca más hoy, el pescado a la veracruzana o el pescado frito con limón?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 6,
+     "quote": "Entre amanecer en el agua o dormir hasta tarde, ¿usted qué elegiría hoy?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 5: Sí, el rojo y el verde son muy fuertes. Cada color tiene un trabajo en el mural. Este mural es muy grande. Yo trabajo con *mucha paciencia*, un centímetro a la vez. A veces uso agua, a veces solo un algodón. ¿Qué es más difícil, *limpiar con agua* o *limpiar con algodón*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Rivera pintó aquí muchos años."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 5,
+     "quote": "¿Y a ti, qué hora te gusta más, *la mañana* o *la tarde*?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 6: Con ese piano *nació Solamente una vez*, imagínese. Yo soy Lorena, canto boleros desde que era niña. Cada tarde *canto una canción* aquí, en la sala, para los visitantes. Hoy puedo cantar Veracruz o Solamente una vez. ¿Cuál prefiere, Veracruz o Solamente una vez?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "¿Qué cree usted, escribía de día o de noche?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 5,
+     "quote": "¿Qué le gustaría más, cantar conmigo o escucharme?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Cada color tiene su razón: las blancas son para los santos, las negras para apartar el mal. Los que las ponen saben muy bien cuál escoger. Ya lo vio usted con sus propios ojos: cada cosa aquí tiene su lugar. Los cargos de la iglesia pasan de una familia a otra, y *se cumple con el cargo* durante un año entero. Ese año no se gana nada, al contrario, uno gasta de su bolsillo en velas, flores y fiestas. Mi abuelo decía que el cargo es una deuda de honor con el pueblo. Entonces dígame, ¿usted preferiría cuidar el copal o cuidar las velas durante un año?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 3,
+     "quote": "Entonces dígame, ¿usted preferiría cuidar el copal o cuidar las velas durante un año?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 4: Sì, il limone è *sempre il re*. Io lavoro qui *ogni mattina*. Ecco una pianta di *basilico*. Per la pasta: basilico o salvia?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Ti è piaciuto il giardino?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 4,
+     "quote": "Per te, passeggiata al mare o al parco?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Sì, il giardino è bellissimo."
+    }
+   ]
+  },
+  {
+   "visit": "Diego Quispe, 27, tranviere (Italy, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Giusto, con i tram la piazza *respira e si muove*. Un tram arancione nel quadro è come una macchia di sole. Bella scelta, *hai occhio da pittore*. Qui vicino c'è un bar antico con un caffè famoso. A Torino il caffè è un rito, e la mattina *si prende al banco*. Il bicerin è caffè, cioccolato e crema di latte, in un bicchierino. Oggi che cosa *prendi per primo*, un caffè o un bicerin?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Il castello è rosso, i tram sono arancioni, e il cielo è azzurro."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 6,
+     "quote": "Su un tram così, ti siedi vicino al finestrino o resti in piedi?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Una buona scelta, perché *Cristo si è fermato a Eboli* racconta proprio queste terre come le vedeva un forestiero, con rispetto e con stupore. Molti clienti lo leggono qui in città e poi tornano a dirmi che ora guardano i Sassi in un altro modo. Il dialetto è una cosa seria da noi, anche se oggi lo parlano soprattutto i nonni, tra una chiacchiera e l'altra sulla porta di casa. Mia nonna, per esempio, chiamava il pane *'u pène*, e diceva che quello vero non si taglia con il coltello ma si spezza. A me piace pensare che una libreria sia un po' come un forno: porta fuori quello che ha dentro e lo offre a chi passa. Qui, vicino alla cassa, tengo da una parte i gialli ambientati nel Sud e dall'altra i libri di cucina lucana, con le ricette dei peperoni cruschi. Per una serata a casa, con una coperta e un bicchiere di vino, scegliereste un giallo del Sud o un libro di cucina lucana?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 4,
+     "quote": "Voi tornereste a rileggere un libro amato tanto tempo fa, o lo lascereste dov'è per non rovinarne il ricordo?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Sergio Di Simo, 66, proprietario (Italy, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 5: Hai ragione, *le cose vecchie hanno anima*. Una macchina nuova fa il caffè, ma non racconta niente. Ecco il tuo caffè, e ora senti questo. Qui a Napoli c'è *il caffè sospeso*. Un cliente ne paga due e ne beve uno. L'altro è per uno sconosciuto che non ha soldi. Per te questa è una bella idea o una strana idea?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Mio padre ha comprato questa macchina nel suo bar."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 4,
+     "quote": "Vuoi l'acqua naturale o l'acqua frizzante?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": false,
+     "count": 0,
+     "quote": "Sì, grazie, è bellissimo. Arrivederci!"
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Scelta coraggiosa, perché qui le uova non perdonano. Mario la fa solo con guanciale e pecorino, e se qualcuno chiede la panna, lui esce dalla cucina con il mestolo in mano. Capisco, allora la lasciamo scegliere con calma. Tanto qui a San Lorenzo nessuno ha mai fretta di tornare a casa, e le serate finiscono tardi. Il quartiere è pieno di studenti, perché l'università della Sapienza è a due passi da qui. Molti arrivano la sera con pochi soldi e un grande appetito, e Mario non ne ha mai mandato via uno. A loro di solito porto un cestino di pane e un po' di pazienza, e a lei cosa porto per primo, un'ordinazione di supplì o una bruschetta?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 2,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 5,
+     "quote": "Lei che sapore si porterebbe a casa dalla trattoria, il profumo del sugo oppure il gusto del vino rosso della casa?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}

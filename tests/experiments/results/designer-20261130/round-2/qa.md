@@ -1,0 +1,31 @@
+QA against the designer's goals: 20 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 8 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 5 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 0 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 10 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 10 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 9 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 10 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 8 of 10
+Missed:
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): personal (7): "¿Prefiere *el sol o la lluvia*?"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): where: "Buenos días. Hoy hay *pescado fresco*."
+- Lalo Hernández Vela, 47, pescador (Mexico, level 6): personal (6): "Entre amanecer en el agua o dormir hasta tarde, ¿usted qué elegiría hoy?"
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): language: "Rivera pintó aquí muchos años."
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): personal (5): "¿Y a ti, qué hora te gusta más, *la mañana* o *la tarde*?"
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): language: "¿Qué cree usted, escribía de día o de noche?"
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): personal (5): "¿Qué le gustaría más, cantar conmigo o escucharme?"
+- Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5): personal (3): "Entonces dígame, ¿usted preferiría cuidar el copal o cuidar las velas durante un año?"
+- Isabella Galli, 61, botanica (Italy, level 1): language: "Ti è piaciuto il giardino?"
+- Isabella Galli, 61, botanica (Italy, level 1): personal (4): "Per te, passeggiata al mare o al parco?"
+- Isabella Galli, 61, botanica (Italy, level 1): answers: "Sì, il giardino è bellissimo."
+- Diego Quispe, 27, tranviere (Italy, level 3): length (7): "7 sentences, limit 6: Giusto, con i tram la piazza *respira e si muove*. Un tram arancione nel quadro è come una macchia di sole. Bella scelta, *hai occhio da pittore*. Qui vicino c'è un bar antico con un caffè famoso. A Torino il caffè è un rito, e la mattina *si prende al banco*. Il bicerin è caffè, cioccolato e crema di latte, in un bicchierino. Oggi che cosa *prendi per primo*, un caffè o un bicerin?"
+- Diego Quispe, 27, tranviere (Italy, level 3): language: "Il castello è rosso, i tram sono arancioni, e il cielo è azzurro."
+- Diego Quispe, 27, tranviere (Italy, level 3): personal (6): "Su un tram così, ti siedi vicino al finestrino o resti in piedi?"
+- Beatrice Loperfido, 36, libraia (Italy, level 6): personal (4): "Voi tornereste a rileggere un libro amato tanto tempo fa, o lo lascereste dov'è per non rovinarne il ricordo?"
+- Sergio Di Simo, 66, proprietario (Italy, level 2): length (7): "7 sentences, limit 5: Hai ragione, *le cose vecchie hanno anima*. Una macchina nuova fa il caffè, ma non racconta niente. Ecco il tuo caffè, e ora senti questo. Qui a Napoli c'è *il caffè sospeso*. Un cliente ne paga due e ne beve uno. L'altro è per uno sconosciuto che non ha soldi. Per te questa è una bella idea o una strana idea?"
+- Sergio Di Simo, 66, proprietario (Italy, level 2): language: "Mio padre ha comprato questa macchina nel suo bar."
+- Sergio Di Simo, 66, proprietario (Italy, level 2): personal (4): "Vuoi l'acqua naturale o l'acqua frizzante?"
+- Sergio Di Simo, 66, proprietario (Italy, level 2): answers: "Sì, grazie, è bellissimo. Arrivederci!"
+- Ardit Hoxha, 44, cameriere (Italy, level 4): personal (5): "Lei che sapore si porterebbe a casa dalla trattoria, il profumo del sugo oppure il gusto del vino rosso della casa?"

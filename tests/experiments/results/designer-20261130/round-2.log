@@ -1,0 +1,27 @@
+{"level":"info","event":"claude-usage","call":"designer-round","model":"claude-sonnet-5-5","inputTokens":39597,"outputTokens":12179,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+round 2: rules 730 words, prompt 2120 words, continuing tests/experiments/results/designer-20261130/round-1
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":83,"outputTokens":1860,"cacheReadTokens":0,"cacheWriteTokens":6537,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":93,"outputTokens":3025,"cacheReadTokens":6537,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":85,"outputTokens":3149,"cacheReadTokens":6537,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":84,"outputTokens":4600,"cacheReadTokens":6537,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":83,"outputTokens":5417,"cacheReadTokens":6537,"cacheWriteTokens":0,"stop":"end_turn"}
+es-mx: 5 visits
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":58,"outputTokens":2089,"cacheReadTokens":0,"cacheWriteTokens":6530,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":73,"outputTokens":3556,"cacheReadTokens":6530,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":69,"outputTokens":3868,"cacheReadTokens":6530,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":79,"outputTokens":5833,"cacheReadTokens":6530,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":72,"outputTokens":6865,"cacheReadTokens":6530,"cacheWriteTokens":0,"stop":"end_turn"}
+it: 5 visits
+{"level":"info","event":"claude-usage","call":"creator-loop-reader","model":"claude-sonnet-5-5","inputTokens":34662,"outputTokens":16963,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":35669,"outputTokens":27302,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+QA against the designer's goals: 20 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 8 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 5 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life, tastes or habits.): met in 0 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 10 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 10 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 9 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 10 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 8 of 10
+tests/experiments/results/designer-20261130/round-2: 78%
