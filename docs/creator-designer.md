@@ -2,7 +2,8 @@
 
 Josh: "Let the creator build the best game. He gets output (how is he doing) not input rules, bugs, etc"; "Maybe he
 never sees 4" (the scores); "Maybe he should write rules before the prompt"; "We may need to teach him basics about
-the game (language & culture, spoken, turns) visit unique places in cities". Not built.
+the game (language & culture, spoken, turns) visit unique places in cities"; "I'd explain memory, here header, maybe
+traits". Not built.
 
 ## What he's taught (fixed, the game he's designing for)
 - **What it's for:** learning a country, its language and its culture (food, traditions, history, geography), so the
@@ -12,6 +13,13 @@ the game (language & culture, spoken, turns) visit unique places in cities". Not
 - **Spoken:** the learner hears the character and answers aloud. Nothing is read but the question and the two answers.
 - **Turns:** the character speaks and ends on one question; the learner says one of two answers; the character replies
   and goes on. Six turns, then a goodbye (set by the app).
+- **The header:** each visit starts from what the app tells him about the character: name, age, job, the place and its
+  setting (for example "Lalo Hernández Vela, 47, pescador. Muelle de pescadores de Boca del Río (pier), Boca del Río"),
+  maybe a few traits (Josh: "maybe traits"; the live engine sends none since B72), and the learner's level. Everything
+  else about the person and their world is his to bring to life.
+- **Memory:** characters remember the learner across days. On a first visit the header says it's the first meeting; on
+  a return it says how many times they've met, when last, and what the character remembers of the learner (notes from
+  earlier visits). A return visit is a regular coming back, not a first meeting again.
 - **Levels:** six, Josh's level table.
 - **Multilingual:** one set of rules makes the game in every language and country; the app fills in the language and
   the country.
