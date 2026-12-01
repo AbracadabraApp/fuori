@@ -109,7 +109,7 @@ function editProblems(ops: Ops): string[] {
   return out;
 }
 
-const ask = (task: string) => anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 32000, messages: [{ role: 'user', content: `${TAUGHT}
+const ask = (task: string) => anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 64000, messages: [{ role: 'user', content: `${TAUGHT}
 
 ## Your questions, and the answers
 ${r(join(folder, 'questions.md'))}
