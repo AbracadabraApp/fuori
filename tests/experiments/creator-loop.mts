@@ -138,7 +138,8 @@ ${r(join(from, 'reader.md'))}
 ${r(join(from, 'qa.md'))}${over}`, 16000);
     const bad = editorProblems(tag(out, 'instructions'), Number(words));
     if (!bad.length) break;
-    over = `\n\nYour last rewrite broke the rules: ${bad.join('; ')}. Rewrite it again within the rules.`;
+    // Its last answer goes back with the reasons, as genius-loop.mts did: without it, each try started over (777, 815, 915)
+    over = `\n\n## Your last rewrite\n${tag(out, 'instructions')}\n\nIt broke the rules: ${bad.join('; ')}. Rewrite it again within the rules.`;
     console.log(`capped: ${bad.join('; ')}; asking again`);
   }
   const next = tag(out, 'instructions');
