@@ -30,20 +30,25 @@ const score = (d: string) => {
 const earlier = readdirSync(folder).filter((f) => /^round-\d+$/.test(f) && Number(f.slice(6)) < n).map((f) => join(folder, f));
 const from = earlier.sort((a, b) => score(b) - score(a))[0];
 const visitsOf = (d: string) => ['visits-es-mx.json', 'visits-it.json'].flatMap((f) => (existsSync(join(d, f)) ? JSON.parse(r(join(d, f))) : [])) as { country: string; level: number; tree: { header: string; turns: TreeTurn[]; windDown: TreeTurn } }[];
-const before = from ? `\n\n## Your design so far\n### Your rules\n${r(join(from, 'rules.md'))}\n\n### Your prompt\n${r(join(from, 'instructions.txt'))}\n\n### The visits your prompt made\n${visitsOf(from).map((v) => `# ${v.tree.header.split('.')[0]} (level ${v.level})\n${show(v.tree)}`).join('\n\n')}\n\nRead your visits. Is each one an engaging conversation?` : '';
+// A fresh line (Josh, 2026-11-30: "What about starting from scratch but with output from 5"; "Go"): FRESH_SEED=<a round folder>;
+// its first round sees only that round's visits, not the rules or prompt that made them, and writes new ones from scratch
+const FRESH = process.env.FRESH_SEED;
+const ask2 = 'Read your visits. Is each one an engaging conversation, and could a learner at that level follow it by ear?';
+const seeded = FRESH && !from ? `\n\n## Visits from an earlier design of yours\n${visitsOf(FRESH).map((v) => `# ${v.tree.header.split('.')[0]} (level ${v.level})\n${show(v.tree)}`).join('\n\n')}\n\n${ask2} Then design the game again from scratch.` : '';
+const before = seeded || (from ? `\n\n## Your design so far\n### Your rules\n${r(join(from, 'rules.md'))}\n\n### Your prompt\n${r(join(from, 'instructions.txt'))}\n\n### The visits your prompt made\n${visitsOf(from).map((v) => `# ${v.tree.header.split('.')[0]} (level ${v.level})\n${show(v.tree)}`).join('\n\n')}\n\nRead your visits. Is each one an engaging conversation, and could a learner at that level follow it by ear?` : '');
 
 // Edits from round 4 (Josh, 2026-11-30: "He should make edits. He can stop at 1k words. Each turn just allows 1 addition
 // requires 2 deletions"): his prompt is shown numbered by sentence; he returns edits, not a new prompt; code applies them
 // and checks at most one addition, which costs two deletions while the prompt is over 1,000 words. Edits to a sentence
 // are free. Every round's additions, deletions and edits are logged (edits.md) and he sees the log of earlier rounds.
-const EDIT_FROM = 4, LIMIT = 1000;
+const EDIT_FROM = FRESH ? 2 : 4, LIMIT = 1000;
 // From round 5 (Josh, 2026-11-30: "Should he be able to edit more per test 3 adds 6 deletes"; "Go"): three additions
 // while the prompt is over 1,000 words, one at or under it; paid for in characters (below)
 const editing = n >= EDIT_FROM && !!from;
 const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
 // Shrink (Josh, 2026-11-30: "come back and ask him to shrink it"; "Go"): from round 7, a prompt over the limit is shortened
 // before he edits it, with the shrink-to-tie request that took 1,024 words to 500 on the first try; code checks the count
-const SHRINK_FROM = 7;
+const SHRINK_FROM = FRESH ? 1 : 7;
 const shrinkLog: string[] = [];
 // He cuts by proportion, not to the number (Josh, "Prompts don't count well"): asked for 1,000 from 2,258 words, three tries
 // came back at 1,693, 1,655 and 1,587; asked for 1,671, at 2,151, 2,047 and 2,008. So he's always asked for the limit, once a
@@ -69,7 +74,7 @@ const prev = editing && n >= SHRINK_FROM && words(start) > LIMIT ? await shrink(
 // Sentences keep their line: a line's sentences are joined back with spaces, lines with newlines
 const lines = prev.split('\n').map((line) => (line.trim() ? line.split(/(?<=[.!?])\s+(?=\S)/) : []));
 const numbered: { id: number; line: number; text: string }[] = [];
-const MAX_ADD = n >= 5 && words(prev) > LIMIT ? 3 : 1;
+const MAX_ADD = n >= (FRESH ? 2 : 5) && words(prev) > LIMIT ? 3 : 1;
 lines.forEach((ss, li) => ss.forEach((t) => numbered.push({ id: numbered.length + 1, line: li, text: t })));
 const log = readdirSync(folder).filter((f) => /^round-\d+$/.test(f) && Number(f.slice(6)) < n).sort((x, y) => Number(x.slice(6)) - Number(y.slice(6))).map((f) => join(folder, f, 'edits.md')).filter(existsSync).map((f) => r(f)).join('\n');
 type Ops = { add: { after: number; text: string }[]; del: number[]; edit: { id: number; text: string }[] };
@@ -144,6 +149,8 @@ for (let attempt = 0; attempt < 3; attempt++) {
 }
 if (tag(out, 'questions') && !prompt) { writeFileSync(join(dir, 'questions.md'), `${tag(out, 'questions')}\n`); console.log(`round ${n}: he has questions:\n${tag(out, 'questions')}`); process.exit(0); }
 if (!tag(out, 'rules') || !prompt) throw new Error(`round ${n}: no <rules> or prompt:\n${out.slice(0, 500)}`);
+// A from-scratch prompt over the limit (the fresh line) is shrunk once
+if (!editing && FRESH && words(prompt) > LIMIT) prompt = await shrink(prompt);
 // After his edits: if they grew it past where the round started and over the limit, shrink once more
 if (editing && n >= SHRINK_FROM && words(prompt) > Math.max(LIMIT, words(prev))) prompt = await shrink(prompt);
 writeFileSync(join(dir, 'rules.md'), `${tag(out, 'rules')}\n`);
@@ -162,5 +169,5 @@ console.log(`round ${n}: rules ${words(tag(out, 'rules'))} words, prompt ${words
 // Both countries at once, then QA per visit, no reader (Josh, 2026-11-30: "maybe we just separate read from the chain. I want
 // the creator to churn")
 const run = (args: string[], env: NodeJS.ProcessEnv) => new Promise<void>((ok, fail) => spawn('npx', args, { env, stdio: ['ignore', 'inherit', 'inherit'] }).on('exit', (code) => (code ? fail(new Error(`${args.join(' ')}: exit ${code}`)) : ok())));
-await Promise.all(['es-mx', 'it'].map((country) => run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { ...process.env, COUNTRY: country, DESIGNER: '1', ...(n >= 3 ? { NO_TRAITS: '1' } : {}) })));
+await Promise.all(['es-mx', 'it'].map((country) => run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { ...process.env, COUNTRY: country, DESIGNER: '1', ...(n >= 3 || FRESH ? { NO_TRAITS: '1' } : {}) })));
 await run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-loop.mts', dir, 'judge'], { ...process.env, NO_READER: '1' });
