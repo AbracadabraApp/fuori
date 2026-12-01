@@ -26,6 +26,18 @@ const r = (f: string) => readFileSync(f, 'utf8');
 // What the learner hears before each turn of theirs: the first turn's lines, then the reply to each answer and the next turn
 const heard = (t: { turns: TreeTurn[] }) => [t.turns[0].say, ...t.turns.slice(1).flatMap((turn, i) => t.turns[i].answers.map((a) => [...a.reply, ...turn.say]))].filter(Boolean);
 const judged = GOALS.filter((g) => !('counted' in g));
+/** The editor's rules, checked by code (as tests/experiments/genius-loop.mts did; Josh, 2026-11-30: "Use 500. Go"): the
+ *  cap, plain sentences (no lists, headings, bullets or tables), no country or language named */
+function editorProblems(text: string, cap: number): string[] {
+  const out: string[] = [];
+  const n = text.split(/\s+/).filter(Boolean).length;
+  if (!text) out.push('no <instructions>');
+  if (n > cap) out.push(`${n} words, over ${cap}`);
+  if (/^\s*([-*•|]|\d+[.)]|#)/m.test(text)) out.push('a list, heading, bullet or table');
+  if (/\b(Italy|Italian|Mexico|Mexican|Spanish|Italia|México|italiano|español)\b/i.test(text)) out.push('names a country or language');
+  return out;
+}
+
 /** Share of all goal checks met in a judged round, 0 when it hasn't been judged */
 const score = (d: string) => {
   if (!existsSync(join(d, 'qa.json'))) return 0;
@@ -114,7 +126,7 @@ if (roundsArg === 'capped') {
 The designer's goals for every visit, which QA checks:
 ${GOALS.map((g) => `- ${g.goal}`).join('\n')}
 
-These are your instructions for making visits, your best so far, then what a reader and QA said about the visits they made. Your instructions are read in full before every visit, and every rule in them tends to become a habit in every visit. Rewrite them in at most ${words} words. Keep what the visits still need, judging by QA and the reader; cut what repeats, what the game facts above already say, and what QA no longer needs. Don't add anything new. Return them between <instructions> and </instructions>, then between <why> and </why> a few sentences on what you cut and why.
+These are your instructions for making visits, your best so far, then what a reader and QA said about the visits they made. Your instructions are read in full before every visit, and every rule in them tends to become a habit in every visit. Rewrite them in at most ${words} words, in plain sentences: no lists, headings, bullet points or tables; no lists of words or phrases to ban or require; no words of any language and no country or language named (the app fills in {language} and {country}). Keep what the visits still need, judging by QA and the reader; cut what repeats, what the game facts above already say, and what QA no longer needs. Don't add anything new. Return them between <instructions> and </instructions>, then between <why> and </why> a few sentences on what you cut and why.
 
 ## Your instructions (${r(join(from, 'instructions.txt')).split(/\s+/).filter(Boolean).length} words)
 ${r(join(from, 'instructions.txt'))}
@@ -124,13 +136,14 @@ ${r(join(from, 'reader.md'))}
 
 ## QA
 ${r(join(from, 'qa.md'))}${over}`, 16000);
-    const got = tag(out, 'instructions').split(/\s+/).filter(Boolean).length;
-    if (got <= Number(words)) break;
-    over = `\n\nYour last rewrite was ${got} words. The limit is ${words} words: rewrite it again within the limit.`;
-    console.log(`capped: ${got} words, over the cap; asking again`);
+    const bad = editorProblems(tag(out, 'instructions'), Number(words));
+    if (!bad.length) break;
+    over = `\n\nYour last rewrite broke the rules: ${bad.join('; ')}. Rewrite it again within the rules.`;
+    console.log(`capped: ${bad.join('; ')}; asking again`);
   }
   const next = tag(out, 'instructions');
-  if (next.split(/\s+/).filter(Boolean).length > Number(words)) throw new Error(`no rewrite within ${words} words after three tries`);
+  const bad = editorProblems(next, Number(words));
+  if (bad.length) throw new Error(`no rewrite within the rules after three tries: ${bad.join('; ')}`);
   if (!next) throw new Error(`no <instructions>:\n${out.slice(0, 500)}`);
   writeFileSync(join(capped, 'instructions.txt'), `${next}\n`);
   writeFileSync(join(capped, 'why.md'), `${tag(out, 'why')}\n`);

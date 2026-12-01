@@ -1,0 +1,15 @@
+{"level":"info","event":"claude-usage","call":"creator-loop-genius","model":"claude-sonnet-5-5","inputTokens":8314,"outputTokens":2180,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+capped: 939 words, over the cap; asking again
+{"level":"info","event":"claude-usage","call":"creator-loop-genius","model":"claude-sonnet-5-5","inputTokens":8348,"outputTokens":1889,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+capped: 835 words, over the cap; asking again
+{"level":"info","event":"claude-usage","call":"creator-loop-genius","model":"claude-sonnet-5-5","inputTokens":8348,"outputTokens":1802,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+capped: 821 words, over the cap; asking again
+/Users/josh.petersen/fuori/tests/experiments/creator-loop.mts:133
+  if (next.split(/\s+/).filter(Boolean).length > Number(words)) throw new Error(`no rewrite within ${words} words after three tries`);
+                                                                      ^
+
+Error: no rewrite within 500 words after three tries
+    at <anonymous> (/Users/josh.petersen/fuori/tests/experiments/creator-loop.mts:133:71)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+Node.js v22.23.3
