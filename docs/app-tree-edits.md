@@ -1,0 +1,42 @@
+# App Tree: edits under consideration
+
+Josh, 2026-12-01: "keep track of your edits". Proposed changes to App Tree 30c (`content/<country>/prompts/app-tree.md`,
+the schema in `lib/app-tree.ts`), none made in the game yet. Each says where it sits, what it changes in play, and its state.
+
+## Length (Josh's bands include the reply: "it includes reply")
+
+Josh's bands, everything heard before the learner speaks again, question included: levels 1–2: 3; 3–4: 4; 5–6: 5.
+The reply is one sentence, a short expression ("¡Muy bien!") allowed and not counted ("with spanish alowannce for the
+short expressions"); the next turn fills the rest ("limit-reply+queestion").
+
+| # | Edit | Where | State |
+|---|---|---|---|
+| L1 | Replace "Speak briefly." with: you hear the reply and the next turn together; reply one sentence, short expression fine; then N sentences and the question (N = band top − 2); first turn N+1 and the question | app-tree.md ¶3 | Counted (`length-reply1-20261201`): in band 0–1/60 → 12–27/60, median one sentence shorter. Replies still 1.5–1.8 sentences |
+| L2 | Remove `more` ("The rest of that reply, if any", required) so the reply is one sentence by format | `lib/app-tree.ts` fixedAnswer | Proposed. Likely why replies run to two sentences; `reply` stays required, so B71's guard holds |
+| L3 | Drop "then add your own" from "Start from what they just said, then add your own." | app-tree.md ¶5 | Proposed. Asks every reply for a second thing: the extra sentence and the leaks |
+| L4 | "Branches never leak": what a reply introduces stays in that reply; later turns use only what both branches heard (creator round 6) | app-tree.md ¶6 (trunk and forks) | Proposed. Josh: "there is no good reason the reply should weaken the question" |
+
+Dropped: the question as its own field (B76, 3 of 696 lines; Josh: not worth fixing).
+
+## Game rules: creator round 6 against 30c
+
+Round 6: `tests/experiments/results/creator-loop-20261130-1503/round-6/instructions.txt` (written, never run).
+30c gets its own prompt plus dialogue.md's "Every conversation" (speech-to-text, sell what your place makes, order of
+the place, tell about your place, goodbye).
+
+| Game rule in round 6 | In 30c? |
+|---|---|
+| A turn is reply + new speech + question; a total per level | No ("Speak briefly.") |
+| Turns per level: 4 at levels 1–3, 5 at 4–6 | No: six turns and the wind-down at every level |
+| Exactly one question mark per turn, on the last sentence; none in replies or goodbyes | Partly: "Ask one question at most, and end your turn on it" |
+| Question opens what / which / where / how / why / this-or-that; never yes/no; links to the sentence before | Yes, nearly: "what, how, where or who about something you've just shown or told them"; no yes/no |
+| The learner is never the subject of the question | Partly: never about their own life; no "do you like" |
+| Two answers: different ideas, specific, all valid, no wrong answer, never "almost" or "no" | Partly: different and differently worded; nothing on wrong answers |
+| Answers aren't a bare yes, a bare noun, a stock compliment or a generic reason | No |
+| Each reply takes up its answer, adds something new, differs from the other reply | Partly: "Start from what they just said, then add your own" |
+| Branches never leak | No (L4) |
+| Thread: one reusable phrase early, returns, said by the learner in an answer | No |
+| Every turn names a local thing; turn 1 names the place | No |
+| One form of address all visit, no gendered words, no plural "you" | No |
+| Language per level (tenses, words per sentence, answer length) | No (¶2 in general words) |
+| Goodbye: one, after the last turn, a reason to come back as a statement, two different goodbyes | Yes: the wind-down, in the schema |
