@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 // What the creator loop holds fixed (tests/experiments/creator-loop.mts): the game as Josh set it, 2026-11-30, and the
 // ten characters every round's visits are written for.
 
@@ -27,7 +28,9 @@ ${LEVELS}
 - What the app needs from each visit: a trunk of turns, each ending on one question with two answers the learner could say and the character's reply to each; then a wind-down whose two answers are goodbyes; every sentence in {language} with its English. The app gives you a short sketch of the character (name, age, role, place, a few words about them) and the learner's level.`;
 
 /** The same ten every round: [country, city/place, level]. Lorena (who "hums while she talks") is in on purpose */
-export const CAST: [string, string, number][] = [
+/** CREATOR_CAST (a JSON file of the same shape) swaps in another cast: the new characters a candidate is checked on */
+const castFile = process.env.CREATOR_CAST;
+export const CAST: [string, string, number][] = castFile ? JSON.parse(readFileSync(castFile, 'utf8')) : [
   ['es-mx', 'veracruz/lanchas-boca-del-rio', 1], ['es-mx', 'veracruz/lanchas-boca-del-rio', 6], ['es-mx', 'ciudad-de-mexico/murales-palacio-nacional', 2],
   ['es-mx', 'veracruz/casita-blanca-agustin-lara', 3], ['es-mx', 'san-cristobal-de-las-casas/templo-de-san-juan-chamula', 5],
   ['it', 'lucca/orto-botanico', 1], ['it', 'torino/piazza-castello', 3], ['it', 'matera/libreria-matera', 6], ['it', 'lucca/caffe-di-simo', 2], ['it', 'firenze/trattoria-mario-nuova', 4],

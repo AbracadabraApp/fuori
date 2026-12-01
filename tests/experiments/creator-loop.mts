@@ -18,7 +18,7 @@ import type { TreeTurn, Sentence } from '@/lib/app-tree';
 import { GAME, GOALS, LEVELS, MAX_SENTENCES } from './creator-game.mjs';
 
 const [folder, roundsArg] = process.argv.slice(2);
-const ROUNDS = ['bar', 'rejudge', 'capped'].includes(roundsArg) ? 0 : Number(roundsArg ?? 1);
+const ROUNDS = ['bar', 'rejudge', 'capped', 'cast'].includes(roundsArg) ? 0 : Number(roundsArg ?? 1);
 
 const say = (ss: Sentence[]) => ss.map((s) => `${s.text} (${s.en})`).join(' ');
 const show = (t: { header: string; turns: TreeTurn[]; windDown: TreeTurn }) => [...t.turns, t.windDown].map((turn, i) => `${i === t.turns.length ? 'Goodbye' : `Turn ${i + 1}`}: ${say(turn.say)}${turn.answers.map((a, k) => `\n  The learner could say ${'AB'[k]}: ${a.text} (${a.en}) → ${say(a.reply)}`).join('')}`).join('\n');
@@ -112,6 +112,23 @@ ${text}`, 32000);
 // genius, and the same instructions as they are, each writing fresh visits for the cast, judged the same way. The best
 // round's own visits were its luckiest draw, so it's written again rather than compared as it stood.
 //   npx tsx --env-file=.env.local tests/experiments/creator-loop.mts <folder> capped <round> <words>
+// The deployment candidate on new characters (Josh, 2026-11-30: "3A vs 500 with new characters"; "Use 20"): App Tree 30a
+// and the 500-word instructions, each writing visits for the cast in <cast file>, judged the same way
+//   npx tsx --env-file=.env.local tests/experiments/creator-loop.mts <folder> cast <cast file> <instructions file>
+if (roundsArg === 'cast') {
+  const [castFile, instructions] = process.argv.slice(4);
+  const env = { ...process.env, CREATOR_CAST: castFile };
+  const bar = join(folder, 'cast-30a'), mine = join(folder, 'cast-500');
+  for (const d of [bar, mine]) mkdirSync(d, { recursive: true });
+  writeFileSync(join(mine, 'instructions.txt'), r(instructions));
+  for (const country of ['es-mx', 'it']) {
+    if (!existsSync(join(bar, `visits-${country}.json`))) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-bar.mts', bar, '30a'], { env: { ...env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
+    if (!existsSync(join(mine, `visits-${country}.json`))) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', mine], { env: { ...env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
+    console.log(`${country}: visits written`);
+  }
+  for (const d of [bar, mine]) { if (!existsSync(join(d, 'qa.json'))) await judge(d); console.log(`${d}: ${pct(score(d))}`); }
+  process.exit(0);
+}
 if (roundsArg === 'capped') {
   const [k, words] = process.argv.slice(4), from = join(folder, `round-${k}`);
   const again = join(folder, `again-round-${k}`), capped = join(folder, `capped-round-${k}-${words}`);
