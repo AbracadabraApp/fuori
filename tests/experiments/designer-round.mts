@@ -32,22 +32,95 @@ const from = earlier.sort((a, b) => score(b) - score(a))[0];
 const visitsOf = (d: string) => ['visits-es-mx.json', 'visits-it.json'].flatMap((f) => (existsSync(join(d, f)) ? JSON.parse(r(join(d, f))) : [])) as { country: string; level: number; tree: { header: string; turns: TreeTurn[]; windDown: TreeTurn } }[];
 const before = from ? `\n\n## Your design so far\n### Your rules\n${r(join(from, 'rules.md'))}\n\n### Your prompt\n${r(join(from, 'instructions.txt'))}\n\n### The visits your prompt made\n${visitsOf(from).map((v) => `# ${v.tree.header.split('.')[0]} (level ${v.level})\n${show(v.tree)}`).join('\n\n')}\n\nRead your visits. Is each one an engaging conversation?` : '';
 
-const res = await anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 32000, messages: [{ role: 'user', content: `${TAUGHT}
+// Edits from round 4 (Josh, 2026-11-30: "He should make edits. He can stop at 1k words. Each turn just allows 1 addition
+// requires 2 deletions"): his prompt is shown numbered by sentence; he returns edits, not a new prompt; code applies them
+// and checks at most one addition, which costs two deletions while the prompt is over 1,000 words. Edits to a sentence
+// are free. Every round's additions, deletions and edits are logged (edits.md) and he sees the log of earlier rounds.
+const EDIT_FROM = 4, LIMIT = 1000;
+const editing = n >= EDIT_FROM && !!from;
+const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
+const prev = from ? r(join(from, 'instructions.txt')).trimEnd() : '';
+// Sentences keep their line: a line's sentences are joined back with spaces, lines with newlines
+const lines = prev.split('\n').map((line) => (line.trim() ? line.split(/(?<=[.!?])\s+(?=\S)/) : []));
+const numbered: { id: number; line: number; text: string }[] = [];
+lines.forEach((ss, li) => ss.forEach((t) => numbered.push({ id: numbered.length + 1, line: li, text: t })));
+const log = readdirSync(folder).filter((f) => /^round-\d+$/.test(f) && Number(f.slice(6)) < n).sort((x, y) => Number(x.slice(6)) - Number(y.slice(6))).map((f) => join(folder, f, 'edits.md')).filter(existsSync).map((f) => r(f)).join('\n');
+type Ops = { add: { after: number; text: string }[]; del: number[]; edit: { id: number; text: string }[] };
+function parse(text: string): Ops {
+  const ops: Ops = { add: [], del: [], edit: [] };
+  for (const line of text.split('\n').map((x) => x.trim()).filter(Boolean)) {
+    let m;
+    if ((m = /^ADD after (\d+):\s*(.+)$/i.exec(line))) ops.add.push({ after: Number(m[1]), text: m[2] });
+    else if ((m = /^DELETE (\d+)/i.exec(line))) ops.del.push(Number(m[1]));
+    else if ((m = /^EDIT (\d+):\s*(.+)$/i.exec(line))) ops.edit.push({ id: Number(m[1]), text: m[2] });
+  }
+  return ops;
+}
+function apply(ops: Ops): string {
+  const out = lines.map(() => [] as string[]);
+  for (const s of numbered) {
+    if (!ops.del.includes(s.id)) out[s.line].push(ops.edit.find((e) => e.id === s.id)?.text ?? s.text);
+    for (const a of ops.add.filter((x) => x.after === s.id)) out[s.line].push(a.text);
+  }
+  for (const a of ops.add.filter((x) => x.after === 0)) out[0].unshift(a.text);
+  return out.map((ss, i) => (lines[i].length ? ss.join(' ') : '')).filter((line, i) => line || !lines[i].length).join('\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+function editProblems(ops: Ops): string[] {
+  const out: string[] = [];
+  const ids = new Set(numbered.map((x) => x.id));
+  if (ops.add.length > 1) out.push(`${ops.add.length} additions; one is allowed`);
+  if (ops.add.length && words(prev) > LIMIT && new Set(ops.del).size < 2) out.push(`an addition needs two deletions while the prompt is over ${LIMIT} words; you deleted ${new Set(ops.del).size}`);
+  for (const id of [...ops.del, ...ops.edit.map((e) => e.id)]) if (!ids.has(id)) out.push(`there is no sentence ${id}`);
+  if (!ops.add.length && !ops.del.length && !ops.edit.length) out.push('no edits');
+  return out;
+}
+
+const ask = (task: string) => anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 32000, messages: [{ role: 'user', content: `${TAUGHT}
 
 ## Your questions, and the answers
 ${r(join(folder, 'questions.md'))}
 
 ${r(join(folder, 'answers.md'))}${before}
 
+${task}` }] }, { timeout: 1_200_000 }).finalMessage();
+
+const FREE = `## Now
+First write your rules: the game's design in your own words, for yourself (what a visit is, what makes one good, how the levels grow, what the learner takes away). The characters never see them. Then write your prompt from your rules: the instructions the visit model reads before every visit. Return them between <rules> and </rules> and between <prompt> and </prompt>. If you need to know something more before you can, ask instead, between <questions> and </questions>.`;
+const EDITS = `${log ? `## Your edits so far\n${log}\n\n` : ''}## Your prompt, sentence by sentence (${words(prev)} words)
+${numbered.map((x) => `[${x.id}] ${x.text}`).join('\n')}
+
 ## Now
-First write your rules: the game's design in your own words, for yourself (what a visit is, what makes one good, how the levels grow, what the learner takes away). The characters never see them. Then write your prompt from your rules: the instructions the visit model reads before every visit. Return them between <rules> and </rules> and between <prompt> and </prompt>. If you need to know something more before you can, ask instead, between <questions> and </questions>.` }] }, { timeout: 1_200_000 }).finalMessage();
-logUsage('designer-round', res);
-const out = replyText(res);
-if (tag(out, 'questions') && !tag(out, 'prompt')) { writeFileSync(join(dir, 'questions.md'), `${tag(out, 'questions')}\n`); console.log(`round ${n}: he has questions:\n${tag(out, 'questions')}`); process.exit(0); }
-if (!tag(out, 'rules') || !tag(out, 'prompt')) throw new Error(`round ${n}: no <rules> or <prompt>:\n${out.slice(0, 500)}`);
+First write your rules: the game's design in your own words, for yourself; they're yours to rewrite freely. Then edit your prompt. You may edit any sentence. You may add at most one new sentence, and while the prompt is over ${LIMIT} words an addition costs two deletions. Return the rules between <rules> and </rules>, then your edits between <edits> and </edits>, one per line:
+EDIT <n>: <the sentence as it should read>
+DELETE <n>
+ADD after <n>: <the new sentence>
+Then between <why> and </why> one line for each edit, deletion or addition saying why.`;
+
+let out = '', prompt = '', ops: Ops = { add: [], del: [], edit: [] }, again = '';
+for (let attempt = 0; attempt < 3; attempt++) {
+  const res = await ask(editing ? EDITS + again : FREE);
+  logUsage('designer-round', res);
+  out = replyText(res);
+  if (!editing) { prompt = tag(out, 'prompt'); break; }
+  ops = parse(tag(out, 'edits'));
+  const bad = editProblems(ops);
+  if (!bad.length) { prompt = apply(ops); break; }
+  again = `\n\n## Your last edits broke the rules: ${bad.join('; ')}\n${tag(out, 'edits')}\nEdit again within the rules.`;
+  console.log(`round ${n}: ${bad.join('; ')}; asking again`);
+}
+if (tag(out, 'questions') && !prompt) { writeFileSync(join(dir, 'questions.md'), `${tag(out, 'questions')}\n`); console.log(`round ${n}: he has questions:\n${tag(out, 'questions')}`); process.exit(0); }
+if (!tag(out, 'rules') || !prompt) throw new Error(`round ${n}: no <rules> or prompt:\n${out.slice(0, 500)}`);
 writeFileSync(join(dir, 'rules.md'), `${tag(out, 'rules')}\n`);
-writeFileSync(join(dir, 'instructions.txt'), `${tag(out, 'prompt')}\n`);
+writeFileSync(join(dir, 'instructions.txt'), `${prompt}\n`);
+if (editing) {
+  const byId = (id: number) => numbered.find((x) => x.id === id)?.text ?? '?';
+  writeFileSync(join(dir, 'edits.md'), `### Round ${n} (${words(prev)} → ${words(prompt)} words)\n${[
+    ...ops.add.map((a) => `- Added after ${a.after}: ${a.text}`),
+    ...[...new Set(ops.del)].map((id) => `- Deleted ${id}: ${byId(id)}`),
+    ...ops.edit.map((e) => `- Edited ${e.id}: ${byId(e.id)} → ${e.text}`),
+  ].join('\n')}\nWhy:\n${tag(out, 'why')}\n`);
+}
 if (from) writeFileSync(join(dir, 'from.txt'), `${from}\n`);
-console.log(`round ${n}: rules ${tag(out, 'rules').split(/\s+/).length} words, prompt ${tag(out, 'prompt').split(/\s+/).length} words${from ? `, continuing ${from}` : ''}`);
+console.log(`round ${n}: rules ${words(tag(out, 'rules'))} words, prompt ${words(prompt)} words${editing ? ` (from ${words(prev)}; ${ops.add.length} added, ${new Set(ops.del).size} deleted, ${ops.edit.length} edited)` : ''}${from ? `, continuing ${from}` : ''}`);
 for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country, DESIGNER: '1', ...(n >= 3 ? { NO_TRAITS: '1' } : {}) }, stdio: ['ignore', 'inherit', 'inherit'] });
 execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-loop.mts', dir, 'judge'], { stdio: ['ignore', 'inherit', 'inherit'] });
