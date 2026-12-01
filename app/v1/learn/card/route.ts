@@ -11,7 +11,8 @@
  *
  * The learn card (docs/learn-sheet-2-plan.md) is started at the wind-down turn by lib/learn-card-writer.ts and the
  * GET never waits for it. The review (lib/learn-review.ts) is started during the goodbye, so the GET waits a few
- * seconds for it; only an app that asks with review=1 can draw it (older builds get no card at those levels). The
+ * seconds for it; only an app that asks with review=1 can draw it (older builds get no card at those levels: the
+ * learn card isn't written for them). No review, the learn card as before. The
  * learn card's source footnote is never sent.
  */
 import { z } from 'zod';
@@ -25,9 +26,9 @@ export async function GET(request: Request) {
     const params = new URL(request.url).searchParams;
     const id = z.string().uuid().safeParse(params.get('conversation'));
     if (!id.success) return badRequest(id.error);
-    if (reviewStarted(id.data, learnerId)) {
-      const review = params.get('review') === '1' ? await readyReview(id.data, learnerId) : null;
-      return review ? apiJson({ ...review, rows: [] }) : new Response(null, { status: 204 });
+    if (reviewStarted(id.data, learnerId) && params.get('review') === '1') {
+      const review = await readyReview(id.data, learnerId);
+      if (review) return apiJson({ ...review, rows: [] });
     }
     const card = await readyCard(id.data, learnerId);
     return card ? apiJson(card) : new Response(null, { status: 204 });

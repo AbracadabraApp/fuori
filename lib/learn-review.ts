@@ -224,7 +224,9 @@ export function reviewMoment(before: number, done: boolean): boolean {
   return done || before >= ENDING_AT.intermediate.windDown - 1;
 }
 
-type Entry = { learnerId: string; lines: number; at: number; scene: Scene; written: Promise<{ summary: WrittenSummary; card: ReviewCard } | null>; corrections?: Promise<Corrections> };
+type Written = { summary: WrittenSummary; card: ReviewCard; scene: Scene };
+/** `earlier`: the start this one replaced, used when this one isn't ready in time */
+type Entry = { learnerId: string; lines: number; at: number; written: Promise<Written | null>; earlier?: Promise<Written | null>; corrections?: Promise<Corrections> };
 const pending = new Map<string, Entry>();
 const KEEP_MS = 30 * 60 * 1000;
 
@@ -270,12 +272,12 @@ export function startReview(p: {
     const summary = await writeSummary(scene);
     const card = summaryCard(summary, p.transcript, p.conversationId, p.character.name);
     logOutcome(p.conversationId, 'summary', { lines, worked: card.worked.length, work: card.work.map((w) => w.problem) });
-    return { summary, card };
+    return { summary, card, scene };
   })().catch((err) => {
     p.onError(err);
     return null;
   });
-  pending.set(p.conversationId, { learnerId: p.learnerId, lines, at: now, scene, written });
+  pending.set(p.conversationId, { learnerId: p.learnerId, lines, at: now, written, ...(had && had.learnerId === p.learnerId ? { earlier: had.written } : {}) });
   return true;
 }
 
@@ -291,7 +293,16 @@ export const WAIT_MS = 6000;
 export async function readyReview(conversationId: string, learnerId: string, waitMs = WAIT_MS): Promise<ReviewCard | null> {
   const found = pending.get(conversationId);
   if (!found || found.learnerId !== learnerId) return null;
-  const out = await Promise.race([found.written, new Promise<undefined>((r) => setTimeout(() => r(undefined), waitMs))]);
+  const timeout = new Promise<undefined>((r) => setTimeout(() => r(undefined), waitMs));
+  let out = await Promise.race([found.written, timeout]);
+  // Not ready in time: the summary started a turn earlier, if it's done (it lacks only the last lines)
+  if (out === undefined && found.earlier) {
+    out = await Promise.race([found.earlier, Promise.resolve(undefined)]);
+    if (out) {
+      found.written = found.earlier;
+      logOutcome(conversationId, 'earlier');
+    }
+  }
   if (!out) {
     if (out === undefined) logOutcome(conversationId, 'not-ready');
     return null;
@@ -312,10 +323,10 @@ export async function reviewCorrections(conversationId: string, learnerId: strin
   const out = await found.written;
   if (!out) return null;
   found.corrections ??= (async () => {
-    const said = learnerLines(found.scene.transcript);
+    const said = learnerLines(out.scene.transcript);
     const lines = linesToCorrect(out.summary, said.length);
-    const fixes = lines.length ? await writeCorrections(found.scene, lines) : [];
-    const c = groupFixes(out.summary, fixes, found.scene.transcript);
+    const fixes = lines.length ? await writeCorrections(out.scene, lines) : [];
+    const c = groupFixes(out.summary, fixes, out.scene.transcript);
     logOutcome(conversationId, 'corrections', { asked: lines.length, shown: c.groups.reduce((n, g) => n + g.fixes.length, 0) });
     await query(`UPDATE learn_cards_shown SET card = card || jsonb_build_object('corrections', $3::jsonb) WHERE conversation_id = $1 AND learner_id = $2`, [conversationId, learnerId, JSON.stringify(c)]);
     return c;
