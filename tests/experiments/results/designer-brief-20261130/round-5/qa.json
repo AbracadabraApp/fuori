@@ -1,0 +1,358 @@
+{
+ "visits": [
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 5: El *rojo* es fuerte y llama mucho la atención. Rivera pintó este mural con la técnica del *fresco*. Pintó sobre yeso húmedo, y el color se queda dentro de la pared. Mi trabajo es limpiar con cuidado y con *pinceles muy pequeños*. ¿Qué quiere ver ahora, mis herramientas o una parte del mural?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Yo estudié en la Escuela Nacional de Conservación. Mi abuela pintaba flores en platos, y por eso me gustan los colores."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 6: Qué buena elección, es un bolero que se canta en todo el mundo. Ahora le cuento cómo trabajo cuando canto aquí. Casi siempre empiezo con un ensayo en la mañana, junto al piano. Después abren las puertas y llegan los visitantes con sus pañuelos y sus recuerdos. Al final, siempre tomo un cafecito con el guardia del museo. Le pregunto, ¿qué prefiere conocer primero: la sala del piano o el jardín?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Allí golpean el vaso con una cucharita para que el mesero llegue a servir la leche."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Es una buena observación, el pino perfuma todo el templo. Lo cambiamos seguido, porque con tanta gente se aplasta. Con tantas personas rezando, el trabajo del templo nunca se detiene. Los mayordomos cuidamos los santos, la limpieza y las fiestas del año. Cada cargo dura un año y lo hacemos con mucho gusto, pero es pesado. Antes de cada fiesta, empezamos a preparar todo desde muy temprano. ¿Qué quiere ver primero, los santos con sus espejos o los músicos de la entrada?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 4,
+     "quote": "4 sentences, limit 4: Bene, il limone qui è *molto profumato*. Qui curo le piante *ogni mattina*. Ora vedi le *serre* con le *piante rare*? Vuoi vedere le *orchidee* o i *cactus*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Giusto, a Genova si mangia anche a colazione."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Ottima scelta, la nostra carbonara è fatta con *guanciale*, uova e pecorino, senza panna. Ottimo, la porto subito, ma prima le dico come lavoriamo. La cucina apre alle dodici, e a pranzo qui è *sempre pieno*. Molti clienti sono studenti dell'università La Sapienza, che è qui vicino. Per loro abbiamo un piatto *veloce e economico*, come il tonnarello cacio e pepe. Per accompagnare il piatto, preferisce il vino della casa o l'acqua frizzante?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Giusto, *il pane di Matera* ha la crosta dura e la mollica gialla di semola, e dura anche una settimana. Un libro che tengo sempre in vetrina è *Cristo si è fermato a Eboli*, di Carlo Levi. Levi ci arrivò negli anni Trenta, mandato al confino dal regime, e scrisse di una Lucania dimenticata da tutti. Molti materani di una volta non amavano come venivano descritti i Sassi, ma oggi quel libro ci ha fatto conoscere nel mondo. I turisti me ne chiedono sempre una copia, e *molti lo leggono* seduti sui gradini fuori. E lei, *le interesserebbe* di più sentire la storia dei Sassi o quella di Levi stesso?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}
