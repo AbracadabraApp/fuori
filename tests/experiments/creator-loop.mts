@@ -18,7 +18,7 @@ import type { TreeTurn, Sentence } from '@/lib/app-tree';
 import { GAME, GOALS, LEVELS, MAX_SENTENCES } from './creator-game.mjs';
 
 const [folder, roundsArg] = process.argv.slice(2);
-const ROUNDS = roundsArg === 'bar' || roundsArg === 'rejudge' ? 0 : Number(roundsArg ?? 1);
+const ROUNDS = ['bar', 'rejudge', 'capped'].includes(roundsArg) ? 0 : Number(roundsArg ?? 1);
 
 const say = (ss: Sentence[]) => ss.map((s) => `${s.text} (${s.en})`).join(' ');
 const show = (t: { header: string; turns: TreeTurn[]; windDown: TreeTurn }) => [...t.turns, t.windDown].map((turn, i) => `${i === t.turns.length ? 'Goodbye' : `Turn ${i + 1}`}: ${say(turn.say)}${turn.answers.map((a, k) => `\n  The learner could say ${'AB'[k]}: ${a.text} (${a.en}) → ${say(a.reply)}`).join('')}`).join('\n');
@@ -96,6 +96,42 @@ ${text}`, 32000);
 //   npx tsx --env-file=.env.local tests/experiments/creator-loop.mts <folder> bar 30a|30b
 // The judge's own noise (Josh, 2026-11-30: "Go"): a round's visits judged again in a folder of their own
 //   npx tsx --env-file=.env.local tests/experiments/creator-loop.mts <folder> rejudge <round>
+// Best against capped (Josh, 2026-11-30: "Best vs. capped"): the best round's instructions condensed to a word cap by the
+// genius, and the same instructions as they are, each writing fresh visits for the cast, judged the same way. The best
+// round's own visits were its luckiest draw, so it's written again rather than compared as it stood.
+//   npx tsx --env-file=.env.local tests/experiments/creator-loop.mts <folder> capped <round> <words>
+if (roundsArg === 'capped') {
+  const [k, words] = process.argv.slice(4), from = join(folder, `round-${k}`);
+  const again = join(folder, `again-round-${k}`), capped = join(folder, `capped-round-${k}-${words}`);
+  mkdirSync(again, { recursive: true });
+  mkdirSync(capped, { recursive: true });
+  writeFileSync(join(again, 'instructions.txt'), r(join(from, 'instructions.txt')));
+  const out = await ask('creator-loop-genius', `${GAME}
+
+The designer's goals for every visit, which QA checks:
+${GOALS.map((g) => `- ${g.goal}`).join('\n')}
+
+These are your instructions for making visits, your best so far, then what a reader and QA said about the visits they made. Your instructions are read in full before every visit, and every rule in them tends to become a habit in every visit. Rewrite them in at most ${words} words. Keep what the visits still need, judging by QA and the reader; cut what repeats, what the game facts above already say, and what QA no longer needs. Don't add anything new. Return them between <instructions> and </instructions>, then between <why> and </why> a few sentences on what you cut and why.
+
+## Your instructions (${r(join(from, 'instructions.txt')).split(/\s+/).filter(Boolean).length} words)
+${r(join(from, 'instructions.txt'))}
+
+## The reader's report
+${r(join(from, 'reader.md'))}
+
+## QA
+${r(join(from, 'qa.md'))}`, 16000);
+  const next = tag(out, 'instructions');
+  if (!next) throw new Error(`no <instructions>:\n${out.slice(0, 500)}`);
+  writeFileSync(join(capped, 'instructions.txt'), `${next}\n`);
+  writeFileSync(join(capped, 'why.md'), `${tag(out, 'why')}\n`);
+  console.log(`capped: ${next.split(/\s+/).filter(Boolean).length} words`);
+  await Promise.all([again, capped].map(async (dir) => {
+    for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
+  }));
+  for (const dir of [again, capped]) { await judge(dir); console.log(`${dir}: ${pct(score(dir))}`); }
+  process.exit(0);
+}
 if (roundsArg === 'rejudge') {
   const from = join(folder, `round-${process.argv[4]}`), dir = join(folder, `rejudge-round-${process.argv[4]}`);
   mkdirSync(dir, { recursive: true });
