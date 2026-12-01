@@ -26,7 +26,7 @@ mkdirSync(dir, { recursive: true });
 
 const base = withDialogueRules(fill(readPromptFile('app-tree.md').block('System'), { country: language.card.country, language: language.name }));
 if (!base.includes('Speak briefly.')) throw new Error('30c no longer says "Speak briefly."');
-const versions: Record<string, { system: string; schema?: object }> = { '30c': { system: base }, 'level-line': { system: base.replace('Speak briefly.', LINE) } };
+const versions: Record<string, { system: string; schema?: object }> = { '30c': { system: base }, ...(process.env.LINE_TOO ? { 'level-line': { system: base.replace('Speak briefly.', LINE) } } : {}) };
 // B76 at its source (Josh, 2026-12-01: "yes"): the question is its own field, so it can't share a sentence item
 const withQuestion = JSON.parse(JSON.stringify(treeSchema(TREE_TURNS - 1)));
 const turnDef = withQuestion.$defs.turn;
@@ -37,7 +37,12 @@ turnDef.properties = {
   answers: turnDef.properties.answers,
 };
 turnDef.required = ['lead', 'question', 'answers'];
-if (LEVEL === 1) versions['line+question'] = { system: versions['level-line'].system, schema: withQuestion };
+// Josh, 2026-12-01: his band includes the reply ("it includes reply"); the reply is one sentence, a short expression
+// allowed ("replies look they wwould be responsive with 1 sentence - with spanish alowannce for the short expressions");
+// the next turn fills the band's top after the reply and the question ("limit-reply+queestion")
+const fill1 = SAY[HI - 1];
+versions['reply-1'] = { system: base.replace('Speak briefly.', `After they answer, they hear your reply and then your next turn together. Your reply is one sentence that responds to what they said; a short expression before it is fine. Each turn after the first is then ${fill1} short ${HI - 1 === 1 ? 'sentence' : 'sentences'} and its question. The first turn is ${SAY[HI]} short sentences and its question.`) };
+if (false) versions['line+question'] = { system: versions['level-line'].system, schema: withQuestion };
 
 // One character from each of the first N shown cities, the first place that has one
 const cast = cities.flatMap((c) => { const p = c.places.find((pl) => characterForVisit(c.id, pl.id)); return p ? [characterForVisit(c.id, p.id)!] : []; }).slice(0, N);
@@ -52,7 +57,8 @@ for (const [name, { system, schema }] of Object.entries(versions)) {
   }));
   out[name] = trees.filter(Boolean).map((t) => ({ who: `${t!.c.name}, ${t!.c.role}`, turns: t!.tree.turns, windDown: t!.tree.windDown }));
   const turns: TreeTurn[] = trees.flatMap((t) => t?.tree.turns ?? []);
-  const real = (x: string) => x.replace(/\*/g, '').split(/(?<=[.!?…])\s+/).filter((y) => y.trim()).length;
+  // A sentence of three words or fewer is a short expression ("¡Muy bien!"), not counted (Josh's allowance)
+  const real = (x: string) => x.replace(/\*/g, '').split(/(?<=[.!?…])\s+/).filter((y) => y.trim().split(/\s+/).length > 3).length;
   const said = turns.map((t) => real(t.say.map((x) => x.text).join(' ')));
   const merged = turns.flatMap((t) => t.say).filter((x) => real(x.text) > 1).length;
   const inTable = said.filter((n) => n >= LO + 1 && n <= HI + 1).length;
@@ -73,4 +79,7 @@ const table = [`Level ${LEVEL}, ${process.env.COUNTRY ?? 'it'}, ${cast.length} c
   '|---|---|---|---|---|---|---|---|---|---|---|---|---|', ...rows].join('\n');
 console.log(table);
 writeFileSync(`${dir}/counts.md`, table + '\n');
+const ex = Object.entries(out).map(([name, trees]) => [`## ${name}`, ...(trees as { who: string; turns: TreeTurn[] }[]).flatMap((v) => v.turns.slice(0, 3).flatMap((t, i) => i + 1 >= v.turns.length ? [] : [
+  `**${v.who}**, turn ${i + 1}: ${t.say.map((x) => x.text).join(' ')}`, ...t.answers.map((a) => `- *${a.text}* → ${[...a.reply, ...v.turns[i + 1].say].map((x) => x.text).join(' ')}`), ''].slice(0, i === 0 ? 99 : 4)))].join('\n')).join('\n\n');
+writeFileSync(`${dir}/examples.md`, ex.replace(/\*\*(?=[^*])/g, '**') + '\n');
 writeFileSync(`${dir}/trees.json`, JSON.stringify(out, null, 1));
