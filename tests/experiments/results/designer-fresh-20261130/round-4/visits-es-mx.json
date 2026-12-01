@@ -1,0 +1,938 @@
+[
+ {
+  "country": "es-mx",
+  "where": "ciudad-de-mexico/murales-palacio-nacional",
+  "level": 2,
+  "tree": {
+   "header": "Renata Villaseñor, 41, restauradora de murales. Murales de Diego Rivera, Palacio Nacional (landmark), Centro Histórico",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "*Buenas tardes*, soy Renata.",
+       "en": "*Good afternoon*, I'm Renata."
+      },
+      {
+       "text": "Hoy limpio una parte del mural de Diego Rivera aquí en el Palacio Nacional.",
+       "en": "Today I'm cleaning one part of the Diego Rivera mural here in the Palacio Nacional."
+      },
+      {
+       "text": "Uso un pincel muy suave y *mucha paciencia*.",
+       "en": "I use a very soft brush and *a lot of patience*."
+      },
+      {
+       "text": "¿Qué *prefieres* mirar primero: los colores o las caras de la gente?",
+       "en": "What *do you prefer* to look at first: the colors or the people's faces?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Prefiero mirar los colores del mural.",
+       "en": "I prefer to look at the colors of the mural.",
+       "reply": [
+        {
+         "text": "El *rojo* es mi color favorito, es de una tierra especial.",
+         "en": "*Red* is my favorite color, it comes from a special earth."
+        }
+       ]
+      },
+      {
+       "text": "Prefiero mirar las caras de la gente.",
+       "en": "I prefer to look at the people's faces.",
+       "reply": [
+        {
+         "text": "Hay *caras* muy chiquitas aquí, y cada una tiene su historia.",
+         "en": "There are very tiny *faces* here, and each one has its story."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mira, esta pared es muy *vieja*, y el polvo entra en la pintura.",
+       "en": "Look, this wall is very *old*, and the dust gets into the paint."
+      },
+      {
+       "text": "Primero uso un pincel seco, después un poco de agua.",
+       "en": "First I use a dry brush, then a little water."
+      },
+      {
+       "text": "Voy *poco a poco*, porque un error no se puede borrar.",
+       "en": "I go *little by little*, because a mistake can't be erased."
+      },
+      {
+       "text": "¿Qué crees que es más difícil: tener paciencia o tener buena mano?",
+       "en": "What do you think is harder: having patience or having a steady hand?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que es más difícil tener paciencia.",
+       "en": "I think it's harder to have patience.",
+       "reply": [
+        {
+         "text": "Con *paciencia* yo trabajo dos horas y limpio solo una mano pintada.",
+         "en": "With *patience* I work two hours and clean only one painted hand."
+        }
+       ]
+      },
+      {
+       "text": "Creo que es más difícil tener buena mano.",
+       "en": "I think it's harder to have a steady hand.",
+       "reply": [
+        {
+         "text": "Mi *mano* tiembla un poco con el café, por eso tomo el café después.",
+         "en": "My *hand* shakes a little with coffee, so I drink coffee afterwards."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mi papá era carpintero y yo pintaba con él *de niña*.",
+       "en": "My dad was a carpenter and I painted with him *as a girl*."
+      },
+      {
+       "text": "Un día vi un mural y *me quedé* sin palabras.",
+       "en": "One day I saw a mural and *I was left* speechless."
+      },
+      {
+       "text": "Ahora cuido esta pared porque es historia de México.",
+       "en": "Now I take care of this wall because it is the history of Mexico."
+      },
+      {
+       "text": "¿Qué te gusta más: pintar algo nuevo o cuidar algo viejo?",
+       "en": "What do you like more: painting something new or taking care of something old?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Me gusta más pintar algo nuevo, porque puedo inventar.",
+       "en": "I like painting something new more, because I can invent.",
+       "reply": [
+        {
+         "text": "Yo también pinto *en casa* los domingos, pero solo flores.",
+         "en": "I also paint *at home* on Sundays, but only flowers."
+        }
+       ]
+      },
+      {
+       "text": "Me gusta más cuidar algo viejo, porque tiene historia.",
+       "en": "I like taking care of something old more, because it has history.",
+       "reply": [
+        {
+         "text": "Cada pared vieja guarda *secretos*, y yo los descubro con el pincel.",
+         "en": "Every old wall keeps *secrets*, and I discover them with the brush."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Aquí en el Centro hay una costumbre: la gente come *tamales* en la mañana.",
+       "en": "Here in the Centro there's a custom: people eat *tamales* in the morning."
+      },
+      {
+       "text": "El tamal de *rajas* lleva chile poblano y queso.",
+       "en": "The *rajas* tamal has poblano chile and cheese."
+      },
+      {
+       "text": "El de mole es más dulce y lleva pollo.",
+       "en": "The mole one is sweeter and has chicken."
+      },
+      {
+       "text": "¿Qué *quieres* probar: el de rajas o el de mole?",
+       "en": "Which one *do you want* to try: the rajas one or the mole one?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Quiero probar el tamal de rajas, porque me gusta el queso.",
+       "en": "I want to try the rajas tamal, because I like cheese.",
+       "reply": [
+        {
+         "text": "Con un *atole* caliente, el de rajas es perfecto.",
+         "en": "With a hot *atole*, the rajas one is perfect."
+        }
+       ]
+      },
+      {
+       "text": "Quiero probar el tamal de mole, porque es más dulce.",
+       "en": "I want to try the mole tamal, because it's sweeter.",
+       "reply": [
+        {
+         "text": "El *mole* de mi tía lleva más de veinte ingredientes.",
+         "en": "My aunt's *mole* has more than twenty ingredients."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Una vez, mientras limpio, encuentro una *firma* escondida.",
+       "en": "Once, while I'm cleaning, I find a hidden *signature*."
+      },
+      {
+       "text": "Es muy chiquita, abajo, detrás de una planta pintada.",
+       "en": "It's very tiny, down low, behind a painted plant."
+      },
+      {
+       "text": "Es un ayudante de Diego, y nadie *lo sabe*.",
+       "en": "It's one of Diego's assistants, and nobody *knows it*."
+      },
+      {
+       "text": "¿Qué piensas: es mejor dejar un nombre o quedar en secreto?",
+       "en": "What do you think: is it better to leave a name or stay secret?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Pienso que es mejor dejar un nombre, para recordar a la persona.",
+       "en": "I think it's better to leave a name, to remember the person.",
+       "reply": [
+        {
+         "text": "Ese ayudante sí dejó su nombre, y por eso *hoy lo recordamos*.",
+         "en": "That assistant did leave his name, and that's why *today we remember him*."
+        }
+       ]
+      },
+      {
+       "text": "Pienso que es mejor quedar en secreto, porque es más misterioso.",
+       "en": "I think it's better to stay secret, because it's more mysterious.",
+       "reply": [
+        {
+         "text": "Un *misterio* también cuida la historia, y a mí me gusta guardarlo.",
+         "en": "A *mystery* also protects history, and I like to keep it."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Después del trabajo, camino por el Centro Histórico.",
+       "en": "After work, I walk around the Centro Histórico."
+      },
+      {
+       "text": "Hay un café pequeño en la calle *Moneda* con pan dulce muy rico.",
+       "en": "There's a small café on *Moneda* street with very tasty sweet bread."
+      },
+      {
+       "text": "También hay un patio con murales en la Secretaría de Educación Pública.",
+       "en": "There's also a courtyard with murals at the Secretaría de Educación Pública."
+      },
+      {
+       "text": "¿Qué *prefieres* visitar: el café o el patio con murales?",
+       "en": "What *do you prefer* to visit: the café or the courtyard with murals?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Prefiero visitar el café, porque quiero probar el pan dulce.",
+       "en": "I prefer to visit the café, because I want to try the sweet bread.",
+       "reply": [
+        {
+         "text": "Pide una *concha* con chocolate caliente, es mi desayuno favorito.",
+         "en": "Order a *concha* with hot chocolate, it's my favorite breakfast."
+        }
+       ]
+      },
+      {
+       "text": "Prefiero visitar el patio, porque me gustan los murales.",
+       "en": "I prefer to visit the courtyard, because I like murals.",
+       "reply": [
+        {
+         "text": "Allí hay *ciento veinticuatro* murales de Diego, y casi nadie los cuenta.",
+         "en": "There are *one hundred twenty-four* Diego murals there, and almost nobody counts them."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Ya es tarde y mi pincel necesita *descansar*.",
+      "en": "It's late and my brush needs to *rest*."
+     },
+     {
+      "text": "¿Qué *te llevas* de hoy: los colores del mural o la firma escondida?",
+      "en": "What *are you taking* from today: the colors of the mural or the hidden signature?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Me llevo los colores del mural.",
+      "en": "I'm taking the colors of the mural.",
+      "reply": [
+       {
+        "text": "*Hasta pronto*, vuelve cuando quieras y te enseño más rojos.",
+        "en": "*See you soon*, come back whenever you like and I'll show you more reds."
+       }
+      ]
+     },
+     {
+      "text": "Me llevo la firma escondida.",
+      "en": "I'm taking the hidden signature.",
+      "reply": [
+       {
+        "text": "*Que te vaya bien*, regresa pronto y buscamos otro secreto.",
+        "en": "*Take care*, come back soon and we'll look for another secret."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "country": "es-mx",
+  "where": "veracruz/casita-blanca-agustin-lara",
+  "level": 3,
+  "tree": {
+   "header": "Lorena Uscanga, 45, cantante de boleros. Casa Museo Agustín Lara (museum), Boca del Río",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "*Buenas tardes*, pase, pase, que ya casi empieza el ensayo.",
+       "en": "*Good afternoon*, come in, come in, because the rehearsal is almost starting."
+      },
+      {
+       "text": "Me llamo Lorena y soy cantante de boleros aquí, en la Casa Museo de Agustín Lara.",
+       "en": "My name is Lorena and I am a bolero singer here, in the Agustín Lara House Museum."
+      },
+      {
+       "text": "Hoy canto una *canción de amor* para un grupo de turistas.",
+       "en": "Today I sing a *love song* for a group of tourists."
+      },
+      {
+       "text": "Mi voz está un poco cansada, pero el piano de Agustín espera.",
+       "en": "My voice is a little tired, but Agustín's piano is waiting."
+      },
+      {
+       "text": "¿Qué le gusta más, una canción *triste* o una canción *alegre*?",
+       "en": "Which do you like more, a *sad* song or a *happy* song?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Me gusta más una canción triste, porque me hace pensar.",
+       "en": "I like a sad song more, because it makes me think.",
+       "reply": [
+        {
+         "text": "El bolero *vive de la tristeza*, y por eso la gente lo siente tanto.",
+         "en": "The bolero *lives on sadness*, and that is why people feel it so much."
+        }
+       ]
+      },
+      {
+       "text": "Prefiero una canción alegre, porque me da energía.",
+       "en": "I prefer a happy song, because it gives me energy.",
+       "reply": [
+        {
+         "text": "Entonces le va a gustar el *bolero ranchero*, que tiene un ritmo más alegre.",
+         "en": "Then you will like the *bolero ranchero*, which has a happier rhythm."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mire, este es el piano de Agustín Lara, de madera oscura y muy viejo.",
+       "en": "Look, this is Agustín Lara's piano, made of dark wood and very old."
+      },
+      {
+       "text": "Antes de cada ensayo, *toco una tecla* y le hablo, como un saludo.",
+       "en": "Before each rehearsal, I *touch a key* and talk to it, like a greeting."
+      },
+      {
+       "text": "Algunas teclas ya no suenan, pero el piano todavía tiene alma.",
+       "en": "Some keys no longer sound, but the piano still has a soul."
+      },
+      {
+       "text": "Yo creo que un instrumento *guarda la memoria* de quien lo tocó.",
+       "en": "I believe an instrument *keeps the memory* of whoever played it."
+      },
+      {
+       "text": "¿Usted quiere tocar una tecla o prefiere escuchar el piano primero?",
+       "en": "Do you want to touch a key or do you prefer to hear the piano first?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Quiero tocar una tecla, pero con mucho cuidado.",
+       "en": "I want to touch a key, but very carefully.",
+       "reply": [
+        {
+         "text": "Toque la tecla blanca de la izquierda, porque *esa es mi favorita*.",
+         "en": "Touch the white key on the left, because *that one is my favorite*."
+        }
+       ]
+      },
+      {
+       "text": "Prefiero escuchar primero, porque quiero oír su historia.",
+       "en": "I prefer to listen first, because I want to hear its story.",
+       "reply": [
+        {
+         "text": "Entonces cierre los ojos, que *el piano habla* mejor en silencio.",
+         "en": "Then close your eyes, because *the piano speaks* better in silence."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Yo empecé a cantar a los quince años, en la cocina de mi abuela.",
+       "en": "I started singing at fifteen, in my grandmother's kitchen."
+      },
+      {
+       "text": "Ella escuchaba los boleros en una radio vieja y yo *cantaba con ella*.",
+       "en": "She listened to boleros on an old radio and I *sang along with her*."
+      },
+      {
+       "text": "Ahora tengo un hijo de doce años, y él dice que el bolero es música de viejitos.",
+       "en": "Now I have a twelve-year-old son, and he says that bolero is music for old folks."
+      },
+      {
+       "text": "Yo me río, pero también quiero que *se acerque* poco a poco.",
+       "en": "I laugh, but I also want him to *come closer* little by little."
+      },
+      {
+       "text": "¿Qué cree usted, la música de los abuelos se queda o la gente joven la deja?",
+       "en": "What do you think, does grandparents' music stay or do young people leave it behind?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que se queda, porque las canciones buenas no mueren.",
+       "en": "I think it stays, because good songs do not die.",
+       "reply": [
+        {
+         "text": "Mi abuela decía lo mismo: *una buena canción no tiene edad*.",
+         "en": "My grandmother said the same: *a good song has no age*."
+        }
+       ]
+      },
+      {
+       "text": "Creo que la gente joven la deja, pero luego la busca otra vez.",
+       "en": "I think young people leave it, but then look for it again.",
+       "reply": [
+        {
+         "text": "Eso me pasa con mi hijo: ahora *escucha a escondidas* mis discos.",
+         "en": "That is what happens with my son: now he *listens in secret* to my records."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Aquí en Boca del Río, después del ensayo, siempre tomo un *café lechero*.",
+       "en": "Here in Boca del Río, after rehearsal, I always have a *café lechero*."
+      },
+      {
+       "text": "En Veracruz lo sirven con un vaso de leche caliente y usted *golpea el vaso* con una cucharita para pedir más.",
+       "en": "In Veracruz they serve it with a glass of hot milk and you *tap the glass* with a spoon to ask for more."
+      },
+      {
+       "text": "Agustín Lara también tomaba su café en el puerto, y decía que Veracruz era su inspiración.",
+       "en": "Agustín Lara also had his coffee in the port, and he said Veracruz was his inspiration."
+      },
+      {
+       "text": "Mi plato favorito para acompañarlo es el *pan de elote*, todavía caliente.",
+       "en": "My favorite dish to go with it is *pan de elote*, still warm."
+      },
+      {
+       "text": "¿Usted prefiere el café con leche bien dulce o un café negro y fuerte?",
+       "en": "Do you prefer coffee with milk, very sweet, or a strong black coffee?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Prefiero el café con leche bien dulce, como en Veracruz.",
+       "en": "I prefer coffee with milk, very sweet, like in Veracruz.",
+       "reply": [
+        {
+         "text": "Entonces pida el *café lechero* y golpee el vaso, que así lo sirven aquí.",
+         "en": "Then order the *café lechero* and tap the glass, because that is how they serve it here."
+        }
+       ]
+      },
+      {
+       "text": "Prefiero el café negro y fuerte, sin azúcar.",
+       "en": "I prefer strong black coffee, without sugar.",
+       "reply": [
+        {
+         "text": "Pida un *cortado* en el café de la esquina, que lo hacen muy fuerte.",
+         "en": "Ask for a *cortado* at the café on the corner, because they make it very strong."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Le cuento algo que me pasó el año pasado, en un concierto aquí cerca.",
+       "en": "Let me tell you something that happened to me last year, at a concert near here."
+      },
+      {
+       "text": "Yo cantaba un bolero muy triste, y de pronto *se fue la luz*.",
+       "en": "I was singing a very sad bolero, and suddenly *the power went out*."
+      },
+      {
+       "text": "Todos se quedaron en silencio, y una señora de la primera fila siguió cantando sola.",
+       "en": "Everyone fell silent, and a lady in the front row kept singing alone."
+      },
+      {
+       "text": "Entonces yo canté con ella, sin micrófono, y la sala completa *nos acompañó*.",
+       "en": "Then I sang with her, without a microphone, and the whole room *joined us*."
+      },
+      {
+       "text": "¿Usted prefiere cantar con un grupo grande o cantar solo en un lugar tranquilo?",
+       "en": "Do you prefer to sing with a big group or sing alone in a quiet place?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Prefiero cantar con un grupo grande, porque es más divertido.",
+       "en": "I prefer to sing with a big group, because it is more fun.",
+       "reply": [
+        {
+         "text": "Entonces venga a la *plaza de Boca del Río* un domingo, que ahí la gente canta junta.",
+         "en": "Then come to the *plaza in Boca del Río* on a Sunday, because people sing together there."
+        }
+       ]
+      },
+      {
+       "text": "Prefiero cantar solo en un lugar tranquilo, porque me siento libre.",
+       "en": "I prefer to sing alone in a quiet place, because I feel free.",
+       "reply": [
+        {
+         "text": "Yo también busco ese silencio, y por eso canto en el *malecón* muy temprano.",
+         "en": "I also look for that silence, and that is why I sing on the *malecón* very early."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Si tiene tiempo, hay un lugar que le va a gustar mucho aquí en Boca del Río.",
+       "en": "If you have time, there is a place you will like a lot here in Boca del Río."
+      },
+      {
+       "text": "Cerca del río hay restaurantes con *mariscos frescos* y música en vivo cada noche.",
+       "en": "Near the river there are restaurants with *fresh seafood* and live music every night."
+      },
+      {
+       "text": "Algunos músicos tocan jarana, otros tocan bolero, y todos *saludan a la gente*.",
+       "en": "Some musicians play jarana, others play bolero, and everyone *greets the people*."
+      },
+      {
+       "text": "Yo voy los viernes con mis amigas, y siempre pedimos un *arroz a la tumbada*.",
+       "en": "I go on Fridays with my friends, and we always order an *arroz a la tumbada*."
+      },
+      {
+       "text": "¿Usted prefiere ir a escuchar música en vivo o a comer mariscos junto al río?",
+       "en": "Do you prefer to go listen to live music or eat seafood by the river?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Quiero ir a escuchar música en vivo, porque me gusta el bolero.",
+       "en": "I want to go listen to live music, because I like bolero.",
+       "reply": [
+        {
+         "text": "Pregunte por *Los Trovadores del Río*, que cantan boleros viejos muy bonitos.",
+         "en": "Ask for *Los Trovadores del Río*, who sing very beautiful old boleros."
+        }
+       ]
+      },
+      {
+       "text": "Quiero comer mariscos junto al río, porque tengo mucha hambre.",
+       "en": "I want to eat seafood by the river, because I am very hungry.",
+       "reply": [
+        {
+         "text": "Entonces pida el *arroz a la tumbada*, que lleva camarón, pulpo y mucho caldo.",
+         "en": "Then order the *arroz a la tumbada*, which has shrimp, octopus and plenty of broth."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Ya es hora del ensayo, y los turistas esperan en la sala.",
+      "en": "It is time for the rehearsal now, and the tourists are waiting in the room."
+     },
+     {
+      "text": "¿Qué se lleva usted de esta casa, la *música del piano* o la *historia de Agustín*?",
+      "en": "What do you take with you from this house, the *music of the piano* or the *story of Agustín*?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Me llevo la música del piano, porque todavía la oigo.",
+      "en": "I take the music of the piano, because I can still hear it.",
+      "reply": [
+       {
+        "text": "Qué bonito, entonces *vuelva pronto* y le canto el bolero completo.",
+        "en": "How lovely, then *come back soon* and I will sing you the whole bolero."
+       }
+      ]
+     },
+     {
+      "text": "Me llevo la historia de Agustín, porque es muy bonita.",
+      "en": "I take the story of Agustín, because it is very beautiful.",
+      "reply": [
+       {
+        "text": "Entonces *hasta luego*, y vuelva cuando quiera, que aquí siempre hay otra historia.",
+        "en": "Then *see you later*, and come back whenever you like, because here there is always another story."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "country": "es-mx",
+  "where": "san-cristobal-de-las-casas/templo-de-san-juan-chamula",
+  "level": 5,
+  "tree": {
+   "header": "Mariano Gómez Pérez, 38, mayordomo. Templo de San Juan Chamula (church), San Juan Chamula",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "Buenas tardes, yo soy *Mariano Gómez*, mayordomo de este templo.",
+       "en": "Good afternoon, I am *Mariano Gómez*, steward of this temple."
+      },
+      {
+       "text": "Hoy es *día de fiesta* y estoy *acomodando las velas* en el suelo, como siempre.",
+       "en": "Today is a feast day and I am *arranging the candles* on the floor, as always."
+      },
+      {
+       "text": "Aquí adentro hay cientos de ellas, de todos los colores.",
+       "en": "In here there are hundreds of them, of every color."
+      },
+      {
+       "text": "Algunas familias llegan desde muy temprano con sus ofrendas.",
+       "en": "Some families arrive very early with their offerings."
+      },
+      {
+       "text": "¿Prefiere *ayudarme con las velas* o *mirar con calma* cómo trabajamos?",
+       "en": "Would you rather help me with the candles or watch calmly how we work?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Prefiero ayudarle con las velas, si usted me enseña cómo.",
+       "en": "I'd rather help you with the candles, if you show me how.",
+       "reply": [
+        {
+         "text": "Cada vela va en su lugar, y cada color tiene su *propio significado*.",
+         "en": "Each candle goes in its place, and each color has its *own meaning*."
+        }
+       ]
+      },
+      {
+       "text": "Prefiero mirar con calma, porque no quiero estorbar a las familias.",
+       "en": "I'd rather watch calmly, because I don't want to get in the families' way.",
+       "reply": [
+        {
+         "text": "Mirar con respeto también es *una forma de ayudar* aquí.",
+         "en": "Watching with respect is also *a way of helping* here."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mire el suelo: está cubierto de *agujas de pino* frescas.",
+       "en": "Look at the floor: it is covered with fresh *pine needles*."
+      },
+      {
+       "text": "Las familias se sientan ahí, encienden sus velas y *rezan en tsotsil*.",
+       "en": "The families sit there, light their candles and *pray in Tzotzil*."
+      },
+      {
+       "text": "Aquí no hay bancas, porque el suelo es *el lugar de la oración*.",
+       "en": "There are no pews here, because the floor is *the place of prayer*."
+      },
+      {
+       "text": "Mi abuela siempre decía que las velas llevan nuestras palabras hasta los santos.",
+       "en": "My grandmother always said the candles carry our words to the saints."
+      },
+      {
+       "text": "¿Qué le llama más la atención: *el olor del pino* o *la luz de tantas velas*?",
+       "en": "What catches your attention more: the smell of the pine or the light of so many candles?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Me llama más la atención el olor del pino, es muy fuerte y fresco.",
+       "en": "The smell of the pine catches my attention more, it is very strong and fresh.",
+       "reply": [
+        {
+         "text": "Cambiamos las agujas *cada semana*, para que el templo siempre huela a bosque.",
+         "en": "We change the needles *every week*, so the temple always smells of the forest."
+        }
+       ]
+      },
+      {
+       "text": "Me llama más la atención la luz de las velas, parece que todo se mueve.",
+       "en": "The light of the candles catches my attention more, it seems like everything is moving.",
+       "reply": [
+        {
+         "text": "Esa luz *nunca se apaga* del todo: siempre hay alguien que enciende otra vela.",
+         "en": "That light *never fully goes out*: there is always someone lighting another candle."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Yo soy mayordomo desde hace *seis años*, y es un cargo que se recibe por turno.",
+       "en": "I have been a steward for *six years*, and it is a post you receive in turn."
+      },
+      {
+       "text": "No me pagan por esto, porque es *un servicio para la comunidad*.",
+       "en": "They don't pay me for this, because it is *a service for the community*."
+      },
+      {
+       "text": "Mi esposa Rosa y mis dos hijos me ayudan a preparar todo.",
+       "en": "My wife Rosa and my two children help me prepare everything."
+      },
+      {
+       "text": "A veces *me preocupa* que los jóvenes ya no quieran cargar con esta responsabilidad.",
+       "en": "Sometimes it *worries me* that young people no longer want to take on this responsibility."
+      },
+      {
+       "text": "¿Usted cree que *vale la pena servir sin recibir dinero* o que *debería existir una paga*?",
+       "en": "Do you think it is worth serving without receiving money, or that there should be a payment?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que vale la pena, porque servir a la comunidad da un orgullo muy grande.",
+       "en": "I think it is worth it, because serving the community gives a very great pride.",
+       "reply": [
+        {
+         "text": "Ese orgullo es *lo que me sostiene* cuando el año se pone pesado.",
+         "en": "That pride is *what holds me up* when the year gets heavy."
+        }
+       ]
+      },
+      {
+       "text": "Creo que debería existir una paga, porque el trabajo es largo y cansado.",
+       "en": "I think there should be a payment, because the work is long and tiring.",
+       "reply": [
+        {
+         "text": "Tiene razón en que *el trabajo cansa*, y por eso la familia siempre ayuda.",
+         "en": "It is true that *the work wears you out*, and that is why the family always helps."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Cuando termina la ceremonia, muchas familias toman *pozol*, una bebida de maíz.",
+       "en": "When the ceremony ends, many families drink *pozol*, a corn drink."
+      },
+      {
+       "text": "Y en las fiestas grandes también bebemos *posh*, el aguardiente de nuestra tierra.",
+       "en": "And at the big feasts we also drink *posh*, the spirit of our land."
+      },
+      {
+       "text": "El posh no es solo para tomar: también se usa *en las ceremonias y en las curaciones*.",
+       "en": "Posh is not just for drinking: it is also used *in ceremonies and in healings*."
+      },
+      {
+       "text": "Mi tío lo prepara con caña y maíz, y su receta es *un secreto de familia*.",
+       "en": "My uncle makes it with cane and corn, and his recipe is *a family secret*."
+      },
+      {
+       "text": "¿Le gustaría probar *el pozol, que es suave y fresco*, o *el posh, que es fuerte y caliente*?",
+       "en": "Would you like to try pozol, which is mild and fresh, or posh, which is strong and warm?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Me gustaría probar el pozol, porque hoy tengo mucha sed y quiero algo fresco.",
+       "en": "I'd like to try the pozol, because today I am very thirsty and want something fresh.",
+       "reply": [
+        {
+         "text": "El pozol se toma *en jícara*, y con el calor de la tarde sabe todavía mejor.",
+         "en": "Pozol is drunk *from a gourd bowl*, and in the afternoon heat it tastes even better."
+        }
+       ]
+      },
+      {
+       "text": "Me gustaría probar el posh, porque quiero conocer esa tradición tan antigua.",
+       "en": "I'd like to try the posh, because I want to know that very old tradition.",
+       "reply": [
+        {
+         "text": "Se toma *en copitas pequeñas*, despacio, y primero se ofrece a los santos.",
+         "en": "It is drunk *from tiny cups*, slowly, and first it is offered to the saints."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Le cuento algo que *me pasó el año pasado*, en pleno carnaval.",
+       "en": "Let me tell you something that *happened to me last year*, in the middle of carnival."
+      },
+      {
+       "text": "Llegó un grupo de visitantes y uno *se puso a sacar fotos* dentro del templo.",
+       "en": "A group of visitors arrived and one *started taking photos* inside the temple."
+      },
+      {
+       "text": "Aquí *no se permiten las fotos*, porque los santos y la oración se respetan.",
+       "en": "Here *photos are not allowed*, because the saints and the prayer are respected."
+      },
+      {
+       "text": "Se lo expliqué con calma, y al final el muchacho *guardó el celular* y se sentó a escuchar.",
+       "en": "I explained it to him calmly, and in the end the young man *put his phone away* and sat down to listen."
+      },
+      {
+       "text": "¿Usted piensa que *es mejor explicar con paciencia* o que *conviene poner letreros claros*?",
+       "en": "Do you think it is better to explain with patience, or that it is wise to put up clear signs?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Pienso que es mejor explicar con paciencia, porque así la gente entiende de verdad.",
+       "en": "I think it is better to explain with patience, because that way people truly understand.",
+       "reply": [
+        {
+         "text": "Eso mismo creo yo: *una palabra amable* abre más puertas que cualquier regla.",
+         "en": "That is just what I believe: *a kind word* opens more doors than any rule."
+        }
+       ]
+      },
+      {
+       "text": "Pienso que conviene poner letreros claros, porque no todos preguntan antes de entrar.",
+       "en": "I think it is wise to put up clear signs, because not everyone asks before entering.",
+       "reply": [
+        {
+         "text": "Hay *un letrero en la entrada*, pero mucha gente tiene prisa y no lo lee.",
+         "en": "There is *a sign at the entrance*, but many people are in a hurry and don't read it."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Si usted anda por San Cristóbal, hay *dos cosas* que puede hacer cerca de aquí.",
+       "en": "If you are around San Cristóbal, there are *two things* you can do near here."
+      },
+      {
+       "text": "Puede visitar *el mercado de Chamula*, donde las mujeres venden textiles y hierbas.",
+       "en": "You can visit *the Chamula market*, where the women sell textiles and herbs."
+      },
+      {
+       "text": "También puede ir *al panteón viejo*, con su torre en ruinas y sus cruces de colores.",
+       "en": "You can also go to *the old cemetery*, with its ruined tower and its colored crosses."
+      },
+      {
+       "text": "Los dos lugares guardan mucha historia, y cada uno cuenta algo distinto de nosotros.",
+       "en": "Both places hold a lot of history, and each tells something different about us."
+      },
+      {
+       "text": "¿Cuál le *llama más la atención*: *el mercado con sus textiles* o *el panteón con sus cruces*?",
+       "en": "Which one *interests you more*: the market with its textiles or the cemetery with its crosses?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Me llama más la atención el mercado, porque quiero ver cómo hacen los textiles.",
+       "en": "The market interests me more, because I want to see how they make the textiles.",
+       "reply": [
+        {
+         "text": "Pregunte siempre el precio *con respeto*, porque cada pieza lleva semanas de trabajo.",
+         "en": "Always ask the price *with respect*, because each piece takes weeks of work."
+        }
+       ]
+      },
+      {
+       "text": "Me llama más la atención el panteón, porque las cruces de colores parecen muy especiales.",
+       "en": "The cemetery interests me more, because the colored crosses seem very special.",
+       "reply": [
+        {
+         "text": "Cada color tiene su sentido: *el negro, el blanco y el azul* hablan de la edad de quien murió.",
+         "en": "Each color has its meaning: *black, white and blue* tell the age of the person who died."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Ya van a empezar *los rezos de la tarde*, así que tengo que volver a mis velas.",
+      "en": "The *afternoon prayers* are about to begin, so I have to go back to my candles."
+     },
+     {
+      "text": "¿Qué *se lleva de esta visita*: *el olor del pino* o *la luz de las velas*?",
+      "en": "What are you *taking from this visit*: the smell of the pine or the light of the candles?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Me llevo el olor del pino, nunca lo voy a olvidar.",
+      "en": "I'm taking the smell of the pine, I will never forget it.",
+      "reply": [
+       {
+        "text": "*Que le vaya bien*, y vuelva cuando quiera, aquí siempre hay pino fresco.",
+        "en": "*Take care*, and come back whenever you like, there is always fresh pine here."
+       }
+      ]
+     },
+     {
+      "text": "Me llevo la luz de las velas, fue muy bonito verla.",
+      "en": "I'm taking the light of the candles, it was beautiful to see.",
+      "reply": [
+       {
+        "text": "*Hasta pronto*, y regrese cuando quiera, que otra vela siempre se enciende.",
+        "en": "*See you soon*, and come back whenever you like, because another candle is always lit."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+]

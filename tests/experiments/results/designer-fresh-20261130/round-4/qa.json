@@ -1,0 +1,358 @@
+{
+ "visits": [
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 5,
+     "quote": "5 sentences, limit 5: El *rojo* es mi color favorito, es de una tierra especial. Mira, esta pared es muy *vieja*, y el polvo entra en la pintura. Primero uso un pincel seco, después un poco de agua. Voy *poco a poco*, porque un error no se puede borrar. ¿Qué crees que es más difícil: tener paciencia o tener buena mano?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Mi papá era carpintero y yo pintaba con él *de niña*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 6: El bolero *vive de la tristeza*, y por eso la gente lo siente tanto. Mire, este es el piano de Agustín Lara, de madera oscura y muy viejo. Antes de cada ensayo, *toco una tecla* y le hablo, como un saludo. Algunas teclas ya no suenan, pero el piano todavía tiene alma. Yo creo que un instrumento *guarda la memoria* de quien lo tocó. ¿Usted quiere tocar una tecla o prefiere escuchar el piano primero?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Cada vela va en su lugar, y cada color tiene su *propio significado*. Mire el suelo: está cubierto de *agujas de pino* frescas. Las familias se sientan ahí, encienden sus velas y *rezan en tsotsil*. Aquí no hay bancas, porque el suelo es *el lugar de la oración*. Mi abuela siempre decía que las velas llevan nuestras palabras hasta los santos. ¿Qué le llama más la atención: *el olor del pino* o *la luz de tantas velas*?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Le foglie sono *morbide come velluto*, vero? Mia nonna usa questa pianta per il tè. Io lavoro qui da trenta anni. Mia figlia Chiara è medico, ma *a me piacciono* le piante. Per te è meglio un giardino grande o un piccolo balcone con fiori: *che cosa pensi*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Ieri vedo una cosa strana qui."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Dalla finestra *si vede tutto* il viavai di San Lorenzo, studenti, biciclette e il signore con il cane. Intanto *piego i tovaglioli* a forma di ventaglio, come mi ha insegnato il signor Mario trent'anni fa. Poi *controllo il menù* scritto a mano, perché ogni mattina la cucina cambia qualcosa. Oggi la signora Lucia, la cuoca, ha preparato la carbonara e anche i rigatoni alla gricia. Vi consiglio la carbonara, ma il piatto che *preferite* lo scegliete voi. Allora, volete provare la carbonara cremosa o la gricia con il guanciale croccante?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Voi cosa fareste, mettere il formaggio che *vuole il cliente* o difendere la ricetta tradizionale?"
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Allora ti faccio vedere gli *autori lucani*, scrittori della Basilicata che qui si leggono tantissimo. Vedi questo scaffale? L'ho montato io ieri sera, con un cacciavite e tanta pazienza. Il legno è di *ulivo*, me l'ha dato un falegname di Altamura, un amico di mio padre. Ci vanno i libri più belli, quelli con le copertine illustrate. Ogni tanto un cliente tocca un libro e lo rimette *al posto sbagliato*, e io impazzisco. Tu come sei, in libreria: *ti perdi tra gli scaffali* o entri sapendo già cosa cerchi?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": false,
+     "count": 2,
+     "quote": "A te capita di *commuoverti* con un libro o resti sempre abbastanza freddo?"
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}

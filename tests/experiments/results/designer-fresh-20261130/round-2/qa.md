@@ -1,0 +1,22 @@
+QA against the designer's goals: 11 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 9 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 2 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life outside this place: where they're from, their home, family, job, or habits back home. Offering a choice of what's here (what to try, how they take it, which one they'd pick) is fine and not counted.): met in 10 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 9 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 10 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 10 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 10 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 9 of 10
+Missed:
+- Lalo Hernández Vela, 47, pescador (Mexico, level 1): language: "Una vez *pesqué un pez enorme*. (Once *I caught a huge fish*.)"
+- Lalo Hernández Vela, 47, pescador (Mexico, level 6): language: "Pues sí, la paciencia se aprende a golpes, igual que todo. Cuando empecé, mi papá me ponía a deshacer los nudos mal hechos y repetir hasta que quedaban perfectos."
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): length (6): "6 sentences, limit 5: Sí, el mural es como un libro grande y *cuenta* la historia de México. Mira, aquí hay un pedacito de pared con *humedad*. La humedad es el *enemigo* de un mural. Yo uso un pincel, un poco de agua y mucha paciencia. Hoy tengo mi pincel favorito y también una esponja especial. ¿Qué *prefieres* probar tú: el pincel o la esponja?"
+- Renata Villaseñor, 41, restauradora de murales (Mexico, level 2): language: "Un día encontré, en una esquina, un dibujo muy pequeño de un gato."
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): language: "De niña, mi papá pescaba y mi mamá cantaba en la cocina."
+- Lorena Uscanga, 45, cantante de boleros (Mexico, level 3): answers: "Me llevo el piano de Lara, es muy especial."
+- Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5): language: "Si usted tuviera un cargo así, ¿le gustaría cuidar las velas o recibir a los visitantes?"
+- Isabella Galli, 61, botanica (Italy, level 1): language: "Ieri ho visto una cosa strana qui."
+- Isabella Galli, 61, botanica (Italy, level 1): place: "Il giardino è bello, ma anche Genova ha molto da vedere."
+- Diego Quispe, 27, tranviere (Italy, level 3): language: "Tu avresti fermato il tram per le anatre o avresti suonato la campanella?"
+- Sergio Di Simo, 66, proprietario (Italy, level 2): language: "Mio padre *la comprò nel* mille novecentosettanta."

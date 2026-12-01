@@ -1,0 +1,43 @@
+{
+ "bar": "tests/experiments/results/designer-20261130/round-5",
+ "wins": 1,
+ "of": 6,
+ "results": [
+  {
+   "where": "ciudad-de-mexico/murales-palacio-nacional",
+   "level": 2,
+   "won": false,
+   "why": "X uses short, simple, concrete sentences that a level-2 learner can follow by ear, with easy one-word choices and answers (cielo, maíz, café de olla, tamal) that are real phrases for talking with people in Mexico, while Y's long, abstract turns (accident vs. secret, the Secretaría vs. the museum) and its heavy answer sentences are too hard to follow or say at this level."
+  },
+  {
+   "where": "veracruz/casita-blanca-agustin-lara",
+   "level": 3,
+   "won": true,
+   "why": "Y gives the learner full-sentence answers with reasons (\"porque...\") they can reuse with real people, plus a personal story and practical tips (café lechero, arroz a la tumbada, danzón) that make the conversation worth continuing, whereas X's short, repetitive either/or choices let the learner just echo single phrases and its replies are thinner."
+  },
+  {
+   "where": "san-cristobal-de-las-casas/templo-de-san-juan-chamula",
+   "level": 5,
+   "won": false,
+   "why": "X uses short, clear sentences at a level-5 listener's pace, and its offered answers are brief, reusable phrases like \"Prefiero…\" and \"Me siento…\" that the learner could actually say to people there, while Y packs long, multi-clause turns and long answer options with tangents into each turn, making it harder to follow by ear and to reuse, even though its personal story and invitations are engaging."
+  },
+  {
+   "where": "lucca/orto-botanico",
+   "level": 1,
+   "won": false,
+   "why": "X keeps sentences short and concrete, repeats a few high-frequency question frames (che cosa vuoi/preferisci/bevi/prendi) so a level-1 learner can follow by ear, and ends with practical phrases (Bevo un caffè, Prendo un gelato, Vado al mare, A presto) they could really use, whereas Y piles on long, abstract sentences, a plural 'voi' address, a story about a tourist and a cat, and vocabulary like 'prezioso' and 'Penso che sentono' that is far too hard at level 1."
+  },
+  {
+   "where": "firenze/trattoria-mario-nuova",
+   "level": 4,
+   "won": false,
+   "why": "X is a lively, level-4-friendly restaurant exchange in which the learner orders real dishes, wine, dessert and coffee with short, reusable phrases, while Y's learner lines are long opinion statements with subjunctives, and its character's long, tangential monologues are harder to follow by ear and less useful for real conversations at a restaurant."
+  },
+  {
+   "where": "matera/libreria-matera",
+   "level": 6,
+   "won": false,
+   "why": "Y gives a level-6 learner a richer, more culturally grounded conversation (the Sassi's history, Carlo Levi, Matera bread, dialect poetry) in a consistent polite register that suits real shop dealings, whereas X is chatty and repetitive with 'preferisco' prompts, slips in slang ('che culo!') and inconsistent register, and its turn 1 has an odd 'benvenuto o benvenuta'."
+  }
+ ]
+}

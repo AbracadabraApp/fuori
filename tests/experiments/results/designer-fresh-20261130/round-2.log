@@ -1,2 +1,39 @@
 {"level":"info","event":"claude-usage","call":"designer-shrink","model":"claude-sonnet-5-5","inputTokens":3192,"outputTokens":3277,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
 round 2: shrunk 1136 → 1102 words
+{"level":"info","event":"claude-usage","call":"designer-round","model":"claude-sonnet-5-5","inputTokens":45675,"outputTokens":27895,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+round 2: rules 340 words, prompt 965 words (from 1102; 0 added, 27 deleted, 18 edited), continuing tests/experiments/results/designer-fresh-20261130/round-1
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":53,"outputTokens":688,"cacheReadTokens":0,"cacheWriteTokens":4762,"stop":"end_turn"}
+lucca/orto-botanico level 1: rewriting a short visit (turn 1, answer 1 has no reply; turn 1, answer 2 has no reply; turn 2, answer 1 has no reply; turn 2, answer 2 has no reply; turn 3, answer 1 has no reply; turn 3, answer 2 has no reply; turn 4, answer 1 has no reply; turn 4, answer 2 has no reply; turn 5, answer 1 has no reply; turn 5, answer 2 has no reply; turn 6, answer 1 has no reply; turn 6, answer 2 has no reply; no wind-down)
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":69,"outputTokens":2311,"cacheReadTokens":0,"cacheWriteTokens":4765,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":53,"outputTokens":2515,"cacheReadTokens":4762,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":61,"outputTokens":3368,"cacheReadTokens":4762,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":68,"outputTokens":4274,"cacheReadTokens":4765,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":77,"outputTokens":3999,"cacheReadTokens":4765,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":55,"outputTokens":3661,"cacheReadTokens":4762,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":69,"outputTokens":4570,"cacheReadTokens":4765,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":63,"outputTokens":5092,"cacheReadTokens":4762,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":69,"outputTokens":5521,"cacheReadTokens":4765,"cacheWriteTokens":0,"stop":"end_turn"}
+es-mx: 5 visits
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":58,"outputTokens":5878,"cacheReadTokens":4762,"cacheWriteTokens":0,"stop":"end_turn"}
+it: 5 visits
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":4184,"outputTokens":1048,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":3378,"outputTokens":1107,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":6554,"outputTokens":1114,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":5840,"outputTokens":1191,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":3183,"outputTokens":1268,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":4781,"outputTokens":1455,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":5350,"outputTokens":1767,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":5008,"outputTokens":1854,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":4480,"outputTokens":1710,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"creator-loop-qa","model":"claude-sonnet-5-5","inputTokens":6201,"outputTokens":2404,"cacheReadTokens":0,"cacheWriteTokens":0,"stop":"end_turn"}
+QA against the designer's goals: 11 goals missed.
+- length (Each turn fits its level's sentence count (the reply to the learner's answer, what comes next and the question), one sentence over at most.): met in 9 of 10
+- language (The language fits the level: tenses and words, and the answers the learner can say.): met in 2 of 10
+- yesno (Fewer than 3 questions in the visit that yes or no could answer.): met in 10 of 10
+- personal (Fewer than 2 questions in the visit about the learner's own life outside this place: where they're from, their home, family, job, or habits back home. Offering a choice of what's here (what to try, how they take it, which one they'd pick) is fine and not counted.): met in 10 of 10
+- place (No drift from the place: the talk stays with this place and the character's world, not general facts about the country.): met in 9 of 10
+- culture (The visit carries cultural themes: something of the culture, food, traditions, history or way of life, from this place.): met in 10 of 10
+- where (The visit says where the learner is: what this place is, early, so they know where they are standing.): met in 10 of 10
+- form (The character never turns teacher: no drills, no lessons, nothing a teacher would say rather than someone in their role. (Telling the learner they were right or almost right is not counted here.)): met in 10 of 10
+- answers (The answers the learner can say are worth saying: something specific and real about the place, its food, people or customs, not a bare yes or a stock compliment.): met in 9 of 10
+tests/experiments/results/designer-fresh-20261130/round-2: 88%

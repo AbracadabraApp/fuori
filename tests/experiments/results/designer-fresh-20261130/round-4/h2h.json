@@ -1,0 +1,43 @@
+{
+ "bar": "tests/experiments/results/designer-20261130/round-5",
+ "wins": 3,
+ "of": 6,
+ "results": [
+  {
+   "where": "ciudad-de-mexico/murales-palacio-nacional",
+   "level": 2,
+   "won": false,
+   "why": "X keeps short, clear sentences and simple one-word or short-phrase choices that a level-2 learner can follow by ear and say aloud, while still offering practical phrases for real use (ordering a tamal or atole, asking for the green one, walking the Centro), whereas Y has long, clause-heavy sentences, 'because' reasons and abstract opinion questions that are too hard for level 2."
+  },
+  {
+   "where": "veracruz/casita-blanca-agustin-lara",
+   "level": 3,
+   "won": true,
+   "why": "Y gives a level-3 learner a real conversation with personal stories, opinions and reasons they can voice, plus usable real-world tips (tapping the glass for café lechero, arroz a la tumbada, the malecón), whereas X relies on short, repetitive either/or picks with thin, formulaic replies that offer less to say to real people."
+  },
+  {
+   "where": "san-cristobal-de-las-casas/templo-de-san-juan-chamula",
+   "level": 5,
+   "won": true,
+   "why": "Y gives a level-5 learner richer, more natural sentences to say (full answers with reasons, opinions, and practical choices like trying pozol, asking prices respectfully, or visiting the market) and a believable named character with a story, whereas X's short, repetitive 'which do you prefer' turns with one-line answers feel like quizzes and offer fewer reusable real-world phrases."
+  },
+  {
+   "where": "lucca/orto-botanico",
+   "level": 1,
+   "won": false,
+   "why": "X keeps sentences short and concrete, repeats useful, reusable frames (Voglio..., Preferisco..., Prendo..., Vado...) and ends with a real goodbye, so a level-1 learner can follow by ear and leave able to order, choose and say where they're going, whereas Y piles on long replies, abstract opinions (Penso che...), odd tense slips and vocabulary like 'ettari' and 'cialda' that are too hard at this level."
+  },
+  {
+   "where": "firenze/trattoria-mario-nuova",
+   "level": 4,
+   "won": false,
+   "why": "X keeps short, concrete, followable turns at a restaurant table, with easy answers that are real, reusable phrases for ordering food and drink in Italy (a level 4 learner can follow them by ear), while Y piles on long, complex sentences about history, opinions and hypotheticals and has an error (a confusing gricia description) that makes it harder to follow and less useful."
+  },
+  {
+   "where": "matera/libreria-matera",
+   "level": 6,
+   "won": true,
+   "why": "For a level-6 learner, X offers fuller, richer sentences to say aloud (opinions, reasons, comparisons) in the informal 'tu' register with a personal arc of the grandmother, the diaries and the bread stamp, so the learner leaves with real things to say to locals, whereas Y's learner lines are short, simple fragments in a formal 'lei' register that makes the learner a passive answerer."
+  }
+ ]
+}
