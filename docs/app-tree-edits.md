@@ -15,6 +15,11 @@ short expressions"); the next turn fills the rest ("limit-reply+queestion").
 | L2 | Remove `more` ("The rest of that reply, if any", required) so the reply is one sentence by format | `lib/app-tree.ts` fixedAnswer | Proposed. Likely why replies run to two sentences; `reply` stays required, so B71's guard holds |
 | L3 | Drop "then add your own" from "Start from what they just said, then add your own." | app-tree.md ¶5 | Proposed. Asks every reply for a second thing: the extra sentence and the leaks |
 | L4 | "Branches never leak": what a reply introduces stays in that reply; later turns use only what both branches heard (creator round 6) | app-tree.md ¶6 (trunk and forks) | Proposed. Josh: "there is no good reason the reply should weaken the question" |
+| L5 | Both offered answers are right; the reply never says "almost" or "no" to one (creator round 6) | app-tree.md ¶6, beside the answers | Proposed. Counted in `length-reply1-20261201`: 1–10 of 72 replies open "Almost!", "Close" or "No" to an answer the game offered (more with L1, which keeps only the reply's first sentence) |
+
+Claude's pick from round 6 (Josh: "only take what you think looks uaeful"): L4 and L5. Left out, nothing seen in play
+calls for them: turns per level, one question mark, the learner as subject, the thread phrase, a local thing every
+turn (30c's visits are already particular), address and gender, language per level (Josh 2026-11-30: undecided).
 
 Dropped: the question as its own field (B76, 3 of 696 lines; Josh: not worth fixing).
 
