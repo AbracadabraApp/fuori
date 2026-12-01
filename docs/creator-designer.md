@@ -15,7 +15,7 @@ traits". Not built.
   and goes on. Six turns, then a goodbye (set by the app).
 - **The header:** each visit starts from what the app tells him about the character: name, age, job, the place and its
   setting (for example "Lalo Hernández Vela, 47, pescador. Muelle de pescadores de Boca del Río (pier), Boca del Río"),
-  maybe a few traits (Josh: "maybe traits"; the live engine sends none since B72), and the learner's level. Everything
+  maybe a few traits (Josh: "maybe traits"; live 30a sends them, main's 30b dropped them for B72), and the learner's level. Everything
   else about the person and their world is his to bring to life.
 - **Memory:** characters remember the learner across days. On a first visit the header says it's the first meeting; on
   a return it says how many times they've met, when last, and what the character remembers of the learner (notes from
