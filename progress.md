@@ -1,5 +1,10 @@
 # Fuori Development Progress
 
+## 2026-12-01 (laptop): Josh's play of production, 30a, 30c; sharing without TestFlight talked through
+
+- **Josh on his play:** "they are fine - likely better than production - a and c are basically the same corrected for changes Claude made on its own". No decision yet on making App Tree the default.
+- **Sharing Fuori without TestFlight** (Josh: "the sole reason" for a web route): talked through, nothing decided or built. Artifacts can't do it (no mic in iPhone Safari, tap to start dictation, Claude voices instead of ElevenLabs, viewers must be in his claude.ai organization). A web front end on `/v1` would work but means porting the SwiftUI screens; the old web UI is far behind and its `/api` routes had no sign-in. For iPhone users a public App Store listing is the cheap route (review needs a privacy page, the AI-data-sharing disclosure and consent, account deletion if accounts exist, a reviewer login); unlisted distribution is Apple's call. Each sharer spends Claude and ElevenLabs money, so a per-learner cap before links go out. Josh's 2026-11-25 "hold off for now on Apple" still stands.
+
 ## 2026-11-30 (laptop), night: the designer line, an invented goal, 30c released, Engine picker on the phone
 
 **Live (origin/live = 4e72d03, released on Josh's "deploy 30c"; smoke both OK):** App Tree **2026-11-30c** behind the hidden switch: 30a's prompt ("Speak briefly." back) plus 30b's code (no traits in the header, B72; a short tree is rewritten, B71). 30b's sentence cap is gone (Josh: "No. Because I just learned. It caps dialogue"). **Prompt picker** on the server: `x-fuori-engine: tree` plays 30c, `tree:30a` plays 30a unchanged from the old live, with traits as it was (`app-tree-30a.md`, `playsTraits`); an unknown name is a 400. The release also put 102 commits from main live.
