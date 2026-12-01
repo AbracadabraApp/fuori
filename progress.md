@@ -12,6 +12,15 @@
 
 **Open for Josh:** his play of production / 30a / 30c. The creator was tried for a step change, not patches (Josh: "That's not why we tried it"). My proposal, not started: one more try with different feedback, three rounds, the reader's plain report read across visits, Josh's two goals only, no scores, free rebuilding; drop it if nothing feels different from 30a. B69 (long turns) stays open until Josh decides what short means.
 
+**Handoff (for a fresh session):**
+- **State:** main = live except docs, tests and the iOS picker (all pushed). Josh's phone has the Engine picker and B77. Nothing is running; test learners made on live Mexico tonight are deleted.
+- **First thing:** ask Josh what he heard playing production, 30a and 30c. His ratings land in the debug panel; read them with the conversation ids, log bugs in `docs/bugs.md` with his words. Don't propose work before that (Josh: "you are proposing a lot of work for unclear goals").
+- **Rules from tonight:** score or enforce only goals Josh stated (`invented-goal-made-top` memory); close scores, squint and pick (`squint-at-close-scores`); the reader's plain report is the useful signal, numbers aren't.
+- **Josh's goals for prompts:** 1. specificity of place and cultural content; 2. the quality of the answers ("Worth saying: answers an adult would use for a question about something specific and real about the place, its food, people or customs, not a bare yes/no, or a stock compliment"). Language and turn length at level: undecided, not scored.
+- **If Josh says go on the creator retry:** `designer-round.mts` and `head-to-head.mts` still carry the invented point (brief point 3 in `designer-game.mts`, the over-limit check, length in HELD, the "ear" comparison). Remove those first, turn the reader back on (it's off via NO_READER) and give him the reader's report across visits; no scores shown. Commands: `tests/experiments/designer-churn.sh <folder> <first> <last>`; comparison `npx tsx --env-file=.env.local tests/experiments/vs-30a.mts <30a folder> <round folders…>` (30a visits: `creator-loop-20261130-1503/bar-30a`).
+- **Adding a prompt to the picker:** save it as `content/<country>/prompts/app-tree-<name>.md` (both countries), then add a row to the Engine picker in `Settings.swift` (needs a build and Josh's yes to install).
+- **Not mine, left alone:** `next-env.d.ts`, untracked `Claude outputs/`, `materials/`, `design/place-sounds/`, old `tests/conversations/reports/`, `.claude/worktrees/` and the `../fuori-*` worktrees.
+
 ## 2026-11-30 (laptop), evening: the creator loop measured against App Tree; keep the best; best vs capped
 
 - **Length counted by code** (Josh's bands, "Use your numbers"): everything heard before the learner's turn (reply, what comes next, question) against level 1: 2-3, 2: 3-4, 3: 4-5, 4-6: 5-6 sentences, one over allowed. QA had judged length unevenly. QA now judges language fit separately.
