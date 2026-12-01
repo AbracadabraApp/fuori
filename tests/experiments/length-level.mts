@@ -7,7 +7,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { cities, language } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
-import { writeWholeTree, type Sentence, type TreeTurn } from '@/lib/app-tree';
+import { writeWholeTree, treeSchema, TREE_TURNS, type Sentence, type TreeTurn } from '@/lib/app-tree';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import { withDialogueRules } from '@/lib/dialogue/rules';
 
@@ -19,7 +19,18 @@ mkdirSync(dir, { recursive: true });
 
 const base = withDialogueRules(fill(readPromptFile('app-tree.md').block('System'), { country: language.card.country, language: language.name }));
 if (!base.includes('Speak briefly.')) throw new Error('30c no longer says "Speak briefly."');
-const versions = { '30c': base, 'level-line': base.replace('Speak briefly.', LINE) };
+const versions: Record<string, { system: string; schema?: object }> = { '30c': { system: base }, 'level-line': { system: base.replace('Speak briefly.', LINE) } };
+// B76 at its source (Josh, 2026-12-01: "yes"): the question is its own field, so it can't share a sentence item
+const withQuestion = JSON.parse(JSON.stringify(treeSchema(TREE_TURNS - 1)));
+const turnDef = withQuestion.$defs.turn;
+const sentence = turnDef.properties.say.items;
+turnDef.properties = {
+  lead: { type: 'array', items: sentence, description: 'The sentences before the question, leading into it' },
+  question: { ...sentence, description: 'The question the turn ends on, alone: one sentence' },
+  answers: turnDef.properties.answers,
+};
+turnDef.required = ['lead', 'question', 'answers'];
+versions['line+question'] = { system: versions['level-line'].system, schema: withQuestion };
 
 // One character from each of the first N shown cities, the first place that has one
 const cast = cities.flatMap((c) => { const p = c.places.find((pl) => characterForVisit(c.id, pl.id)); return p ? [characterForVisit(c.id, p.id)!] : []; }).slice(0, N);
@@ -27,24 +38,26 @@ const cast = cities.flatMap((c) => { const p = c.places.find((pl) => characterFo
 const words = (ss: Sentence[]) => ss.reduce((n, s) => n + s.text.replace(/\*/g, '').split(/\s+/).filter(Boolean).length, 0);
 const rows: string[] = [];
 const out: Record<string, unknown[]> = {};
-for (const [name, system] of Object.entries(versions)) {
+for (const [name, { system, schema }] of Object.entries(versions)) {
   const trees = await Promise.all(cast.map(async (c) => {
-    try { return { c, tree: await writeWholeTree(c, LEVEL, undefined, new Date(), system) }; }
+    try { return { c, tree: await writeWholeTree(c, LEVEL, undefined, new Date(), system, false, TREE_TURNS - 1, schema) }; }
     catch (e) { console.log(`${name} ${c.name}: ${(e as Error).message}`); return undefined; }
   }));
   out[name] = trees.filter(Boolean).map((t) => ({ who: `${t!.c.name}, ${t!.c.role}`, turns: t!.tree.turns, windDown: t!.tree.windDown }));
   const turns: TreeTurn[] = trees.flatMap((t) => t?.tree.turns ?? []);
-  const said = turns.map((t) => t.say.length);
+  const real = (x: string) => x.replace(/\*/g, '').split(/(?<=[.!?…])\s+/).filter((y) => y.trim()).length;
+  const said = turns.map((t) => real(t.say.map((x) => x.text).join(' ')));
+  const merged = turns.flatMap((t) => t.say).filter((x) => real(x.text) > 1).length;
   const inTable = said.filter((n) => n >= 2 && n <= 3).length;
   const replies = turns.flatMap((t) => t.answers.map((a) => a.reply.length));
   const wind = trees.flatMap((t) => (t ? [t.tree.windDown.say.length] : []));
   const avg = (xs: number[]) => (xs.reduce((a, b) => a + b, 0) / Math.max(1, xs.length)).toFixed(1);
   const dist = (xs: number[]) => Object.entries(xs.reduce<Record<number, number>>((m, x) => ({ ...m, [x]: (m[x] ?? 0) + 1 }), {})).map(([k, v]) => `${k}:${v}`).join(' ');
-  rows.push(`| ${name} | ${trees.filter(Boolean).length} | ${inTable}/${said.length} | ${dist(said)} | ${avg(turns.map((t) => words(t.say)))} | ${Math.max(...turns.map((t) => words(t.say)))} | ${avg(replies)} | ${dist(wind)} |`);
+  rows.push(`| ${name} | ${trees.filter(Boolean).length} | ${inTable}/${said.length} | ${merged} | ${dist(said)} | ${avg(turns.map((t) => words(t.say)))} | ${Math.max(...turns.map((t) => words(t.say)))} | ${avg(replies)} | ${dist(wind)} |`);
 }
 const table = [`Level ${LEVEL}, ${process.env.COUNTRY ?? 'it'}, ${cast.length} characters: ${cast.map((c) => c.name).join(', ')}`, '',
-  '| version | trees | turns 2–3 sentences (Q included) | sentences per turn (n:turns) | words per turn, avg | words, longest turn | reply sentences, avg | wind-down sentences |',
-  '|---|---|---|---|---|---|---|---|', ...rows].join('\n');
+  '| version | trees | turns 2–3 real sentences (Q included) | items holding 2+ sentences | real sentences per turn (n:turns) | words per turn, avg | words, longest turn | reply sentences, avg | wind-down sentences |',
+  '|---|---|---|---|---|---|---|---|---|', ...rows].join('\n');
 console.log(table);
 writeFileSync(`${dir}/counts.md`, table + '\n');
 writeFileSync(`${dir}/trees.json`, JSON.stringify(out, null, 1));

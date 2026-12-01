@@ -115,9 +115,11 @@ export function treeSchema(n: number): object {
 
 type FixedAnswer = { text: string; en: string; reply?: Sentence; more?: Sentence[] };
 /** A turn as written (fixed answers a and b, or the wind-down's list) as a TreeTurn */
-export function toTurn(raw: { say: Sentence[]; answers: TreeAnswer[] | { a?: FixedAnswer; b?: FixedAnswer } }): TreeTurn {
-  if (Array.isArray(raw.answers)) return raw as TreeTurn;
-  return { say: raw.say, answers: [raw.answers.a, raw.answers.b].filter((x): x is FixedAnswer => !!x).map((x) => ({ text: x.text, en: x.en, reply: [...(x.reply ? [x.reply] : []), ...(x.more ?? [])] })) };
+export function toTurn(raw: { say?: Sentence[]; lead?: Sentence[]; question?: Sentence; answers: TreeAnswer[] | { a?: FixedAnswer; b?: FixedAnswer } }): TreeTurn {
+  // A turn written as lead and question (tests/experiments/length-level.mts, B76) is said as one list, the question last
+  const say = raw.say ?? [...(raw.lead ?? []), ...(raw.question ? [raw.question] : [])];
+  if (Array.isArray(raw.answers)) return { say, answers: raw.answers };
+  return { say, answers: [raw.answers.a, raw.answers.b].filter((x): x is FixedAnswer => !!x).map((x) => ({ text: x.text, en: x.en, reply: [...(x.reply ? [x.reply] : []), ...(x.more ?? [])] })) };
 }
 /** The turns field as written (t1…tn, or a list) as TreeTurns in order */
 export function toTurns(turns: unknown): TreeTurn[] {
@@ -327,7 +329,7 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
 
 /** A whole visit's tree in one call, as the engine writes an opening (same system unless one is given, first message and schema), for
  * experiments that read what a header or a prompt produces without playing it (tests/experiments/genius-headers.mts) */
-export async function writeWholeTree(character: CharacterSheet, step: number, memory?: RememberedLearner, now = new Date(), system = systemPrompt(), traits = false, turns = TREE_TURNS - 1): Promise<{ header: string; turns: TreeTurn[]; windDown: TreeTurn }> {
+export async function writeWholeTree(character: CharacterSheet, step: number, memory?: RememberedLearner, now = new Date(), system = systemPrompt(), traits = false, turns = TREE_TURNS - 1, schema = treeSchema(turns)): Promise<{ header: string; turns: TreeTurn[]; windDown: TreeTurn }> {
   const user = opening(character, memory, undefined, step, now, traits);
   const res = await anthropic.messages.create({
     model: TURN_MODEL,
@@ -337,7 +339,7 @@ export async function writeWholeTree(character: CharacterSheet, step: number, me
     // Cached: an experiment writes many visits on one system (the creator loop's ten a round)
     system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }],
     messages: [{ role: 'user', content: user }],
-    output_config: { format: { type: 'json_schema', schema: treeSchema(turns) } },
+    output_config: { format: { type: 'json_schema', schema } },
   } as Parameters<typeof anthropic.messages.create>[0], { timeout: 300_000 }) as Anthropic.Message;
   logUsage('app-tree-experiment', res);
   const raw = JSON.parse(res.content.filter((b) => b.type === 'text').map((b) => (b as { text: string }).text).join('')) as { turns: unknown; windDown: TreeTurn };
