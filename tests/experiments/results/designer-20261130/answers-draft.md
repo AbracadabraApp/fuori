@@ -33,5 +33,5 @@ Each answer says where it comes from. "Not settled" means Josh hasn't decided it
    and young people. Topics to avoid: not settled (alcohol is fine).
 
 8. **Audio.** Every line is spoken by a text-to-speech voice, so write only what's said: no stage directions, sounds or
-   actions (a trait like "hums while she talks" came out as "mmm" all visit). The app marks the phrase most worth
-   catching in each sentence with asterisks. The goodbye is one short turn and a short reply. (B72; lib/app-tree.ts)
+   actions (a trait like "hums while she talks" came out as "mmm" all visit). The format asks for the phrase most worth
+   catching in each sentence to be marked with asterisks; the app uses them. The goodbye is one short turn and a short reply. (B72; lib/app-tree.ts)
