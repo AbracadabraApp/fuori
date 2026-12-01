@@ -1,32 +1,49 @@
 /**
- * GET /v1/learn/card?conversation=<id>
- *   → 200 { id, kind, headline, term?, rows: [{ text, en }], note? } | 204 (no card, or not ready)
+ * GET /v1/learn/card?conversation=<id>[&review=1]
+ *   → 200 { id, kind, headline, term?, rows: [{ text, en }], note? }                  the learn card (Beginners)
+ *   → 200 { id, kind: "review", headline, rows: [], worked: [{ text, quote? }], work: [{ problem, example }] }
+ *                                                                                      the review card (Intermediate, Advanced)
+ *   | 204 (no card, or not ready)
  * POST /v1/learn/card { conversationId }  → 204: the learner closed the sheet
+ * POST /v1/learn/card { conversationId, corrections: true }
+ *   → 200 { groups: [{ problem, fixes: [{ question, segs: [{ text, kind: same|del|ins }], note }] }] } | 204
+ *     the review's corrections, written on this first ask (Show corrections)
  *
- * The card for the sheet after a visit's goodbye (docs/learn-sheet-2-plan.md), started at the wind-down turn
- * by lib/learn-card-writer.ts. The GET never waits: a card not ready when the app asks isn't shown. The
- * card's source footnote is never sent.
+ * The learn card (docs/learn-sheet-2-plan.md) is started at the wind-down turn by lib/learn-card-writer.ts and the
+ * GET never waits for it. The review (lib/learn-review.ts) is started during the goodbye, so the GET waits a few
+ * seconds for it; only an app that asks with review=1 can draw it (older builds get no card at those levels). The
+ * learn card's source footnote is never sent.
  */
 import { z } from 'zod';
 import { apiJson, withLearner } from '@/lib/api';
 import { badRequest } from '@/lib/onboarding-api';
 import { cardClosed, readyCard } from '@/lib/learn-card-writer';
+import { readyReview, reviewCorrections, reviewStarted } from '@/lib/learn-review';
 
 export async function GET(request: Request) {
   return withLearner(request, 'v1 learn card', async (learnerId) => {
-    const id = z.string().uuid().safeParse(new URL(request.url).searchParams.get('conversation'));
+    const params = new URL(request.url).searchParams;
+    const id = z.string().uuid().safeParse(params.get('conversation'));
     if (!id.success) return badRequest(id.error);
+    if (reviewStarted(id.data, learnerId)) {
+      const review = params.get('review') === '1' ? await readyReview(id.data, learnerId) : null;
+      return review ? apiJson({ ...review, rows: [] }) : new Response(null, { status: 204 });
+    }
     const card = await readyCard(id.data, learnerId);
     return card ? apiJson(card) : new Response(null, { status: 204 });
   });
 }
 
-const Closed = z.object({ conversationId: z.string().uuid() });
+const Post = z.object({ conversationId: z.string().uuid(), corrections: z.boolean().optional() });
 
 export async function POST(request: Request) {
   return withLearner(request, 'v1 learn card closed', async (learnerId) => {
-    const body = Closed.safeParse(await request.json().catch(() => null));
+    const body = Post.safeParse(await request.json().catch(() => null));
     if (!body.success) return badRequest(body.error);
+    if (body.data.corrections) {
+      const c = await reviewCorrections(body.data.conversationId, learnerId);
+      return c ? apiJson(c) : new Response(null, { status: 204 });
+    }
     await cardClosed(body.data.conversationId, learnerId);
     return new Response(null, { status: 204 });
   });

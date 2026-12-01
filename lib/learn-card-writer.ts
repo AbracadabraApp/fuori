@@ -6,7 +6,8 @@
  * time (docs/bugs.md B31). The card's language comes from the visit as said; place and culture are written from the
  * scene, as the Learn page's good-to-know is. No bank and no fill-in (Josh, 2026-11-24: "I think the \"card bank\"
  * idea took it in a wrong direction"). No card when level up will be offered for this visit (Josh: "Level up wins,
- * no card"), for the welcome, a lesson or Magda, or a visit that ends before the wind-down.
+ * no card"), for the welcome, a lesson or Magda, or a visit that ends before the wind-down. Beginners only since
+ * 2026-12-01: Intermediate and Advanced get the review card (lib/learn-review.ts).
  *
  * The result is kept in memory by conversation id until the app asks for it (GET /v1/learn/card) at the goodbye; a
  * card not ready then isn't shown. What was shown is logged in learn_cards_shown, and every outcome in a learn-card
@@ -78,8 +79,14 @@ export function aboutOf(card: { headline: string; term?: string }): string {
   return (card.term?.trim() || card.headline.trim()).toLowerCase();
 }
 
+/** Who gets the review card (lib/learn-review.ts) instead of this card: Intermediate and Advanced (Josh, 2026-12-01:
+ *  "we are working on an intermediate+ after visit card to replace what will now be the beginner after visit card") */
+export function getsReview(level: Level | null): boolean {
+  return level === 'intermediate' || level === 'advanced';
+}
+
 /** Whether level up will be offered after this visit: the same count lib/level-up.ts uses */
-async function levelUpComing(learnerId: string, level: Level | null): Promise<boolean> {
+export async function levelUpComing(learnerId: string, level: Level | null): Promise<boolean> {
   const s = await learnerStep(learnerId);
   return offerDue({ level, step: s.step, counted: await countedConversations(learnerId, countFrom(s)) }) !== null;
 }
@@ -192,6 +199,11 @@ export function startLearnCard(p: {
   const outcome = (async (): Promise<Outcome> => {
     const r = await query<{ level: Level | null }>('SELECT level FROM learners WHERE id = $1', [p.learnerId]);
     const level = r.rows[0]?.level ?? null;
+    // Intermediate and Advanced get the review card instead (lib/learn-review.ts)
+    if (getsReview(level)) {
+      logOutcome(p.conversationId, 'review');
+      return null;
+    }
     // Not this level's moment yet (Intermediate and Advanced wind down later): let a later turn start it (B56: it used to
     // start at Beginner's count, find it too early for an Intermediate learner and never start again)
     if (before < startAt(level)) {

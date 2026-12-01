@@ -12,14 +12,14 @@ const ALLOWED = new Set([
   'content/index.ts',
   // Finding a person, place or city by id (a saved conversation, a memory, a lesson's partner, the welcome's character)
   'lib/beginner.ts', 'lib/characters/by-id.ts', 'lib/characters/for-visit.ts', 'lib/conversation-record.ts', 'lib/conversation/sweep.ts',
-  'lib/culture.ts', 'lib/learn-card-writer.ts', 'lib/learner-level.ts', 'lib/lesson.ts', 'lib/level-up.ts', 'lib/remember.ts',
+  'lib/culture.ts', 'lib/learn-card-writer.ts', 'lib/learn-review.ts', 'lib/learner-level.ts', 'lib/lesson.ts', 'lib/level-up.ts', 'lib/remember.ts',
   'lib/study-export.ts', 'lib/weather.ts', 'lib/welcome.ts', 'app/v1/learn/route.ts', 'app/v1/turn/route.ts',
   // What the app downloads, and the switched-off web pages: each filters hidden itself
   'lib/content-api.ts', 'app/page.tsx', 'app/components/CityPicker.tsx',
   // Checks of every city file, and scripts that read any city or a real visit's person
   'tests/check-images.ts', 'tests/check-image-prompts.ts', 'tests/check-image-list.ts', 'tests/check-roles.ts', 'tests/check-voices.ts',
   'tests/check-feed-order.ts', 'tests/check-turn-request.ts', 'tests/check-level-trial.ts', 'tests/check-shown-content.ts',
-  'scripts/here-lines.mts', 'scripts/learn-card-replay.mts',
+  'scripts/here-lines.mts', 'scripts/learn-card-replay.mts', 'scripts/learn-review-replay.mts',
 ]);
 const problems: string[] = [];
 const walk = (dir: string): string[] => readdirSync(dir).flatMap((f) => { const p = join(dir, f); return statSync(p).isDirectory() ? (/node_modules|results|\.next/.test(p) ? [] : walk(p)) : /\.(ts|tsx|mts|mjs)$/.test(f) ? [p] : []; });

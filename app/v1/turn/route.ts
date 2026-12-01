@@ -39,6 +39,7 @@ import { Laps } from '@/lib/timing';
 import { scaffoldFacts, scaffoldStage } from '@/lib/scaffold';
 import { allCities as cities, tutor } from '@/content';
 import { writeLearnAhead } from '@/lib/learn-ahead';
+import { startReview } from '@/lib/learn-review';
 import { startLearnCard } from '@/lib/learn-card-writer';
 import { startEarlyVoice, DEFAULT_APP_SPEED, LineWatcher } from '@/lib/voice/early-voice';
 import { PartsWatcher, type Part } from '@/lib/beginner';
@@ -265,6 +266,21 @@ export async function POST(request: Request) {
                 { who: 'npc' as const, transcript: result.reply.line, translation: result.reply.en, ...(result.reply.idiom ? { idiom: result.reply.idiom } : {}) },
               ],
               onError: (err) => logServerError(request, 'v1 turn learn card', err),
+            });
+            // The review card for Intermediate and Advanced, on the turns at the end of a visit, each start with every
+            // learner line so far (lib/learn-review.ts)
+            startReview({
+              conversationId: result.conversationId,
+              learnerId,
+              character: parsed.character,
+              cityId: parsed.cityId,
+              transcript: [
+                ...transcriptNow,
+                ...(saidNow ? [{ who: 'learner' as const, transcript: saidNow }] : []),
+                { who: 'npc' as const, transcript: result.reply.line, translation: result.reply.en },
+              ],
+              done: !!result.reply.done,
+              onError: (err) => logServerError(request, 'v1 turn learn review', err),
             });
           }
         };
