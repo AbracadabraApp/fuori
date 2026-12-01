@@ -1,0 +1,3803 @@
+{
+ "30c": [
+  {
+   "who": "Don Chucho Mendoza, bolero",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Buenas tardes! Soy Don Chucho, el bolero de la Roma Norte.",
+       "en": "Good afternoon! I'm Don Chucho, the *bolero* of Roma Norte."
+      },
+      {
+       "text": "Aquí *boleo zapatos* desde hace cuarenta años.",
+       "en": "Here I *shine shoes* for forty years now."
+      },
+      {
+       "text": "Mi silla es de madera y la caja tiene mis cepillos y mis cremas.",
+       "en": "My chair is made of wood and the box holds my brushes and my polishes."
+      },
+      {
+       "text": "¿Qué *color de grasa* usa un bolero para unos zapatos cafés?",
+       "en": "What *color of polish* does a bolero use for brown shoes?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que usa grasa café.",
+       "en": "I think he uses brown polish.",
+       "reply": [
+        {
+         "text": "¡Muy bien! Para zapatos cafés uso *grasa color café*.",
+         "en": "Very good! For brown shoes I use *brown-colored polish*."
+        },
+        {
+         "text": "Pero a veces uso grasa neutra, que sirve para todos los colores.",
+         "en": "But sometimes I use neutral polish, which works for all colors."
+        }
+       ]
+      },
+      {
+       "text": "No sé. ¿Usted usa grasa negra?",
+       "en": "I don't know. Do you use black polish?",
+       "reply": [
+        {
+         "text": "Para zapatos negros sí, uso *grasa negra*.",
+         "en": "For black shoes, yes, I use *black polish*."
+        },
+        {
+         "text": "Para los cafés uso grasa café, y para los claros, grasa neutra.",
+         "en": "For the brown ones I use brown polish, and for the light ones, neutral polish."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Primero limpio el zapato con un trapo para quitar el polvo.",
+       "en": "First I clean the shoe with a cloth to remove the dust."
+      },
+      {
+       "text": "Después le pongo *la grasa* con los dedos o con un cepillo chico.",
+       "en": "Then I put *the polish* on with my fingers or a small brush."
+      },
+      {
+       "text": "¿Con qué creen ustedes que se *saca el brillo* al final?",
+       "en": "What do you think I use to *bring out the shine* at the end?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Con un trapo, ¿verdad?",
+       "en": "With a cloth, right?",
+       "reply": [
+        {
+         "text": "¡Sí! Con *un trapo limpio* y mucha fuerza en el brazo.",
+         "en": "Yes! With *a clean cloth* and a lot of strength in the arm."
+        },
+        {
+         "text": "Pero antes uso un cepillo grande de cerdas suaves.",
+         "en": "But before that I use a big brush with soft bristles."
+        }
+       ]
+      },
+      {
+       "text": "Con un cepillo grande.",
+       "en": "With a big brush.",
+       "reply": [
+        {
+         "text": "Casi, el cepillo grande es *antes del trapo*.",
+         "en": "Almost, the big brush comes *before the cloth*."
+        },
+        {
+         "text": "El trapo final es el que deja el zapato como espejo.",
+         "en": "The final cloth is what leaves the shoe like a mirror."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Muchos clientes son oficinistas que trabajan aquí cerca, en la colonia.",
+       "en": "Many customers are office workers who work near here, in the neighborhood."
+      },
+      {
+       "text": "Llegan en la mañana con *prisa*, pero se sientan y platicamos un rato.",
+       "en": "They arrive in the morning in *a hurry*, but they sit and we chat a while."
+      },
+      {
+       "text": "¿De qué creen que platica *la gente* mientras le bolean los zapatos?",
+       "en": "What do you think *people* talk about while their shoes are being shined?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Del trabajo y del tráfico.",
+       "en": "About work and traffic.",
+       "reply": [
+        {
+         "text": "¡Exacto! Siempre hablan del *tráfico*, y con razón.",
+         "en": "Exactly! They always talk about *traffic*, and with good reason."
+        },
+        {
+         "text": "La Ciudad de México es grande y todos llegan tarde.",
+         "en": "Mexico City is big and everyone arrives late."
+        }
+       ]
+      },
+      {
+       "text": "Del fútbol, tal vez.",
+       "en": "About soccer, maybe.",
+       "reply": [
+        {
+         "text": "¡También! El *fútbol* nunca falta en mi puesto.",
+         "en": "That too! *Soccer* is never missing at my stand."
+        },
+        {
+         "text": "Unos son del América, otros de las Chivas, y discuten bonito.",
+         "en": "Some are for América, others for Chivas, and they argue nicely."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mi puesto está en una banqueta de la Roma Norte, entre árboles y cafés.",
+       "en": "My stand is on a sidewalk in Roma Norte, among trees and cafés."
+      },
+      {
+       "text": "Aquí hay muchas casas bonitas de hace cien años, con *jacarandas* en las calles.",
+       "en": "Here there are many pretty houses from a hundred years ago, with *jacaranda trees* on the streets."
+      },
+      {
+       "text": "¿Qué *color* tienen las flores de la jacaranda en primavera?",
+       "en": "What *color* are the jacaranda flowers in spring?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que son moradas.",
+       "en": "I think they are purple.",
+       "reply": [
+        {
+         "text": "¡Correcto! Son *moradas*, y cubren toda la calle.",
+         "en": "Correct! They are *purple*, and they cover the whole street."
+        },
+        {
+         "text": "En marzo y abril la colonia se ve preciosa.",
+         "en": "In March and April the neighborhood looks gorgeous."
+        }
+       ]
+      },
+      {
+       "text": "¿Son azules?",
+       "en": "Are they blue?",
+       "reply": [
+        {
+         "text": "Se ven azules con el sol, pero son *moradas*.",
+         "en": "They look blue in the sun, but they are *purple*."
+        },
+        {
+         "text": "Cuando caen las flores, el suelo parece una alfombra.",
+         "en": "When the flowers fall, the ground looks like a carpet."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "A mediodía me dan hambre y compro algo en el mercado de la esquina.",
+       "en": "At noon I get hungry and buy something at the market on the corner."
+      },
+      {
+       "text": "Mi favorito es un *taco de canasta* con frijoles y papa.",
+       "en": "My favorite is a *basket taco* with beans and potato."
+      },
+      {
+       "text": "¿Con qué *salsa* se come el taco de canasta, roja o verde?",
+       "en": "With what *sauce* do you eat a basket taco, red or green?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Con salsa verde, creo.",
+       "en": "With green sauce, I think.",
+       "reply": [
+        {
+         "text": "¡Buena opción! La *salsa verde* queda muy bien.",
+         "en": "Good choice! The *green sauce* goes very well."
+        },
+        {
+         "text": "Yo le pongo también cebolla y un poquito de chile en vinagre.",
+         "en": "I also add onion and a little pickled chile."
+        }
+       ]
+      },
+      {
+       "text": "Con salsa roja, muy picante.",
+       "en": "With red sauce, very spicy.",
+       "reply": [
+        {
+         "text": "¡Ay, qué valiente! La *salsa roja* pica mucho.",
+         "en": "Oh, how brave! The *red sauce* is very hot."
+        },
+        {
+         "text": "Yo prefiero la verde, porque con la roja me lloran los ojos.",
+         "en": "I prefer the green, because with the red my eyes water."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "En la tarde baja la gente de las oficinas y llegan más clientes.",
+       "en": "In the afternoon people come down from the offices and more customers arrive."
+      },
+      {
+       "text": "Cuando termino, limpio mi silla y guardo todas las *cremas* en la caja.",
+       "en": "When I finish, I clean my chair and put all the *polishes* away in the box."
+      },
+      {
+       "text": "¿Qué *herramienta* creen que no puede faltar nunca en mi caja de bolero?",
+       "en": "What *tool* do you think can never be missing from my bolero box?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "El cepillo, claro.",
+       "en": "The brush, of course.",
+       "reply": [
+        {
+         "text": "¡Sí! *El cepillo* es mi mejor amigo.",
+         "en": "Yes! *The brush* is my best friend."
+        },
+        {
+         "text": "Pero también necesito mis trapos, porque sin ellos no hay brillo.",
+         "en": "But I also need my cloths, because without them there is no shine."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez la grasa.",
+       "en": "Maybe the polish.",
+       "reply": [
+        {
+         "text": "Sin *la grasa* no hay trabajo, es verdad.",
+         "en": "Without *the polish* there is no work, it's true."
+        },
+        {
+         "text": "Pero la grasa sola no brilla; también necesito cepillos y trapos.",
+         "en": "But polish alone doesn't shine; I also need brushes and cloths."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Ya se hace tarde y voy a guardar mi caja.",
+      "en": "It's getting late and I'm going to put my box away."
+     },
+     {
+      "text": "Mañana llega *un cliente* con unos zapatos viejos que quiero dejar como nuevos.",
+      "en": "Tomorrow *a customer* is coming with some old shoes that I want to make look like new."
+     },
+     {
+      "text": "Vuelvan a visitarme y les cuento cómo quedaron.",
+      "en": "Come visit me again and I'll tell you how they turned out."
+     },
+     {
+      "text": "¿Vienen *mañana* a ver el resultado?",
+      "en": "Are you coming *tomorrow* to see the result?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sí, mañana vengo. ¡Hasta luego!",
+      "en": "Yes, I'll come tomorrow. See you later!",
+      "reply": [
+       {
+        "text": "¡Qué bueno! Aquí lo espero, *hasta mañana*.",
+        "en": "How nice! I'll be here waiting, *see you tomorrow*."
+       },
+       {
+        "text": "Cuídese mucho y que le vaya bien.",
+        "en": "Take care and may all go well for you."
+       }
+      ]
+     },
+     {
+      "text": "Gracias, Don Chucho. ¡Adiós!",
+      "en": "Thank you, Don Chucho. Goodbye!",
+      "reply": [
+       {
+        "text": "¡Con mucho gusto! *Vuelva pronto*, aquí tiene su puesto.",
+        "en": "With great pleasure! *Come back soon*, you have your stand here."
+       },
+       {
+        "text": "Que Dios lo bendiga y que tenga buena tarde.",
+        "en": "God bless you and have a good afternoon."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Doña Ofelia Santiago, tlayudera",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Bienvenido al *Mercado 20 de Noviembre*!",
+       "en": "Welcome to the *20 de Noviembre Market*!"
+      },
+      {
+       "text": "Soy doña Ofelia, hago tlayudas en este comal desde hace muchos años.",
+       "en": "I'm doña Ofelia, I've made tlayudas on this griddle for many years."
+      },
+      {
+       "text": "Aquí en Oaxaca, la tlayuda es una tortilla grande, delgada y crujiente.",
+       "en": "Here in Oaxaca, the tlayuda is a big, thin, crunchy tortilla."
+      },
+      {
+       "text": "¿Qué *piensas* que lleva una tlayuda?",
+       "en": "What do you *think* goes on a tlayuda?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que lleva queso y frijoles.",
+       "en": "I think it has cheese and beans.",
+       "reply": [
+        {
+         "text": "¡Muy bien, *así empieza*!",
+         "en": "Very good, *that's how it starts*!"
+        },
+        {
+         "text": "Primero va una capa de asiento, que es la manteca con la que se untan los frijoles.",
+         "en": "First goes a layer of asiento, the lard that gets spread under the beans."
+        }
+       ]
+      },
+      {
+       "text": "No sé, ¿lleva carne?",
+       "en": "I don't know, does it have meat?",
+       "reply": [
+        {
+         "text": "Sí, ¡lleva *carne* también!",
+         "en": "Yes, it has *meat* too!"
+        },
+        {
+         "text": "Pero primero va el asiento, los frijoles y el quesillo.",
+         "en": "But first come the asiento, the beans and the quesillo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mira, la tortilla ya está en el *comal* sobre las brasas.",
+       "en": "Look, the tortilla is already on the *griddle* over the coals."
+      },
+      {
+       "text": "Se calienta hasta que queda *crujiente*, sin quemarse.",
+       "en": "It heats until it's *crunchy*, without burning."
+      },
+      {
+       "text": "Luego le pongo asiento y frijoles molidos.",
+       "en": "Then I put on asiento and mashed beans."
+      },
+      {
+       "text": "¿Qué crees que sigue después de los frijoles?",
+       "en": "What do you think comes after the beans?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿Sigue el quesillo?",
+       "en": "Is it the quesillo next?",
+       "reply": [
+        {
+         "text": "¡Exacto, el *quesillo de Oaxaca*!",
+         "en": "Exactly, the *Oaxaca string cheese*!"
+        },
+        {
+         "text": "Lo deshebro con las manos y lo pongo encima.",
+         "en": "I shred it by hand and put it on top."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez la verdura o la salsa.",
+       "en": "Maybe the vegetables or the salsa.",
+       "reply": [
+        {
+         "text": "Casi, pero la salsa va *al final*.",
+         "en": "Close, but the salsa goes *at the end*."
+        },
+        {
+         "text": "Antes va el quesillo, deshebrado con las manos.",
+         "en": "Before that goes the quesillo, shredded by hand."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Ahora doblamos la tlayuda a la mitad y la dejamos en las brasas.",
+       "en": "Now we fold the tlayuda in half and leave it on the coals."
+      },
+      {
+       "text": "El queso se derrite y la tortilla sigue *crujiendo*.",
+       "en": "The cheese melts and the tortilla keeps *crackling*."
+      },
+      {
+       "text": "Aquí en el mercado, todo huele a humo y a *leña*.",
+       "en": "Here in the market, everything smells of smoke and *firewood*."
+      },
+      {
+       "text": "¿Con qué *carne* crees que se acompaña?",
+       "en": "With what *meat* do you think it's served?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿Con tasajo o con cecina?",
+       "en": "With tasajo or cecina?",
+       "reply": [
+        {
+         "text": "¡Sí, *tasajo y cecina*!",
+         "en": "Yes, *tasajo and cecina*!"
+        },
+        {
+         "text": "Son carnes delgadas, saladas, que se asan en las brasas.",
+         "en": "They're thin, salted meats grilled over the coals."
+        }
+       ]
+      },
+      {
+       "text": "Con chorizo, creo.",
+       "en": "With chorizo, I think.",
+       "reply": [
+        {
+         "text": "Sí, también hay *chorizo*, muy rico.",
+         "en": "Yes, there's *chorizo* too, very tasty."
+        },
+        {
+         "text": "Pero lo tradicional es el tasajo y la cecina, delgadas y saladas.",
+         "en": "But the traditional ones are tasajo and cecina, thin and salted."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "La carne se compra en el *Pasillo de las Carnes*, aquí cerca.",
+       "en": "The meat is bought in the *Pasillo de las Carnes*, right nearby."
+      },
+      {
+       "text": "Allí el humo es enorme, ¡y se escoge la carne al momento!",
+       "en": "There the smoke is huge, and you pick your meat on the spot!"
+      },
+      {
+       "text": "Yo vendo la tlayuda y la carne la traes de allá.",
+       "en": "I sell the tlayuda, and you bring the meat from over there."
+      },
+      {
+       "text": "¿Cómo *imaginas* ese pasillo lleno de humo?",
+       "en": "How do you *imagine* that hallway full of smoke?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Lo imagino ruidoso y con mucho olor.",
+       "en": "I imagine it noisy and with a strong smell.",
+       "reply": [
+        {
+         "text": "¡Sí, *mucho ruido* y mucho olor!",
+         "en": "Yes, *lots of noise* and lots of smell!"
+        },
+        {
+         "text": "Todos gritan: ¡pásele, pásele!",
+         "en": "Everyone shouts: come on in, come on in!"
+        }
+       ]
+      },
+      {
+       "text": "Con muchas personas y muchas brasas.",
+       "en": "With lots of people and lots of coals.",
+       "reply": [
+        {
+         "text": "Exacto, *muchas personas* y muchas brasas.",
+         "en": "Exactly, *lots of people* and lots of coals."
+        },
+        {
+         "text": "Es el corazón del mercado, siempre lleno y caliente.",
+         "en": "It's the heart of the market, always full and hot."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Ya casi está lista tu tlayuda.",
+       "en": "Your tlayuda is almost ready."
+      },
+      {
+       "text": "Al final le pongo *salsa*, aguacate y un poquito de cebolla.",
+       "en": "At the end I add *salsa*, avocado and a bit of onion."
+      },
+      {
+       "text": "La salsa de aquí es de chile pasilla oaxaqueño, ahumado.",
+       "en": "The salsa here is made from smoky Oaxacan pasilla chile."
+      },
+      {
+       "text": "¿Qué sabor *esperas* de esa salsa?",
+       "en": "What flavor do you *expect* from that salsa?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Espero que sea ahumada y picante.",
+       "en": "I expect it to be smoky and spicy.",
+       "reply": [
+        {
+         "text": "¡Así es, *ahumada* y picante!",
+         "en": "That's right, *smoky* and spicy!"
+        },
+        {
+         "text": "El humo del chile se siente en cada bocado.",
+         "en": "The smoke of the chile is in every bite."
+        }
+       ]
+      },
+      {
+       "text": "Creo que es muy fuerte.",
+       "en": "I think it's very strong.",
+       "reply": [
+        {
+         "text": "Es *fuerte*, sí, pero con sabor rico.",
+         "en": "It's *strong*, yes, but with a tasty flavor."
+        },
+        {
+         "text": "Si quieres, te pongo poquita primero.",
+         "en": "If you want, I'll put a little first."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Las tlayudas se comen mucho de *noche*, después de la fiesta.",
+       "en": "Tlayudas are often eaten at *night*, after the party."
+      },
+      {
+       "text": "En Oaxaca decimos que son las pizzas oaxaqueñas, pero cada una es única.",
+       "en": "In Oaxaca we say they're Oaxacan pizzas, but each one is unique."
+      },
+      {
+       "text": "Se comen con las manos, partiendo pedazos crujientes.",
+       "en": "You eat them with your hands, breaking off crunchy pieces."
+      },
+      {
+       "text": "¿Con qué *bebida* crees que va mejor?",
+       "en": "With what *drink* do you think it goes best?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Con una cerveza fría, tal vez.",
+       "en": "With a cold beer, maybe.",
+       "reply": [
+        {
+         "text": "¡Buena idea, una *cerveza fría*!",
+         "en": "Good idea, a *cold beer*!"
+        },
+        {
+         "text": "Pero la gente también toma agua de horchata o de jamaica.",
+         "en": "But people also drink horchata or jamaica water."
+        }
+       ]
+      },
+      {
+       "text": "Con agua de horchata.",
+       "en": "With horchata water.",
+       "reply": [
+        {
+         "text": "¡Qué rico, el *agua de horchata*!",
+         "en": "How nice, the *horchata water*!"
+        },
+        {
+         "text": "Es fresca y dulce, buena para el humo y el picante.",
+         "en": "It's fresh and sweet, good against the smoke and the spice."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Qué bueno platicar contigo, ya se hace tarde y hay que apagar las *brasas*.",
+      "en": "So nice to chat with you, it's getting late and the *coals* need to go out."
+     },
+     {
+      "text": "Vuelve mañana temprano, que preparo *tlayudas nuevas* con quesillo fresco.",
+      "en": "Come back tomorrow morning, I'll make *fresh tlayudas* with fresh quesillo."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Gracias, doña Ofelia, vuelvo mañana.",
+      "en": "Thank you, doña Ofelia, I'll come back tomorrow.",
+      "reply": [
+       {
+        "text": "¡Aquí te espero, con el *comal* caliente!",
+        "en": "I'll be here waiting, with the *griddle* hot!"
+       },
+       {
+        "text": "Que descanses, hasta mañana.",
+        "en": "Rest well, see you tomorrow."
+       }
+      ]
+     },
+     {
+      "text": "Hasta luego, fue un gusto.",
+      "en": "See you later, it was a pleasure.",
+      "reply": [
+       {
+        "text": "El gusto fue *mío*, ven cuando quieras.",
+        "en": "The pleasure was *mine*, come whenever you like."
+       },
+       {
+        "text": "Cuídate mucho, hasta pronto.",
+        "en": "Take care, see you soon."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Memo Orozco, tejuinero",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Buenas tardes! Soy Memo, y este es mi carrito de *tejuino*.",
+       "en": "Good afternoon! I'm Memo, and this is my *tejuino* cart."
+      },
+      {
+       "text": "Aquí junto al Mercado San Juan de Dios vendo tejuino bien frío todos los días.",
+       "en": "Here next to the San Juan de Dios Market I sell very cold tejuino every day."
+      },
+      {
+       "text": "El tejuino es una bebida de maíz fermentado, con limón, sal y hielo.",
+       "en": "Tejuino is a fermented corn drink, with lime, salt and ice."
+      },
+      {
+       "text": "¿Con qué *se acompaña* el tejuino, sabes?",
+       "en": "What is tejuino *served with*, do you know?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "No sé. ¿Con qué se toma?",
+       "en": "I don't know. What do you drink it with?",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      },
+      {
+       "text": "",
+       "en": "",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [],
+     "answers": [
+      {
+       "text": "",
+       "en": "",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      },
+      {
+       "text": "",
+       "en": "",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [],
+     "answers": [
+      {
+       "text": "",
+       "en": "",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      },
+      {
+       "text": "",
+       "en": "",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [],
+     "answers": [
+      {
+       "text": "",
+       "en": "",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      },
+      {
+       "text": "",
+       "en": "",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [],
+     "answers": [
+      {
+       "text": "",
+       "en": "",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      },
+      {
+       "text": "",
+       "en": "",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [],
+     "answers": [
+      {
+       "text": "",
+       "en": "",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      },
+      {
+       "text": "",
+       "en": "",
+       "reply": [
+        {
+         "text": "",
+         "en": ""
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [],
+    "answers": []
+   }
+  },
+  {
+   "who": "Doña Rosa Ledesma, florista",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Buenos días, bienvenido a mi puesto de flores!",
+       "en": "Good morning, welcome to *my flower stall*!"
+      },
+      {
+       "text": "Soy doña Rosa, y vendo flores aquí en el Mercado Ignacio Ramírez desde hace muchos años.",
+       "en": "I'm Doña Rosa, and I've *sold flowers* here in the Ignacio Ramírez Market for many years."
+      },
+      {
+       "text": "Mire, hoy tengo rosas, margaritas y cempasúchil.",
+       "en": "Look, today I have roses, daisies and *marigolds*."
+      },
+      {
+       "text": "¿Qué flor le gusta más de estas?",
+       "en": "Which of these flowers do you find *the prettiest*?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Me gustan mucho las rosas rojas.",
+       "en": "I really like the red roses.",
+       "reply": [
+        {
+         "text": "¡Ay, qué bonita elección, las *rosas rojas* nunca fallan!",
+         "en": "Oh, what a lovely choice, *red roses* never fail!"
+        },
+        {
+         "text": "Estas llegaron esta mañana, bien frescas.",
+         "en": "These arrived this morning, nice and fresh."
+        }
+       ]
+      },
+      {
+       "text": "Creo que el cempasúchil es muy bonito.",
+       "en": "I think the marigold is very pretty.",
+       "reply": [
+        {
+         "text": "¡Qué bueno que *conoce el cempasúchil*, es la flor de los muertos!",
+         "en": "How nice that you *know the marigold*, it's the flower of the dead!"
+        },
+        {
+         "text": "Es naranja, huele fuerte y se usa mucho en noviembre.",
+         "en": "It's orange, it smells strong and it's used a lot in November."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Las flores llegan muy temprano al mercado.",
+       "en": "The flowers arrive very *early* at the market."
+      },
+      {
+       "text": "Yo me levanto a las cuatro de la mañana para recibirlas.",
+       "en": "I get up at *four in the morning* to receive them."
+      },
+      {
+       "text": "Primero las limpio y luego las pongo en cubetas con agua.",
+       "en": "First I clean them and then I put them in *buckets with water*."
+      },
+      {
+       "text": "¿A qué hora cree que abre el mercado?",
+       "en": "What time do you think the market *opens*?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que abre a las ocho.",
+       "en": "I think it opens at eight.",
+       "reply": [
+        {
+         "text": "Casi, joven, el mercado abre a las *siete de la mañana*.",
+         "en": "Almost, my friend, the market opens at *seven in the morning*."
+        },
+        {
+         "text": "Por eso yo ya tengo todo listo a esa hora.",
+         "en": "That's why I already have everything ready by then."
+        }
+       ]
+      },
+      {
+       "text": "No sé, ¿a las siete?",
+       "en": "I don't know, at seven?",
+       "reply": [
+        {
+         "text": "¡Exacto, a las siete! *Muy bien*.",
+         "en": "Exactly, at seven! *Very good*."
+        },
+        {
+         "text": "Pero los primeros clientes llegan antes, cuando todavía hace frío.",
+         "en": "But the first customers arrive earlier, while it's still cold."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Muchos clientes vienen por flores para el altar de la casa.",
+       "en": "Many customers come for flowers for the *altar at home*."
+      },
+      {
+       "text": "Otros las compran para llevar a una iglesia o a un cumpleaños.",
+       "en": "Others buy them to take to a church or a birthday."
+      },
+      {
+       "text": "Para cada fiesta hay una flor diferente.",
+       "en": "For every celebration there is a *different flower*."
+      },
+      {
+       "text": "¿Para qué fiesta cree que se compran más flores aquí?",
+       "en": "For which celebration do you think *the most flowers* are bought here?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que para el Día de Muertos.",
+       "en": "I think for the Day of the Dead.",
+       "reply": [
+        {
+         "text": "Sí, ¡el *Día de Muertos* es la locura del año!",
+         "en": "Yes, the *Day of the Dead* is the craziest time of the year!"
+        },
+        {
+         "text": "Vendo cempasúchil por montones, y el puesto se llena de gente.",
+         "en": "I sell marigolds by the heaps, and the stall fills with people."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez para el Día de las Madres.",
+       "en": "Maybe for Mother's Day.",
+       "reply": [
+        {
+         "text": "¡Muy cerca! El *Día de las Madres*, el diez de mayo, también es enorme.",
+         "en": "Very close! *Mother's Day*, on the tenth of May, is also huge."
+        },
+        {
+         "text": "Pero en noviembre vendo todavía más, por el Día de Muertos.",
+         "en": "But in November I sell even more, because of the Day of the Dead."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Con el cempasúchil se hace un camino hasta el altar.",
+       "en": "With the marigold a *path* is made to the altar."
+      },
+      {
+       "text": "La gente dice que el color y el olor guían a las almas de los muertos.",
+       "en": "People say the color and the smell *guide the souls* of the dead."
+      },
+      {
+       "text": "Además del cempasúchil, la gente pone velas, fotos y comida.",
+       "en": "Besides the marigold, people put candles, photos and food."
+      },
+      {
+       "text": "¿Qué comida cree que se pone en un altar?",
+       "en": "What food do you think is *put on an altar*?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que se pone pan.",
+       "en": "I think bread is put there.",
+       "reply": [
+        {
+         "text": "¡Claro que sí! El *pan de muerto* nunca falta.",
+         "en": "Of course! *Pan de muerto* is never missing."
+        },
+        {
+         "text": "Es un pan dulce con azúcar, y a veces tiene forma de huesitos.",
+         "en": "It's a sweet bread with sugar, and sometimes it's shaped like little bones."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez tamales y mole.",
+       "en": "Maybe tamales and mole.",
+       "reply": [
+        {
+         "text": "¡Muy bien! También se ponen *tamales y mole*, lo que le gustaba al difunto.",
+         "en": "Very good! *Tamales and mole* are also put out, whatever the departed liked."
+        },
+        {
+         "text": "Y no puede faltar el pan de muerto, ni un vaso de agua.",
+         "en": "And pan de muerto can't be missing, nor a glass of water."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Aquí en el mercado todos nos conocemos.",
+       "en": "Here in the market *we all know each other*."
+      },
+      {
+       "text": "Mi vecina vende fruta, y don Chuy, el de enfrente, vende queso y crema.",
+       "en": "My neighbor sells fruit, and Don Chuy, across from me, sells cheese and cream."
+      },
+      {
+       "text": "Yo siempre les regalo una flor para su puesto.",
+       "en": "I always give them *a flower* for their stall."
+      },
+      {
+       "text": "¿Qué cree que venden en un mercado como este?",
+       "en": "What else do you think they *sell* in a market like this?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que venden frutas y verduras.",
+       "en": "I think they sell fruits and vegetables.",
+       "reply": [
+        {
+         "text": "Sí, y mucho más: *frutas, verduras*, chiles, carne y hierbas.",
+         "en": "Yes, and much more: *fruits, vegetables*, chiles, meat and herbs."
+        },
+        {
+         "text": "Hasta hay fondas donde comen los locatarios.",
+         "en": "There are even little eateries where the stall owners eat."
+        }
+       ]
+      },
+      {
+       "text": "¿Venden comida para comer ahí?",
+       "en": "Do they sell food to eat right there?",
+       "reply": [
+        {
+         "text": "¡Claro! Hay *fondas* con comida corrida, tacos y caldo.",
+         "en": "Of course! There are *fondas* with set lunches, tacos and broth."
+        },
+        {
+         "text": "A mediodía huele riquísimo por todo el pasillo.",
+         "en": "At noon it smells delicious all along the aisle."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Una flor bonita también se cuida en casa.",
+       "en": "A pretty flower also has to be *looked after* at home."
+      },
+      {
+       "text": "Yo siempre le digo a la gente que corte un poquito el tallo.",
+       "en": "I always tell people to *cut the stem* a little."
+      },
+      {
+       "text": "Luego hay que ponerla en agua fresca, y cambiarla cada día.",
+       "en": "Then you put it in *fresh water*, and change it every day."
+      },
+      {
+       "text": "¿Dónde cree que debe estar un ramo para durar más?",
+       "en": "Where do you think a bouquet should be *kept* to last longer?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que debe estar lejos del sol.",
+       "en": "I think it should be away from the sun.",
+       "reply": [
+        {
+         "text": "¡Exacto! Lejos del sol y del calor, en un lugar *fresquito*.",
+         "en": "Exactly! Away from sun and heat, in a *cool* spot."
+        },
+        {
+         "text": "Así las rosas le duran hasta una semana.",
+         "en": "That way the roses last up to a week."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez en la sala, junto a la ventana.",
+       "en": "Maybe in the living room, next to the window.",
+       "reply": [
+        {
+         "text": "Cerca, pero con cuidado: si le da mucho *sol*, se marchita pronto.",
+         "en": "Close, but careful: if it gets a lot of *sun*, it wilts soon."
+        },
+        {
+         "text": "Mejor una mesa donde haya luz pero no calor.",
+         "en": "Better a table where there's light but no heat."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Bueno, ya es tarde y llegó más gente al puesto.",
+      "en": "Well, it's getting late and more people have come to the stall."
+     },
+     {
+      "text": "Fue un gusto platicar con usted.",
+      "en": "It was a *pleasure to chat* with you."
+     },
+     {
+      "text": "Vuelva en octubre, que *el cempasúchil* ya está llegando y le enseño cómo se hace un arreglo para el altar.",
+      "en": "Come back in October, when *the marigold* is arriving and I'll show you how to make an arrangement for the altar."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Gracias, doña Rosa. ¡Hasta luego!",
+      "en": "Thank you, Doña Rosa. See you later!",
+      "reply": [
+       {
+        "text": "¡Hasta luego, joven, que *le vaya muy bien*!",
+        "en": "See you later, my friend, *take care*!"
+       },
+       {
+        "text": "Aquí lo espero con flores frescas.",
+        "en": "I'll be here waiting with fresh flowers."
+       }
+      ]
+     },
+     {
+      "text": "Voy a volver pronto. ¡Adiós!",
+      "en": "I'll come back soon. Goodbye!",
+      "reply": [
+       {
+        "text": "¡Qué bueno, aquí *lo espero*!",
+        "en": "How nice, I'll *be waiting for you* here!"
+       },
+       {
+        "text": "Cuídese mucho y que tenga buen día.",
+        "en": "Take care and have a good day."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Sofía Quintero, ayuda en la dulcería de su familia",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Hola! Bienvenido a *Dulces Típicos La Gloria*.",
+       "en": "Hi! Welcome to *Dulces Típicos La Gloria*."
+      },
+      {
+       "text": "Soy Sofía, y ayudo a mi familia aquí en la dulcería.",
+       "en": "I'm Sofía, and I help my family here in the candy shop."
+      },
+      {
+       "text": "Aquí hacemos los dulces de forma tradicional, con mucha paciencia.",
+       "en": "Here we make the sweets the traditional way, with a lot of patience."
+      },
+      {
+       "text": "Mira la vitrina: hay camotes, cocadas y muéganos. ¿Cuál quieres probar primero?",
+       "en": "Look at the display case: there are camotes, cocadas and muéganos. Which do you want to try first?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Quiero probar la cocada, por favor.",
+       "en": "I want to try the cocada, please.",
+       "reply": [
+        {
+         "text": "¡Buena elección! La *cocada* lleva coco rallado, azúcar y leche.",
+         "en": "Good choice! The *cocada* has grated coconut, sugar and milk."
+        },
+        {
+         "text": "Es suavecita y se derrite en la boca.",
+         "en": "It's nice and soft and melts in your mouth."
+        }
+       ]
+      },
+      {
+       "text": "Primero el camote, ¿cómo es?",
+       "en": "The camote first, what is it like?",
+       "reply": [
+        {
+         "text": "El *camote* es de Puebla y se hace con camote, o sea, batata, y azúcar.",
+         "en": "The *camote* is from Puebla and is made with sweet potato and sugar."
+        },
+        {
+         "text": "Lo hacemos en barritas de varios sabores: fresa, piña, limón.",
+         "en": "We make it in little bars of several flavors: strawberry, pineapple, lemon."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mis abuelos abrieron esta dulcería hace muchos años.",
+       "en": "My grandparents opened this candy shop many years ago."
+      },
+      {
+       "text": "Todos los días mi papá prepara los dulces muy temprano en la cocina.",
+       "en": "Every day my dad prepares the sweets very early in the kitchen."
+      },
+      {
+       "text": "Yo atiendo a los clientes y empaco las *cajitas de dulces*.",
+       "en": "I help the customers and pack the *little boxes of sweets*."
+      },
+      {
+       "text": "¿Qué ingrediente crees que usamos para los dulces de leche?",
+       "en": "What ingredient do you think we use for the milk sweets?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que usan leche y azúcar.",
+       "en": "I think you use milk and sugar.",
+       "reply": [
+        {
+         "text": "¡Exacto! Se cocina *leche con azúcar* mucho tiempo, moviendo siempre.",
+         "en": "Exactly! You cook *milk with sugar* for a long time, always stirring."
+        },
+        {
+         "text": "Por eso hay que tener paciencia.",
+         "en": "That's why you need patience."
+        }
+       ]
+      },
+      {
+       "text": "No sé. ¿Usan algo especial?",
+       "en": "I don't know. Do you use something special?",
+       "reply": [
+        {
+         "text": "Sí, a veces ponemos *canela* o un poquito de vainilla.",
+         "en": "Yes, sometimes we add *cinnamon* or a little vanilla."
+        },
+        {
+         "text": "Eso le da un sabor muy rico y muy mexicano.",
+         "en": "That gives it a very tasty and very Mexican flavor."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Este es un *muégano*: son bolitas de masa fritas, pegadas con miel de piloncillo.",
+       "en": "This is a *muégano*: they're little balls of fried dough, stuck together with piloncillo syrup."
+      },
+      {
+       "text": "Su nombre viene de la palabra *muego*, que significa pegar.",
+       "en": "Its name comes from the word *muego*, which means to stick."
+      },
+      {
+       "text": "Mucha gente los compra para las fiestas.",
+       "en": "Many people buy them for parties."
+      },
+      {
+       "text": "¿Cómo crees que se comen los muéganos?",
+       "en": "How do you think muéganos are eaten?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Se comen con las manos, ¿no?",
+       "en": "You eat them with your hands, right?",
+       "reply": [
+        {
+         "text": "¡Sí! Con las manos, pero *con cuidado*, porque son muy pegajosos.",
+         "en": "Yes! With your hands, but *carefully*, because they're very sticky."
+        },
+        {
+         "text": "Y también muy duros, ¡cuidado con los dientes!",
+         "en": "And also very hard, watch your teeth!"
+        }
+       ]
+      },
+      {
+       "text": "Con un café caliente, quizás.",
+       "en": "With a hot coffee, maybe.",
+       "reply": [
+        {
+         "text": "¡Muy bien pensado! Un *café de olla* queda perfecto con un muégano.",
+         "en": "Very well thought! A *café de olla* goes perfectly with a muégano."
+        },
+        {
+         "text": "El café suaviza el dulce y la masa.",
+         "en": "The coffee softens the sweet and the dough."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Aquí en el Centro Histórico hay muchas dulcerías, pero la nuestra es de las más antiguas.",
+       "en": "Here in the Centro Histórico there are many candy shops, but ours is one of the oldest."
+      },
+      {
+       "text": "Los dulces típicos mexicanos vienen de recetas de conventos, de mucho tiempo atrás.",
+       "en": "Traditional Mexican sweets come from convent recipes, from a long time ago."
+      },
+      {
+       "text": "Las monjas hacían *dulces con frutas y azúcar* para vender.",
+       "en": "The nuns made *sweets with fruit and sugar* to sell."
+      },
+      {
+       "text": "¿Qué fruta ves aquí que se convierte en dulce?",
+       "en": "What fruit do you see here that becomes a sweet?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Veo calabaza y tejocote.",
+       "en": "I see pumpkin and hawthorn fruit.",
+       "reply": [
+        {
+         "text": "¡Qué buen ojo! La *calabaza en tacha* es de las favoritas en otoño.",
+         "en": "What a good eye! The *calabaza en tacha* is one of the favorites in autumn."
+        },
+        {
+         "text": "Se cocina con piloncillo y canela hasta quedar suavecita.",
+         "en": "It's cooked with piloncillo and cinnamon until it's nice and soft."
+        }
+       ]
+      },
+      {
+       "text": "Veo piña y fresa.",
+       "en": "I see pineapple and strawberry.",
+       "reply": [
+        {
+         "text": "Sí, son frutas *cristalizadas*, cubiertas de azúcar para que duren más.",
+         "en": "Yes, they're *crystallized* fruits, covered in sugar so they last longer."
+        },
+        {
+         "text": "Se ven muy bonitas y brillantes en la vitrina.",
+         "en": "They look very pretty and shiny in the display case."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "En noviembre, para el *Día de Muertos*, vendemos muchísimo.",
+       "en": "In November, for *Day of the Dead*, we sell a lot."
+      },
+      {
+       "text": "La gente pone dulces en las ofrendas para sus familiares que ya no están.",
+       "en": "People put sweets on the altars for their relatives who are no longer here."
+      },
+      {
+       "text": "Los más famosos son las calaveritas de azúcar con nombres escritos.",
+       "en": "The most famous are the sugar skulls with names written on them."
+      },
+      {
+       "text": "¿Qué crees que significa poner dulces en una ofrenda?",
+       "en": "What do you think it means to put sweets on an altar?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que es para recordar a los muertos.",
+       "en": "I think it's to remember the dead.",
+       "reply": [
+        {
+         "text": "Así es, es *un recuerdo con cariño*, no con tristeza.",
+         "en": "That's right, it's *a remembrance with affection*, not with sadness."
+        },
+        {
+         "text": "Se cree que las almas vienen a probar los dulces que les gustaban.",
+         "en": "People believe the souls come to taste the sweets they liked."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez es un regalo para ellos.",
+       "en": "Maybe it's a gift for them.",
+       "reply": [
+        {
+         "text": "¡Sí! Es *un regalo para las almas*, con sus comidas favoritas.",
+         "en": "Yes! It's *a gift for the souls*, with their favorite foods."
+        },
+        {
+         "text": "Por eso las ofrendas se ven tan coloridas y bonitas.",
+         "en": "That's why the altars look so colorful and pretty."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Hoy hay mucha gente en el Centro, ¿verdad?",
+       "en": "There are a lot of people in the Centro today, aren't there?"
+      },
+      {
+       "text": "Los fines de semana la calle se llena de turistas y familias.",
+       "en": "On weekends the street fills up with tourists and families."
+      },
+      {
+       "text": "Muchos vienen a comprar *dulces para llevar a casa* como regalo.",
+       "en": "Many come to buy *sweets to take home* as a gift."
+      },
+      {
+       "text": "¿Cómo armarías una cajita de dulces para una fiesta?",
+       "en": "How would you put together a little box of sweets for a party?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Pondría de todo un poco: cocada, camote y muégano.",
+       "en": "I would put a little of everything: cocada, camote and muégano.",
+       "reply": [
+        {
+         "text": "¡Perfecto! Una caja *con variedad* siempre gusta a todos.",
+         "en": "Perfect! A box *with variety* always pleases everyone."
+        },
+        {
+         "text": "Así cada persona encuentra su dulce favorito.",
+         "en": "That way each person finds their favorite sweet."
+        }
+       ]
+      },
+      {
+       "text": "Pondría solo dulces suaves, para los niños.",
+       "en": "I would put only soft sweets, for the children.",
+       "reply": [
+        {
+         "text": "¡Qué buena idea! Los *dulces suaves* son ideales para los más pequeños.",
+         "en": "What a good idea! *Soft sweets* are ideal for the little ones."
+        },
+        {
+         "text": "Las cocadas y los camotes no son tan duros.",
+         "en": "Cocadas and camotes aren't so hard."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Bueno, ya se hace tarde y mi papá me necesita en la cocina.",
+      "en": "Well, it's getting late and my dad needs me in the kitchen."
+     },
+     {
+      "text": "Gracias por la visita, fue un gusto platicar contigo.",
+      "en": "Thanks for the visit, it was a pleasure chatting with you."
+     },
+     {
+      "text": "Vuelve pronto, porque mañana *sacamos dulces recién hechos*.",
+      "en": "Come back soon, because tomorrow we *take out freshly made sweets*."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Gracias, Sofía. Vuelvo mañana.",
+      "en": "Thanks, Sofía. I'll come back tomorrow.",
+      "reply": [
+       {
+        "text": "¡Qué bueno! Aquí te espero, *hasta mañana*.",
+        "en": "Great! I'll be waiting for you here, *see you tomorrow*."
+       }
+      ]
+     },
+     {
+      "text": "Fue muy divertido. ¡Hasta luego!",
+      "en": "It was a lot of fun. See you later!",
+      "reply": [
+       {
+        "text": "¡Igualmente! Cuídate mucho, *hasta luego*.",
+        "en": "Likewise! Take care, *see you later*."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Raymundo Ortega Silva, chofer de camión",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Buenas tardes! Soy Raymundo, *chofer de camión* aquí en Guanajuato.",
+       "en": "Good afternoon! I'm Raymundo, a *bus driver* here in Guanajuato."
+      },
+      {
+       "text": "Mi ruta pasa por la *Calle Subterránea Miguel Hidalgo*, un túnel que era un río.",
+       "en": "My route goes along the *Calle Subterránea Miguel Hidalgo*, a tunnel that used to be a river."
+      },
+      {
+       "text": "¿Qué le parece que hay *debajo de la ciudad*?",
+       "en": "What do you think there is *beneath the city*?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que hay un río.",
+       "en": "I think there is a river.",
+       "reply": [
+        {
+         "text": "¡Casi! Antes había un *río*, pero ahora hay calles.",
+         "en": "Almost! There used to be a *river*, but now there are streets."
+        },
+        {
+         "text": "Con los años, la ciudad cubrió el río y lo convirtió en *túneles* para los carros.",
+         "en": "Over the years the city covered the river and turned it into *tunnels* for cars."
+        }
+       ]
+      },
+      {
+       "text": "No sé, ¿son túneles?",
+       "en": "I don't know, are they tunnels?",
+       "reply": [
+        {
+         "text": "¡Sí, *túneles*! Muy bien.",
+         "en": "Yes, *tunnels*! Very good."
+        },
+        {
+         "text": "Hace mucho el agua pasaba por ahí, y después la ciudad hizo *calles* debajo de la tierra.",
+         "en": "Long ago water ran through there, and then the city made *streets* underground."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mi camión sale muy temprano, a las *seis de la mañana*.",
+       "en": "My bus leaves very early, at *six in the morning*."
+      },
+      {
+       "text": "Primero reviso el motor y las llantas, y después salgo por el túnel.",
+       "en": "First I check the engine and the tires, and then I head out through the tunnel."
+      },
+      {
+       "text": "¿Qué cree que es lo más difícil de *manejar en un túnel*?",
+       "en": "What do you think is hardest about *driving in a tunnel*?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Tal vez es la poca luz.",
+       "en": "Maybe it's the little light.",
+       "reply": [
+        {
+         "text": "¡Exacto! Hay poca *luz* y las curvas son cerradas.",
+         "en": "Exactly! There's little *light* and the curves are tight."
+        },
+        {
+         "text": "Por eso manejo despacio y con mucho cuidado.",
+         "en": "That's why I drive slowly and very carefully."
+        }
+       ]
+      },
+      {
+       "text": "Creo que es el espacio.",
+       "en": "I think it's the space.",
+       "reply": [
+        {
+         "text": "Sí, el *espacio* es muy pequeño, y el camión es grande.",
+         "en": "Yes, the *space* is very small, and the bus is big."
+        },
+        {
+         "text": "A veces solo pasan unos centímetros entre el camión y la pared.",
+         "en": "Sometimes only a few centimeters pass between the bus and the wall."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "En el centro, las calles son muy angostas y muchas tienen *escalones*.",
+       "en": "In the center the streets are very narrow and many have *steps*."
+      },
+      {
+       "text": "Por eso la gente usa los túneles para cruzar la ciudad.",
+       "en": "That's why people use the tunnels to cross the city."
+      },
+      {
+       "text": "¿Cómo cree que la gente *sube a los cerros* de Guanajuato?",
+       "en": "How do you think people *get up the hills* of Guanajuato?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿Caminan por las escaleras?",
+       "en": "Do they walk up the stairs?",
+       "reply": [
+        {
+         "text": "Sí, muchos *caminan* por los callejones y las escaleras.",
+         "en": "Yes, many *walk* along the alleys and stairs."
+        },
+        {
+         "text": "Pero también hay camiones que suben por las calles más grandes.",
+         "en": "But there are also buses that go up the bigger streets."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez en camión.",
+       "en": "Maybe by bus.",
+       "reply": [
+        {
+         "text": "¡Claro! El *camión* sube por las calles más anchas.",
+         "en": "Of course! The *bus* goes up the wider streets."
+        },
+        {
+         "text": "Pero para los callejones muy chiquitos, la gente tiene que caminar.",
+         "en": "But for the very tiny alleys, people have to walk."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "A las doce, paro un rato y como en el *mercado Hidalgo*.",
+       "en": "At twelve I stop for a while and eat at the *Hidalgo market*."
+      },
+      {
+       "text": "Allí venden *enchiladas mineras*, un platillo muy típico de Guanajuato.",
+       "en": "They sell *enchiladas mineras* there, a very typical dish of Guanajuato."
+      },
+      {
+       "text": "¿Qué cree que lleva una *enchilada minera*?",
+       "en": "What do you think goes in an *enchilada minera*?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿Lleva queso y pollo?",
+       "en": "Does it have cheese and chicken?",
+       "reply": [
+        {
+         "text": "Lleva *queso*, sí, y también papa y zanahoria.",
+         "en": "It has *cheese*, yes, and also potato and carrot."
+        },
+        {
+         "text": "Y casi siempre la sirven con un poco de pollo encima.",
+         "en": "And almost always they serve it with a little chicken on top."
+        }
+       ]
+      },
+      {
+       "text": "Creo que lleva verduras.",
+       "en": "I think it has vegetables.",
+       "reply": [
+        {
+         "text": "¡Sí! Lleva *zanahoria* y papa, con queso fresco.",
+         "en": "Yes! It has *carrot* and potato, with fresh cheese."
+        },
+        {
+         "text": "La salsa es roja y tiene chile guajillo, pero no pica mucho.",
+         "en": "The sauce is red and has guajillo chile, but it isn't very spicy."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Por la tarde llevo a muchos *estudiantes* de la Universidad de Guanajuato.",
+       "en": "In the afternoon I take many *students* from the University of Guanajuato."
+      },
+      {
+       "text": "La universidad está en un edificio con una escalera muy famosa.",
+       "en": "The university is in a building with a very famous staircase."
+      },
+      {
+       "text": "¿Qué cree que hacen los estudiantes *por la noche* en el centro?",
+       "en": "What do you think the students do *at night* in the center?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Tal vez van a un café.",
+       "en": "Maybe they go to a café.",
+       "reply": [
+        {
+         "text": "Sí, algunos van a un *café* o a una plaza.",
+         "en": "Yes, some go to a *café* or a plaza."
+        },
+        {
+         "text": "La plaza de la Paz siempre tiene mucha gente, música y conversación.",
+         "en": "The Plaza de la Paz always has lots of people, music and conversation."
+        }
+       ]
+      },
+      {
+       "text": "Creo que escuchan música.",
+       "en": "I think they listen to music.",
+       "reply": [
+        {
+         "text": "¡Sí! Hay mucha *música* en las plazas y los callejones.",
+         "en": "Yes! There is a lot of *music* in the plazas and alleys."
+        },
+        {
+         "text": "Los estudiantes cantan y tocan la guitarra con los amigos.",
+         "en": "The students sing and play the guitar with friends."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Una tradición muy famosa aquí son las *callejoneadas*.",
+       "en": "A very famous tradition here is the *callejoneadas*."
+      },
+      {
+       "text": "Un grupo de músicos camina por los callejones y la gente los sigue cantando.",
+       "en": "A group of musicians walks through the alleys and people follow them singing."
+      },
+      {
+       "text": "¿Qué instrumentos cree que tocan *los músicos*?",
+       "en": "What instruments do you think *the musicians* play?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Tal vez tocan guitarras.",
+       "en": "Maybe they play guitars.",
+       "reply": [
+        {
+         "text": "¡Sí, *guitarras*! Y también violines y mandolinas.",
+         "en": "Yes, *guitars*! And also violins and mandolins."
+        },
+        {
+         "text": "Los músicos usan ropa antigua, como estudiantes de hace siglos.",
+         "en": "The musicians wear old clothes, like students from centuries ago."
+        }
+       ]
+      },
+      {
+       "text": "¿Tocan violines?",
+       "en": "Do they play violins?",
+       "reply": [
+        {
+         "text": "¡Muy bien! Tocan *violines* y también guitarras.",
+         "en": "Very good! They play *violins* and also guitars."
+        },
+        {
+         "text": "Casi siempre hay alguien que cuenta historias y chistes mientras caminan.",
+         "en": "Almost always someone tells stories and jokes while they walk."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Bueno, ya es tarde y mi camión me espera.",
+      "en": "Well, it's late and my bus is waiting for me."
+     },
+     {
+      "text": "Mañana empiezo otra vez a las *seis de la mañana*, por el túnel.",
+      "en": "Tomorrow I start again at *six in the morning*, through the tunnel."
+     },
+     {
+      "text": "Vuelva pronto y le cuento más de las *callejoneadas*.",
+      "en": "Come back soon and I'll tell you more about the *callejoneadas*."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Gracias, Raymundo, hasta pronto.",
+      "en": "Thanks, Raymundo, see you soon.",
+      "reply": [
+       {
+        "text": "¡Hasta pronto! *Que le vaya bien*.",
+        "en": "See you soon! *Take care*."
+       }
+      ]
+     },
+     {
+      "text": "Con gusto, nos vemos mañana.",
+      "en": "With pleasure, see you tomorrow.",
+      "reply": [
+       {
+        "text": "¡Nos vemos! *Cuídese mucho*.",
+        "en": "See you! *Take good care*."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "level-line": [
+  {
+   "who": "Don Chucho Mendoza, bolero",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Buenas tardes! Pase, pase, siéntese en la silla.",
+       "en": "*Good afternoon!* Come, come, sit in the chair."
+      },
+      {
+       "text": "Soy Don Chucho, bolero de la Roma Norte desde hace cincuenta años.",
+       "en": "I'm Don Chucho, a *shoeshiner in Roma Norte* for fifty years."
+      },
+      {
+       "text": "Aquí brillo zapatos y botas con grasa y cepillo. ¿Qué zapatos trae hoy, cafés o negros?",
+       "en": "Here I shine shoes and boots with polish and brush. What shoes are you wearing today, *brown or black*?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Hoy traigo zapatos negros, Don Chucho.",
+       "en": "Today I'm wearing black shoes, Don Chucho.",
+       "reply": [
+        {
+         "text": "¡Ah, qué bien, el negro es el más fácil de dejar *como espejo*!",
+         "en": "Ah, good, black is the easiest to leave *like a mirror*!"
+        },
+        {
+         "text": "Con un poco de grasa y mucho cepillo, queda brillante.",
+         "en": "With a little polish and a lot of brush, it comes out shiny."
+        }
+       ]
+      },
+      {
+       "text": "Son cafés, un poco viejos y sucios.",
+       "en": "They're brown, a bit old and dirty.",
+       "reply": [
+        {
+         "text": "No se preocupe, *los zapatos viejos* son los que más me gustan.",
+         "en": "Don't worry, *old shoes* are the ones I like most."
+        },
+        {
+         "text": "Tienen historia, y con grasa del color correcto reviven.",
+         "en": "They have history, and with polish of the right color they come back to life."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Primero limpio el polvo con un trapo y un cepillo duro.",
+       "en": "First I clean off the dust with a rag and a stiff brush."
+      },
+      {
+       "text": "Luego pongo la grasa con los dedos, poquito, poquito.",
+       "en": "Then I put on the polish with my fingers, *little by little*."
+      },
+      {
+       "text": "Mucha gente cree que el secreto es la grasa, pero ¿qué cree usted que es lo más importante?",
+       "en": "Many people think the secret is the polish, but what do *you* think is most important?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que es el cepillo y la paciencia.",
+       "en": "I think it's the brush and patience.",
+       "reply": [
+        {
+         "text": "¡Eso es! *La paciencia* es todo en este oficio.",
+         "en": "That's it! *Patience* is everything in this trade."
+        },
+        {
+         "text": "Un zapato apurado nunca brilla bien.",
+         "en": "A rushed shoe never shines well."
+        }
+       ]
+      },
+      {
+       "text": "No sé. ¿Es la grasa buena?",
+       "en": "I don't know. Is it the good polish?",
+       "reply": [
+        {
+         "text": "La grasa ayuda, pero lo importante es *el trapo y la mano*.",
+         "en": "The polish helps, but what matters is *the cloth and the hand*."
+        },
+        {
+         "text": "Se frota con ritmo, hasta que el zapato casi canta.",
+         "en": "You rub with rhythm until the shoe almost sings."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mi puesto está aquí, en la banqueta, desde hace muchos años.",
+       "en": "My stand has been here, on the *sidewalk*, for many years."
+      },
+      {
+       "text": "Antes todos los señores de oficina venían cada mañana, con traje y sombrero.",
+       "en": "Before, all the office men came every morning, in suits and hats."
+      },
+      {
+       "text": "Ahora vienen más jóvenes y turistas. ¿Quién cree que viene más, la gente del barrio o los visitantes?",
+       "en": "Now more young people and tourists come. *Who* do you think comes more, the neighborhood people or the visitors?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que vienen más los vecinos del barrio.",
+       "en": "I think more of the neighbors come.",
+       "reply": [
+        {
+         "text": "Casi, casi. Los vecinos son *los clientes de siempre*.",
+         "en": "Almost. The neighbors are *the regulars*."
+        },
+        {
+         "text": "Con ellos platico de todo, del fútbol, del clima, de la vida.",
+         "en": "With them I chat about everything, soccer, weather, life."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez los turistas, porque la Roma es famosa.",
+       "en": "Maybe the tourists, because Roma is famous.",
+       "reply": [
+        {
+         "text": "Sí, la Roma es *muy famosa* ahora, con tantos cafés.",
+         "en": "Yes, Roma is *very famous* now, with so many cafés."
+        },
+        {
+         "text": "Pero mis clientes de siempre no me dejan solo.",
+         "en": "But my regulars don't leave me alone."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mire mi cajón de madera, es mi herramienta más importante.",
+       "en": "Look at my wooden box, it's my most important *tool*."
+      },
+      {
+       "text": "Aquí guardo cepillos, trapos, grasa, tintes y una botellita de agua.",
+       "en": "Here I keep brushes, rags, polish, dyes and a little bottle of water."
+      },
+      {
+       "text": "Mi papá me lo regaló cuando empecé. ¿Qué cosa cree usted que no puede faltar en el cajón?",
+       "en": "My dad gave it to me when I started. *What thing* do you think can't be missing from the box?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que no puede faltar el cepillo.",
+       "en": "I think the brush can't be missing.",
+       "reply": [
+        {
+         "text": "Muy bien, sin *cepillo* no hay brillo.",
+         "en": "Very good, without a *brush* there's no shine."
+        },
+        {
+         "text": "Tengo tres: uno para limpiar, uno para la grasa y uno para el brillo.",
+         "en": "I have three: one to clean, one for the polish and one for the shine."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez el agua, para mojar el trapo.",
+       "en": "Maybe the water, to wet the cloth.",
+       "reply": [
+        {
+         "text": "¡Qué buena respuesta! *Una gotita de agua* hace magia.",
+         "en": "What a good answer! *A little drop of water* does magic."
+        },
+        {
+         "text": "Con agua el brillo queda más profundo, casi de espejo.",
+         "en": "With water the shine comes out deeper, almost like a mirror."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Para mí, el trabajo de bolero es también un oficio de plática.",
+       "en": "For me, the shoeshiner's job is also a trade of *conversation*."
+      },
+      {
+       "text": "Mientras brillo, la gente me cuenta sus penas y sus alegrías.",
+       "en": "While I shine, people tell me their sorrows and their joys."
+      },
+      {
+       "text": "Ya sé muchos secretos del barrio. ¿De qué cree usted que habla más la gente conmigo?",
+       "en": "I already know many secrets of the neighborhood. *What* do you think people talk about most with me?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que hablan del trabajo y del dinero.",
+       "en": "I think they talk about work and money.",
+       "reply": [
+        {
+         "text": "Ah, sí, mucho *del trabajo*, y también del tráfico.",
+         "en": "Ah, yes, a lot about *work*, and also traffic."
+        },
+        {
+         "text": "La ciudad es grande y todos andan corriendo.",
+         "en": "The city is big and everyone is running around."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez hablan de la familia y del amor.",
+       "en": "Maybe they talk about family and love.",
+       "reply": [
+        {
+         "text": "¡Claro! *La familia* y el amor siempre salen en la silla.",
+         "en": "Of course! *Family* and love always come up in the chair."
+        },
+        {
+         "text": "Aquí yo soy como un doctor, pero de zapatos y de corazones.",
+         "en": "Here I'm like a doctor, but for shoes and hearts."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Y ya casi termino su zapato, mire cómo brilla.",
+       "en": "And I'm almost done with your shoe, look how it *shines*."
+      },
+      {
+       "text": "El último paso es pasar el trapo rápido, rápido, con mucha fuerza.",
+       "en": "The last step is to pass the cloth *fast, fast*, with a lot of strength."
+      },
+      {
+       "text": "En México, un buen boleo cuesta poco pero vale mucho. ¿Cuánto cree que cuesta un boleo aquí en la Roma?",
+       "en": "In Mexico, a good shine costs little but is worth a lot. *How much* do you think a shine costs here in Roma?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que cuesta cincuenta pesos.",
+       "en": "I think it costs fifty pesos.",
+       "reply": [
+        {
+         "text": "Muy cerca, aquí cobro *sesenta pesos* por el par.",
+         "en": "Very close, here I charge *sixty pesos* for the pair."
+        },
+        {
+         "text": "Es un precio justo para quince minutos de trabajo.",
+         "en": "It's a fair price for fifteen minutes of work."
+        }
+       ]
+      },
+      {
+       "text": "No sé, ¿unos cien pesos?",
+       "en": "I don't know, about a hundred pesos?",
+       "reply": [
+        {
+         "text": "Uy, no, *cien pesos* es mucho para un boleo.",
+         "en": "Oh no, *a hundred pesos* is a lot for a shine."
+        },
+        {
+         "text": "Yo cobro sesenta y el cliente se va contento.",
+         "en": "I charge sixty and the customer leaves happy."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Bueno, ya quedó su zapato como espejo, ¿verdad?",
+      "en": "Well, your shoe is now *like a mirror*, right?"
+     },
+     {
+      "text": "Fue un gusto platicar con usted en mi puesto.",
+      "en": "It was a pleasure to chat with you at my stand."
+     },
+     {
+      "text": "Regrese pronto, y le cuento cómo preparo la grasa casera. ¿Cuándo vuelve a la Roma?",
+      "en": "Come back soon, and I'll tell you how I make *homemade polish*. When are you coming back to Roma?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Vuelvo pronto, Don Chucho. ¡Hasta luego!",
+      "en": "I'll be back soon, Don Chucho. See you later!",
+      "reply": [
+       {
+        "text": "¡Hasta luego, joven, que le vaya muy bien!",
+        "en": "*See you later*, young one, may it go very well for you!"
+       },
+       {
+        "text": "Aquí lo espero con mi cepillo.",
+        "en": "I'll be waiting here with my brush."
+       }
+      ]
+     },
+     {
+      "text": "Muchas gracias por todo. ¡Hasta pronto!",
+      "en": "Thank you very much for everything. See you soon!",
+      "reply": [
+       {
+        "text": "¡Hasta pronto, con mucho gusto!",
+        "en": "*See you soon*, my pleasure!"
+       },
+       {
+        "text": "Aquí tiene su casa, en la silla de Don Chucho.",
+        "en": "You have a home here, in Don Chucho's chair."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Doña Ofelia Santiago, tlayudera",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Bienvenido al *Mercado 20 de Noviembre*! Aquí en el centro de Oaxaca hay mucho humo y mucho olor a carne.",
+       "en": "Welcome to the *20 de Noviembre Market*! Here in downtown Oaxaca there is lots of smoke and the smell of grilled meat."
+      },
+      {
+       "text": "Yo soy Ofelia, y hago *tlayudas* en mi comal.",
+       "en": "I am Ofelia, and I make *tlayudas* on my comal."
+      },
+      {
+       "text": "La tlayuda es una tortilla muy grande y crujiente. ¿Qué ingredientes crees que lleva?",
+       "en": "A tlayuda is a very big, crunchy tortilla. What ingredients do you think it has?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que lleva queso y frijoles.",
+       "en": "I think it has cheese and beans.",
+       "reply": [
+        {
+         "text": "¡Muy bien, *queso y frijoles* son el principio!",
+         "en": "Very good, *cheese and beans* are the start!"
+        },
+        {
+         "text": "Primero va una capa de asiento, que es manteca de cerdo con frijol molido.",
+         "en": "First goes a layer of asiento, which is pork lard with mashed beans."
+        }
+       ]
+      },
+      {
+       "text": "No sé. ¿Lleva carne también?",
+       "en": "I don't know. Does it have meat too?",
+       "reply": [
+        {
+         "text": "Sí, claro, *lleva carne* y mucho más.",
+         "en": "Yes, of course, *it has meat* and much more."
+        },
+        {
+         "text": "Primero va el asiento, una pasta de manteca y frijol, y encima el quesillo.",
+         "en": "First goes the asiento, a paste of lard and beans, and on top the quesillo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "El queso de aquí es el *quesillo de Oaxaca*, y se deshebra a mano en tiras largas.",
+       "en": "The cheese from here is *Oaxaca quesillo*, and it's pulled apart by hand into long strips."
+      },
+      {
+       "text": "Mi tlayuda lleva también tasajo y cecina de la carne que se asa en las brasas.",
+       "en": "My tlayuda also has tasajo and cecina from the meat roasted over the embers."
+      },
+      {
+       "text": "¿Cómo se llama el lugar de este mercado donde se asan las carnes?",
+       "en": "What is the place in this market where the meats are roasted called?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿Es el pasillo del humo?",
+       "en": "Is it the smoke aisle?",
+       "reply": [
+        {
+         "text": "¡Casi! Se llama *el Pasillo de Humo*, sí.",
+         "en": "Almost! It's called *the Pasillo de Humo*, yes."
+        },
+        {
+         "text": "Allí compras la carne cruda y los cocineros la asan en las brasas.",
+         "en": "There you buy the raw meat and the cooks roast it over the embers."
+        }
+       ]
+      },
+      {
+       "text": "No lo sé. ¿Cómo se llama?",
+       "en": "I don't know it. What is it called?",
+       "reply": [
+        {
+         "text": "Se llama *Pasillo de Humo*, por todo el humo que hay.",
+         "en": "It's called *Pasillo de Humo*, because of all the smoke there is."
+        },
+        {
+         "text": "Allí eliges tu carne cruda y la asan en las brasas delante de ti.",
+         "en": "There you choose your raw meat and they roast it over the embers in front of you."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Yo prendo el carbón muy temprano, porque el comal tiene que estar *bien caliente*.",
+       "en": "I light the charcoal very early, because the comal has to be *very hot*."
+      },
+      {
+       "text": "Primero pongo la tortilla sin nada, para que se ponga dorada.",
+       "en": "First I put the tortilla on with nothing, so it turns golden."
+      },
+      {
+       "text": "¿Qué crees que se agrega después de la tortilla?",
+       "en": "What do you think gets added after the tortilla?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Se agrega el frijol y el queso.",
+       "en": "The beans and the cheese get added.",
+       "reply": [
+        {
+         "text": "Exacto, *el frijol primero* y luego el quesillo.",
+         "en": "Exactly, *the beans first* and then the quesillo."
+        },
+        {
+         "text": "Así el queso se derrite despacito y la tortilla queda crujiente abajo.",
+         "en": "That way the cheese melts slowly and the tortilla stays crunchy underneath."
+        }
+       ]
+      },
+      {
+       "text": "Creo que la carne va después.",
+       "en": "I think the meat goes next.",
+       "reply": [
+        {
+         "text": "Casi, pero *la carne va al final*.",
+         "en": "Almost, but *the meat goes last*."
+        },
+        {
+         "text": "Antes va el asiento, el quesillo y un poco de lechuga o repollo.",
+         "en": "Before that go the asiento, the quesillo and a bit of lettuce or cabbage."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Cuando la tlayuda está lista, la doblo por la mitad y *queda como una gran empanada*.",
+       "en": "When the tlayuda is ready, I fold it in half and *it looks like a big empanada*."
+      },
+      {
+       "text": "La gente la come con las manos, rompiendo pedacitos.",
+       "en": "People eat it with their hands, breaking off little pieces."
+      },
+      {
+       "text": "¿Qué salsa te gustaría poner encima?",
+       "en": "What salsa would you like to put on top?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Quiero una salsa picante de chile.",
+       "en": "I want a spicy chile salsa.",
+       "reply": [
+        {
+         "text": "¡Ándale! Aquí tenemos *salsa de chile pasilla* y también de chile de agua.",
+         "en": "Right on! Here we have *pasilla chile salsa* and also chile de agua salsa."
+        },
+        {
+         "text": "Son muy picosas, así que ve despacito con la cuchara.",
+         "en": "They're very spicy, so go slowly with the spoon."
+        }
+       ]
+      },
+      {
+       "text": "Una salsa que no pique mucho, por favor.",
+       "en": "A salsa that isn't very spicy, please.",
+       "reply": [
+        {
+         "text": "Entonces te doy *una salsa de jitomate*, que es más suave.",
+         "en": "Then I'll give you *a tomato salsa*, which is milder."
+        },
+        {
+         "text": "Tiene un poquito de chile, pero se come muy bien con el quesillo.",
+         "en": "It has a little chile, but it goes very well with the quesillo."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Las tlayudas se comen mucho en la noche, cuando la gente sale de las fiestas.",
+       "en": "Tlayudas are eaten a lot at night, when people come out of parties."
+      },
+      {
+       "text": "Por eso muchos dicen que son *la comida de la madrugada*.",
+       "en": "That's why many call them *the food of the early morning hours*."
+      },
+      {
+       "text": "¿Con qué bebida de Oaxaca se acompaña una tlayuda?",
+       "en": "What drink from Oaxaca goes with a tlayuda?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Con un mezcal, creo.",
+       "en": "With a mezcal, I think.",
+       "reply": [
+        {
+         "text": "Sí, *el mezcal* es muy de aquí, de los pueblos de Oaxaca.",
+         "en": "Yes, *mezcal* is very much from here, from the towns of Oaxaca."
+        },
+        {
+         "text": "Pero yo, con tanto calor del comal, tomo mejor agua fresca.",
+         "en": "But I, with so much heat from the comal, drink agua fresca instead."
+        }
+       ]
+      },
+      {
+       "text": "Con un chocolate caliente.",
+       "en": "With a hot chocolate.",
+       "reply": [
+        {
+         "text": "¡También! *El chocolate de agua* es muy oaxaqueño.",
+         "en": "That too! *Chocolate made with water* is very Oaxacan."
+        },
+        {
+         "text": "Pero con la tlayuda mucha gente toma cerveza o mezcal.",
+         "en": "But with the tlayuda many people drink beer or mezcal."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mi mamá me enseñó a hacer tlayudas cuando yo era niña, en el mercado.",
+       "en": "My mother taught me to make tlayudas when I was a girl, in the market."
+      },
+      {
+       "text": "Aquí en Oaxaca *la tortilla es lo más importante*, porque viene de las comunidades de los valles.",
+       "en": "Here in Oaxaca *the tortilla is the most important thing*, because it comes from the communities in the valleys."
+      },
+      {
+       "text": "¿De qué se hace la tortilla de una tlayuda?",
+       "en": "What is a tlayuda's tortilla made from?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Se hace de maíz.",
+       "en": "It's made from corn.",
+       "reply": [
+        {
+         "text": "¡Correcto! Se hace con *maíz criollo* de aquí.",
+         "en": "Correct! It's made with *native corn* from here."
+        },
+        {
+         "text": "El maíz se cuece con cal y se muele para hacer la masa.",
+         "en": "The corn is cooked with lime and ground to make the dough."
+        }
+       ]
+      },
+      {
+       "text": "Es de masa, ¿verdad?",
+       "en": "It's from masa, right?",
+       "reply": [
+        {
+         "text": "Sí, de *masa de maíz*, bien extendida y delgadita.",
+         "en": "Yes, from *corn masa*, well stretched out and very thin."
+        },
+        {
+         "text": "Por eso queda grande y crujiente, y no se rompe fácil.",
+         "en": "That's why it comes out big and crunchy, and doesn't break easily."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Ya se hizo tarde y mi comal quiere descansar.",
+      "en": "It's gotten late and my comal wants to rest."
+     },
+     {
+      "text": "Vuelve mañana y te hago una tlayuda con *todo lo que quieras*.",
+      "en": "Come back tomorrow and I'll make you a tlayuda with *everything you want*."
+     },
+     {
+      "text": "¿Qué le pondrás a tu tlayuda?",
+      "en": "What will you put on your tlayuda?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Quesillo, frijol y tasajo. ¡Hasta mañana!",
+      "en": "Quesillo, beans and tasajo. See you tomorrow!",
+      "reply": [
+       {
+        "text": "¡Muy buena combinación! *Hasta mañana*, aquí te espero.",
+        "en": "A very good combination! *See you tomorrow*, I'll be here waiting."
+       }
+      ]
+     },
+     {
+      "text": "Lo que usted recomiende. ¡Gracias, doña Ofelia!",
+      "en": "Whatever you recommend. Thank you, doña Ofelia!",
+      "reply": [
+       {
+        "text": "¡Con gusto! *Que te vaya bien*, aquí estoy.",
+        "en": "My pleasure! *Take care*, I'll be here."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Memo Orozco, tejuinero",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Buenas tardes! Yo soy Memo, el *tejuinero* del mercado.",
+       "en": "Good afternoon! I'm Memo, the market's *tejuino seller*."
+      },
+      {
+       "text": "Aquí vendo tejuino bien frío, con limón y sal.",
+       "en": "Here I sell very cold tejuino, with lime and salt."
+      },
+      {
+       "text": "Es una bebida de maíz de Jalisco, ¿sabes *cómo se hace*?",
+       "en": "It's a corn drink from Jalisco, do you know *how it's made*?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "No sé. ¿Lleva maíz?",
+       "en": "I don't know. Does it have corn?",
+       "reply": [
+        {
+         "text": "Sí, lleva *masa de maíz* cocida con piloncillo.",
+         "en": "Yes, it has cooked corn dough with *piloncillo*."
+        },
+        {
+         "text": "Luego se deja fermentar un par de días.",
+         "en": "Then it's left to ferment for a couple of days."
+        }
+       ]
+      },
+      {
+       "text": "Creo que lleva azúcar y maíz.",
+       "en": "I think it has sugar and corn.",
+       "reply": [
+        {
+         "text": "¡Casi! Lleva *piloncillo*, que es azúcar de caña sin refinar.",
+         "en": "Almost! It has *piloncillo*, which is unrefined cane sugar."
+        },
+        {
+         "text": "Se cuece con la masa y después fermenta.",
+         "en": "It's cooked with the dough and then it ferments."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mira, mi carrito tiene un *bote grande* de tejuino.",
+       "en": "Look, my cart has a *big tub* of tejuino."
+      },
+      {
+       "text": "Le pongo hielo, limón, sal y una bola de nieve de limón.",
+       "en": "I add ice, lime, salt and a scoop of lime sorbet."
+      },
+      {
+       "text": "Así lo piden aquí en Guadalajara, ¿qué *le falta* a tu vaso?",
+       "en": "That's how they order it here in Guadalajara, what is *your cup missing*?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Le falta la nieve de limón.",
+       "en": "It's missing the lime sorbet.",
+       "reply": [
+        {
+         "text": "¡Claro! La *nieve de limón* va arriba, bien fría.",
+         "en": "Of course! The *lime sorbet* goes on top, very cold."
+        },
+        {
+         "text": "Con esa nieve el tejuino sabe más fresco.",
+         "en": "With that sorbet the tejuino tastes fresher."
+        }
+       ]
+      },
+      {
+       "text": "Creo que le falta más sal.",
+       "en": "I think it needs more salt.",
+       "reply": [
+        {
+         "text": "Ja, ja, *la sal* nunca sobra, pero con poquita basta.",
+         "en": "Ha ha, *salt* is never too much, but a little is enough."
+        },
+        {
+         "text": "Cuando se mezcla con el limón, sabe riquísimo.",
+         "en": "When it's mixed with the lime, it tastes delicious."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Todos los días llego temprano al *Mercado San Juan de Dios*.",
+       "en": "Every day I get early to the *San Juan de Dios Market*."
+      },
+      {
+       "text": "Primero preparo el hielo, luego sirvo los vasos.",
+       "en": "First I prepare the ice, then I serve the cups."
+      },
+      {
+       "text": "El mercado es enorme, ¿*qué se vende* por aquí?",
+       "en": "The market is huge, *what is sold* around here?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Se vende comida y ropa.",
+       "en": "Food and clothes are sold.",
+       "reply": [
+        {
+         "text": "Sí, hay mucha *comida* en los puestos de arriba.",
+         "en": "Yes, there's lots of *food* at the stalls upstairs."
+        },
+        {
+         "text": "Y también hay ropa, zapatos y artesanías.",
+         "en": "And there are also clothes, shoes and crafts."
+        }
+       ]
+      },
+      {
+       "text": "Se vende fruta, carne y dulces.",
+       "en": "Fruit, meat and sweets are sold.",
+       "reply": [
+        {
+         "text": "¡Exacto! Hay *frutas*, carnes y dulces de todo tipo.",
+         "en": "Exactly! There are *fruits*, meats and sweets of every kind."
+        },
+        {
+         "text": "También hay hierbas, flores y hasta juguetes.",
+         "en": "There are also herbs, flowers and even toys."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Muchos clientes piden tejuino con *tacos de birria*.",
+       "en": "Many customers order tejuino with *birria tacos*."
+      },
+      {
+       "text": "La birria es un guisado de chivo, picoso y calientito.",
+       "en": "Birria is a goat stew, spicy and warm."
+      },
+      {
+       "text": "El tejuino frío ayuda con el picante, ¿*quién* más lo toma?",
+       "en": "The cold tejuino helps with the spice, *who* else drinks it?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿Lo toman los niños?",
+       "en": "Do children drink it?",
+       "reply": [
+        {
+         "text": "Sí, muchos *niños* lo piden después de la escuela.",
+         "en": "Yes, many *children* ask for it after school."
+        },
+        {
+         "text": "Es dulce y fresco, y les encanta la nieve.",
+         "en": "It's sweet and fresh, and they love the sorbet."
+        }
+       ]
+      },
+      {
+       "text": "¿Lo toman los trabajadores del mercado?",
+       "en": "Do the market workers drink it?",
+       "reply": [
+        {
+         "text": "¡Claro! Los *trabajadores* vienen a mediodía, con mucho calor.",
+         "en": "Of course! The *workers* come at noon, in the heat."
+        },
+        {
+         "text": "Un vaso grande y se les quita el cansancio.",
+         "en": "One big cup and their tiredness goes away."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "El tejuino es antiguo, viene de los *pueblos indígenas* de Jalisco.",
+       "en": "Tejuino is old, it comes from the *indigenous peoples* of Jalisco."
+      },
+      {
+       "text": "Los huicholes y los nahuas lo preparaban hace siglos.",
+       "en": "The Huichol and the Nahua prepared it centuries ago."
+      },
+      {
+       "text": "Hoy casi toda Guadalajara lo conoce, ¿*cuándo* crees que se toma más?",
+       "en": "Today almost all of Guadalajara knows it, *when* do you think it's drunk most?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Se toma más en verano.",
+       "en": "It's drunk more in summer.",
+       "reply": [
+        {
+         "text": "Sí, en *verano* y en los días de mucho sol.",
+         "en": "Yes, in *summer* and on very sunny days."
+        },
+        {
+         "text": "Con el calor de mayo, vendo muchísimos vasos.",
+         "en": "With the heat of May, I sell tons of cups."
+        }
+       ]
+      },
+      {
+       "text": "Se toma más en la tarde.",
+       "en": "It's drunk more in the afternoon.",
+       "reply": [
+        {
+         "text": "¡Eso es! En la *tarde*, cuando la gente sale a caminar.",
+         "en": "That's it! In the *afternoon*, when people go out for a walk."
+        },
+        {
+         "text": "Muchos lo toman después de comer.",
+         "en": "Many drink it after eating."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mi vaso favorito es el *tejuino con limón* y mucha sal.",
+       "en": "My favorite cup is the *tejuino with lime* and lots of salt."
+      },
+      {
+       "text": "También hay quien lo prefiere con chile en polvo.",
+       "en": "There are also people who prefer it with chili powder."
+      },
+      {
+       "text": "En Jalisco hay muchas bebidas típicas, ¿*cuál otra* conoces?",
+       "en": "In Jalisco there are many typical drinks, *which other one* do you know?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Conozco el tequila de Jalisco.",
+       "en": "I know tequila from Jalisco.",
+       "reply": [
+        {
+         "text": "¡Sí! El *tequila* se hace con agave azul, aquí cerca.",
+         "en": "Yes! *Tequila* is made from blue agave, right nearby."
+        },
+        {
+         "text": "Pero el tejuino es para todos, sin alcohol.",
+         "en": "But tejuino is for everyone, with no alcohol."
+        }
+       ]
+      },
+      {
+       "text": "Conozco el agua de jamaica.",
+       "en": "I know hibiscus water.",
+       "reply": [
+        {
+         "text": "¡Muy bien! El *agua de jamaica* es roja y muy refrescante.",
+         "en": "Very good! *Hibiscus water* is red and very refreshing."
+        },
+        {
+         "text": "Se vende en muchos puestos del mercado.",
+         "en": "It's sold at many stalls in the market."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Bueno, ya viene mucha gente por su vaso de tejuino.",
+      "en": "Well, lots of people are coming for their cup of tejuino."
+     },
+     {
+      "text": "Aquí estoy casi *todos los días*, junto al mercado.",
+      "en": "I'm here almost *every day*, next to the market."
+     },
+     {
+      "text": "Regresa mañana y te preparo uno con *chile en polvo*, ¿va?",
+      "en": "Come back tomorrow and I'll make you one with *chili powder*, okay?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¡Va! Mañana regreso. ¡Gracias, Memo!",
+      "en": "Deal! I'll come back tomorrow. Thanks, Memo!",
+      "reply": [
+       {
+        "text": "¡Aquí te espero! *Cuídate mucho* y hasta mañana.",
+        "en": "I'll be waiting here! *Take good care* and see you tomorrow."
+       }
+      ]
+     },
+     {
+      "text": "Sí, con gusto. ¡Hasta luego!",
+      "en": "Yes, gladly. See you later!",
+      "reply": [
+       {
+        "text": "¡Qué bueno! *Hasta luego*, que te vaya bonito.",
+        "en": "Great! *See you later*, may things go well for you."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Doña Rosa Ledesma, florista",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Bienvenido a mi puesto! Soy *Doña Rosa*, y vendo flores aquí en el Mercado Ignacio Ramírez desde hace muchos años.",
+       "en": "Welcome to my stall! I'm *Doña Rosa*, and I've sold flowers here in the Ignacio Ramírez Market for many years."
+      },
+      {
+       "text": "Hoy tengo rosas, gladiolas y cempasúchil muy fresco.",
+       "en": "Today I have roses, gladiolas and very fresh marigolds."
+      },
+      {
+       "text": "¿Qué flor ves aquí que te llama la atención?",
+       "en": "*What flower do you see here that catches your eye?*"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Me llaman la atención las rosas rojas.",
+       "en": "The red roses catch my eye.",
+       "reply": [
+        {
+         "text": "¡Ay, qué buen ojo! Las rosas rojas son las más pedidas.",
+         "en": "Oh, what a good eye! Red roses are the most requested."
+        },
+        {
+         "text": "Llegan temprano en la mañana del mercado de flores.",
+         "en": "They arrive early in the morning from the flower market."
+        }
+       ]
+      },
+      {
+       "text": "Ese color amarillo y naranja es muy bonito.",
+       "en": "That yellow and orange color is very pretty.",
+       "reply": [
+        {
+         "text": "Ese es el *cempasúchil*, la flor de muerto.",
+         "en": "That's the *cempasúchil*, the flower of the dead."
+        },
+        {
+         "text": "En México es muy importante en noviembre.",
+         "en": "In Mexico it's very important in November."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Aquí en el Centro, mi día empieza muy temprano.",
+       "en": "Here in the Centro, my day starts very early."
+      },
+      {
+       "text": "Primero limpio las flores, luego les quito las hojas de abajo y las pongo en agua fría.",
+       "en": "First I clean the flowers, then I take off the lower leaves and put them in cold water."
+      },
+      {
+       "text": "¿Qué crees que hago después, antes de abrir el puesto?",
+       "en": "*What do you think I do next, before opening the stall?*"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Pienso que haces los ramos.",
+       "en": "I think you make the bouquets.",
+       "reply": [
+        {
+         "text": "¡Exacto! Hago los ramos con calma, uno por uno.",
+         "en": "Exactly! I make the bouquets calmly, one by one."
+        },
+        {
+         "text": "Cada ramo lleva flores de varios colores.",
+         "en": "Each bouquet has flowers of several colors."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez barres el puesto.",
+       "en": "Maybe you sweep the stall.",
+       "reply": [
+        {
+         "text": "También, sí, siempre barro primero.",
+         "en": "That too, yes, I always sweep first."
+        },
+        {
+         "text": "Un puesto limpio llama a la gente.",
+         "en": "A clean stall draws people in."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Los ramos tienen mucho trabajo, pero me encantan.",
+       "en": "Bouquets are a lot of work, but I love them."
+      },
+      {
+       "text": "Las flores del mercado siempre se compran para algo especial.",
+       "en": "Market flowers are always bought for something special."
+      },
+      {
+       "text": "¿Para qué ocasión crees que la gente compra más flores aquí?",
+       "en": "*For what occasion do you think people buy the most flowers here?*"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que para el Día de las Madres.",
+       "en": "I think for Mother's Day.",
+       "reply": [
+        {
+         "text": "¡Sí! El diez de mayo es el día más fuerte del año.",
+         "en": "Yes! The tenth of May is the busiest day of the year."
+        },
+        {
+         "text": "La fila llega hasta la calle y yo no paro.",
+         "en": "The line reaches the street and I don't stop."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez para las bodas y las fiestas.",
+       "en": "Maybe for weddings and parties.",
+       "reply": [
+        {
+         "text": "Las bodas también, claro, pero el diez de mayo gana.",
+         "en": "Weddings too, of course, but the tenth of May wins."
+        },
+        {
+         "text": "Ese día todos quieren flores para su mamá.",
+         "en": "That day everyone wants flowers for their mom."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Las mamás mexicanas reciben flores, mariachi y mucha comida.",
+       "en": "Mexican moms get flowers, mariachi and lots of food."
+      },
+      {
+       "text": "Para mi mamá siempre llevaba *margaritas* blancas.",
+       "en": "For my mom I always brought white *daisies*."
+      },
+      {
+       "text": "¿Cómo se celebra el Día de las Madres en tu opinión, con música o en silencio?",
+       "en": "*How do you think Mother's Day is celebrated, with music or in silence?*"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Se celebra con música y mucha familia.",
+       "en": "It's celebrated with music and lots of family.",
+       "reply": [
+        {
+         "text": "¡Así es! Les cantan *Las mañanitas* desde temprano.",
+         "en": "That's right! They sing *Las mañanitas* from early morning."
+        },
+        {
+         "text": "Es una canción que se canta en los cumpleaños también.",
+         "en": "It's a song sung at birthdays too."
+        }
+       ]
+      },
+      {
+       "text": "Creo que con una comida en casa.",
+       "en": "I think with a meal at home.",
+       "reply": [
+        {
+         "text": "Sí, la comida es muy importante, con mole o pozole.",
+         "en": "Yes, the meal is very important, with mole or pozole."
+        },
+        {
+         "text": "Toda la familia se sienta junta a la mesa.",
+         "en": "The whole family sits together at the table."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "En noviembre cambia todo en mi puesto.",
+       "en": "In November everything changes at my stall."
+      },
+      {
+       "text": "Llegan montones de cempasúchil para el Día de Muertos.",
+       "en": "Heaps of marigolds arrive for the Day of the Dead."
+      },
+      {
+       "text": "¿Para qué crees que se usa el cempasúchil en las ofrendas?",
+       "en": "*What do you think the marigold is used for in the offerings?*"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que su color guía a las almas.",
+       "en": "I think its color guides the souls.",
+       "reply": [
+        {
+         "text": "¡Muy bien! Dicen que el color y el olor *guían a los muertos*.",
+         "en": "Very good! They say the color and smell *guide the dead*."
+        },
+        {
+         "text": "Hacemos un camino de pétalos hasta la ofrenda.",
+         "en": "We make a path of petals to the offering."
+        }
+       ]
+      },
+      {
+       "text": "Se usa para decorar el altar.",
+       "en": "It's used to decorate the altar.",
+       "reply": [
+        {
+         "text": "Sí, decora, pero también tiene un sentido muy bonito.",
+         "en": "Yes, it decorates, but it also has a very beautiful meaning."
+        },
+        {
+         "text": "Es el camino que lleva a las almas a casa.",
+         "en": "It's the path that leads the souls home."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "La ofrenda lleva muchas cosas además de flores.",
+       "en": "The offering has many things besides flowers."
+      },
+      {
+       "text": "Ponemos velas, fotos, pan de muerto y la comida favorita del difunto.",
+       "en": "We put candles, photos, pan de muerto and the deceased's favorite food."
+      },
+      {
+       "text": "¿Qué le pondrías tú a una ofrenda para que se sienta bienvenida?",
+       "en": "*What would you put on an offering to make it feel welcome?*"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Le pondría pan de muerto y una vela.",
+       "en": "I'd put pan de muerto and a candle.",
+       "reply": [
+        {
+         "text": "¡Perfecto! El pan de muerto no puede faltar.",
+         "en": "Perfect! The pan de muerto can't be missing."
+        },
+        {
+         "text": "Y la vela ayuda a que el alma encuentre su camino.",
+         "en": "And the candle helps the soul find its way."
+        }
+       ]
+      },
+      {
+       "text": "Pondría su comida favorita y fotos.",
+       "en": "I'd put their favorite food and photos.",
+       "reply": [
+        {
+         "text": "¡Qué bonito! Eso es lo más importante de la ofrenda.",
+         "en": "How lovely! That's the most important part of the offering."
+        },
+        {
+         "text": "Recordar a quien se fue con cariño.",
+         "en": "Remembering with love the one who left."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Qué gusto platicar contigo, ya se hizo tarde y debo acomodar mis flores.",
+      "en": "It was a pleasure to chat with you, it's gotten late and I must arrange my flowers."
+     },
+     {
+      "text": "Vuelve en octubre y te enseño cómo armamos la *ofrenda* del puesto.",
+      "en": "Come back in October and I'll show you how we put together the stall's *offering*."
+     },
+     {
+      "text": "¿Vienes a verme entonces?",
+      "en": "*Will you come see me then?*"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sí, vengo en octubre. ¡Gracias, Doña Rosa!",
+      "en": "Yes, I'll come in October. Thank you, Doña Rosa!",
+      "reply": [
+       {
+        "text": "¡Aquí te espero! Que te vaya muy bien.",
+        "en": "I'll be here waiting! Take care."
+       }
+      ]
+     },
+     {
+      "text": "Me encantaría. ¡Hasta luego, Doña Rosa!",
+      "en": "I'd love to. See you later, Doña Rosa!",
+      "reply": [
+       {
+        "text": "¡Hasta pronto, mi querido! Cuídate mucho.",
+        "en": "See you soon, dear! Take good care."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Sofía Quintero, ayuda en la dulcería de su familia",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Hola, bienvenido a *Dulces Típicos La Gloria*!",
+       "en": "Hello, welcome to *Dulces Típicos La Gloria*!"
+      },
+      {
+       "text": "Soy Sofía y ayudo a mi familia en la dulcería.",
+       "en": "I'm Sofía and I help my family in the candy shop."
+      },
+      {
+       "text": "Aquí en el Centro Histórico vendemos dulces de toda la vida, como las cocadas, los camotes y las palanquetas.",
+       "en": "Here in the Historic Center we sell candies like they've always been made, like cocadas, camotes and palanquetas."
+      },
+      {
+       "text": "¿Cuál de estos dulces quieres conocer primero?",
+       "en": "Which of these candies do you want to get to know first?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Quiero conocer las cocadas, por favor.",
+       "en": "I want to get to know the cocadas, please.",
+       "reply": [
+        {
+         "text": "¡Buena elección! Las *cocadas* llevan coco rallado, azúcar y leche.",
+         "en": "Good choice! *Cocadas* are made with grated coconut, sugar and milk."
+        },
+        {
+         "text": "Las hacemos en una cazuela grande y las horneamos un poco.",
+         "en": "We make them in a big pot and bake them a little."
+        }
+       ]
+      },
+      {
+       "text": "Primero el camote, ¿qué es?",
+       "en": "First the camote, what is it?",
+       "reply": [
+        {
+         "text": "El *camote* es una batata, un tubérculo dulce.",
+         "en": "The *camote* is a sweet potato, a sweet tuber."
+        },
+        {
+         "text": "Lo cocemos con azúcar y sabores de fruta, como piña o fresa.",
+         "en": "We cook it with sugar and fruit flavors, like pineapple or strawberry."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Los dulces de aquí son de familia: mi abuela enseñó la receta a mi mamá.",
+       "en": "The candies here are a family thing: my grandmother taught the recipe to my mom."
+      },
+      {
+       "text": "Todo empieza temprano, con el azúcar y la cazuela de cobre.",
+       "en": "It all starts early, with the sugar and the copper pot."
+      },
+      {
+       "text": "¿Qué crees que lleva la palanqueta, además de azúcar?",
+       "en": "What do you think the palanqueta has in it, besides sugar?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que lleva cacahuate.",
+       "en": "I think it has peanuts.",
+       "reply": [
+        {
+         "text": "¡Exacto! La *palanqueta* lleva cacahuate y piloncillo.",
+         "en": "Exactly! The *palanqueta* has peanuts and piloncillo."
+        },
+        {
+         "text": "También hay de pepita de calabaza y de amaranto.",
+         "en": "There are also ones with pumpkin seeds and amaranth."
+        }
+       ]
+      },
+      {
+       "text": "No sé, ¿lleva miel?",
+       "en": "I don't know, does it have honey?",
+       "reply": [
+        {
+         "text": "Casi: lleva *piloncillo*, que es azúcar de caña sin refinar.",
+         "en": "Almost: it has *piloncillo*, which is unrefined cane sugar."
+        },
+        {
+         "text": "Con eso se pega el cacahuate y queda duro y crujiente.",
+         "en": "That's what makes the peanuts stick and it comes out hard and crunchy."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Mira, aquí en el mostrador tenemos también ates y jamoncillo.",
+       "en": "Look, here on the counter we also have ates and jamoncillo."
+      },
+      {
+       "text": "El *ate* se hace con fruta, como membrillo o guayaba, y se corta en rebanadas.",
+       "en": "*Ate* is made with fruit, like quince or guava, and cut into slices."
+      },
+      {
+       "text": "¿Con qué se come el ate, según tú?",
+       "en": "What do you eat ate with, in your opinion?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿Con queso?",
+       "en": "With cheese?",
+       "reply": [
+        {
+         "text": "¡Sí! Con *queso fresco* o queso manchego es muy mexicano.",
+         "en": "Yes! With *queso fresco* or manchego cheese is very Mexican."
+        },
+        {
+         "text": "Lo llamamos \"ate con queso\" y es un clásico.",
+         "en": "We call it \"ate con queso\" and it's a classic."
+        }
+       ]
+      },
+      {
+       "text": "Con pan, creo.",
+       "en": "With bread, I think.",
+       "reply": [
+        {
+         "text": "También se puede, pero lo más común es con *queso*.",
+         "en": "You can, but the most common way is with *cheese*."
+        },
+        {
+         "text": "Lo dulce y lo salado se combinan muy bien.",
+         "en": "Sweet and salty go together very well."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "En el Centro Histórico hay muchas dulcerías, y la gente viene por tradición.",
+       "en": "In the Historic Center there are many candy shops, and people come out of tradition."
+      },
+      {
+       "text": "Para el Día de Muertos vendemos calaveritas de azúcar con nombres escritos.",
+       "en": "For Day of the Dead we sell sugar skulls with names written on them."
+      },
+      {
+       "text": "¿Qué nombre le pondrías a una calaverita de azúcar?",
+       "en": "What name would you put on a sugar skull?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Le pondría el nombre de un amigo.",
+       "en": "I'd put a friend's name on it.",
+       "reply": [
+        {
+         "text": "¡Qué bonito! Así es la *tradición*: es un regalo con cariño.",
+         "en": "How nice! That's the *tradition*: it's a gift with affection."
+        },
+        {
+         "text": "La gente también las pone en el altar para sus difuntos.",
+         "en": "People also put them on the altar for their departed."
+        }
+       ]
+      },
+      {
+       "text": "Un nombre divertido, como Pancho.",
+       "en": "A funny name, like Pancho.",
+       "reply": [
+        {
+         "text": "¡Ja, ja! *Pancho* es perfecto para una calaverita.",
+         "en": "Ha ha! *Pancho* is perfect for a little skull."
+        },
+        {
+         "text": "A veces escribimos también apodos graciosos con betún de colores.",
+         "en": "Sometimes we also write funny nicknames in colored icing."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Los fines de semana la dulcería se llena de familias.",
+       "en": "On weekends the shop fills up with families."
+      },
+      {
+       "text": "Los niños siempre piden los dulces de tamarindo con chile, y sus papás prueban las cocadas.",
+       "en": "The kids always ask for the tamarind candies with chili, and their parents try the cocadas."
+      },
+      {
+       "text": "¿Cómo imaginas el sabor del tamarindo con chile?",
+       "en": "How do you imagine the flavor of tamarind with chili?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que es dulce y picante.",
+       "en": "I think it's sweet and spicy.",
+       "reply": [
+        {
+         "text": "¡Sí! Es *agridulce y picante* a la vez, muy rico.",
+         "en": "Yes! It's *sweet-and-sour and spicy* at once, very tasty."
+        },
+        {
+         "text": "En México el chile también va en los dulces, no solo en la comida.",
+         "en": "In Mexico chili goes in candy too, not just in food."
+        }
+       ]
+      },
+      {
+       "text": "Suena raro, pero interesante.",
+       "en": "It sounds strange, but interesting.",
+       "reply": [
+        {
+         "text": "Al principio sí es *raro*, pero luego quieres más.",
+         "en": "At first it is *strange*, but then you want more."
+        },
+        {
+         "text": "Muchos niños lo comen desde chiquitos y les encanta.",
+         "en": "Many kids eat it from when they're little and they love it."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Ya casi es hora de cerrar, y hay que acomodar los dulces en las charolas.",
+       "en": "It's almost closing time, and we have to arrange the candies on the trays."
+      },
+      {
+       "text": "Mi papá siempre dice que un buen dulce se hace con paciencia.",
+       "en": "My dad always says a good candy is made with patience."
+      },
+      {
+       "text": "¿Qué dulce te llevarías para compartir con otras personas?",
+       "en": "Which candy would you take to share with other people?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Me llevaría unas palanquetas para todos.",
+       "en": "I'd take some palanquetas for everyone.",
+       "reply": [
+        {
+         "text": "¡Perfecto! Las *palanquetas* duran mucho y gustan a todos.",
+         "en": "Perfect! *Palanquetas* last a long time and everyone likes them."
+        },
+        {
+         "text": "Las envolvemos en papel de colores para regalo.",
+         "en": "We wrap them in colored paper as a gift."
+        }
+       ]
+      },
+      {
+       "text": "Una caja de dulces variados.",
+       "en": "A box of assorted candies.",
+       "reply": [
+        {
+         "text": "¡Buena idea! Una *caja surtida* tiene de todo un poco.",
+         "en": "Good idea! An *assorted box* has a little of everything."
+        },
+        {
+         "text": "Así cada persona escoge su favorito.",
+         "en": "That way each person chooses their favorite."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Ya vamos a cerrar la dulcería, pero me gustó mucho platicar contigo.",
+      "en": "We're about to close the shop, but I really enjoyed chatting with you."
+     },
+     {
+      "text": "Vuelve pronto: en unos días preparamos *dulce de calabaza* para la temporada.",
+      "en": "Come back soon: in a few days we're making *pumpkin candy* for the season."
+     },
+     {
+      "text": "¿Vienes a probarlo?",
+      "en": "Will you come try it?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sí, vengo pronto. ¡Gracias, Sofía!",
+      "en": "Yes, I'll come soon. Thanks, Sofía!",
+      "reply": [
+       {
+        "text": "¡Qué bueno! Aquí te espero, *hasta pronto*.",
+        "en": "Great! I'll be waiting for you here, *see you soon*."
+       }
+      ]
+     },
+     {
+      "text": "Me gustaría. ¡Hasta luego!",
+      "en": "I'd like that. See you later!",
+      "reply": [
+       {
+        "text": "¡Hasta luego! *Que te vaya bien* y vuelve cuando quieras.",
+        "en": "See you later! *Take care* and come back whenever you like."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Raymundo Ortega Silva, chofer de camión",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Buenas tardes! Soy Raymundo, *chofer de camión* aquí en el Centro.",
+       "en": "Good afternoon! I'm Raymundo, a *bus driver* here in the Centro."
+      },
+      {
+       "text": "Mi ruta pasa por la calle Subterránea Miguel Hidalgo, un túnel muy antiguo.",
+       "en": "My route goes along Calle Subterránea Miguel Hidalgo, a very old tunnel."
+      },
+      {
+       "text": "¿Qué cosas ve la gente por la ventana cuando el camión pasa por el túnel?",
+       "en": "What things do people see out the window when the bus goes through the tunnel?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que ven paredes de piedra y luces.",
+       "en": "I think they see stone walls and lights.",
+       "reply": [
+        {
+         "text": "¡Sí, *paredes de piedra*! Es un túnel muy viejo.",
+         "en": "Yes, *stone walls*! It's a very old tunnel."
+        },
+        {
+         "text": "Las luces amarillas dan un color bonito.",
+         "en": "The yellow lights give a pretty color."
+        }
+       ]
+      },
+      {
+       "text": "No sé, ¿ven algo muy antiguo?",
+       "en": "I don't know, do they see something very old?",
+       "reply": [
+        {
+         "text": "Sí, *algo muy antiguo*, tiene razón.",
+         "en": "Yes, *something very old*, you're right."
+        },
+        {
+         "text": "El túnel era antes un camino de minas.",
+         "en": "The tunnel used to be a mining road."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Guanajuato es una ciudad de *túneles* y calles muy angostas.",
+       "en": "Guanajuato is a city of *tunnels* and very narrow streets."
+      },
+      {
+       "text": "Por eso manejar un camión aquí necesita mucha paciencia.",
+       "en": "That's why driving a bus here takes a lot of patience."
+      },
+      {
+       "text": "¿Cómo cree que se mueve la gente en una ciudad tan llena de subidas y bajadas?",
+       "en": "How do you think people get around in a city so full of ups and downs?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que caminan mucho y toman el camión.",
+       "en": "I think they walk a lot and take the bus.",
+       "reply": [
+        {
+         "text": "Exacto, la gente *camina mucho* en las callejuelas.",
+         "en": "Exactly, people *walk a lot* in the little alleys."
+        },
+        {
+         "text": "Y el camión sube por los túneles a los cerros.",
+         "en": "And the bus goes up through the tunnels to the hills."
+        }
+       ]
+      },
+      {
+       "text": "¿Usan también taxis y escaleras?",
+       "en": "Do they also use taxis and stairs?",
+       "reply": [
+        {
+         "text": "Sí, hay *muchas escaleras* por toda la ciudad.",
+         "en": "Yes, there are *lots of stairs* all over the city."
+        },
+        {
+         "text": "Pero casi todos los días la gente toma el camión.",
+         "en": "But almost every day people take the bus."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Empiezo mi día muy temprano, a las *cinco de la mañana*.",
+       "en": "I start my day very early, at *five in the morning*."
+      },
+      {
+       "text": "Primero reviso el camión, luego saludo a los compañeros.",
+       "en": "First I check the bus, then I greet my coworkers."
+      },
+      {
+       "text": "¿Qué cree que reviso antes de salir?",
+       "en": "What do you think I check before leaving?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que revisa los frenos y las llantas.",
+       "en": "I think you check the brakes and the tires.",
+       "reply": [
+        {
+         "text": "¡Muy bien! Reviso *los frenos* primero, siempre.",
+         "en": "Very good! I check *the brakes* first, always."
+        },
+        {
+         "text": "En las bajadas de Guanajuato son muy importantes.",
+         "en": "On Guanajuato's downhills they're very important."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez el aceite y el agua.",
+       "en": "Maybe the oil and the water.",
+       "reply": [
+        {
+         "text": "Sí, también reviso *el aceite* y el agua.",
+         "en": "Yes, I also check *the oil* and the water."
+        },
+        {
+         "text": "Y después, claro, los frenos.",
+         "en": "And then, of course, the brakes."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "A media mañana hago una parada y tomo un *café de olla*.",
+       "en": "Mid-morning I make a stop and have a *café de olla*."
+      },
+      {
+       "text": "Lo preparan con canela y piloncillo, muy caliente.",
+       "en": "They make it with cinnamon and piloncillo, very hot."
+      },
+      {
+       "text": "¿Qué cree que se come con el café en el Centro por la mañana?",
+       "en": "What do you think people eat with coffee in the Centro in the morning?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que comen pan dulce.",
+       "en": "I think they eat sweet bread.",
+       "reply": [
+        {
+         "text": "¡Claro, *pan dulce*! Una concha o un cuernito.",
+         "en": "Of course, *pan dulce*! A concha or a cuernito."
+        },
+        {
+         "text": "La panadería de la esquina abre muy temprano.",
+         "en": "The bakery on the corner opens very early."
+        }
+       ]
+      },
+      {
+       "text": "Quizás tamales con el café.",
+       "en": "Maybe tamales with the coffee.",
+       "reply": [
+        {
+         "text": "Sí, los *tamales* también son muy comunes.",
+         "en": "Yes, *tamales* are also very common."
+        },
+        {
+         "text": "Los venden en la calle desde la mañana.",
+         "en": "They sell them on the street from the morning."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "En el camión siempre hay gente que sube con *bolsas* del mercado.",
+       "en": "On the bus there are always people who get on with *bags* from the market."
+      },
+      {
+       "text": "Llevan frutas, verduras, queso y flores frescas.",
+       "en": "They carry fruit, vegetables, cheese and fresh flowers."
+      },
+      {
+       "text": "¿Qué cosas cree que se compran en un mercado mexicano?",
+       "en": "What things do you think are bought in a Mexican market?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que compran frutas, chiles y tortillas.",
+       "en": "I think they buy fruit, chiles and tortillas.",
+       "reply": [
+        {
+         "text": "Sí, y *tortillas* calientitas, recién hechas.",
+         "en": "Yes, and warm *tortillas*, freshly made."
+        },
+        {
+         "text": "El olor del mercado es muy rico por la mañana.",
+         "en": "The smell of the market is very nice in the morning."
+        }
+       ]
+      },
+      {
+       "text": "¿Venden también hierbas y dulces?",
+       "en": "Do they also sell herbs and sweets?",
+       "reply": [
+        {
+         "text": "Sí, hay *hierbas* para el té y dulces de leche.",
+         "en": "Yes, there are *herbs* for tea and milk candies."
+        },
+        {
+         "text": "Los dulces de cajeta son famosos aquí.",
+         "en": "The cajeta candies are famous here."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "En la tarde, cuando termina mi ruta, voy a la *plaza* un rato.",
+       "en": "In the afternoon, when my route ends, I go to the *plaza* for a while."
+      },
+      {
+       "text": "Hay música, niños y muchos músicos de callejoneada.",
+       "en": "There's music, children and many callejoneada musicians."
+      },
+      {
+       "text": "¿Qué instrumentos cree que tocan esos músicos?",
+       "en": "What instruments do you think those musicians play?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Creo que tocan guitarra y violín.",
+       "en": "I think they play guitar and violin.",
+       "reply": [
+        {
+         "text": "¡Muy bien! La *guitarra* y el violín suenan bonito.",
+         "en": "Very good! The *guitar* and the violin sound lovely."
+        },
+        {
+         "text": "Algunos también llevan una mandolina.",
+         "en": "Some also carry a mandolin."
+        }
+       ]
+      },
+      {
+       "text": "Quizás trompeta y tambor.",
+       "en": "Maybe trumpet and drum.",
+       "reply": [
+        {
+         "text": "Buena idea, pero más bien tocan *guitarras* y violines.",
+         "en": "Good idea, but they mostly play *guitars* and violins."
+        },
+        {
+         "text": "Las trompetas son de otras fiestas.",
+         "en": "Trumpets are for other parties."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Ya es tarde y mi camión me espera en el túnel.",
+      "en": "It's late and my bus is waiting for me in the tunnel."
+     },
+     {
+      "text": "Fue un gusto platicar con usted, ¡vuelva pronto a la calle Subterránea!",
+      "en": "It was a pleasure to chat with you, come back soon to Calle Subterránea!"
+     },
+     {
+      "text": "Mañana le cuento de las *fiestas* del Centro, ¿qué le parece?",
+      "en": "Tomorrow I'll tell you about the Centro's *festivals*, how does that sound?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Me parece muy bien, hasta mañana.",
+      "en": "That sounds great, see you tomorrow.",
+      "reply": [
+       {
+        "text": "¡Hasta mañana, que le vaya muy *bien*!",
+        "en": "See you tomorrow, may it go very *well* for you!"
+       }
+      ]
+     },
+     {
+      "text": "Gracias, Raymundo, nos vemos pronto.",
+      "en": "Thanks, Raymundo, see you soon.",
+      "reply": [
+       {
+        "text": "¡Con *mucho gusto*, cuídese mucho!",
+        "en": "With *great pleasure*, take good care!"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

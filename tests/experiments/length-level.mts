@@ -3,7 +3,10 @@
 // ("Speak briefly.") and 30c with that line in its place, worded as one unit so the sentences lead into the question
 // (Josh: "it should think of the 2 sentences and question as a unit"). Counted by code: sentences in each turn's say
 // list (question included, so 2–3 is in the table), words, replies and the wind-down apart. A direction count, no card.
-//   COUNTRY=es-mx npx tsx --env-file=.env.local tests/experiments/length-level.mts <out dir> [characters=6]
+// Level 3 (Josh, 2026-12-01: "pick one level", after Lalo and Lorena at step 3 ran 5 and 7 sentences a turn): LEVEL=3 picks
+// his band for that level and counts what's heard before the learner speaks again: the reply to an answer plus the next
+// trunk turn, as the engine sends them together (B69).
+//   LEVEL=3 COUNTRY=es-mx npx tsx --env-file=.env.local tests/experiments/length-level.mts <out dir> [characters=6]
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { cities, language } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -11,8 +14,12 @@ import { writeWholeTree, treeSchema, TREE_TURNS, type Sentence, type TreeTurn } 
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import { withDialogueRules } from '@/lib/dialogue/rules';
 
-const LEVEL = 1;
-const LINE = 'At this level, each turn is one or two short sentences that lead into its question.';
+const LEVEL = Number(process.env.LEVEL ?? 1);
+// Josh's table: sentences before the question, levels 1–2: 1–2; 3–4: 2–3; 5–6: 3–4
+const [LO, HI] = LEVEL <= 2 ? [1, 2] : LEVEL <= 4 ? [2, 3] : [3, 4];
+const SAY = ['', 'one', 'two', 'three', 'four'];
+const LINE = LEVEL === 1 ? 'At this level, each turn is one or two short sentences that lead into its question.'
+  : `At this level, everything you say before they speak again, your reply to their answer included, is ${SAY[LO]} or ${SAY[HI]} short sentences that lead into its question.`;
 const [dir, nArg] = process.argv.slice(2);
 const N = Number(nArg ?? 6);
 mkdirSync(dir, { recursive: true });
@@ -30,7 +37,7 @@ turnDef.properties = {
   answers: turnDef.properties.answers,
 };
 turnDef.required = ['lead', 'question', 'answers'];
-versions['line+question'] = { system: versions['level-line'].system, schema: withQuestion };
+if (LEVEL === 1) versions['line+question'] = { system: versions['level-line'].system, schema: withQuestion };
 
 // One character from each of the first N shown cities, the first place that has one
 const cast = cities.flatMap((c) => { const p = c.places.find((pl) => characterForVisit(c.id, pl.id)); return p ? [characterForVisit(c.id, p.id)!] : []; }).slice(0, N);
@@ -48,16 +55,22 @@ for (const [name, { system, schema }] of Object.entries(versions)) {
   const real = (x: string) => x.replace(/\*/g, '').split(/(?<=[.!?…])\s+/).filter((y) => y.trim()).length;
   const said = turns.map((t) => real(t.say.map((x) => x.text).join(' ')));
   const merged = turns.flatMap((t) => t.say).filter((x) => real(x.text) > 1).length;
-  const inTable = said.filter((n) => n >= 2 && n <= 3).length;
+  const inTable = said.filter((n) => n >= LO + 1 && n <= HI + 1).length;
+  // Heard after an answer: its reply, then the next trunk turn (the engine sends them together)
+  const heard = trees.flatMap((t) => (t ? t.tree.turns.slice(1).flatMap((next, i) => t.tree.turns[i].answers.map((a) => real([...a.reply, ...next.say].map((x) => x.text).join(' ')))) : []));
+  const heardIn = heard.filter((n) => n >= LO + 1 && n <= HI + 1).length;
+  const chars = (ss: Sentence[]) => ss.reduce((n, s) => n + s.text.replace(/\*/g, '').length, 0);
+  const heardChars = trees.flatMap((t) => (t ? t.tree.turns.slice(1).flatMap((next, i) => t.tree.turns[i].answers.map((a) => chars([...a.reply, ...next.say]))) : []));
   const replies = turns.flatMap((t) => t.answers.map((a) => a.reply.length));
   const wind = trees.flatMap((t) => (t ? [t.tree.windDown.say.length] : []));
   const avg = (xs: number[]) => (xs.reduce((a, b) => a + b, 0) / Math.max(1, xs.length)).toFixed(1);
   const dist = (xs: number[]) => Object.entries(xs.reduce<Record<number, number>>((m, x) => ({ ...m, [x]: (m[x] ?? 0) + 1 }), {})).map(([k, v]) => `${k}:${v}`).join(' ');
-  rows.push(`| ${name} | ${trees.filter(Boolean).length} | ${inTable}/${said.length} | ${merged} | ${dist(said)} | ${avg(turns.map((t) => words(t.say)))} | ${Math.max(...turns.map((t) => words(t.say)))} | ${avg(replies)} | ${dist(wind)} |`);
+  const med = (xs: number[]) => [...xs].sort((a, b) => a - b)[Math.floor(xs.length / 2)] ?? 0;
+  rows.push(`| ${name} | ${trees.filter(Boolean).length} | ${heardIn}/${heard.length} | ${dist(heard)} | ${med(heard)} | ${med(heardChars)} | ${inTable}/${said.length} | ${merged} | ${dist(said)} | ${avg(turns.map((t) => words(t.say)))} | ${Math.max(...turns.map((t) => words(t.say)))} | ${avg(replies)} | ${dist(wind)} |`);
 }
 const table = [`Level ${LEVEL}, ${process.env.COUNTRY ?? 'it'}, ${cast.length} characters: ${cast.map((c) => c.name).join(', ')}`, '',
-  '| version | trees | turns 2–3 real sentences (Q included) | items holding 2+ sentences | real sentences per turn (n:turns) | words per turn, avg | words, longest turn | reply sentences, avg | wind-down sentences |',
-  '|---|---|---|---|---|---|---|---|---|', ...rows].join('\n');
+  `| version | trees | heard after an answer in band (${LO + 1}–${HI + 1} incl. Q) | heard sentences (n:turns) | heard, median | heard characters in the language, median | trunk turns in band | items holding 2+ sentences | trunk sentences (n:turns) | words per trunk turn, avg | words, longest | reply sentences, avg | wind-down sentences |`,
+  '|---|---|---|---|---|---|---|---|---|---|---|---|---|', ...rows].join('\n');
 console.log(table);
 writeFileSync(`${dir}/counts.md`, table + '\n');
 writeFileSync(`${dir}/trees.json`, JSON.stringify(out, null, 1));
