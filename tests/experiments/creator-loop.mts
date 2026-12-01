@@ -121,33 +121,39 @@ if (roundsArg === 'capped') {
   // The cap is checked by code (the first try, asked for 500, came back at 959): over it, asked again with the count
   let out = '', over = '';
   for (let attempt = 0; attempt < 3; attempt++) {
+  // Fixed (Josh, 2026-11-30: "Fix it - and have the prompt count the words"): the evidence comes first and the task last,
+  // so the limit is the last thing read; "keep what the visits still need" (which the reports made nearly everything) is
+  // gone; the genius counts its words before it answers
   out = await ask('creator-loop-genius', `${GAME}
 
 The designer's goals for every visit, which QA checks:
 ${GOALS.map((g) => `- ${g.goal}`).join('\n')}
 
-These are your instructions for making visits, your best so far, then what a reader and QA said about the visits they made. Your instructions are read in full before every visit, and every rule in them tends to become a habit in every visit. Rewrite them in at most ${words} words, in plain sentences: no lists, headings, bullet points or tables; no lists of words or phrases to ban or require; no words of any language and no country or language named (the app fills in {language} and {country}). Keep what the visits still need, judging by QA and the reader; cut what repeats, what the game facts above already say, and what QA no longer needs. Don't add anything new. Return them between <instructions> and </instructions>, then between <why> and </why> a few sentences on what you cut and why.
-
-## Your instructions (${r(join(from, 'instructions.txt')).split(/\s+/).filter(Boolean).length} words)
+## Your instructions for making visits, your best so far (${r(join(from, 'instructions.txt')).split(/\s+/).filter(Boolean).length} words)
 ${r(join(from, 'instructions.txt'))}
 
-## The reader's report
+## What a reader said about the visits they made
 ${r(join(from, 'reader.md'))}
 
-## QA
-${r(join(from, 'qa.md'))}${over}`, 16000);
+## QA on those visits
+${r(join(from, 'qa.md'))}${over}
+
+## Your task
+Your instructions are read in full before every visit, and every rule in them tends to become a habit in every visit. Rewrite them in at most ${words} words. That is about half of what they are now, so most rules have to go or be merged: keep the few that matter most for the goals, and trust the game facts above for the rest. Write plain sentences: no lists, headings, bullet points or tables; no lists of words or phrases to ban or require; no words of any language and no country or language named (the app fills in {language} and {country}). Don't add anything new.
+
+Before you answer, count the words of your rewrite. If it's over ${words}, cut again and count again. Return the rewrite between <instructions> and </instructions>, its word count between <count> and </count>, then between <why> and </why> a few sentences on what you cut and why.`, 16000);
     const bad = editorProblems(tag(out, 'instructions'), Number(words));
     if (!bad.length) break;
     // Its last answer goes back with the reasons, as genius-loop.mts did: without it, each try started over (777, 815, 915)
-    over = `\n\n## Your last rewrite\n${tag(out, 'instructions')}\n\nIt broke the rules: ${bad.join('; ')}. Rewrite it again within the rules.`;
-    console.log(`capped: ${bad.join('; ')}; asking again`);
+    over = `\n\n## Your last rewrite (you counted ${tag(out, 'count') || 'nothing'}; it is ${tag(out, 'instructions').split(/\s+/).filter(Boolean).length} words)\n${tag(out, 'instructions')}\n\nIt broke the rules: ${bad.join('; ')}. Cut from it.`;
+    console.log(`capped: ${bad.join('; ')} (it counted ${tag(out, 'count')}); asking again`);
   }
   const next = tag(out, 'instructions');
   const bad = editorProblems(next, Number(words));
   if (bad.length) throw new Error(`no rewrite within the rules after three tries: ${bad.join('; ')}`);
   if (!next) throw new Error(`no <instructions>:\n${out.slice(0, 500)}`);
   writeFileSync(join(capped, 'instructions.txt'), `${next}\n`);
-  writeFileSync(join(capped, 'why.md'), `${tag(out, 'why')}\n`);
+  writeFileSync(join(capped, 'why.md'), `${tag(out, 'why')}\n\n(It counted ${tag(out, 'count')} words.)\n`);
   console.log(`capped: ${next.split(/\s+/).filter(Boolean).length} words`);
   await Promise.all([again, capped].filter((dir) => !existsSync(join(dir, 'visits-it.json'))).map(async (dir) => {
     for (const country of ['es-mx', 'it']) execFileSync('npx', ['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { env: { ...process.env, COUNTRY: country }, stdio: ['ignore', 'inherit', 'inherit'] });
