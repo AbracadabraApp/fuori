@@ -1,0 +1,358 @@
+{
+ "visits": [
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 6,
+     "quote": "6 sentences, limit 5: ¡Qué bueno, los colores son mi parte favorita! Mira, el mural se llama *Epopeya del pueblo mexicano*. Diego Rivera lo pintó hace casi cien años. Yo trabajo con *una brocha suave* y con un poco de agua. Limpio un pedacito muy pequeño cada día. ¿Qué quieres ver, *mi brocha* o *mi lupa*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Mi mamá se enojaba mucho, pero ahora pinto murales como trabajo."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 6: Es una buena idea, el piano es el corazón de la casa. Lara nació en la Ciudad de México, pero su corazón era jarocho. Los jarochos somos la gente del puerto de Veracruz. Él decía que el mar le daba *inspiración* para sus canciones. Yo canto sus boleros aquí, en el patio, los fines de semana. ¿Prefiere oír un bolero en el patio o una historia en la *sala del piano*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Él decía que el mar le daba inspiración para sus canciones."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 8,
+     "quote": "8 sentences, limit 7: Sí, cada color tiene su *significado*: las blancas son para pedir tranquilidad y las negras para alejar el mal. La gente las prende en el piso, en filas, y reza en voz baja mientras se derriten. Los mayordomos trabajamos por turnos y *nos toca* cuidar un santo durante un año. Yo cuido a San Juan Bautista, el patrón del pueblo, y por eso vengo todos los días. Cambiamos las flores, limpiamos las imágenes y recibimos a los que vienen a rezar. Mi esposa me ayuda a preparar la comida para los días de fiesta. El trabajo es pesado, pero para nosotros es un *honor* servir al pueblo. Y tú, ¿prefieres ver cómo se limpian las imágenes o cómo se preparan las flores?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Con mucho respeto: usamos paños suaves y les ponemos ropa nueva cuando toca."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Bene, nelle serre fa *molto caldo*. Questo orto è *molto vecchio*. Lavoro qui da trent'anni. Ogni mattina *controllo le piante*. Cosa preferisci vedere: *gli agrumi* o *le palme*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Tanti anni fa le navi portavano semi nuovi."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 6,
+     "quote": "6 sentences, limit 7: Ottima scelta, la nostra carbonara si fa con guanciale e pecorino, senza panna. San Lorenzo è sempre stato un quartiere di operai, di studenti e di artisti. La sera il locale si riempie e io corro tra i tavoli con i piatti in mano. Il segreto di un buon servizio è non far aspettare nessuno. Intanto porto subito il pane e l'acqua, poi scegliamo da bere. Preferite un quarto di *vino dei Castelli* della casa o una *birra artigianale* romana?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Allora è nel posto giusto, perché i Sassi sono la mia materia preferita. Fino agli anni Cinquanta ci abitavano migliaia di persone, spesso con il mulo dentro casa. Sa, in questa libreria i libri non stanno in ordine alfabetico. Li ho divisi per *strada*: ogni scaffale è un percorso che si può fare a piedi per Matera. Il primo giorno i clienti si perdono, poi *non vogliono più* un ordine diverso. Ogni mattina apro alle nove e mezza e mi preparo un caffè nella moka sul retro. Preferisce cominciare dallo scaffale della Civita, la parte alta e antica, o da quello della Gravina, giù verso il burrone?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}

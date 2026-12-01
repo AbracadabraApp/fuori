@@ -1,0 +1,358 @@
+{
+ "visits": [
+  {
+   "visit": "Renata Villaseñor, 41, restauradora de murales (Mexico, level 2)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 5: Perfecto, el mercado es *mi parte favorita* del mural. Hay frutas, flores, chocolate y plumas de colores. Yo soy de aquí, de la Ciudad de México. Mi mamá también *trabajaba con el arte*. Hace quince años empecé en este palacio con una brocha y una escalera. Hoy tengo un equipo de cinco personas. ¿Qué quieres ver después: el *patio* o la *escalera* con otro mural?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Mi mamá también *trabajaba con el arte*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Lorena Uscanga, 45, cantante de boleros (Mexico, level 3)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 7,
+     "quote": "7 sentences, limit 6: Muy bien, el *piano* es el corazón de la casa. Lara compuso muchas canciones en un piano como este. Un bolero es una canción lenta, de amor. Yo canto con un trío, dos guitarras y una voz. Ensayamos aquí los jueves por la mañana. Los visitantes *se sientan* en estas sillas y escuchan. ¿Qué canción *le gustaría* escuchar, Solamente una vez o Veracruz?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Mi abuela cantaba boleros mientras hacía tortillas."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Mariano Gómez Pérez, 38, mayordomo (Mexico, level 5)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Sí, cada color de *vela* tiene su significado y su petición. Las blancas son comunes, las negras son para pedir contra el mal. Mire, en este templo ya no se celebra misa como en otras iglesias. Aquí rezan los *rezadores*, que pasan las oraciones en tsotsil. Mi trabajo como mayordomo es cuidar que todo esté en orden. Yo cuido las flores, las velas y los santos durante todo el año. Para empezar, ¿quiere saber de *los santos* del altar o de *los rezadores*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Antes de que usted llegara, estuve preparando las flores para la fiesta."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Isabella Galli, 61, botanica (Italy, level 1)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": false,
+     "count": 5,
+     "quote": "5 sentences, limit 4: Bene, le *palme* sono alte e bellissime. Ogni mattina io *lavoro* qui alle sette. Prima *controllo* le piante nuove. Poi *annaffio* con l'acqua della pioggia. Oggi guardiamo i *fiori* o la *serra*?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Da bambina avevo un *balcone* pieno di fiori."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Ardit Hoxha, 44, cameriere (Italy, level 4)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Ottima scelta, il guanciale per l'amatriciana lo prendiamo da un salumiere di Amatrice. Qui a Roma sul guanciale non si scherza. Il lavoro qui comincia presto, perché il cuoco prepara tutto fresco ogni mattina. Io arrivo alle undici e apparecchio i tavoli con le tovaglie a quadretti. Alle otto la sala è piena e si sente un gran rumore di piatti. Ma qui nessuno ha fretta, la cena a Roma è una cosa lunga. Intanto, *da bere* cosa preferite, il vino della casa o l'acqua frizzante?"
+    },
+    {
+     "goal": "language",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 1,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "visit": "Beatrice Loperfido, 36, libraia (Italy, level 6)",
+   "checks": [
+    {
+     "goal": "length",
+     "met": true,
+     "count": 7,
+     "quote": "7 sentences, limit 7: Ottima scelta, Levi fu mandato al confino in Basilicata negli anni Trenta e lo scrisse proprio qui intorno. Le dico una cosa: molti turisti lo comprano prima di salire ai Sassi, e poi tornano a dirmi che *lo vedono con altri occhi*. Comunque, il lavoro di una libraia è meno tranquillo di quel che sembra. Io apro alle nove e mezza, ma alle sette sono già qui a spacchettare gli scatoloni dei corrieri. Poi c'è la parte che amo di più: *consigliare un libro* a chi entra senza sapere cosa cerca. I materani poi sono lettori ostinati, e mi chiedono sempre gli autori lucani, soprattutto Rocco Scotellaro e Leonardo Sinisgalli. Se *posso consigliarle* qualcosa, preferisce che le proponga un romanzo, oppure una guida per girare la città?"
+    },
+    {
+     "goal": "language",
+     "met": false,
+     "count": 0,
+     "quote": "Le dico una cosa: molti turisti lo comprano prima di salire ai Sassi, e poi tornano a dirmi che *lo vedono con altri occhi*."
+    },
+    {
+     "goal": "yesno",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "personal",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "place",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "culture",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "where",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "form",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    },
+    {
+     "goal": "answers",
+     "met": true,
+     "count": 0,
+     "quote": ""
+    }
+   ]
+  }
+ ]
+}
