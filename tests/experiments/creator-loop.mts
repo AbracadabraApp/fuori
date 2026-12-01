@@ -121,27 +121,21 @@ if (roundsArg === 'capped') {
   // The cap is checked by code (the first try, asked for 500, came back at 959): over it, asked again with the count
   let out = '', over = '';
   for (let attempt = 0; attempt < 3; attempt++) {
-  // Fixed (Josh, 2026-11-30: "Fix it - and have the prompt count the words"): the evidence comes first and the task last,
-  // so the limit is the last thing read; "keep what the visits still need" (which the reports made nearly everything) is
-  // gone; the genius counts its words before it answers
+  // Shrink to tie, not to improve (Josh, 2026-11-30: "We aren't trying to optimize the prompt. We are only shrinking with
+  // best chance of tying"; "have the prompt count the words"): no reader or QA reports, which invited fixing; the
+  // instructions and the task last, so the limit is the last thing read; the genius counts its words before it answers
   out = await ask('creator-loop-genius', `${GAME}
 
 The designer's goals for every visit, which QA checks:
 ${GOALS.map((g) => `- ${g.goal}`).join('\n')}
 
-## Your instructions for making visits, your best so far (${r(join(from, 'instructions.txt')).split(/\s+/).filter(Boolean).length} words)
-${r(join(from, 'instructions.txt'))}
-
-## What a reader said about the visits they made
-${r(join(from, 'reader.md'))}
-
-## QA on those visits
-${r(join(from, 'qa.md'))}${over}
+## Your instructions for making visits (${r(join(from, 'instructions.txt')).split(/\s+/).filter(Boolean).length} words)
+${r(join(from, 'instructions.txt'))}${over}
 
 ## Your task
-Your instructions are read in full before every visit, and every rule in them tends to become a habit in every visit. Rewrite them in at most ${words} words. That is about half of what they are now, so most rules have to go or be merged: keep the few that matter most for the goals, and trust the game facts above for the rest. Write plain sentences: no lists, headings, bullet points or tables; no lists of words or phrases to ban or require; no words of any language and no country or language named (the app fills in {language} and {country}). Don't add anything new.
+Shorten these instructions to at most ${words} words so they make the same visits they make now, and score the same on the goals. Don't fix, improve or add anything: only shorten. Merge what repeats, drop what the game facts above already say, and say each thing in fewer words; where something has to go, drop what does least for the goals. Write plain sentences: no lists, headings, bullet points or tables; no lists of words or phrases to ban or require; no words of any language and no country or language named (the app fills in {language} and {country}).
 
-Before you answer, count the words of your rewrite. If it's over ${words}, cut again and count again. Return the rewrite between <instructions> and </instructions>, its word count between <count> and </count>, then between <why> and </why> a few sentences on what you cut and why.`, 16000);
+Before you answer, count the words of your rewrite. If it's over ${words}, cut again and count again. Return the rewrite between <instructions> and </instructions>, its word count between <count> and </count>, then between <why> and </why> a few sentences on what you cut.`, 16000);
     const bad = editorProblems(tag(out, 'instructions'), Number(words));
     if (!bad.length) break;
     // Its last answer goes back with the reasons, as genius-loop.mts did: without it, each try started over (777, 815, 915)
