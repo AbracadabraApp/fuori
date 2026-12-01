@@ -1,6 +1,8 @@
 // One round of the designer (docs/creator-designer.md): taught the game and the approved answers to his questions, he
 // writes his rules (the game's design, for himself) and then his prompt from them. From round 2 he also has his own
-// earlier rules, prompt and visits, from the round he's continuing (chosen by score out of his sight; never why). Then
+// earlier rules, prompt and visits, from the round he's continuing (chosen by score out of his sight; never why), and is
+// asked only whether each is an engaging conversation (Josh, 2026-11-30: "I'd let him go. Maybe just have him read and ask
+// if this is an engaging conversation"). Then
 // the visits are written from his prompt and judged for Josh and Claude only.
 //   npx tsx --env-file=.env.local tests/experiments/designer-round.mts <folder> <round>
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
@@ -28,7 +30,7 @@ const score = (d: string) => {
 const earlier = readdirSync(folder).filter((f) => /^round-\d+$/.test(f) && Number(f.slice(6)) < n).map((f) => join(folder, f));
 const from = earlier.sort((a, b) => score(b) - score(a))[0];
 const visitsOf = (d: string) => ['visits-es-mx.json', 'visits-it.json'].flatMap((f) => (existsSync(join(d, f)) ? JSON.parse(r(join(d, f))) : [])) as { country: string; level: number; tree: { header: string; turns: TreeTurn[]; windDown: TreeTurn } }[];
-const before = from ? `\n\n## Your design so far\n### Your rules\n${r(join(from, 'rules.md'))}\n\n### Your prompt\n${r(join(from, 'instructions.txt'))}\n\n### The visits your prompt made\n${visitsOf(from).map((v) => `# ${v.tree.header.split('.')[0]} (level ${v.level})\n${show(v.tree)}`).join('\n\n')}\n\nRead your visits. Does the game you designed show up in them? Change your rules where the design itself should change, and your prompt where it doesn't deliver your rules.` : '';
+const before = from ? `\n\n## Your design so far\n### Your rules\n${r(join(from, 'rules.md'))}\n\n### Your prompt\n${r(join(from, 'instructions.txt'))}\n\n### The visits your prompt made\n${visitsOf(from).map((v) => `# ${v.tree.header.split('.')[0]} (level ${v.level})\n${show(v.tree)}`).join('\n\n')}\n\nRead your visits. Is each one an engaging conversation?` : '';
 
 const res = await anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 32000, messages: [{ role: 'user', content: `${TAUGHT}
 
