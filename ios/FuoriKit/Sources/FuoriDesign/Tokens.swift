@@ -71,6 +71,13 @@ public enum Tokens {
         public static let stationSign = Color(red: 0.0902, green: 0.2510, blue: 0.4784) // #17407a
         public static let mapInk = Color(red: 0.2902, green: 0.2000, blue: 0.1255) // #4a3320
         public static let mapRoute = Color(red: 0.6039, green: 0.1804, blue: 0.1098) // #9a2e1c
+        public static let reviewPaper = Color(red: 0.9922, green: 0.9882, blue: 0.9647) // #fdfcf6
+        public static let reviewRule = Color(red: 0.7647, green: 0.8314, blue: 0.9098) // #c3d4e8
+        public static let reviewMargin = Color(red: 0.9020, green: 0.6392, blue: 0.6275) // #e6a3a0
+        public static let reviewRed = Color(red: 0.6902, green: 0.1490, blue: 0.1098) // #b0261c
+        public static let reviewBlue = Color(red: 0.1843, green: 0.3529, blue: 0.5412) // #2f5a8a
+        public static let reviewQuestion = Color(red: 0.3647, green: 0.3922, blue: 0.4392) // #5d6470
+        public static let reviewLabel = Color(red: 0.2902, green: 0.3725, blue: 0.4784) // #4a5f7a
     }
 
     public enum FontFamily {

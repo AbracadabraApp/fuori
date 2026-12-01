@@ -68,6 +68,13 @@
   --station-sign: #17407a;
   --map-ink: #4a3320;
   --map-route: #9a2e1c;
+  --review-paper: #fdfcf6;
+  --review-rule: #c3d4e8;
+  --review-margin: #e6a3a0;
+  --review-red: #b0261c;
+  --review-blue: #2f5a8a;
+  --review-question: #5d6470;
+  --review-label: #4a5f7a;
   --font-display: "Alegreya", Georgia, serif;
   --font-label: "Alegreya Sans", "Gill Sans", sans-serif;
   --font-flip: "Oswald", "Gill Sans", sans-serif;
