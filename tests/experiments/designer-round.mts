@@ -11,6 +11,7 @@ import { spawn } from 'node:child_process';
 import { anthropic, CLAUDE_MODEL, logUsage, replyText } from '@/lib/claude';
 import type { TreeTurn, Sentence } from '@/lib/app-tree';
 import { TAUGHT, BRIEF } from './designer-game.mjs';
+import { MAX_SENTENCES } from './creator-game.mjs';
 
 const [folder, roundArg] = process.argv.slice(2);
 const n = Number(roundArg);
@@ -183,7 +184,40 @@ console.log(`round ${n}: rules ${words(tag(out, 'rules'))} words, prompt ${words
 // Both countries at once, then QA per visit, no reader (Josh, 2026-11-30: "maybe we just separate read from the chain. I want
 // the creator to churn")
 const run = (args: string[], env: NodeJS.ProcessEnv) => new Promise<void>((ok, fail) => spawn('npx', args, { env, stdio: ['ignore', 'inherit', 'inherit'] }).on('exit', (code) => (code ? fail(new Error(`${args.join(' ')}: exit ${code}`)) : ok())));
-await Promise.all(['es-mx', 'it'].map((country) => run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { ...process.env, COUNTRY: country, DESIGNER: '1', ...(n >= 3 || FRESH ? { NO_TRAITS: '1' } : {}) })));
+const writeVisits = () => Promise.all(['es-mx', 'it'].map((country) => run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-visits.mts', dir], { ...process.env, COUNTRY: country, DESIGNER: '1', ...(n >= 3 || FRESH ? { NO_TRAITS: '1' } : {}) })));
+await writeVisits();
+// The limit, checked by code before QA (Josh, 2026-11-30: "You could also stop on limit line going over and tell him why it
+// failed"): every turn the learner hears (the reply, what comes next, the question) against its level's limit; if any is
+// over, he's shown each one and revises his prompt, the visits are written again, up to two fixes
+const overLimit = () => visitsOf(dir).filter((v) => !(v as { problems?: string[] }).problems).flatMap((v) => {
+  const t = v.tree.turns;
+  const heard = [t[0]?.say ?? [], ...t.slice(1).flatMap((turn, i) => t[i].answers.map((a) => [...a.reply, ...turn.say]))];
+  return heard.map((ss, i) => ({ ss, i })).filter(({ ss }) => ss.length > MAX_SENTENCES[v.level]).map(({ ss, i }) => `- ${v.tree.header.split(',')[0]}, level ${v.level}, turn ${i === 0 ? 1 : Math.ceil(i / 2) + 1}: ${ss.length} sentences, limit ${MAX_SENTENCES[v.level]}: ${ss.map((x) => x.text).join(' ')}`);
+});
+for (let fix = 0; fix < 2; fix++) {
+  const over = overLimit();
+  if (!over.length) break;
+  console.log(`round ${n}: ${over.length} turns over the limit; back to him (fix ${fix + 1})`);
+  const res = await anthropic.messages.stream({ model: CLAUDE_MODEL, max_tokens: 64000, messages: [{ role: 'user', content: `${TAUGHT}${brief}
+
+## Your instructions for the visit model (${words(prompt)} words)
+${prompt}
+
+## Your visits broke the limit
+Every turn the learner hears (your reply to their answer, what comes next and the question) must fit its level's sentence count. These turns didn't:
+${over.slice(0, 12).join('\n')}${over.length > 12 ? `\n(and ${over.length - 12} more)` : ''}
+
+Revise your instructions so every turn fits, changing only what's needed, within ${LIMIT} words. Return them between <instructions> and </instructions>, then between <why> and </why> one line on what you changed.` }] }, { timeout: 1_200_000 }).finalMessage();
+  logUsage('designer-limit-fix', res);
+  const fixed = tag(replyText(res), 'instructions');
+  if (!fixed) break;
+  prompt = words(fixed) > LIMIT ? await shrink(fixed) : fixed;
+  writeFileSync(join(dir, 'instructions.txt'), `${prompt}\n`);
+  writeFileSync(join(dir, `limit-fix-${fix + 1}.md`), `${over.length} turns over the limit\n${over.join('\n')}\n\nWhy: ${tag(replyText(res), 'why')}\n`);
+  await writeVisits();
+}
+const still = overLimit().length;
+if (still) console.log(`round ${n}: ${still} turns still over the limit after the fixes`);
 await run(['tsx', '--env-file=.env.local', 'tests/experiments/creator-loop.mts', dir, 'judge'], { ...process.env, NO_READER: '1' });
 if (FRESH) await run(['tsx', '--env-file=.env.local', 'tests/experiments/head-to-head.mts', FRESH, dir], { ...process.env });
 // Did this round beat the best before it? The churn stops after two rounds that don't (Josh, 2026-11-30: "Go")
