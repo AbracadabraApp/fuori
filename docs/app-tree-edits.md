@@ -26,6 +26,13 @@ sentence. Read: without "add your own" (L3) the replies turned to bare praise ("
 this-or-that and opinion questions ("in your opinion, soft or crunchy?"); less about the place each turn; 2 of 6
 Mexico trees empty after turn 1. Next tried: L3 undone, so the one-sentence reply still adds something.
 
+## Questions about the learner's taste (Josh, 2026-12-01: "any answr about do you like a color requires a fix")
+
+30c already says "Don't ask if they like something", yet asks what they prefer or want: 38 of 499 questions in the
+length runs ("Which do you prefer, a croissant or a biscuit?", "Which color do you prefer for a ring?"); about the
+same share in every version, so not caused by the length edits. Some are a seller taking an order ("What do you want
+on your tlayuda?"). Open: whether those count too, then the fix.
+
 Dropped: the question as its own field (B76, 3 of 696 lines; Josh: not worth fixing).
 
 ## Game rules: creator round 6 against 30c
