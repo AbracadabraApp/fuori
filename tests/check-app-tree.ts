@@ -62,6 +62,7 @@ check(treePromptFile('nope') === undefined && treePromptFile('../x') === undefin
 check(readPromptFile('app-tree-30a.md').version === '2026-11-30a', 'app-tree-30a.md is 30a');
 check(playsTraits('app-tree-30a.md') && !playsTraits('app-tree.md'), 'playsTraits: 30a is played with traits as it was live, the current prompt without (B72)');
 // The deployment candidate (2026-12-01b, docs/app-tree-candidate.md), beside App Tree, which stays as it is
+check(treePromptFile('6') === 'app-tree-6.md' && writesOneSentenceReply('app-tree-6.md'), 'treePromptFile: Tree 6 has its file and writes the one-sentence reply');
 check(treePromptFile('01b') === 'app-tree-01b.md' && readPromptFile('app-tree-01b.md').version === '2026-12-01b', 'treePromptFile: the candidate is app-tree-01b.md');
 check(writesOneSentenceReply('app-tree-01b.md') && !writesOneSentenceReply('app-tree.md') && !writesOneSentenceReply('app-tree-30a.md'), 'writesOneSentenceReply: only the candidate');
 const replyDesc = (n: boolean) => JSON.stringify(treeSchema(6, n));
