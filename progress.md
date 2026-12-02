@@ -13,7 +13,26 @@
 - **Tree 9** (`app-tree-9.md`): the second review's prompt word for word; its placeholders aren't the engine's, so it
   can't play until the changed-only-to-run pass. The file header says so.
 - Row for both in `docs/prompt-trials.md`; `docs/handoff-2026-12-02.md` table and item 1 updated.
-- Next: the run against Tree 6 (and the fair comparison on ~40 random characters, handoff item 3), on Josh's word.
+- **Tree 8 against Tree 9, evaluated by reading (Josh: "evaluate this prompt vs prompt 9 and improve"; no run, no counts).**
+  Tree 9 does better on: answers said positively ("clean spoken text only"); "or are doing right now" (the character
+  works while talking); a concrete wind-down ("a specific local event or time"); "a tool of your work" and rhythms of
+  the day in the culture list; "when" among the openers. Tree 9 loses: the measured prohibitions (never ask about the
+  learner's life, where-from is rude, no yes/no; "open-ended, starts with what/how" still passes "What do you like to
+  eat?"); its reworded shared rules (the engine appends the real ones, so both would play); field names restated in
+  prose (the format carries them); "vary openers" is weaker than "a different shape"; the turn-building lines. Tree 8
+  was written by Claude, so the verdict is discounted; the case for its core is Tree 6's counts, kept word for word.
+- **Tree 10** (`app-tree-10.md`, both countries, 57add9b): Tree 8 plus four takes from 9 — a tool of your work, "when"
+  and "or are doing right now", the wind-down's concrete reason, answers carry no marks. Loads and fills in both
+  countries. Not run; no picker row.
+- **The comparison, not run (blocked).** Josh asked: Tree 10 against Tree 6 on 20 characters, then "follow the handoff
+  but 20 not 40" (the fair comparison). This cloud container has no `ANTHROPIC_API_KEY` (the credential form refuses
+  Anthropic hosts; a key goes only in an environment variable), so every call got 401. Built instead:
+  `tests/experiments/fair-cast.mts` (2f762bb): a seeded random cast, 10 a country, levels alternating 1 and 4, the
+  same cast for every tree in `TREES`; `DRAW_ONLY=1` prints it. Seed 1 checked in both countries. Not written: the
+  count of plain faults (questions about the learner, yes/no, length out of band, stray marks in answers, incomplete
+  visits), to be done by reading the JSON, not by phrase lists; Production's own run. Josh asked to attach this session
+  to the laptop (Remote Control on); the folder list was still empty.
+- Next, on the laptop (key in `.env.local`): `for C in it es-mx; do COUNTRY=$C SEED=1 N=10 TREES=app-tree-6.md,app-tree-10.md npx tsx --env-file=.env.local tests/experiments/fair-cast.mts tests/experiments/results/fair-20261202; done`, then count the JSON.
 
 ## 2026-12-02 (laptop), night: Trees 4–7, two outside reviews, Tree 6 on main
 
