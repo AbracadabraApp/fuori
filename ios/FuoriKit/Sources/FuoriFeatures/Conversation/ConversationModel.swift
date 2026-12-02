@@ -910,8 +910,9 @@ public final class ConversationModel {
     }
 
     /// Hear an answer (docs/dialogue-plan.md D40; Josh, 2026-11-14: "use icon", variant A): the answer bubble's line
-    /// said by the phone's own voice, as Say it's hear it (it's the learner's line; the character never reads the
-    /// answers: "i don't want the character reading any reply bubbles"), the mic closed while it plays, then reopened
+    /// in the learner's voice, an ElevenLabs voice no character uses (B70; the server's "learner" id, content's
+    /// learnerVoice), the phone's own voice if that fails. Never the character (Josh: "i don't want the character
+    /// reading any reply bubbles"). The mic is closed while it plays, then reopened
     public func hearAnswer(_ text: String) async {
         guard hearingAnswer == nil, !hearingLine else { return }
         if phase == .listening || phase == .hearing {
@@ -922,7 +923,13 @@ public final class ConversationModel {
         let generation = self.generation
         hearingAnswer = text
         phase = .tapToTalk
-        await voice.speak(text, language: language.speechLang, rate: Float(speed))
+        do {
+            let audio = try await api.speak(text: text, characterId: "learner", speed: speed)
+            if generation == self.generation, hearingAnswer == text { try await voice.play(audio) }
+        } catch {
+            _ = report(error, step: "hear answer")
+            await voice.speak(text, language: language.speechLang, rate: Float(speed))
+        }
         hearingAnswer = nil
         guard generation == self.generation, phase == .tapToTalk else { return }
         if endsOnSilence { await startRecording(firstWordWait: readingWait) }

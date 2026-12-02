@@ -42,6 +42,7 @@ export const tutorStudio = pack.tutorStudio;
 export const onboarding = pack.onboarding;
 export const voices = pack.voices;
 export const elevenLabsVoiceFor = pack.elevenLabsVoiceFor;
+export const learnerVoice = pack.learnerVoice;
 export const browserVoiceFor = pack.browserVoiceFor;
 
 /** Image addresses in Cloudflare R2, for the app's API (server only; content/images.ts) */

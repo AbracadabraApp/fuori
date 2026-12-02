@@ -65,6 +65,11 @@ function ageGroup(age?: number): AgeGroup {
   return age < 35 ? 'young' : age >= 60 ? 'old' : 'middle';
 }
 
+/** The learner's lines when they tap hear on an answer bubble (B70): a native voice no character uses, so it's never
+ *  the character reading the answers (Josh, 2026-11-14: "i don't want the character reading any reply bubbles");
+ *  the least-used voice in the language, gender not important (Josh, 2026-12-01) */
+export const learnerVoice = 'nH7uLS5UdEnvKEOAXtlQ'; // Vittorio - boy next door
+
 export const voices = {
   elevenlabs: {
     f: Object.values(byAge.f).flat(),

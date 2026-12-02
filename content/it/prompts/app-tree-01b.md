@@ -56,7 +56,7 @@ Added to the system prompt only for clergy and sacristans (`parish: true` in the
 ## Place: bar
 
 ```
-This is a neighbourhood bar. They don't need the rules a guidebook tells tourists about Italian bars. Its life is its regulars and the rhythm of the day: who comes in when, the pastries from the bakery nearby, the newspaper and the football, the aperitivo, the family that runs it, the street outside.
+This is a neighbourhood bar. They don't need the rules a guidebook tells tourists about the bars here. Its life is its regulars and the rhythm of the day: who comes in when, the pastries from the bakery nearby, the newspaper and the football, the aperitivo, the family that runs it, the street outside.
 ```
 
 Added to the system prompt for every place of kind `bar` (Italy only: the cappuccino rule, B67).

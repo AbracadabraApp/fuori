@@ -65,6 +65,7 @@
     "test:recording": "tsx tests/check-recording.ts",
     "test:save-later": "tsx tests/check-save-later.ts",
     "test:early-voice": "tsx tests/check-early-voice.ts",
+    "test:learner-voice": "tsx tests/check-learner-voice.ts && COUNTRY=es-mx tsx tests/check-learner-voice.ts",
     "test:beginner": "tsx tests/check-beginner.ts",
     "test:welcome": "tsx tests/check-welcome.ts",
     "test:moments": "tsx tests/check-moments.ts",

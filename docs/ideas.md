@@ -485,3 +485,5 @@ Not decided; nothing built.
 
 ## Ideas from play, 2026-11-17 (Josh, in the debug panel)
 - Carlo the gondolier (9ea5568e, step 2, the goodbye turn): "Maybe a way to introduce new words." and "Maybe echo senses should be in bubbles?" (the echoed sentences shown as bubbles).
+
+- **The learner's own voice on the answer bubbles** (Josh, 2026-12-01: "An interesting longer term idea could be to clone users voice"). Hear an answer would say it in a clone of the learner's voice (ElevenLabs voice cloning from their recordings), so they hear themselves say it right. Today it plays a learner voice no character uses (B70, `learnerVoice` in content/<country>/voices.ts). Longer term; not started.

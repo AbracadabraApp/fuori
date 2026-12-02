@@ -10,7 +10,7 @@
  * dropped after two minutes. A failed early voice is logged by the caller and
  * /v1/speak simply makes the voice itself.
  */
-import { elevenLabsVoiceFor, language, onboarding } from '@/content';
+import { elevenLabsVoiceFor, language, learnerVoice, onboarding } from '@/content';
 import { characterAge, characterGender, characterVoice } from '@/lib/characters/by-id';
 import { getVoiceProvider } from '@/lib/voice/providers';
 import type { SynthesisResult } from '@/lib/voice/providers/types';
@@ -24,7 +24,11 @@ const early = new Map<string, { result: Promise<SynthesisResult | null>; at: num
 export const DEFAULT_APP_SPEED = 0.9;
 
 /** Which ElevenLabs voice says a character's lines: the greeter has her own, characters their stored voice, or one by gender and age */
+/** The id the app sends to /v1/speak for the learner's own lines (an answer bubble's hear, B70) */
+export const LEARNER_VOICE_ID = 'learner';
+
 export function voiceForCharacter(characterId: string): string | undefined {
+  if (characterId === LEARNER_VOICE_ID) return learnerVoice;
   return characterId === onboarding.guide.id ? onboarding.guide.voice : characterVoice(characterId) ?? elevenLabsVoiceFor(characterId, characterGender(characterId), characterAge(characterId));
 }
 
