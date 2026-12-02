@@ -4,7 +4,7 @@
 //   COUNTRY=es-mx npx tsx --env-file=.env.local tests/experiments/built-check.mts <out.json>
 import { writeFileSync } from 'node:fs';
 import { characterForVisit } from '@/lib/characters/for-visit';
-import { writeWholeTree, systemFor, treeSchema, writesOneSentenceReply, TREE_TURNS } from '@/lib/app-tree';
+import { writeWholeTree, systemFor, schemaFor, TREE_TURNS } from '@/lib/app-tree';
 const FILE = process.env.TREE_FILE ?? 'app-tree-01b.md';
 const mx = process.env.COUNTRY === 'es-mx';
 const spots: Record<number, string[]> = mx
@@ -13,7 +13,7 @@ const spots: Record<number, string[]> = mx
 const out = await Promise.all(Object.entries(spots).flatMap(([lvl, list]) => list.map(async (s) => {
   const [c, p] = s.split('/'); const ch = characterForVisit(c, p)!; const level = Number(lvl);
   const t0 = Date.now();
-  const tree = await writeWholeTree(ch, level, undefined, new Date(), systemFor(FILE, level, ch), false, TREE_TURNS - 1, treeSchema(TREE_TURNS - 1, writesOneSentenceReply(FILE)));
+  const tree = await writeWholeTree(ch, level, undefined, new Date(), systemFor(FILE, level, ch), false, TREE_TURNS - 1, schemaFor(FILE, TREE_TURNS - 1));
   return { who: `${ch.name}, ${ch.role}`, level, ms: Date.now() - t0, ...tree };
 })));
 writeFileSync(process.argv[2], JSON.stringify(out, null, 1));

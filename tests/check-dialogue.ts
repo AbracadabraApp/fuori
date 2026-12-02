@@ -6,7 +6,7 @@
 import { buildBeginnerPrompt } from '@/lib/beginner';
 import { buildTurnPrompt } from '@/lib/prompts/build-turn-prompt';
 import { readPromptFile } from '@/lib/prompts/template';
-import { readHeard } from '@/lib/dialogue/heard';
+import { readHeard, saidWhich } from '@/lib/dialogue/heard';
 import { cities, pack } from '@/content';
 import { characterForPlace } from '@/lib/characters/for-place';
 
@@ -24,6 +24,21 @@ const heard: [string, string[], 'said-back' | 'other' | null][] = [
   ['Vorrei un caffè', [], null],
 ];
 for (const [said, offered, want] of heard) check(`heard "${said}" against ${JSON.stringify(offered)} is ${want}`, readHeard(said, offered) === want, readHeard(said, offered));
+
+// B79: which answer they said, for a tree. Josh's lines from Jorge (1dd9f930) and Doña Rosy (3797820a), 2026-12-02:
+// a line plainly nearer one answer is that answer; one near neither, their own words, or two answers alike, is neither
+const which: [string, string[], number][] = [
+  ['Viva Aciote!', ['Lleva achiote.', 'Lleva queso.'], 0],
+  ['Y hay ve carne con nieces.', ['Lleva carne con nueces.', 'Lleva queso y papa.'], 0],
+  ['Say Yamapib.', ['Se llama pib.', 'Se llama comal.'], 0],
+  ['Lofrias en Asiete', ['Lo remojas en agua.', 'Lo fríes en aceite.'], 1],
+  ['Liev apoyo erroso.', ['Lleva carne y trigo.', 'Lleva pollo y arroz.'], -1],
+  ['Todos me preguntan si es mi primera vez.', ['Sí, es mi primera vez.', 'No, ya vine antes.'], -1],
+  ['Sorry, I was looking at the dog over there. Is it yours?', ['Lleva achiote.', 'Lleva queso.'], -1],
+  ['Cochina horas', ['Cocina tres horas.', 'Cocina cuatro horas.'], -1],
+  ['Viva Aciote!', ['Lleva achiote.'], -1],
+];
+for (const [said, offered, want] of which) check(`"${said}" among ${JSON.stringify(offered)} is answer ${want}`, saidWhich(said, offered) === want, saidWhich(said, offered));
 
 // The shared rules are in every kind's prompt
 const rules = readPromptFile('dialogue.md').block('Every conversation');

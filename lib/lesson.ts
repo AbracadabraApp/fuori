@@ -115,7 +115,7 @@ function practiceExamples(step: LessonStep) {
  */
 export function practicePartners(step: LessonStep, seed: string) {
   const shown = cities.filter((c) => !c.hidden).flatMap((city) =>
-    city.places.filter((p) => !p.hidden && p.characterId && p.characterId !== tutor?.id).map((place) => ({ city, place, person: characterForPlace(city, place) }))
+    city.places.filter((p) => !p.hidden && p.characterId && p.characterId !== tutor?.id && !isStation(p.id)).map((place) => ({ city, place, person: characterForPlace(city, place) }))
   ).filter((x) => x.person);
   const examples = practiceExamples(step);
   const used = new Set<string>();

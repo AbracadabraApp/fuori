@@ -20,8 +20,8 @@ import { join } from 'node:path';
 import { language, pack, cities } from '@/content';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import { loadTemplate, relationshipLine, personLine, type RememberedLearner } from '@/lib/prompts/build-turn-prompt';
-import { withDialogueRules, helpNote } from '@/lib/dialogue/rules';
-import { readHeard } from '@/lib/dialogue/heard';
+import { withDialogueRules, helpNote, heardNote } from '@/lib/dialogue/rules';
+import { saidWhich } from '@/lib/dialogue/heard';
 import type { CharacterSheet, Gender, Turn } from '@/lib/types';
 import { withToday } from '@/lib/today';
 import { cityIdFor } from '@/lib/weather';
@@ -104,22 +104,30 @@ const fixedAnswer = {
 // B76 at its source (Josh, 2026-12-01: "Go - but at source"): a trunk turn is its lead sentences, then its question in
 // a field of its own, so the question never shares a sentence item and its English isn't said twice at Beginner levels
 // 1 and 3. The question is required and can't be blank, which also keeps a turn from being empty (B71)
-const fixedTurnWith = (answer: object) => ({
-  type: 'object',
-  properties: {
-    lead: { type: 'array', items: sentence, description: 'The character\'s turn before its question, sentence by sentence' },
-    question: { ...sentence, description: 'The question the turn ends on, alone: one sentence in the language, with its English' },
-    answers: { type: 'object', description: 'Two things the learner could say, each with the character\'s reply', properties: { a: answer, b: answer }, required: ['a', 'b'], additionalProperties: false },
-  },
-  required: ['lead', 'question', 'answers'],
-  additionalProperties: false,
-});
+// A prompt whose turns may end on an offer (Tree 13, Josh, 2026-12-02: "make format change"): when it's the learner's
+// turn to ask, a required field named question won over the prompt and came out as "What do you want to know about…?"
+// (Miguel, 4 of 6 turns). For those prompts the field is `ending`: a question, or a statement (2026-12-02q: "hands them the turn" was said aloud, so the words are gone)
+const fixedTurnWith = (answer: object, offer = false) => {
+  const last = offer ? 'ending' : 'question';
+  return {
+    type: 'object',
+    properties: {
+      lead: { type: 'array', items: sentence, description: offer ? 'The character\'s turn before its last sentence, sentence by sentence' : 'The character\'s turn before its question, sentence by sentence' },
+      [last]: offer
+        ? { ...sentence, description: 'The sentence the turn ends on, alone, in the language, with its English: a question; or, in a turn where the character asks nothing, a statement, with no question in it' }
+        : { ...sentence, description: 'The question the turn ends on, alone: one sentence in the language, with its English' },
+      answers: { type: 'object', description: 'Two things the learner could say, each with the character\'s reply', properties: { a: answer, b: answer }, required: ['a', 'b'], additionalProperties: false },
+    },
+    required: ['lead', last, 'answers'],
+    additionalProperties: false,
+  };
+};
 
 const schemas = new Map<string, object>();
 /** The tree's schema for `n` trunk turns before the wind-down (the opening's, or a rewrite's `left`); `oneSentenceReply`
- *  for the current prompt (2026-12-01b) */
-export function treeSchema(n: number, oneSentenceReply = false): object {
-  const key = `${n}:${oneSentenceReply}`;
+ *  for the current prompt (2026-12-01b); `offer` for a prompt whose turns may end on an offer (endsOnOffer) */
+export function treeSchema(n: number, oneSentenceReply = false, offer = false): object {
+  const key = `${n}:${oneSentenceReply}:${offer}`;
   if (!schemas.has(key)) {
     const keys = Array.from({ length: n }, (_, i) => `t${i + 1}`);
     schemas.set(key, {
@@ -132,7 +140,7 @@ export function treeSchema(n: number, oneSentenceReply = false): object {
       },
       required: ['hard', 'turns', 'windDown'],
       additionalProperties: false,
-      $defs: { turn: fixedTurnWith(oneSentenceReply ? oneSentence(fixedAnswer) : fixedAnswer) },
+      $defs: { turn: fixedTurnWith(oneSentenceReply ? oneSentence(fixedAnswer) : fixedAnswer, offer) },
     });
   }
   return schemas.get(key)!;
@@ -140,9 +148,10 @@ export function treeSchema(n: number, oneSentenceReply = false): object {
 
 type FixedAnswer = { text: string; en: string; reply?: Sentence; more?: Sentence[] };
 /** A turn as written (fixed answers a and b, or the wind-down's list) as a TreeTurn */
-export function toTurn(raw: { say?: Sentence[]; lead?: Sentence[]; question?: Sentence; answers: TreeAnswer[] | { a?: FixedAnswer; b?: FixedAnswer } }): TreeTurn {
+export function toTurn(raw: { say?: Sentence[]; lead?: Sentence[]; question?: Sentence; ending?: Sentence; answers: TreeAnswer[] | { a?: FixedAnswer; b?: FixedAnswer } }): TreeTurn {
   // A turn written as lead and question (tests/experiments/length-level.mts, B76) is said as one list, the question last
-  const say = raw.say ?? [...(raw.lead ?? []), ...(raw.question ? [raw.question] : [])];
+  const last = raw.question ?? raw.ending;
+  const say = raw.say ?? [...(raw.lead ?? []), ...(last ? [last] : [])];
   if (Array.isArray(raw.answers)) return { say, answers: raw.answers };
   return { say, answers: [raw.answers.a, raw.answers.b].filter((x): x is FixedAnswer => !!x).map((x) => ({ text: x.text, en: x.en, reply: [...(x.reply ? [x.reply] : []), ...(x.more ?? [])] })) };
 }
@@ -214,7 +223,7 @@ export function sayWritten(snapshot: string, index: number): Sentence[] {
       inString = true;
       if (turn === index && depth === 1 && sayAt < 0 && (snapshot.startsWith('"say"', i) || snapshot.startsWith('"lead"', i))) sayAt = i;
       // The question field (B76): one sentence object after the lead
-      if (turn === index && depth === 1 && snapshot.startsWith('"question"', i)) questionAt = i;
+      if (turn === index && depth === 1 && (snapshot.startsWith('"question"', i) || snapshot.startsWith('"ending"', i))) questionAt = i;
     } else if (ch === '{' || ch === '[') {
       if (depth === 0 && ch === '{') turn++;
       if (turn === index && questionAt >= 0 && qStart < 0 && depth === 1 && ch === '{') qStart = i;
@@ -286,6 +295,12 @@ function systemPrompt(file = 'app-tree.md'): string {
   return withDialogueRules(fill(f.block('System'), { country: language.card.country, language: language.name }));
 }
 
+/** Prompts whose turns may end on an offer instead of a question, when it's the learner's turn to ask */
+const OFFERS = new Set(['app-tree-13.md']);
+export const endsOnOffer = (file: string) => OFFERS.has(file);
+/** The schema a prompt file's visit is written to, for `n` trunk turns before the wind-down */
+export const schemaFor = (file: string, n: number) => treeSchema(n, writesOneSentenceReply(file), endsOnOffer(file));
+
 /** Whether a prompt file writes the one-sentence reply (its System has the level's {after}): the candidate, not 30c or 30a */
 export const writesOneSentenceReply = (file: string) => readPromptFile(file).block('System').includes('{after}');
 
@@ -311,17 +326,25 @@ export function appTreeVersion(step: number, file = 'app-tree.md'): string {
 
 /** The first message: who the character is, what they know of the learner (production's lines), the level. No traits
  *  (B72, 2026-11-30: "hums while she talks" was voiced as "mmm" all visit; production never sends them either) */
+/** The setting with its city named after the place and neighbourhood ("La Sapienza (university), San Lorenzo, Roma"; Josh,
+ *  2026-12-02: "I'd bulk change all headers this way"): the header had only the place, so "Terminal ADO (bus terminal),
+ *  Centro" was a terminal in no city, and the role was the only thing in it to talk about */
+export const inCity = (setting: string, city: string) => (!city || setting.includes(city) ? setting : setting ? setting.replace(/^(.*?)(?=[.!?](\s|$)|$)/, `$1, ${city}`) : city);
+
 function opening(character: CharacterSheet, memory: RememberedLearner | undefined, addressedAs: Gender | undefined, step: number, now: Date, traits = false): string {
   // The day and the city's weather, as production's header has them (lib/today.ts; Josh, 2026-12-02: "ok")
   // Traits only for experiments that ask for them (the creator loop's sketch); the engine never sends them (B72)
-  const header = `${character.name}, ${character.age}, ${character.role}. ${withToday(character.appearance?.setting ?? '', now, cityIdFor(character), character.id)}${traits && character.personality.traits.length ? ` ${character.personality.traits.join(', ')}.` : ''}`;
+  const header = `${character.name}, ${character.age}, ${character.role}. ${withToday(inCity(character.appearance?.setting ?? '', character.city), now, cityIdFor(character), character.id, true)}${traits && character.personality.traits.length ? ` ${character.personality.traits.join(', ')}.` : ''}`;
   return [header, relationshipLine(loadTemplate(), memory, now), personLine(addressedAs), `Level ${step}.`].filter(Boolean).join('\n\n');
 }
 
-/** The visit so far as the model reads it when rewriting the rest */
-function soFar(transcript: Turn[], learnerSaid: string): string {
+/** The visit so far as the model reads it when rewriting the rest. When answers were offered and what was heard is
+ *  neither, the two answers and the note production's turn gets (dialogue.md → Heard: other) follow their line: the
+ *  rewrite saw only the garbled words and answered them ("Ah, I think you said it has meat and rice", B79) */
+export function soFar(transcript: Turn[], learnerSaid: string, offered: string[] = []): string {
   const lines = transcript.map((t) => (t.who === 'npc' ? `You: ${t.translation ? `${t.transcript} (${t.translation})` : t.transcript}` : `They: ${t.transcript}`));
-  return `${lines.join('\n')}\nThey: ${learnerSaid}`;
+  const answers = offered.length ? `\n(The answers you offered: ${offered.map((a) => `"${a}"`).join(' / ')})` : '';
+  return `${lines.join('\n')}${answers}\nThey: ${learnerSaid}${offered.length && learnerSaid ? `\n${heardNote('other')}` : ''}`;
 }
 
 /** Start one streamed call; each trunk turn is put at `base + i` in the visit's turns as its JSON closes */
@@ -330,15 +353,17 @@ function soFar(transcript: Turn[], learnerSaid: string): string {
 /** A trunk turn ends on its question. One that doesn't is broken: 2026-12-01, a tree with the blank-text pattern came
  *  back with turns 3–6 written as "x" (1 of 100 visits), which got past "can't be blank" */
 const endsOnQuestion = (t: TreeTurn) => /\?["'»”’)*]*$/.test(t.say[t.say.length - 1]?.text.trim() ?? '');
+/** Where an offer may end the turn there's no question mark to look for: the last sentence is more than the "x" filler */
+const endsWhole = (t: TreeTurn, offer: boolean) => (offer ? (t.say[t.say.length - 1]?.text.trim().length ?? 0) > 3 : endsOnQuestion(t));
 
-export function treeProblems(whole: { turns: TreeTurn[]; windDown?: TreeTurn }, expect: number): string[] {
+export function treeProblems(whole: { turns: TreeTurn[]; windDown?: TreeTurn }, expect: number, offer = false): string[] {
   const out: string[] = [];
   // A rewrite for a learner who's leaving writes no turns, only a goodbye with no answers: that's whole
   if (!whole.turns.length && whole.windDown && !whole.windDown.answers.length) return out;
   if (whole.turns.length < expect) out.push(`${whole.turns.length} of ${expect} turns`);
   whole.turns.forEach((t, i) => {
     if (!t.say.some((x) => x.text.trim())) out.push(`turn ${i + 1} says nothing`);
-    else if (!endsOnQuestion(t)) out.push(`turn ${i + 1} doesn't end on its question`);
+    else if (!endsWhole(t, offer)) out.push(`turn ${i + 1} doesn't end on its question`);
     if (!t.answers.length) out.push(`turn ${i + 1} has no answers`);
     t.answers.forEach((a, k) => { if (!a.reply.some((x) => x.text.trim())) out.push(`turn ${i + 1}, answer ${k + 1} has no reply`); });
   });
@@ -373,7 +398,7 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
     ...noThinkingFor(TURN_MODEL),
     system,
     messages: [{ role: 'user', content: user }],
-    output_config: { format: { type: 'json_schema', schema: treeSchema(expect, writesOneSentenceReply(file)) } },
+    output_config: { format: { type: 'json_schema', schema: schemaFor(file, expect) } },
   } as Parameters<typeof anthropic.messages.stream>[0], { timeout: 120_000 });
   let seen = 0, said = 0;
   stream.on('text', (_d, snapshot) => {
@@ -381,7 +406,7 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
     if (onSay && !visit.turns[base]) { const ss = sayWritten(snapshot, 0); if (ss.length > said) { said = ss.length; onSay(ss); } }
     const closed = closedTurns(snapshot);
     for (; !broken && seen < closed.length; seen++) {
-      if (!closed[seen].say.some((x) => x.text.trim()) || !endsOnQuestion(closed[seen])) { broken = true; break; }
+      if (!closed[seen].say.some((x) => x.text.trim()) || !endsWhole(closed[seen], endsOnOffer(file))) { broken = true; break; }
       visit.turns[base + seen] = closed[seen];
     }
     if (setHard && visit.hard === undefined) { const m = snapshot.match(/"hard"\s*:\s*(true|false)/); if (m) visit.hard = m[1] === 'true'; }
@@ -391,7 +416,7 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
     logUsage('app-tree', res);
     const raw = JSON.parse(res.content.filter((b) => b.type === 'text').map((b) => (b as { text: string }).text).join('')) as { turns: unknown; windDown?: TreeTurn };
     const whole = { turns: toTurns(raw.turns), windDown: raw.windDown };
-    const problems = treeProblems(whole, expect);
+    const problems = treeProblems(whole, expect, endsOnOffer(file));
     if (!broken) {
       whole.turns.forEach((t, i) => { visit.turns[base + i] ??= t; });
       if (whole.windDown) visit.turns[base + whole.turns.length] = whole.windDown;
@@ -481,8 +506,8 @@ export async function treeTurn(p: {
   const said = p.learnerSaid ?? '';
   const visit = visits.get(key);
   const offered = visit?.turns[k - 1]?.answers ?? [];
-  const picked = said ? offered.findIndex((a) => readHeard(said, [a.text]) === 'said-back') : -1;
-  // Said back, and the tree is whole with a reply to that answer (B71); otherwise it's rewritten from here, below
+  const picked = said ? saidWhich(said, offered.map((a) => a.text)) : -1;
+  // Said back (or plainly nearer one answer than the other, B79), and the tree is whole with a reply to that answer (B71); otherwise it's rewritten from here, below
   if (visit && picked >= 0 && !visit.short && offered[picked].reply.some((x) => x.text.trim())) {
     const answer = offered[picked];
     // The tree's own end is its wind-down (a field of its own): the reply to one of its answers is the close
@@ -495,7 +520,7 @@ export async function treeTurn(p: {
   const cont = fill(readPromptFile(file).block('Continue'), { said, left: String(left), language: language.name });
   const next: Visit = { turns: visit?.turns.slice(0, k) ?? [], wait: async () => undefined };
   keep(key, next);
-  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true, p.onSay && ((ss) => p.onSay!(braced(ss))), left, file, undefined, systemFor(file, p.step, p.character));
+  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said, offered.map((a) => a.text))}\n\n${cont}${help}`, true, p.onSay && ((ss) => p.onSay!(braced(ss))), left, file, undefined, systemFor(file, p.step, p.character));
   writing.catch(() => undefined);
   const t = await next.wait(k);
   if (!t) { await writing; throw new Error('The rewrite ended before its first turn'); }

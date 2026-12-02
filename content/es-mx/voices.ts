@@ -63,8 +63,12 @@ function ageGroup(age?: number): AgeGroup {
 
 /** The learner's lines when they tap hear on an answer bubble (B70): a native voice no character uses, so it's never
  *  the character reading the answers (Josh, 2026-11-14: "i don't want the character reading any reply bubbles");
- *  the least-used voice in the language, gender not important (Josh, 2026-12-01) */
-export const learnerVoice = 'y49lIAGrsmQl8dzq2W93'; // Rayito - voz mexicana cálida y natural
+ *  the least-used voice in the language, gender not important (Josh, 2026-12-01). B80 (Josh, 2026-12-02: "Speech
+ *  buttons sound like they are spoken into a tin can"; "can you swap to a known character voice"; "1"): Rayito
+ *  (y49lIAGrsmQl8dzq2W93), which no character used, measured thin and bright; now Alejandro, a character voice that
+ *  measures like the others. The five characters who have it read their own answer bubbles until the app tells the
+ *  server who is being visited */
+export const learnerVoice = 'SR7nDRaowD2i3v2ycaDS'; // Alejandro - casual, conversational (-21.1)
 
 export const voices = {
   elevenlabs: {

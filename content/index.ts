@@ -30,13 +30,24 @@ export const language = pack.language;
  */
 export const allCities = pack.cities;
 type City = (typeof pack.cities)[number];
-/** What a learner can meet: shown cities, their shown places, and those places' characters. The default for anything
- *  that picks, lists, samples or tests "the cities" (8 of 10 Italian characters a header run drew were hidden) */
+/** A station: its card opens the departures board, and nobody is talked to there (Josh, 2026-11-11: "no ticket seller
+ *  in the way"), so its place is shown and its character is never met */
+export const isStation = (placeId: string) => placeId.startsWith('stazione-') || placeId.startsWith('terminal-');
+type Place = City['places'][number];
+/** A place where a conversation opens: one with a character, that isn't a station or the tutor's school */
+const opensConversation = (p: Place) => !!p.characterId && !isStation(p.id) && p.characterId !== pack.tutor.id;
+/** What a learner can meet: shown cities, their shown places, and the characters they can talk to there. The default
+ *  for anything that picks, lists, samples or tests "the cities" (8 of 10 Italian characters a header run drew were
+ *  hidden). Cities, places and characters work the same way: all of them in `allCities`, the shown ones here. A
+ *  station is a shown place; its ticket seller is not a shown character (Josh, 2026-12-02: two were in a day of trial
+ *  runs; "cities / places / characters should work similar -- re all/hidden/playable"). */
 export const cities: City[] = pack.cities.filter((c) => !c.hidden).map((c) => {
   const places = c.places.filter((p) => !p.hidden);
-  const met = new Set(places.map((p) => p.characterId).filter(Boolean));
+  const met = new Set(places.filter(opensConversation).map((p) => p.characterId));
   return { ...c, places, ...(c.characters ? { characters: c.characters.filter((ch) => met.has(ch.id)) } : {}) };
 });
+/** Every visit a learner can make: a shown place in a shown city with someone to talk to. Draw casts from this. */
+export const visits = cities.flatMap((city) => city.places.filter(opensConversation).map((place) => ({ city, place, characterId: place.characterId! })));
 export const tutor = pack.tutor;
 export const tutorStudio = pack.tutorStudio;
 export const onboarding = pack.onboarding;

@@ -3,7 +3,7 @@
 // the opening, answers said back, a line of their own, a request for help, then answers said back to the goodbye.
 //   npm run test:app-tree            COUNTRY=es-mx npm run test:app-tree
 //   npm run test:app-tree -- --live      (TREE_FILE=app-tree-01b.md plays the candidate)
-import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, treePromptFile, playsTraits, firstTurnAsWritten, systemFor, writesOneSentenceReply, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
+import { closedTurns, sayWritten, braced, treeTurn, soFar, clearTreeVisits, treeProblems, toTurns, treeSchema, treePromptFile, playsTraits, firstTurnAsWritten, systemFor, writesOneSentenceReply, endsOnOffer, inCity, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
 import { readPromptFile } from '@/lib/prompts/template';
 import { cities, pack } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -98,8 +98,21 @@ const filler: TreeTurn = { say: [{ text: 'x', en: 'x' }], answers: [{ text: 'x',
 const asked: TreeTurn = { say: [{ text: 'Che cosa?', en: 'What?' }], answers: turn(true).answers };
 check(treeProblems({ turns: [asked, ...Array.from({ length: TREE_TURNS - 2 }, () => filler)], windDown: bye }, TREE_TURNS - 1).some((x) => /end on its question/.test(x)), 'treeProblems: turns written as "x" should be caught (2026-12-01)');
 check(treeProblems({ turns: Array.from({ length: TREE_TURNS - 1 }, () => asked), windDown: bye }, TREE_TURNS - 1).length === 0, 'treeProblems: turns ending on their question pass');
+// Tree 13 (2026-12-02o): a turn may end on an offer when it is the learner's turn to ask; the field is `ending`
+const offerDef = (treeSchema(6, true, true) as { $defs: { turn: { required: string[]; properties: Record<string, { properties?: { text: { pattern?: string } } }> } } }).$defs.turn;
+check(offerDef.required.includes('ending') && !offerDef.properties.question && offerDef.properties.ending.properties?.text.pattern === '\\S', 'treeSchema: an offer prompt ends its turns on `ending`, which cannot be blank');
+check(endsOnOffer('app-tree-13.md') && !endsOnOffer('app-tree-6.md') && !endsOnOffer('app-tree.md') && turnDef.required.includes('question'), 'endsOnOffer: only Tree 13; the others keep their question');
+const offered: TreeTurn = { say: [{ text: 'Guarda il panforte.', en: 'Look at the panforte.' }], answers: turn(true).answers };
+check(treeProblems({ turns: Array.from({ length: TREE_TURNS - 1 }, () => offered), windDown: bye }, TREE_TURNS - 1, true).length === 0 && treeProblems({ turns: Array.from({ length: TREE_TURNS - 1 }, () => offered), windDown: bye }, TREE_TURNS - 1).length > 0, 'treeProblems: a turn ending on an offer passes for an offer prompt only');
+check(treeProblems({ turns: [offered, ...Array.from({ length: TREE_TURNS - 2 }, () => filler)], windDown: bye }, TREE_TURNS - 1, true).length > 0, 'treeProblems: turns written as "x" are still caught for an offer prompt');
+const endStream = JSON.stringify({ hard: false, turns: { t1: { lead: [{ text: 'Uno.', en: 'One.' }], ending: { text: 'Ecco il forno.', en: 'Here is the oven.' }, answers: { a: { text: 'A', en: 'A', reply: { text: 'R', en: 'R' }, more: [] }, b: { text: 'B', en: 'B', reply: { text: 'R', en: 'R' }, more: [] } } } } });
+check(closedTurns(endStream)[0].say.length === 2 && closedTurns(endStream)[0].say[1].text === 'Ecco il forno.' && sayWritten(endStream, 0).length === 2, 'closedTurns, sayWritten: the ending is said last, as a question is');
 const asWritten = firstTurnAsWritten(turn(true));
 check(/^You: /.test(asWritten) && /A\) They: /.test(asWritten) && /B\) They: /.test(asWritten), 'firstTurnAsWritten: what was said, then both answers with their replies');
+// B79: a rewrite reads the two answers offered and production's note that the line may be a mishearing
+const garbled = soFar([{ who: 'npc', transcript: '¿Qué lleva el kibi?' } as Turn], 'Liev apoyo erroso.', ['Lleva carne y trigo.', 'Lleva pollo y arroz.']);
+check(garbled.includes('"Lleva carne y trigo." / "Lleva pollo y arroz."') && garbled.endsWith(`They: Liev apoyo erroso.\n${readPromptFile('dialogue.md').block('Heard: other')}`), 'soFar: a line that is neither answer is followed by the answers offered and the Heard: other note');
+check(soFar([], 'Ciao') === '\nThey: Ciao', 'soFar: no note when no answers were offered');
 // The prompt: both blocks there, filled without leftovers
 const f = readPromptFile('app-tree.md');
 check(/\{country\}/.test(f.block('System')) && /\{language\}/.test(f.block('System')), 'app-tree.md System: {country} and {language} placeholders');
@@ -144,3 +157,7 @@ function language() { return { other: 'Sorry, I was looking at the dog over ther
   if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
   console.log(`OK: ${pack.id} app tree${process.argv.includes('--live') ? ' (live visit)' : ''}`);
 })().catch((err) => { console.error(err); process.exit(1); });
+
+// The header names the city (Josh, 2026-12-02): after the place and neighbourhood, before anything else in the setting, once
+check(inCity('Terminal ADO (bus terminal), Centro', 'Veracruz') === 'Terminal ADO (bus terminal), Centro, Veracruz', 'inCity: the city follows the neighbourhood');
+check(inCity('Stazione (station), Centro. You sell tickets.', 'Lucca') === 'Stazione (station), Centro, Lucca. You sell tickets.' && inCity('Duomo di Orvieto (landmark), Duomo', 'Orvieto') === 'Duomo di Orvieto (landmark), Duomo' && inCity('', 'Siena') === 'Siena', 'inCity: before a second sentence; not twice; alone when there is no place');

@@ -3,18 +3,21 @@
 //   COUNTRY=it SEED=1 N=10 TREES=app-tree-6.md,app-tree-10.md npx tsx --env-file=.env.local tests/experiments/fair-cast.mts <out-dir>
 // With DRAW_ONLY=1 it prints the cast and calls nothing. One visit per character and tree, written whole.
 import { mkdirSync, writeFileSync } from 'node:fs';
-import { cities } from '@/content';
+import { visits } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
-import { writeWholeTree, systemFor, treeSchema, writesOneSentenceReply, TREE_TURNS } from '@/lib/app-tree';
+import { writeWholeTree, systemFor, schemaFor, TREE_TURNS } from '@/lib/app-tree';
 
 const seed = Number(process.env.SEED ?? 1), N = Number(process.env.N ?? 10);
 const trees = (process.env.TREES ?? 'app-tree-6.md,app-tree-10.md').split(',');
 let s = seed >>> 0;
 const rand = () => { s = (s + 0x6d2b79f5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 
-const pool = cities.flatMap((c) => c.places.map((p) => ({ city: c.id, place: p.id, kind: p.kind ?? '' }))).filter((x) => characterForVisit(x.city, x.place));
+// Every place a conversation can open (content: visits), in the files' order, so a seed draws the same cast
+const pool = visits.map((v) => ({ city: v.city.id, place: v.place.id, kind: v.place.kind ?? '' })).filter((x) => characterForVisit(x.city, x.place));
 for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
-const cast = pool.slice(0, N).map((x, i) => ({ ...x, level: i % 2 === 0 ? 1 : 4 }));
+// LEVELS=4 or LEVELS=4,6 plays the same cast at those levels in turn; the default alternates 1 and 4.
+const levels = (process.env.LEVELS ?? "1,4").split(",").map(Number);
+const cast = pool.slice(0, N).map((x, i) => ({ ...x, level: levels[i % levels.length] }));
 console.log(cast.map((x) => { const ch = characterForVisit(x.city, x.place)!; return `L${x.level} ${x.city}/${x.place} (${x.kind}) ${ch.name}, ${ch.role}`; }).join('\n'));
 if (process.env.DRAW_ONLY) process.exit(0);
 
@@ -23,7 +26,7 @@ mkdirSync(dir, { recursive: true });
 for (const file of trees) {
   const out = await Promise.all(cast.map(async (x) => {
     const ch = characterForVisit(x.city, x.place)!; const t0 = Date.now();
-    const tree = await writeWholeTree(ch, x.level, undefined, new Date(), systemFor(file, x.level, ch), false, TREE_TURNS - 1, treeSchema(TREE_TURNS - 1, writesOneSentenceReply(file)));
+    const tree = await writeWholeTree(ch, x.level, undefined, new Date(), systemFor(file, x.level, ch), false, TREE_TURNS - 1, schemaFor(file, TREE_TURNS - 1));
     return { who: `${ch.name}, ${ch.role}`, city: x.city, place: x.place, kind: x.kind, level: x.level, ms: Date.now() - t0, ...tree };
   }));
   writeFileSync(`${dir}/${file.replace(/\.md$/, '')}-${process.env.COUNTRY ?? 'it'}.json`, JSON.stringify(out, null, 1));

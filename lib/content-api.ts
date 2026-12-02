@@ -12,7 +12,7 @@
 
 import { tutorSheet as magdaSheet } from '@/lib/tutor';
 import { createHash } from 'crypto';
-import { allCities as cities, country, language, onboarding, pack } from '@/content';
+import { allCities as cities, country, isStation, language, onboarding, pack } from '@/content';
 import { welcomeContent } from '@/lib/welcome';
 import { flashcards, deckCards } from '@/lib/flashcards';
 import { lessonUnits, lessonAreas } from '@/lib/lessons';
@@ -111,8 +111,7 @@ export function imageUrl(id: string): string | null {
   return entry ? `${list.base}/${entry.key}` : null;
 }
 
-/** Same test as the web's city screen (app/page.tsx) */
-export const isStation = (placeId: string) => placeId.startsWith('stazione-') || placeId.startsWith('terminal-');
+export { isStation } from '@/content';
 
 /**
  * The trip map for the app, or null while the country has no picture
