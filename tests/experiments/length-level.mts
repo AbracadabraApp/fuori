@@ -97,7 +97,20 @@ function consultantSystem(system: string, c: { role: string; placeId?: string })
     : place?.kind === 'bar' && process.env.COUNTRY !== 'es-mx' ? BAR_LINE : '';
   return [system, QUESTION_LINE, line].filter(Boolean).join('\n\n');
 }
-if (process.env.CONSULTANT) { for (const k of Object.keys(versions)) delete versions[k]; versions['consultant'] = { system: versions_reply1(), schema: oneReply }; }
+// The more field kept, told to stay empty (Josh, 2026-12-01: "yes"): removing it left 8 of 60 visits empty after turn 1,
+// against 3 of 283 with it
+const keepMore = JSON.parse(JSON.stringify(treeSchema(TREE_TURNS - 1)));
+const emptyMore = (o: unknown): void => {
+  if (!o || typeof o !== 'object') return;
+  const x = o as { properties?: Record<string, { description?: string }> };
+  if (x.properties?.reply && x.properties?.more) {
+    x.properties.reply.description = 'The character\'s reply to this answer: one sentence; a short expression before it is fine';
+    x.properties.more.description = 'Leave empty: the reply is one sentence';
+  }
+  Object.values(o).forEach(emptyMore);
+};
+emptyMore(keepMore);
+if (process.env.CONSULTANT) { for (const k of Object.keys(versions)) delete versions[k]; versions['consultant'] = { system: versions_reply1(), schema: process.env.KEEP_MORE ? keepMore : oneReply }; }
 if (process.env.AB_ONLY) { for (const k of Object.keys(versions)) delete versions[k]; versions['A+B'] = { system: base }; }
 if (process.env.ONLY_30C) for (const k of Object.keys(versions)) if (k !== '30c') delete versions[k];
 if (process.env.ONLY_NEW) { delete versions['reply-1']; delete versions['L1-L5']; }
