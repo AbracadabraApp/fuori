@@ -3,7 +3,7 @@
 // the opening, answers said back, a line of their own, a request for help, then answers said back to the goodbye.
 //   npm run test:app-tree            COUNTRY=es-mx npm run test:app-tree
 //   npm run test:app-tree -- --live      (TREE_FILE=app-tree-01b.md plays the candidate)
-import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, treePromptFile, playsTraits, firstTurnAsWritten, systemFor, writesOneSentenceReply, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
+import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, treePromptFile, playsTraits, firstTurnAsWritten, systemFor, reply, writesOneSentenceReply, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
 import { readPromptFile } from '@/lib/prompts/template';
 import { cities, pack } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -72,6 +72,9 @@ const otherChurch = people.find((x) => /church|chiesa/.test(x.kind) && !x.ch.par
 check(!otherChurch || !systemFor('app-tree-01b.md', 1, otherChurch.ch).includes('living parish'), 'systemFor: other people at a church (a restorer, a catechist) don\'t');
 const bar = people.find((x) => x.kind === 'bar');
 check(pack.id === 'it' ? !!bar && systemFor('app-tree-01b.md', 1, bar.ch).includes('neighbourhood bar') : !bar || !systemFor('app-tree-01b.md', 1, bar.ch).includes('neighbourhood bar'), 'systemFor: the bar line for Italian bars only');
+// An offered answer comes off the tree without the asterisks that mark a phrase (Tree 3, 2026-12-01: "Hay *flores blancas*.")
+const offered = reply([], { say: [{ text: 'Q?', en: 'Q?' }], answers: [{ text: 'Hay *flores blancas*.', en: 'There are *white flowers*.', reply: [{ text: 'R', en: 'R' }] }] }).answers[0];
+check(offered.text === 'Hay flores blancas.' && offered.en === 'There are white flowers.', 'reply: an offered answer has no asterisks');
 check(braced([{ text: 'Hola, *amigo*.', en: 'Hi, *friend*.' }, { text: ' ', en: '' }]) === '{Hola, *amigo*. | Hi, *friend*.}', 'braced: sentences as {text | en}, blank ones dropped');
 
 // B71: a tree of one turn whose answers have no replies (trial runs, 2026-11-30) is caught; a whole one passes; a

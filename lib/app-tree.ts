@@ -416,9 +416,11 @@ export async function writeWholeTree(character: CharacterSheet, step: number, me
 
 export interface TreeReply { line: string; en: string; answers: { text: string; en: string }[]; done: boolean; hard?: boolean }
 
-const reply = (ss: Sentence[], next: TreeTurn | undefined, hard?: boolean): TreeReply => {
+// An offered answer is shown and said as it is, so the asterisks that mark a phrase come off it (Tree 3 marked 12 of 120
+// answers, 2026-12-01; the bubble printed them)
+export const reply = (ss: Sentence[], next: TreeTurn | undefined, hard?: boolean): TreeReply => {
   const all = [...ss, ...(next?.say ?? [])];
-  return { line: braced(all), en: all.map((s) => s.en.replace(/\*/g, '').trim()).join(' '), answers: (next?.answers ?? []).map((a) => ({ text: a.text, en: a.en })), done: !next || !next.answers.length, ...(hard ? { hard } : {}) };
+  return { line: braced(all), en: all.map((s) => s.en.replace(/\*/g, '').trim()).join(' '), answers: (next?.answers ?? []).map((a) => ({ text: a.text.replace(/\*/g, '').trim(), en: a.en.replace(/\*/g, '').trim() })), done: !next || !next.answers.length, ...(hard ? { hard } : {}) };
 };
 
 /**
