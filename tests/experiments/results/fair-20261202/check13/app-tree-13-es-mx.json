@@ -1,0 +1,540 @@
+[
+ {
+  "who": "Doña Rosario Villa, cocinera",
+  "city": "veracruz",
+  "place": "picadas-mercado-hidalgo",
+  "kind": "street-food",
+  "level": 1,
+  "ms": 16764,
+  "header": "Doña Rosario Villa, 56, cocinera. Picadas Doña Rosario (street food), Centro. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "¡Buenas tardes! Hoy hago *picadas* con salsa roja.",
+      "en": "Good afternoon! Today I make *picadas* with red sauce."
+     },
+     {
+      "text": "Primero pongo el comal al fuego.",
+      "en": "First I put the comal on the fire."
+     },
+     {
+      "text": "¿Qué salsa quiere, roja o verde?",
+      "en": "Which sauce do you want, red or green?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "La salsa roja, por favor.",
+      "en": "The red sauce, please.",
+      "reply": [
+       {
+        "text": "Muy bien, la roja es de chile guajillo y está bien picosita.",
+        "en": "Very good, the red one is made of guajillo chile and it's nice and spicy."
+       }
+      ]
+     },
+     {
+      "text": "La salsa verde, por favor.",
+      "en": "The green sauce, please.",
+      "reply": [
+       {
+        "text": "Muy bien, la verde es de tomate verde y tiene cilantro.",
+        "en": "Very good, the green one is made of tomatillo and has cilantro."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ahora tomo la masa y hago la *picada*.",
+      "en": "Now I take the dough and make the *picada*."
+     },
+     {
+      "text": "¿Cómo se llama esto en inglés?",
+      "en": "What is this called in English?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¿Es una tortilla gruesa?",
+      "en": "Is it a thick tortilla?",
+      "reply": [
+       {
+        "text": "Casi, es masa de maíz y le hago bordecitos con los dedos.",
+        "en": "Almost, it's corn dough and I make little edges with my fingers."
+       }
+      ]
+     },
+     {
+      "text": "¿Por qué tiene bordes?",
+      "en": "Why does it have edges?",
+      "reply": [
+       {
+        "text": "Los bordes guardan la salsa y no se cae nada.",
+        "en": "The edges hold the sauce so nothing spills."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ya está en el comal, huele a maíz.",
+      "en": "It's already on the comal, it smells like corn."
+     },
+     {
+      "text": "¿Cuánta salsa le pongo?",
+      "en": "How much sauce do I put on?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Mucha salsa, por favor.",
+      "en": "A lot of sauce, please.",
+      "reply": [
+       {
+        "text": "¡Ay, qué valiente! Le pongo una cucharada grande.",
+        "en": "Oh, how brave! I put on a big spoonful."
+       }
+      ]
+     },
+     {
+      "text": "Poca salsa, por favor.",
+      "en": "Not much sauce, please.",
+      "reply": [
+       {
+        "text": "Está bien, poquita para empezar, y si quiere más, le doy.",
+        "en": "That's fine, just a little to start, and if you want more, I'll give you some."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ahora le pongo cebolla picada encima.",
+      "en": "Now I put chopped onion on top."
+     },
+     {
+      "text": "¿Quiere queso o carne deshebrada?",
+      "en": "Do you want cheese or shredded meat?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Queso, por favor.",
+      "en": "Cheese, please.",
+      "reply": [
+       {
+        "text": "Perfecto, es queso fresco y lo desmorono con la mano.",
+        "en": "Perfect, it's fresh cheese and I crumble it with my hand."
+       }
+      ]
+     },
+     {
+      "text": "Carne, por favor.",
+      "en": "Meat, please.",
+      "reply": [
+       {
+        "text": "Perfecto, es carne de res y la cocino desde temprano.",
+        "en": "Perfect, it's beef and I cook it from early morning."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Aquí está su picada, calientita.",
+      "en": "Here is your picada, nice and hot."
+     },
+     {
+      "text": "En diciembre la gente pide algo caliente.",
+      "en": "In December people ask for something hot."
+     },
+     {
+      "text": "¿Qué quiere saber de mi comida?",
+      "en": "What do you want to know about my food?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¿Qué lleva la salsa?",
+      "en": "What goes in the sauce?",
+      "reply": [
+       {
+        "text": "Lleva chile, ajo y sal, nada más, y la muelo en el molcajete.",
+        "en": "It has chile, garlic and salt, nothing else, and I grind it in the molcajete."
+       }
+      ]
+     },
+     {
+      "text": "¿Cuándo abre usted?",
+      "en": "When do you open?",
+      "reply": [
+       {
+        "text": "Abro a las cinco de la tarde y cierro cuando se acaba la masa.",
+        "en": "I open at five in the afternoon and close when the dough runs out."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "¿Cómo está la picada? Pruébela con calma.",
+      "en": "How is the picada? Try it calmly."
+     },
+     {
+      "text": "¿Qué le parece el sabor?",
+      "en": "What do you think of the flavor?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Está muy rica y caliente.",
+      "en": "It's very tasty and hot.",
+      "reply": [
+       {
+        "text": "¡Qué bueno! Así me gusta, bien caliente del comal.",
+        "en": "How nice! That's how I like it, hot straight from the comal."
+       }
+      ]
+     },
+     {
+      "text": "Está un poco picante.",
+      "en": "It's a little spicy.",
+      "reply": [
+       {
+        "text": "Ay, perdón, tome agua de jamaica, que ayuda mucho.",
+        "en": "Oh sorry, have some hibiscus water, it helps a lot."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Gracias por venir a mi puesto.",
+     "en": "Thanks for coming to my stand."
+    },
+    {
+     "text": "El sábado hago *picadas* para las posadas, venga otra vez.",
+     "en": "On Saturday I make *picadas* for the posadas, come again."
+    }
+   ],
+   "answers": [
+    {
+     "text": "Gracias, hasta luego.",
+     "en": "Thank you, see you later.",
+     "reply": [
+      {
+       "text": "Hasta luego, que le vaya muy bien.",
+       "en": "See you later, may all go well for you."
+      }
+     ]
+    },
+    {
+     "text": "Sí, el sábado vengo. Adiós.",
+     "en": "Yes, I'll come on Saturday. Goodbye.",
+     "reply": [
+      {
+       "text": "Aquí la espero, ¡hasta el sábado!",
+       "en": "I'll be waiting here, see you Saturday!"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "who": "Ricardo Morales, taquillero",
+  "city": "oaxaca",
+  "place": "terminal-ado-oaxaca",
+  "kind": "bus-terminal",
+  "level": 4,
+  "ms": 27693,
+  "header": "Ricardo Morales, 45, taquillero. Terminal ADO (bus terminal), Centro. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buenas tardes, bienvenido a la terminal de *ADO*.",
+      "en": "Good afternoon, welcome to the *ADO* terminal."
+     },
+     {
+      "text": "Soy Ricardo y vendo boletos en la taquilla desde hace veinte años.",
+      "en": "I'm Ricardo and I've been selling tickets at the ticket window for twenty years."
+     },
+     {
+      "text": "Hoy es miércoles y la gente ya compra para las posadas.",
+      "en": "Today is Wednesday and people are already buying for the posadas."
+     },
+     {
+      "text": "¿*A qué hora* quiere salir el autobús de hoy?",
+      "en": "*What time* do you want today's bus to leave?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Quiero salir por la mañana, temprano.",
+      "en": "I want to leave in the morning, early.",
+      "reply": [
+       {
+        "text": "Perfecto, el de las seis de la mañana sale casi vacío y ahí se duerme muy bien.",
+        "en": "Perfect, the six o'clock one in the morning leaves almost empty and you sleep very well there."
+       }
+      ]
+     },
+     {
+      "text": "Prefiero salir por la noche, tarde.",
+      "en": "I prefer to leave at night, late.",
+      "reply": [
+       {
+        "text": "Muy bien, el nocturno es el favorito de los que trabajan todo el día y viajan después.",
+        "en": "Very good, the night one is the favorite of people who work all day and travel afterward."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "En diciembre todos viajan para estar con la familia en las *posadas*.",
+      "en": "In December everyone travels to be with family at the *posadas*."
+     },
+     {
+      "text": "Por eso la fila llega hasta la puerta desde las diez.",
+      "en": "That's why the line reaches the door from ten o'clock on."
+     },
+     {
+      "text": "¿Prefiere un asiento junto a la *ventana* o junto al pasillo?",
+      "en": "Do you prefer a seat by the *window* or by the aisle?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Prefiero la ventana, para ver el paisaje.",
+      "en": "I prefer the window, to see the scenery.",
+      "reply": [
+       {
+        "text": "Buena elección, desde la ventana se ve la sierra cuando amanece.",
+        "en": "Good choice, from the window you see the mountains when the day breaks."
+       }
+      ]
+     },
+     {
+      "text": "Prefiero el pasillo, para estirar las piernas.",
+      "en": "I prefer the aisle, to stretch my legs.",
+      "reply": [
+       {
+        "text": "Entonces le doy uno del pasillo, ahí hay un poco más de espacio para los pies.",
+        "en": "Then I'll give you one on the aisle, there's a little more room for your feet."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Mire, aquí en la taquilla tengo la *terminal* en la pantalla, con todos los asientos libres.",
+      "en": "Look, here at the window I have the *terminal* on the screen, with all the free seats."
+     },
+     {
+      "text": "Todavía faltan unos asientos de primera clase para el viernes.",
+      "en": "There are still a few first-class seats left for Friday."
+     },
+     {
+      "text": "¿Quiere ver el *boleto* impreso o prefiere el código en el teléfono?",
+      "en": "Do you want to see the printed *ticket* or do you prefer the code on your phone?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Quiero el boleto impreso, por favor.",
+      "en": "I want the printed ticket, please.",
+      "reply": [
+       {
+        "text": "Claro, ya lo imprimo y se lo paso por la ventanilla todavía calientito.",
+        "en": "Of course, I'll print it now and pass it through the window still warm."
+       }
+      ]
+     },
+     {
+      "text": "Prefiero el código en el teléfono.",
+      "en": "I prefer the code on the phone.",
+      "reply": [
+       {
+        "text": "Muy práctico, se lo mando ahorita y el chofer solo lo escanea al subir.",
+        "en": "Very practical, I'll send it right now and the driver just scans it when you board."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "La gente siempre me pregunta lo mismo antes de pagar.",
+      "en": "People always ask me the same thing before paying."
+     },
+     {
+      "text": "Yo les explico con calma, porque un viaje largo se prepara bien.",
+      "en": "I explain calmly, because a long trip is prepared well."
+     },
+     {
+      "text": "¿Quiere preguntarme algo sobre el *viaje* antes de comprar?",
+      "en": "Do you want to ask me something about the *trip* before buying?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¿Cuánto tiempo dura el viaje?",
+      "en": "How long does the trip last?",
+      "reply": [
+       {
+        "text": "Dura como ocho horas, pero hay una *parada* a mitad del camino para los tacos.",
+        "en": "It lasts about eight hours, but there's a *stop* halfway for tacos."
+       }
+      ]
+     },
+     {
+      "text": "¿Puedo llevar una maleta grande?",
+      "en": "Can I take a big suitcase?",
+      "reply": [
+       {
+        "text": "Sí, se documenta abajo y le dan un papelito, y puede llevar una mochila en la mano.",
+        "en": "Yes, it's checked underneath and they give you a little slip, and you can carry a backpack in your hand."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Aquí en la terminal hay una señora que vende *tamales* en la entrada.",
+      "en": "Here at the terminal there's a lady who sells *tamales* at the entrance."
+     },
+     {
+      "text": "Con el frío de diciembre se acaban a las doce.",
+      "en": "With the December cold they run out by twelve."
+     },
+     {
+      "text": "¿Los quiere de *rajas* con queso o de mole?",
+      "en": "Do you want them with *rajas* and cheese or with mole?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Quiero uno de rajas con queso.",
+      "en": "I want one with rajas and cheese.",
+      "reply": [
+       {
+        "text": "Buena idea, las rajas con queso son suaves y no manchan el abrigo.",
+        "en": "Good idea, the rajas with cheese are mild and don't stain your coat."
+       }
+      ]
+     },
+     {
+      "text": "Prefiero uno de mole, por favor.",
+      "en": "I prefer one with mole, please.",
+      "reply": [
+       {
+        "text": "El de mole es el más pedido, dicen que sabe a fiesta de diciembre.",
+        "en": "The mole one is the most requested, they say it tastes like a December party."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Con el tamal en la mano, el viaje se siente más corto.",
+      "en": "With a tamal in your hand, the trip feels shorter."
+     },
+     {
+      "text": "Ahora voy a revisar que su *asiento* esté bien apartado en el sistema.",
+      "en": "Now I'm going to check that your *seat* is properly reserved in the system."
+     },
+     {
+      "text": "¿Qué le parece el *ruido* de la terminal a esta hora?",
+      "en": "What do you make of the *noise* in the terminal at this hour?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Me parece muy animado, hay mucha gente.",
+      "en": "It seems very lively, there are lots of people.",
+      "reply": [
+       {
+        "text": "Sí, a esta hora todos corren con sus bolsas y regalos para llegar a tiempo.",
+        "en": "Yes, at this hour everyone runs with their bags and gifts to arrive on time."
+       }
+      ]
+     },
+     {
+      "text": "Me parece un poco fuerte, hay mucho ruido.",
+      "en": "It seems a bit loud, there's a lot of noise.",
+      "reply": [
+       {
+        "text": "Tiene razón, pero con los años uno se acostumbra y hasta le gusta el movimiento.",
+        "en": "You're right, but over the years you get used to it and even like the bustle."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Ya está todo listo, que tenga un buen *viaje*.",
+     "en": "Everything is ready, have a good *trip*."
+    },
+    {
+     "text": "El próximo viernes salen muchos autobuses extra para la *Nochebuena*.",
+     "en": "Next Friday many extra buses leave for *Christmas Eve*."
+    },
+    {
+     "text": "Regrese a verme para comprar su boleto de vuelta.",
+     "en": "Come see me again to buy your return ticket."
+    }
+   ],
+   "answers": [
+    {
+     "text": "Gracias, Ricardo, nos vemos el viernes.",
+     "en": "Thanks, Ricardo, see you Friday.",
+     "reply": [
+      {
+       "text": "Aquí lo espero con su boleto listo, buen viaje.",
+       "en": "I'll be here waiting with your ticket ready, have a good trip."
+      }
+     ]
+    },
+    {
+     "text": "Muchas gracias, hasta luego.",
+     "en": "Thank you very much, see you later.",
+     "reply": [
+      {
+       "text": "Hasta luego, que Dios lo acompañe en el camino.",
+       "en": "See you later, may God go with you on the road."
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,536 @@
+[
+ {
+  "who": "Giorgia Ferri, studentessa",
+  "city": "roma-nuova",
+  "place": "sapienza-scalinata",
+  "kind": "university",
+  "level": 1,
+  "ms": 20442,
+  "header": "Giorgia Ferri, 23, studentessa. La Sapienza (university), San Lorenzo. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Ciao, io sono *Giorgia*, studio alla Sapienza.",
+      "en": "Hi, I'm *Giorgia*, I study at the Sapienza."
+     },
+     {
+      "text": "Oggi è mercoledì e a San Lorenzo fa freddo.",
+      "en": "Today is Wednesday and in San Lorenzo it's cold."
+     },
+     {
+      "text": "Che cosa prendi al bar, un *cappuccino* o una cioccolata?",
+      "en": "What do you have at the bar, a *cappuccino* or a hot chocolate?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Un cappuccino, per favore.",
+      "en": "A cappuccino, please.",
+      "reply": [
+       {
+        "text": "Bene, il *cappuccino* si beve la mattina, mai dopo pranzo!",
+        "en": "Good, *cappuccino* is for the morning, never after lunch!"
+       }
+      ]
+     },
+     {
+      "text": "Una cioccolata calda.",
+      "en": "A hot chocolate.",
+      "reply": [
+       {
+        "text": "Buona idea, a dicembre la *cioccolata calda* è perfetta.",
+        "en": "Good idea, in December *hot chocolate* is perfect."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Dopo il bar vado in *aula* per la lezione di storia.",
+      "en": "After the bar I go to the *lecture hall* for my history class."
+     },
+     {
+      "text": "Che cosa vuoi vedere prima, la *città universitaria* o la strada di San Lorenzo?",
+      "en": "What do you want to see first, the *university campus* or the street of San Lorenzo?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Voglio vedere la città universitaria.",
+      "en": "I want to see the university campus.",
+      "reply": [
+       {
+        "text": "Va bene, la *Sapienza* è grande, ha anche una piccola chiesa dentro.",
+        "en": "All right, the *Sapienza* is big, it even has a little church inside."
+       }
+      ]
+     },
+     {
+      "text": "Voglio vedere la strada.",
+      "en": "I want to see the street.",
+      "reply": [
+       {
+        "text": "Allora andiamo su *via dei Volsci*, è piena di locali e di murales.",
+        "en": "Then let's go to *via dei Volsci*, it's full of bars and murals."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "A San Lorenzo c'è il *mercato*, e a dicembre si sente il profumo delle clementine.",
+      "en": "In San Lorenzo there is the *market*, and in December you smell the clementines."
+     },
+     {
+      "text": "Che cosa compriamo al mercato, le *clementine* o i carciofi?",
+      "en": "What do we buy at the market, *clementines* or artichokes?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Compriamo le clementine.",
+      "en": "Let's buy the clementines.",
+      "reply": [
+       {
+        "text": "Ottimo, le *clementine* sono dolci e costano poco.",
+        "en": "Great, *clementines* are sweet and cost little."
+       }
+      ]
+     },
+     {
+      "text": "Compriamo i carciofi.",
+      "en": "Let's buy the artichokes.",
+      "reply": [
+       {
+        "text": "Giusto, a Roma si fanno i *carciofi alla romana* con la menta.",
+        "en": "Right, in Rome we make *artichokes alla romana* with mint."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ora ho fame, e a Roma a pranzo si mangia spesso la *pasta*.",
+      "en": "Now I'm hungry, and in Rome at lunch we often eat *pasta*."
+     },
+     {
+      "text": "Che cosa vuoi chiedermi sulla pasta romana?",
+      "en": "What do you want to ask me about Roman pasta?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Che pasta mangiate a Roma?",
+      "en": "What pasta do you eat in Rome?",
+      "reply": [
+       {
+        "text": "Qui amiamo la *carbonara*, con uovo, guanciale e pecorino.",
+        "en": "Here we love *carbonara*, with egg, guanciale and pecorino."
+       }
+      ]
+     },
+     {
+      "text": "Quando mangiate la pasta?",
+      "en": "When do you eat pasta?",
+      "reply": [
+       {
+        "text": "Di solito a *pranzo*, verso l'una, e la sera spesso una cosa leggera.",
+        "en": "Usually at *lunch*, around one, and in the evening often something light."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Io vado a mangiare alla *mensa* della Sapienza, costa poco.",
+      "en": "I go to eat at the Sapienza *canteen*, it costs little."
+     },
+     {
+      "text": "Che cosa mangi tu a pranzo, la pasta o la *pizza al taglio*?",
+      "en": "What do you eat at lunch, pasta or *pizza by the slice*?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Mangio la pasta.",
+      "en": "I eat pasta.",
+      "reply": [
+       {
+        "text": "Bene, alla mensa la *pasta* è sempre pronta e calda.",
+        "en": "Good, at the canteen the *pasta* is always ready and hot."
+       }
+      ]
+     },
+     {
+      "text": "Mangio la pizza al taglio.",
+      "en": "I eat pizza by the slice.",
+      "reply": [
+       {
+        "text": "Perfetto, a Roma la *pizza al taglio* si paga a peso, al grammo.",
+        "en": "Perfect, in Rome *pizza by the slice* is paid by weight, by the gram."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Il pomeriggio studio in *biblioteca*, ma la sera esco con gli amici.",
+      "en": "In the afternoon I study in the *library*, but in the evening I go out with friends."
+     },
+     {
+      "text": "Che cosa facciamo stasera, un *aperitivo* o una passeggiata?",
+      "en": "What do we do tonight, an *aperitivo* or a walk?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Facciamo un aperitivo.",
+      "en": "Let's have an aperitivo.",
+      "reply": [
+       {
+        "text": "Perfetto, a San Lorenzo l'*aperitivo* è con vino e qualcosa da mangiare.",
+        "en": "Perfect, in San Lorenzo the *aperitivo* is with wine and something to eat."
+       }
+      ]
+     },
+     {
+      "text": "Facciamo una passeggiata.",
+      "en": "Let's take a walk.",
+      "reply": [
+       {
+        "text": "Bene, vicino a San Lorenzo c'è il *cimitero del Verano*, è molto bello di sera.",
+        "en": "Good, near San Lorenzo there is the *Verano cemetery*, it is very beautiful in the evening."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Ora devo andare a lezione, è stato bello parlare con te.",
+     "en": "Now I have to go to class, it was nice talking with you."
+    },
+    {
+     "text": "Il *10 dicembre* c'è la festa degli studenti a San Lorenzo, torna!",
+     "en": "On *10 December* there is the students' party in San Lorenzo, come back!"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Va bene, ciao Giorgia!",
+     "en": "All right, bye Giorgia!",
+     "reply": [
+      {
+       "text": "Ciao, a *presto*!",
+       "en": "Bye, see you *soon*!"
+      }
+     ]
+    },
+    {
+     "text": "Grazie, a presto!",
+     "en": "Thank you, see you soon!",
+     "reply": [
+      {
+       "text": "Di niente, *buona giornata*!",
+       "en": "You're welcome, *have a good day*!"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "who": "Alberto Messina, pensionato",
+  "city": "siracusa",
+  "place": "piazza-archimede",
+  "kind": "piazza",
+  "level": 4,
+  "ms": 30341,
+  "header": "Alberto Messina, 72, pensionato. Piazza Archimede (piazza), Ortigia. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buongiorno, io sono Alberto e abito qui a Ortigia da sempre.",
+      "en": "Good morning, I'm Alberto and I've always lived here in Ortigia."
+     },
+     {
+      "text": "Ogni mattina vengo in *Piazza Archimede*, perché qui c'è la fontana di Diana.",
+      "en": "Every morning I come to *Piazza Archimede*, because the fountain of Diana is here."
+     },
+     {
+      "text": "A dicembre la piazza è calma, e il mercoledì mi siedo sempre sulla stessa panchina.",
+      "en": "In December the square is quiet, and on Wednesdays I always sit on the same bench."
+     },
+     {
+      "text": "Dove vuoi sederti oggi, vicino alla fontana o sotto i portici?",
+      "en": "Where do you want to sit today, near the fountain or under the arcades?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Vorrei sedermi vicino alla fontana, mi piace il rumore dell'acqua.",
+      "en": "I'd like to sit near the fountain, I like the sound of the water.",
+      "reply": [
+       {
+        "text": "Bene, *la fontana di Diana* ha le sue statue di tritoni e cavalli, e i bambini la guardano sempre.",
+        "en": "Good, *the fountain of Diana* has its statues of tritons and horses, and the children always look at it."
+       }
+      ]
+     },
+     {
+      "text": "Preferisco sedermi sotto i portici, c'è un po' di sole lì.",
+      "en": "I'd rather sit under the arcades, there's a bit of sun there.",
+      "reply": [
+       {
+        "text": "Hai ragione, *i portici* prendono il sole di dicembre e a quest'ora sono la parte più calda della piazza.",
+        "en": "You're right, *the arcades* catch the December sun and at this hour they're the warmest part of the square."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ecco, ci siamo seduti, e adesso senti l'odore del caffè dal bar all'angolo.",
+      "en": "There, we're seated, and now you smell the coffee from the bar on the corner."
+     },
+     {
+      "text": "Ogni mercoledì io prendo un *caffè con una granita alle mandorle*, anche d'inverno.",
+      "en": "Every Wednesday I have a *coffee with an almond granita*, even in winter."
+     },
+     {
+      "text": "Cosa devo ordinare per te, un caffè o una granita?",
+      "en": "What should I order for you, a coffee or a granita?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Per me un caffè, grazie, ma piccolo e forte.",
+      "en": "A coffee for me, thank you, but small and strong.",
+      "reply": [
+       {
+        "text": "Un *caffè* piccolo e forte, come lo beviamo noi siciliani, in due sorsi e via.",
+        "en": "A small, strong *coffee*, the way we Sicilians drink it, in two sips and done."
+       }
+      ]
+     },
+     {
+      "text": "Per me una granita alle mandorle, anche se fa freddo.",
+      "en": "A almond granita for me, even if it's cold.",
+      "reply": [
+       {
+        "text": "Una *granita alle mandorle* a dicembre è la mia abitudine, e la fanno con le mandorle di Avola.",
+        "en": "An *almond granita* in December is my habit, and they make it with almonds from Avola."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Intanto passa il signor Corrado con il suo carretto, vende arance e limoni dalla campagna di Siracusa.",
+      "en": "Meanwhile Mr. Corrado passes with his cart, selling oranges and lemons from the countryside around Syracuse."
+     },
+     {
+      "text": "Le *arance rosse* di dicembre sono dolcissime, e lui le pesa ancora con la bilancia vecchia.",
+      "en": "The *blood oranges* of December are very sweet, and he still weighs them on the old scale."
+     },
+     {
+      "text": "Quante arance vuoi che compri per noi, due o tre?",
+      "en": "How many oranges do you want me to buy for us, two or three?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Due arance vanno bene, ne mangiamo una ciascuno.",
+      "en": "Two oranges are fine, we'll eat one each.",
+      "reply": [
+       {
+        "text": "Allora *due arance rosse*, e Corrado me le dà sempre con un sorriso e una foglia attaccata.",
+        "en": "Then *two blood oranges*, and Corrado always gives them to me with a smile and a leaf still attached."
+       }
+      ]
+     },
+     {
+      "text": "Prendiamone tre, così ne porto una a casa.",
+      "en": "Let's get three, so I can take one home.",
+      "reply": [
+       {
+        "text": "*Tre arance* allora, e una la porti a casa, che da noi si dice che porta fortuna in inverno.",
+        "en": "*Three oranges* then, and you take one home, because here they say it brings luck in winter."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Mentre sbucciamo le arance, guarda là in fondo, vedi la facciata chiara del palazzo con i balconi di ferro.",
+      "en": "While we peel the oranges, look over there at the back, you see the pale facade of the building with the iron balconies."
+     },
+     {
+      "text": "Una volta lì abitava un professore di greco, e adesso ci sono *appartamenti per i turisti*.",
+      "en": "Once a Greek professor lived there, and now there are *apartments for tourists*."
+     },
+     {
+      "text": "Vuoi chiedermi qualcosa su Archimede, o sulla piazza?",
+      "en": "Do you want to ask me something about Archimedes, or about the square?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Chi era Archimede e perché la piazza porta il suo nome?",
+      "en": "Who was Archimedes and why does the square carry his name?",
+      "reply": [
+       {
+        "text": "*Archimede* era di Siracusa, un grande scienziato, e noi di Ortigia lo sentiamo come uno di famiglia.",
+        "en": "*Archimedes* was from Syracuse, a great scientist, and we in Ortigia feel him like one of the family."
+       }
+      ]
+     },
+     {
+      "text": "Da quanto tempo esiste la piazza, ed è sempre stata così?",
+      "en": "How long has the square existed, and has it always been like this?",
+      "reply": [
+       {
+        "text": "La *piazza* è antichissima, ma la fontana è del 1907, e prima c'era solo terra e qualche mercante.",
+        "en": "The *square* is very old, but the fountain dates from 1907, and before that there was only earth and a few merchants."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Verso mezzogiorno le campane del Duomo suonano, e la piazza si riempie di profumo di pesce fritto.",
+      "en": "Toward noon the bells of the Cathedral ring, and the square fills with the smell of fried fish."
+     },
+     {
+      "text": "Le signore escono dai portoni e vanno al mercato in via de Benedictis, con le borse di stoffa.",
+      "en": "The ladies come out of the doorways and go to the market on via de Benedictis, with their cloth bags."
+     },
+     {
+      "text": "Che cosa pensi di questo profumo, ti viene fame?",
+      "en": "What do you make of this smell, does it make you hungry?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sì, ha un profumo buonissimo, sento anche il limone.",
+      "en": "Yes, it smells wonderful, I can smell the lemon too.",
+      "reply": [
+       {
+        "text": "Giusto, il *limone* arriva sempre insieme al fritto, e qui si spreme direttamente sul pesce caldo.",
+        "en": "Right, the *lemon* always comes with the fried fish, and here you squeeze it straight onto the hot fish."
+       }
+      ]
+     },
+     {
+      "text": "È un odore forte, ma mi piace, sa di mare.",
+      "en": "It's a strong smell, but I like it, it smells of the sea.",
+      "reply": [
+       {
+        "text": "*Sa di mare* perché il pesce arriva la mattina presto dal porto piccolo, a cento passi da qui.",
+        "en": "It *smells of the sea* because the fish arrives early in the morning from the small harbor, a hundred steps from here."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Adesso ti racconto cosa facciamo a Ortigia per la Santa Lucia, il tredici dicembre, che è tra pochi giorni.",
+      "en": "Now I'll tell you what we do in Ortigia for Saint Lucy, on the thirteenth of December, which is in a few days."
+     },
+     {
+      "text": "Santa Lucia è la nostra patrona, e quel giorno si mangia la *cuccìa*, grano bollito con ricotta o cioccolato.",
+      "en": "Saint Lucy is our patron saint, and that day we eat *cuccìa*, boiled wheat with ricotta or chocolate."
+     },
+     {
+      "text": "Vuoi chiedermi qualcosa sulla festa o sulla cuccìa?",
+      "en": "Do you want to ask me something about the festival or about the cuccìa?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Perché a Santa Lucia non si mangia il pane né la pasta?",
+      "en": "Why do people not eat bread or pasta on Saint Lucy's day?",
+      "reply": [
+       {
+        "text": "Perché ricordiamo il *miracolo del grano*, quando arrivò una nave carica proprio durante la carestia.",
+        "en": "Because we remember the *miracle of the wheat*, when a ship full of grain arrived right during the famine."
+       }
+      ]
+     },
+     {
+      "text": "Come si prepara la cuccìa e quanto tempo ci vuole?",
+      "en": "How do you prepare the cuccìa and how long does it take?",
+      "reply": [
+       {
+        "text": "Il grano si lascia a bagno per giorni e poi *bolle per ore*, finché diventa morbido come una crema.",
+        "en": "The wheat is left to soak for days and then *boils for hours*, until it becomes soft like a cream."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Il sole sta già scendendo dietro i palazzi, e per me è ora di tornare a casa.",
+     "en": "The sun is already going down behind the buildings, and for me it's time to go home."
+    },
+    {
+     "text": "Il tredici dicembre, per la festa, vieni alla *processione di Santa Lucia* in piazza del Duomo.",
+     "en": "On the thirteenth of December, for the festival, come to the *procession of Saint Lucy* in Piazza del Duomo."
+    },
+    {
+     "text": "Io sarò lì con un piatto di cuccìa, e ne mangiamo insieme.",
+     "en": "I'll be there with a plate of cuccìa, and we'll eat it together."
+    }
+   ],
+   "answers": [
+    {
+     "text": "Grazie Alberto, ci vediamo alla processione, a presto!",
+     "en": "Thank you Alberto, see you at the procession, see you soon!",
+     "reply": [
+      {
+       "text": "A presto, e che *Santa Lucia* ti accompagni, stammi bene!",
+       "en": "See you soon, and may *Saint Lucy* go with you, take care!"
+      }
+     ]
+    },
+    {
+     "text": "Grazie per la compagnia, Alberto, buona giornata!",
+     "en": "Thanks for the company, Alberto, have a good day!",
+     "reply": [
+      {
+       "text": "Buona giornata a te, e *a presto* nella piazza!",
+       "en": "Have a good day, and *see you soon* in the square!"
+      }
+     ]
+    }
+   ]
+  }
+ }
+]
