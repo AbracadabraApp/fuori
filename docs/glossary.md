@@ -24,6 +24,7 @@
 - **Bid** (from Gottman, [bids.md](bids.md)): any small attempt to get a response from the other person: a question, a remark, a joke, an offer, something shared. A character's turn accepts what the learner just offered, then makes a bid.
 - **The mix** ([mix.md](mix.md), a draft): a turn in English with pieces of the language in it.
 - **The welcome**: the first conversation, in onboarding: the country, its places, and whether to speak to the learner as masculine or feminine (`lib/welcome.ts`, [onboarding-design.md](onboarding-design.md)). Played by Nino Ferretti in Italy (B44).
+- **Tree edit** (Josh, 2026-12-01): the prompt that edits a whole App Tree visit written long down to the learner's Beginner level (`tests/experiments/edit-tree.mts`; `docs/app-tree-edits.md`).
 - **The walk** (`scripts/walk-live.mjs`): an automatic check of the live game after a release: a throwaway learner plays every Beginner step, three visits a step, the level-up offer, a yes, on to Intermediate. CLAUDE.md: the live run for a change to what characters say.
 - **Character** for everyone you meet; "person" only in "person screen".
 - **World**: cities, places, the pantry, the day's suggestions.

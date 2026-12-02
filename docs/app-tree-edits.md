@@ -37,7 +37,7 @@ Dropped: the question as its own field (B76, 3 of 696 lines; Josh: not worth fix
 
 ## Standing ideas (2026-12-01, not run unless marked)
 
-Write long and edit is the direction (Josh's idea; `tests/experiments/edit-tree.mts`, editor v3 in his words).
+Write long and edit is the direction (Josh's idea). The editing prompt is **tree edit** (Josh, 2026-12-01), now in `tests/experiments/edit-tree.mts` (v3, in his words; `EDITOR=e1` adds the guidebook culture line); in the game it would be `content/<country>/prompts/tree-edit.md`.
 
 | # | Idea | From | State |
 |---|---|---|---|
