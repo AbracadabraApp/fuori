@@ -6,8 +6,8 @@ what's open. Read it before any work on levels, steps, length or how hard the la
 
 ## What the game uses today
 
-- **Words.** `docs/glossary.md`: a *level* is Beginner, Intermediate or Advanced; the six parts of Beginner are
-  *steps*. App Tree's prompt and Josh's length table (below) say "levels 1–6" for the steps; same thing.
+- **Words.** Levels 1–6 are Beginner levels (Josh, 2026-12-01: "levels 1-6 are beginner levels"); above them,
+  Intermediate and Advanced. Older docs and the code call them steps (`steps.cluster`, the Step stepper); same thing.
 - **Production's steps change the language mix only** (Josh, 2026-11-09: a level is a set of scaffolding; English is
   scaffolding). Every step gets "Two short, simple sentences a local would say… then one question"
   (`content/<country>/prompts/scaffolding.md` → Level: sentences). Measured 2026-12-01 on 262 real visits since 11-16:
@@ -63,4 +63,3 @@ what's open. Read it before any work on levels, steps, length or how hard the la
 
 - Whether how hard the language is should become a criterion at all (Josh: it hasn't been).
 - Whether App Tree drafts at the learner's step or at step 6 (richer, harder words; `docs/app-tree-edits.md`).
-- Naming: App Tree's "levels 1–6" are the glossary's steps.
