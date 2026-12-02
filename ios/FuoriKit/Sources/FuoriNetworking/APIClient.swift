@@ -418,16 +418,66 @@ public actor APIClient {
         public let term: String?
         public let rows: [Row]
         public let note: String?
-        public init(id: String, kind: String, headline: String, term: String? = nil, rows: [Row], note: String? = nil) {
-            self.id = id; self.kind = kind; self.headline = headline; self.term = term; self.rows = rows; self.note = note
+        /// The review card (kind "review", Intermediate and Advanced; docs/learn.md): What worked, each with
+        /// the learner's own words when there are some
+        public struct Worked: Codable, Sendable, Equatable {
+            public let text: String
+            public let quote: String?
+            public init(text: String, quote: String? = nil) { self.text = text; self.quote = quote }
         }
+        /// The review card's To work on: the grammar point, and the right form in the language
+        public struct Work: Codable, Sendable, Equatable {
+            public let problem: String
+            public let example: String
+            public init(problem: String, example: String) { self.problem = problem; self.example = example }
+        }
+        public let worked: [Worked]?
+        public let work: [Work]?
+        public var isReview: Bool { kind == "review" }
+        public init(id: String, kind: String, headline: String, term: String? = nil, rows: [Row], note: String? = nil, worked: [Worked]? = nil, work: [Work]? = nil) {
+            self.id = id; self.kind = kind; self.headline = headline; self.term = term; self.rows = rows; self.note = note
+            self.worked = worked; self.work = work
+        }
+    }
+
+    /// The review card's corrections, written when the learner taps Show corrections: under each To work on
+    /// line, the character's question, the learner's line as pieces (as said, struck, put in), and a note
+    public struct ReviewCorrections: Codable, Sendable, Equatable {
+        public struct Seg: Codable, Sendable, Equatable {
+            public let text: String
+            /// "same", "del" or "ins"
+            public let kind: String
+            public init(text: String, kind: String) { self.text = text; self.kind = kind }
+        }
+        public struct Fix: Codable, Sendable, Equatable {
+            public let question: String
+            public let segs: [Seg]
+            public let note: String
+            public init(question: String, segs: [Seg], note: String) { self.question = question; self.segs = segs; self.note = note }
+        }
+        public struct Group: Codable, Sendable, Equatable {
+            public let problem: String
+            public let fixes: [Fix]
+            public init(problem: String, fixes: [Fix]) { self.problem = problem; self.fixes = fixes }
+        }
+        public let groups: [Group]
+        public init(groups: [Group]) { self.groups = groups }
     }
 
     /// GET /v1/learn/card?conversation=…: the card for this visit if it's ready, nil when there's none
     /// (the server never waits on it)
     public func learnCard(conversationId: String) async throws -> LearnCard? {
-        let data = try await sendData(request("v1/learn/card", query: [URLQueryItem(name: "conversation", value: conversationId)]), signedIn: true)
+        // review=1: this build can draw the review card (older builds get none at Intermediate and Advanced)
+        let data = try await sendData(request("v1/learn/card", query: [URLQueryItem(name: "conversation", value: conversationId), URLQueryItem(name: "review", value: "1")]), signedIn: true)
         return data.isEmpty ? nil : try JSONDecoder().decode(LearnCard.self, from: data)
+    }
+
+    /// POST /v1/learn/card { conversationId, corrections: true }: the review card's corrections, written on this
+    /// first ask (a few seconds); nil when there are none
+    public func learnReviewCorrections(conversationId: String) async throws -> ReviewCorrections? {
+        struct Body: Encodable { let conversationId: String; let corrections: Bool }
+        let data = try await sendData(post("v1/learn/card", json: Body(conversationId: conversationId, corrections: true)), signedIn: true)
+        return data.isEmpty ? nil : try JSONDecoder().decode(ReviewCorrections.self, from: data)
     }
 
     /// POST /v1/learn/card: the learner closed the sheet

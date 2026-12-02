@@ -70,7 +70,14 @@ struct PersonView: View {
             model.learnCardClosed()
             dismiss()
         }) { card in
-            LearnCardSheet(card: card, speechLanguage: model.speechLanguage, height: $learnCardHeight)
+            Group {
+                // Intermediate and Advanced: the review card (docs/learn.md → Magda's review leaves the lesson)
+                if card.isReview {
+                    ReviewCardSheet(card: card, speechLanguage: model.speechLanguage, height: $learnCardHeight) { await model.learnReviewCorrections() }
+                } else {
+                    LearnCardSheet(card: card, speechLanguage: model.speechLanguage, height: $learnCardHeight)
+                }
+            }
                 .presentationDetents([.height(learnCardHeight)])
                 // The drawn cards' corners, not iOS's default (which follows the screen's and reads as too round)
                 .presentationCornerRadius(22)

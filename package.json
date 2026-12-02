@@ -116,6 +116,7 @@
     "release": "node scripts/release.mjs",
     "dev:sim": "zsh scripts/dev-sim.sh",
     "test:learn-card": "tsx tests/check-learn-card.ts",
+    "test:learn-review": "tsx tests/check-learn-review.ts",
     "test:shown-content": "tsx tests/check-shown-content.ts"
   },
   "dependencies": {

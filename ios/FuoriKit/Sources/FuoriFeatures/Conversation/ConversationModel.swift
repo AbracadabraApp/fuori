@@ -1206,6 +1206,15 @@ public final class ConversationModel {
         }
     }
 
+    /// The review card's corrections, when the learner taps Show corrections; nil when there are none or the ask failed
+    public func learnReviewCorrections() async -> APIClient.ReviewCorrections? {
+        guard let conversationId else { return nil }
+        do { return try await api.learnReviewCorrections(conversationId: conversationId) } catch {
+            report(error, step: "learn review corrections")
+            return nil
+        }
+    }
+
     /// The learner closed the card's sheet: logged for whether cards are read (a failure is reported, not shown)
     public func learnCardClosed() {
         guard let conversationId else { return }
