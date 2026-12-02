@@ -35,6 +35,23 @@ on your tlayuda?"). Open: whether those count too, then the fix.
 
 Dropped: the question as its own field (B76, 3 of 696 lines; Josh: not worth fixing).
 
+## Standing ideas (2026-12-01, not run unless marked)
+
+Write long and edit is the direction (Josh's idea; `tests/experiments/edit-tree.mts`, editor v3 in his words).
+
+| # | Idea | From | State |
+|---|---|---|---|
+| E1 | Editor's culture line: keep what a local would tell a friend, not what a guidebook says; drop the fact every visitor knows (the cappuccino rule, candles, colours: B67) | Claude, after Josh's "demon" | Josh: "that's good", talk first. Not run |
+| E2 | Writer told its draft will be cut: give several things particular to this person and place | Claude | Not run |
+| E3 | Draft at Beginner level 6, edit down | Josh | Run: richer at level 1, harder words (level judge 1/30 and 0/30 lines followable); level 3 barely shrinks in words |
+| E4 | Editor rewrites a wrong offered answer instead of dodging it | Claude | In v3 ("rewrite answers"): "almost" replies 0 |
+| E5 | A word limit per level, not just a sentence count | Claude, after the side agent's note | Not run; only needed for drafts above the learner's level |
+| E6 | Speed: edit turn 1 alone in a fast call, the rest while the character speaks | Claude | Not built; the editor's added wait is untested |
+| E7 | One long visit serves every level: written once, cut to the learner's level; more of it as they level up | Claude | Idea |
+| E8 | Cut material isn't waste: it feeds Learn or a return visit ("last time I didn't tell you…") | Claude | Idea |
+| E9 | Write one turn ahead: the next turn for both answers, in parallel, while the character speaks | Claude, after Josh's "multiple trees" | Idea; check `lib/draft-turns.ts` first |
+| Q1 | Does a seller taking an order ("Which meat do you want?") count as a taste question? | Claude | Open for Josh |
+
 ## Game rules: creator round 6 against 30c
 
 Round 6: `tests/experiments/results/creator-loop-20261130-1503/round-6/instructions.txt` (written, never run).
