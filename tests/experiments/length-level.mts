@@ -41,7 +41,9 @@ turnDef.required = ['lead', 'question', 'answers'];
 // allowed ("replies look they wwould be responsive with 1 sentence - with spanish alowannce for the short expressions");
 // the next turn fills the band's top after the reply and the question ("limit-reply+queestion")
 const fill1 = SAY[HI - 1];
-versions['reply-1'] = { system: base.replace('Speak briefly.', `After they answer, they hear your reply and then your next turn together. Your reply is one sentence that responds to what they said; a short expression before it is fine. Each turn after the first is then ${fill1} short ${HI - 1 === 1 ? 'sentence' : 'sentences'} and its question. The first turn is ${SAY[HI]} short sentences and its question.`) };
+const versions_reply1 = () => REPLY1;
+const REPLY1 = base.replace('Speak briefly.', `After they answer, they hear your reply and then your next turn together. Your reply is one sentence that responds to what they said; a short expression before it is fine. Each turn after the first is then ${fill1} short ${HI - 1 === 1 ? 'sentence' : 'sentences'} and its question. The first turn is ${SAY[HI]} short sentences and its question.`);
+versions['reply-1'] = { system: REPLY1 };
 // L1–L5 together (docs/app-tree-edits.md; Josh, 2026-12-01: "ok - go"): L1 the line above; L2 the reply one sentence by
 // format (no "more"); L3 "then add your own" out; L4 and L5 beside the answers
 const oneReply = JSON.parse(JSON.stringify(treeSchema(TREE_TURNS - 1)));
@@ -83,6 +85,19 @@ function withPlaceLine(system: string, c: { city: string; placeId?: string }): s
 // it turned the questions onto the learner's own habits
 const BAR_LINE = 'This is a neighbourhood bar. They don\'t need the rules a guidebook tells tourists about Italian bars. Its life is its regulars and the rhythm of the day: who comes in when, the pastries from the bakery nearby, the newspaper and the football, the aperitivo, the family that runs it, the street outside.';
 if (process.env.BAR_RUN) { for (const k of Object.keys(versions)) if (k !== '30c') delete versions[k]; versions['bar-line'] = { system: `${base}\n\n${BAR_LINE}` }; }
+// The consultant (Josh, 2026-12-01: "go", on tree edit's memo to 30b/30c): 1 the reply one sentence by format (no
+// "more"), 2 the length line, 3 "then add your own" kept, 5 the place's life where guidebook knowledge leans (Italian
+// bars; churches only for clergy and sacristans, Josh: "I don't think we should change lines for restorers, etc" —
+// matched by role here for the trial only; in the game it would be a field on those characters), 6 Josh's question line
+const CHURCH_LINE = 'This church is a living parish. They don\'t need what a guidebook tells visitors: its life is the faith and the year of the people who come here: Mass, weddings, baptisms, first communions and funerals, the patron saint\'s day, processions, the choir, catechism, the neighbourhood\'s news.';
+const QUESTION_LINE = 'Questions keep the conversation going. Ask about what you know: your place, your work, your world. Don\'t ask about the learner or their likes or preferences.';
+function consultantSystem(system: string, c: { role: string; placeId?: string }): string {
+  const place = cities.flatMap((x) => x.places).find((p) => p.id === c.placeId) as { kind?: string } | undefined;
+  const line = /church|chiesa/i.test(place?.kind ?? '') && /parroc|sacerdot|padre|sacrist/i.test(c.role) ? CHURCH_LINE
+    : place?.kind === 'bar' && process.env.COUNTRY !== 'es-mx' ? BAR_LINE : '';
+  return [system, QUESTION_LINE, line].filter(Boolean).join('\n\n');
+}
+if (process.env.CONSULTANT) { for (const k of Object.keys(versions)) delete versions[k]; versions['consultant'] = { system: versions_reply1(), schema: oneReply }; }
 if (process.env.AB_ONLY) { for (const k of Object.keys(versions)) delete versions[k]; versions['A+B'] = { system: base }; }
 if (process.env.ONLY_30C) for (const k of Object.keys(versions)) if (k !== '30c') delete versions[k];
 if (process.env.ONLY_NEW) { delete versions['reply-1']; delete versions['L1-L5']; }
@@ -96,7 +111,7 @@ const rows: string[] = [];
 const out: Record<string, unknown[]> = {};
 for (const [name, { system, schema }] of Object.entries(versions)) {
   const trees = await Promise.all(cast.map(async (c) => {
-    const sys = name === 'A+B' ? withPlaceLine(system, c) : system;
+    const sys = name === 'A+B' ? withPlaceLine(system, c) : name === 'consultant' ? consultantSystem(system, c) : system;
     try { return { c, tree: await writeWholeTree(c, LEVEL, undefined, new Date(), sys, false, TREE_TURNS - 1, schema) }; }
     catch (e) { console.log(`${name} ${c.name}: ${(e as Error).message}`); return undefined; }
   }));
