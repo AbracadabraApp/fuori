@@ -74,7 +74,9 @@ export async function storedCluster(learnerId: string): Promise<Setup[]> {
 
 /** Prompt versions of a Beginner visit, and those that aren't an Intermediate or Advanced one (also used in SQL, so plain patterns) */
 export const BEGINNER_VISIT = /^beginner-2-/;
-export const NOT_UPPER_VISIT = /^(beginner-|lesson-|magda-|onboarding)/;
+export const NOT_UPPER_VISIT = /^(beginner-|app-tree-|lesson-|magda-|onboarding)/;
+/** A Beginner visit written by the App Tree engine (lib/app-tree.ts appTreeVersion: "app-tree-<version>/s<step>"): counts like a Beginner 2 visit (B81) */
+export const TREE_VISIT = /^app-tree-/;
 
 /**
  * Ordinary visits at the learner's level since `since` (all, when null) with at least COUNTED_REPLIES learner replies.
@@ -89,8 +91,9 @@ export async function countedConversations(learnerId: string, since: Date | null
        AND (SELECT count(*) FROM jsonb_array_elements(c.turns) t WHERE t->>'who' = 'learner') >= $3
        AND CASE WHEN l.level IN ('intermediate', 'advanced')
                 THEN coalesce(c.prompt_version, '') <> '' AND c.prompt_version !~ $4
-                ELSE coalesce(c.prompt_version, '') ~ ($5 || '.*\\+C' || l.step || '$') END`,
-    [learnerId, since, COUNTED_REPLIES, NOT_UPPER_VISIT.source, BEGINNER_VISIT.source]
+                ELSE (coalesce(c.prompt_version, '') ~ ($5 || '.*\\+C' || l.step || '$')
+                      OR coalesce(c.prompt_version, '') ~ ($6 || '.*/s' || l.step || '$')) END`,
+    [learnerId, since, COUNTED_REPLIES, NOT_UPPER_VISIT.source, BEGINNER_VISIT.source, TREE_VISIT.source]
   );
   return Number(r.rows[0]?.n ?? 0);
 }
@@ -122,7 +125,7 @@ export function offerDue(p: { level: Level | null; step: number; counted: number
 export function ordinaryVisit(level: Level | null, promptVersion: string | null): boolean {
   const v = promptVersion ?? '';
   if (level === 'intermediate' || level === 'advanced') return v !== '' && !NOT_UPPER_VISIT.test(v);
-  return BEGINNER_VISIT.test(v);
+  return BEGINNER_VISIT.test(v) || TREE_VISIT.test(v);
 }
 
 /** The level text the rewrite is written for: the step's (scaffolding.md) or the level's (character.md → Learner: …) */

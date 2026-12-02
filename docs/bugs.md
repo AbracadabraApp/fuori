@@ -331,6 +331,10 @@ Not bugs; recorded so a fix doesn't undo them.
 
 ## Closed
 
+
+### B81. Level up doesn't count App Tree visits
+Josh, 2026-12-02, three screenshots of Tree 13 visits (Don Gaspar Chi, Josué May Tun, Jorge Abraham Dájer; saved 8fda6036, 6ccc4893, b42429a3): the debug panel says "Level up: 1 of 3 visits" on all three. The count (`countedConversations`) and the offer's gate (`ordinaryVisit`) read only Beginner 2 versions (`beginner-2-…+C<step>`); a tree visit is saved as `app-tree-<version>/s<step>` (`appTreeVersion`), so none counted and none could be followed by the offer. The "1" is an older production visit. **Fix on main, 2026-12-02 (not released):** `TREE_VISIT` counts at the learner's step and `ordinaryVisit` accepts it at Beginner; tree versions are kept out of the Intermediate/Advanced count. `test:level-count` has the cases; `tsc` clean. Not checked: the SQL against a database (the DB part of the test skips without `DATABASE_URL`). **Open until the panel reads 2 of 3 after a Tree 13 visit in play.**
+
 ### B7. Too fast, too much Spanish at Beginner step 1
 **Folded into B13** (Josh, 2026-11-24).
 

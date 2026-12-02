@@ -5,7 +5,10 @@
 // The rule needs no database; the count runs against a local one:
 //   DATABASE_URL=postgres://localhost/fuori_test npm run test:level-count
 import { randomUUID } from 'crypto';
-import { ordinaryVisit, BEGINNER_VISIT, NOT_UPPER_VISIT } from '@/lib/level-up';
+import { readFileSync } from 'node:fs';
+import { ordinaryVisit, BEGINNER_VISIT, NOT_UPPER_VISIT, TREE_VISIT } from '@/lib/level-up';
+
+const lu = readFileSync('lib/level-up.ts', 'utf8');
 
 const problems: string[] = [];
 const check = (ok: boolean, what: string) => { if (!ok) problems.push(what); };
@@ -13,6 +16,9 @@ const check = (ok: boolean, what: string) => { if (!ok) problems.push(what); };
 const b2 = (step: number) => `beginner-2-2026-11-15a/2026-11-13b+C${step}`;
 check(ordinaryVisit('beginner', b2(1)) && !ordinaryVisit('beginner', 'beginner-2026-11-05+S1') && !ordinaryVisit('beginner', 'lesson-2026-11-02b-teach') && !ordinaryVisit('beginner', 'magda-2026-10-14b'), 'Beginner: only the Beginner visits count');
 check(ordinaryVisit('intermediate', '2026-11-13b') && !ordinaryVisit('intermediate', b2(6)) && !ordinaryVisit('intermediate', 'lesson-2026-11-02b-practice') && !ordinaryVisit('intermediate', 'onboarding') && !ordinaryVisit('intermediate', null), 'Intermediate: only the character prompt\'s visits count');
+// B81: a Beginner's App Tree visit ("app-tree-<version>/s<step>") counts toward the level up and follows it with the offer, and isn't an Intermediate visit
+check(ordinaryVisit('beginner', 'app-tree-2026-12-02r/s1') && ordinaryVisit(null, 'app-tree-2026-12-02r/s1') && !ordinaryVisit('intermediate', 'app-tree-2026-12-02r/s1'), 'App Tree visits count at Beginner and not above');
+check(TREE_VISIT.flags === '' && /app-tree-/.test(lu) && /\$6 \|\| '\.\*\/s'/.test(lu), 'the count query reads tree versions by their step');
 check(NOT_UPPER_VISIT.flags === '' && BEGINNER_VISIT.flags === '', 'the patterns are plain, so SQL reads them the same');
 
 async function withDatabase() {
