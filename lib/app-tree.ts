@@ -23,6 +23,8 @@ import { loadTemplate, relationshipLine, personLine, type RememberedLearner } fr
 import { withDialogueRules, helpNote } from '@/lib/dialogue/rules';
 import { readHeard } from '@/lib/dialogue/heard';
 import type { CharacterSheet, Gender, Turn } from '@/lib/types';
+import { withToday } from '@/lib/today';
+import { cityIdFor } from '@/lib/weather';
 
 /** Trunk turns in a visit, the wind-down included: production's Beginner wind-down answers the 7th reply and the close the 8th (lib/dialogue/ending.ts) */
 export const TREE_TURNS = 7;
@@ -310,8 +312,9 @@ export function appTreeVersion(step: number, file = 'app-tree.md'): string {
 /** The first message: who the character is, what they know of the learner (production's lines), the level. No traits
  *  (B72, 2026-11-30: "hums while she talks" was voiced as "mmm" all visit; production never sends them either) */
 function opening(character: CharacterSheet, memory: RememberedLearner | undefined, addressedAs: Gender | undefined, step: number, now: Date, traits = false): string {
+  // The day and the city's weather, as production's header has them (lib/today.ts; Josh, 2026-12-02: "ok")
   // Traits only for experiments that ask for them (the creator loop's sketch); the engine never sends them (B72)
-  const header = `${character.name}, ${character.age}, ${character.role}. ${character.appearance?.setting ?? ''}${traits && character.personality.traits.length ? ` ${character.personality.traits.join(', ')}.` : ''}`;
+  const header = `${character.name}, ${character.age}, ${character.role}. ${withToday(character.appearance?.setting ?? '', now, cityIdFor(character), character.id)}${traits && character.personality.traits.length ? ` ${character.personality.traits.join(', ')}.` : ''}`;
   return [header, relationshipLine(loadTemplate(), memory, now), personLine(addressedAs), `Level ${step}.`].filter(Boolean).join('\n\n');
 }
 
