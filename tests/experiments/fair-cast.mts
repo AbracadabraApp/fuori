@@ -3,7 +3,7 @@
 //   COUNTRY=it SEED=1 N=10 TREES=app-tree-6.md,app-tree-10.md npx tsx --env-file=.env.local tests/experiments/fair-cast.mts <out-dir>
 // With DRAW_ONLY=1 it prints the cast and calls nothing. One visit per character and tree, written whole.
 import { mkdirSync, writeFileSync } from 'node:fs';
-import { allCities as cities } from '@/content';
+import { cities } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
 import { writeWholeTree, systemFor, treeSchema, writesOneSentenceReply, TREE_TURNS } from '@/lib/app-tree';
 
