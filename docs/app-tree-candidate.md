@@ -1,4 +1,4 @@
-# App Tree deployment candidate (2026-12-01)
+# App Tree deployment candidate: Tree 3 in the Engine picker (2026-12-01)
 
 Josh, 2026-12-01: "Let's save that as is for a deployment candidate". 30c with tree edit's advice ("the consultant"),
 one call a visit, no editing step. Not in the game: it runs only in `tests/experiments/length-level.mts`
