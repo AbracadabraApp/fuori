@@ -242,11 +242,11 @@ struct SettingsSheet: View {
                         // current prompt or a kept one, to play side by side
                         Picker("Engine", selection: $engine) {
                             Text("Production").tag("")
-                            // Named by what each is, not its version (Josh, 2026-12-01: "The names are not helpful")
-                            Text("App Tree, long turns").tag("tree")
-                            // The deployment candidate (docs/app-tree-candidate.md; app-tree-01b.md)
-                            Text("App Tree, short turns").tag("tree:01b")
-                            Text("App Tree, first version").tag("tree:30a")
+                            // Numbered in the order made (Josh, 2026-12-01: "How about tree 1-3"): 1 is 30a, 2 is App Tree (30c),
+                            // 3 the candidate (docs/app-tree-candidate.md; app-tree-01b.md)
+                            Text("Tree 1").tag("tree:30a")
+                            Text("Tree 2").tag("tree")
+                            Text("Tree 3").tag("tree:01b")
                         }
                         // Back to the country choice, as on first launch (applied once the sheet has closed)
                         Button("Restart onboarding") {
