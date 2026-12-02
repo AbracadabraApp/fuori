@@ -4,7 +4,8 @@
 //   COUNTRY=es-mx npx tsx --env-file=.env.local tests/experiments/built-check.mts <out.json>
 import { writeFileSync } from 'node:fs';
 import { characterForVisit } from '@/lib/characters/for-visit';
-import { writeWholeTree, systemFor, treeSchema, TREE_TURNS } from '@/lib/app-tree';
+import { writeWholeTree, systemFor, treeSchema, writesOneSentenceReply, TREE_TURNS } from '@/lib/app-tree';
+const FILE = process.env.TREE_FILE ?? 'app-tree-01b.md';
 const mx = process.env.COUNTRY === 'es-mx';
 const spots: Record<number, string[]> = mx
   ? { 1: ['oaxaca/templo-san-matias-jalatlaco', 'ciudad-de-mexico/cafe-amapola', 'ciudad-de-mexico/tacos-el-trompo-rojo', 'oaxaca/monte-alban', 'veracruz/lanchas-boca-del-rio'], 4: ['puebla/barrio-xanenetla', 'oaxaca/chocolate-mayordomo-mina', 'ciudad-de-mexico/cantina-la-opera', 'guadalajara/taller-ceramica-tlaquepaque', 'san-miguel-de-allende/parroquia-san-miguel-arcangel'] }
@@ -12,7 +13,7 @@ const spots: Record<number, string[]> = mx
 const out = await Promise.all(Object.entries(spots).flatMap(([lvl, list]) => list.map(async (s) => {
   const [c, p] = s.split('/'); const ch = characterForVisit(c, p)!; const level = Number(lvl);
   const t0 = Date.now();
-  const tree = await writeWholeTree(ch, level, undefined, new Date(), systemFor('app-tree-01b.md', level, ch), false, TREE_TURNS - 1, treeSchema(TREE_TURNS - 1, true));
+  const tree = await writeWholeTree(ch, level, undefined, new Date(), systemFor(FILE, level, ch), false, TREE_TURNS - 1, treeSchema(TREE_TURNS - 1, writesOneSentenceReply(FILE)));
   return { who: `${ch.name}, ${ch.role}`, level, ms: Date.now() - t0, ...tree };
 })));
 writeFileSync(process.argv[2], JSON.stringify(out, null, 1));

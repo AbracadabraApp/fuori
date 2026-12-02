@@ -3,7 +3,7 @@
 // the opening, answers said back, a line of their own, a request for help, then answers said back to the goodbye.
 //   npm run test:app-tree            COUNTRY=es-mx npm run test:app-tree
 //   npm run test:app-tree -- --live      (TREE_FILE=app-tree-01b.md plays the candidate)
-import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, treePromptFile, playsTraits, firstTurnAsWritten, systemFor, reply, writesOneSentenceReply, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
+import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, treePromptFile, playsTraits, firstTurnAsWritten, systemFor, writesOneSentenceReply, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
 import { readPromptFile } from '@/lib/prompts/template';
 import { cities, pack } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -45,7 +45,7 @@ check(sch.properties.turns.required.join() === 't1,t2,t3,t4,t5,t6', 'treeSchema:
 const schemaText = JSON.stringify(treeSchema(6));
 const turnDef = (treeSchema(6) as { $defs: { turn: { properties: { say: { minItems?: number; items: { properties: { text: { pattern?: string } } } }; answers: { properties: { a: { properties: { text: { pattern?: string }; reply: { properties: { text: { pattern?: string } } } } } } } } } } }).$defs.turn;
 check(turnDef.properties.say.minItems === 1, 'treeSchema: a trunk turn says at least one sentence (B71)');
-check(turnDef.properties.say.items.properties.text.pattern === '\\S' && turnDef.properties.answers.properties.a.properties.text.pattern === '\\S' && turnDef.properties.answers.properties.a.properties.reply.properties.text.pattern === '\\S', 'treeSchema: a sentence, an answer and a reply can\'t be blank (B71)');
+check(turnDef.properties.say.items.properties.text.pattern === '\\S' && turnDef.properties.answers.properties.a.properties.reply.properties.text.pattern === '\\S', 'treeSchema: a sentence and a reply can\'t be blank (B71)');
 check(!/"minItems":\s*([2-9]|\d\d)/.test(schemaText), 'treeSchema: no minItems above 1 (the API refuses them)');
 // The prompt picker: no name is the current prompt, 30a is kept as its own file, an unknown or unsafe name has none
 check(treePromptFile() === 'app-tree.md', 'treePromptFile: no name gives the current prompt');
@@ -72,9 +72,8 @@ const otherChurch = people.find((x) => /church|chiesa/.test(x.kind) && !x.ch.par
 check(!otherChurch || !systemFor('app-tree-01b.md', 1, otherChurch.ch).includes('living parish'), 'systemFor: other people at a church (a restorer, a catechist) don\'t');
 const bar = people.find((x) => x.kind === 'bar');
 check(pack.id === 'it' ? !!bar && systemFor('app-tree-01b.md', 1, bar.ch).includes('neighbourhood bar') : !bar || !systemFor('app-tree-01b.md', 1, bar.ch).includes('neighbourhood bar'), 'systemFor: the bar line for Italian bars only');
-// An offered answer comes off the tree without the asterisks that mark a phrase (Tree 3, 2026-12-01: "Hay *flores blancas*.")
-const offered = reply([], { say: [{ text: 'Q?', en: 'Q?' }], answers: [{ text: 'Hay *flores blancas*.', en: 'There are *white flowers*.', reply: [{ text: 'R', en: 'R' }] }] }).answers[0];
-check(offered.text === 'Hay flores blancas.' && offered.en === 'There are white flowers.', 'reply: an offered answer has no asterisks');
+// No pattern on an answer (2026-12-01: the blank-text pattern there made 24 of 240 answers come back with asterisks)
+check(!(turnDef.properties.answers.properties.a.properties.text as { pattern?: string }).pattern, 'treeSchema: no pattern on an answer');
 check(braced([{ text: 'Hola, *amigo*.', en: 'Hi, *friend*.' }, { text: ' ', en: '' }]) === '{Hola, *amigo*. | Hi, *friend*.}', 'braced: sentences as {text | en}, blank ones dropped');
 
 // B71: a tree of one turn whose answers have no replies (trial runs, 2026-11-30) is caught; a whole one passes; a

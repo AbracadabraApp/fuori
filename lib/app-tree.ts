@@ -87,8 +87,11 @@ const oneSentence = (a: typeof fixedAnswer) => ({
 const fixedAnswer = {
   type: 'object',
   properties: {
-    text: { type: 'string', pattern: FILLED, description: 'What they can say, in the language' },
-    en: { type: 'string', pattern: FILLED, description: 'Its English' },
+    // No pattern on an answer: FILLED here made 24 of 240 answers come back marked ("Hay *flores blancas*."; 0–2 of 672
+    // without it), and a no-asterisk pattern is refused ("Grammar compilation timed out"), 2026-12-01. An empty tree is
+    // still blocked by the sentences' FILLED and a turn's minItems; a blank answer is caught by treeProblems
+    text: { type: 'string', description: 'What they can say, in the language' },
+    en: { type: 'string', description: 'Its English' },
     reply: { ...sentence, description: 'The first sentence of the character\'s reply to this answer, before the trunk goes on' },
     more: { type: 'array', items: sentence, description: 'The rest of that reply, if any' },
   },
@@ -416,11 +419,9 @@ export async function writeWholeTree(character: CharacterSheet, step: number, me
 
 export interface TreeReply { line: string; en: string; answers: { text: string; en: string }[]; done: boolean; hard?: boolean }
 
-// An offered answer is shown and said as it is, so the asterisks that mark a phrase come off it (Tree 3 marked 12 of 120
-// answers, 2026-12-01; the bubble printed them)
-export const reply = (ss: Sentence[], next: TreeTurn | undefined, hard?: boolean): TreeReply => {
+const reply = (ss: Sentence[], next: TreeTurn | undefined, hard?: boolean): TreeReply => {
   const all = [...ss, ...(next?.say ?? [])];
-  return { line: braced(all), en: all.map((s) => s.en.replace(/\*/g, '').trim()).join(' '), answers: (next?.answers ?? []).map((a) => ({ text: a.text.replace(/\*/g, '').trim(), en: a.en.replace(/\*/g, '').trim() })), done: !next || !next.answers.length, ...(hard ? { hard } : {}) };
+  return { line: braced(all), en: all.map((s) => s.en.replace(/\*/g, '').trim()).join(' '), answers: (next?.answers ?? []).map((a) => ({ text: a.text, en: a.en })), done: !next || !next.answers.length, ...(hard ? { hard } : {}) };
 };
 
 /**
