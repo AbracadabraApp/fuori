@@ -72,7 +72,7 @@ if (process.env.ONLY_NEW) { delete versions['reply-1']; delete versions['L1-L5']
 if (false) versions['line+question'] = { system: versions['level-line'].system, schema: withQuestion };
 
 // One character from each of the first N shown cities, the first place that has one
-const cast = cities.flatMap((c) => { const p = c.places.find((pl) => characterForVisit(c.id, pl.id)); return p ? [characterForVisit(c.id, p.id)!] : []; }).slice(0, N);
+const cast = process.env.CAST ? process.env.CAST.split(',').map((x) => { const [c, p] = x.split('/'); const ch = characterForVisit(c, p); if (!ch) throw new Error(`no character at ${x}`); return ch; }) : cities.flatMap((c) => { const p = c.places.find((pl) => characterForVisit(c.id, pl.id)); return p ? [characterForVisit(c.id, p.id)!] : []; }).slice(0, N);
 
 const words = (ss: Sentence[]) => ss.reduce((n, s) => n + s.text.replace(/\*/g, '').split(/\s+/).filter(Boolean).length, 0);
 const rows: string[] = [];

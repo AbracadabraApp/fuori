@@ -20,6 +20,7 @@ const SAY = ['no', 'one', 'two', 'three', 'four'];
 mkdirSync(dir, { recursive: true });
 const trees = (JSON.parse(readFileSync(file, 'utf8')) as Record<string, Tree[]>)['30c'];
 
+// EDITOR=e1: E1's culture line (docs/app-tree-edits.md; Josh: "yes - but you need to run vs. a church, artist, cafe")
 // v3 (Josh, 2026-12-01): more power to the editor ("save culturre, avoid questions to answer with a single word"),
 // fewer directions in order ("a lot and a bit jumbled"), his question line ("questions keep the conversation going - ask
 // about what you know - don't ask about the learner or their likes or preferences"), the level as App Tree's ¶2 says it
@@ -32,7 +33,7 @@ Cut; don't add. In each turn keep the most interesting thing particular to the p
 
 Level. ${levels.replace('{language}', language.name)} This visit is for level ${LEVEL}: after an answer they hear ${HI + 1} sentences, a one-sentence reply and then the rest of the turn ending on its question. Turn 1 has no reply: ${SAY[HI]} sentences and its question. A short expression like "Bravo!" doesn't count.
 
-Keep the culture. In each turn, keep what's particular to this place and its people over general remarks and praise.
+Keep the culture. ${process.env.EDITOR === 'e1' ? 'In each turn, keep what a local would tell a friend, not what a guidebook says; drop the fact every visitor already knows.' : "In each turn, keep what's particular to this place and its people over general remarks and praise."}
 
 Questions. Questions keep the conversation going. Ask about what the character knows: their place, work and world. Don't ask about the learner or their likes or preferences. Each question follows from the sentence before it and takes more than a word to answer, where possible.
 
