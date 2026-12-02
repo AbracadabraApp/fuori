@@ -305,6 +305,10 @@ Found 2026-11-30 on a local App Tree visit (Don Chucho, step 1): "Aquí lustro z
 ### B77. The Step stepper can't go below the stored step: Step 1 plays as step 3
 Josh, 2026-11-30, after the 30c release: "The level picker is broken. All levels are beginner 3"; "Step stepper"; "I can go up to 5". The app sent the stepper's step only from 2 up (`APIClient.request`: `if step > 1`), so at Step 1 it sent nothing and the server used his stored step, 3 (every App Tree visit that night logged cluster=3, e.g. E-4HFE Jorge, E-YGEZ Genaro). The server plays whatever step arrives (live Mexico, 2026-11-30: steps 1, 2, 5 gave s1, s2, s5). Fix: the app sends every step from 1 once the stepper has been touched (`APIClient.stepHeader`); a stepper never touched still sends nothing. Needs a new build on the phone. **Status: fixed in code, not yet seen on the phone.**
 
+### B78. Tree 11: every question is a guess at a fact, marked right or wrong
+Josh, 2026-12-02, Tree 11 at Step 1 (Jorge 1dd9f930, Doña Rosy 3797820a, left at turn 4): "11 is unplayable with question types". All 10 questions in the two visits have one right answer the learner can't know ("¿Qué hago ahora con el trigo?", "¿Cómo se llama el horno de tierra?"), nine of them "¿Qué lleva…?" / "¿Qué hago…?"; a wrong pick gets "Close, but no". Counted across the fair run: every question in Tree 11's 18 whole visits is such a guess, and Tree 10's are the same. In the same visits: a mishearing written into the next question ("Viva Aciote!" → "¿Qué lleva el aciote en la mezcla?"); a reply that says "I think you said meat and rice" to chicken and rice; "Today is Wednesday" said aloud (the today line, 1d657bd).
+**Status: open.** Tree 13 (`app-tree-13.md`) removes the guessing in eight written visits but breaks 5 of 8 trees; not played (docs/prompt-trials.md → Tree 13).
+
 ## Kept: what play says works
 
 Not bugs; recorded so a fix doesn't undo them.

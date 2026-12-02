@@ -1,5 +1,14 @@
 # Fuori Development Progress
 
+## 2026-12-02 (laptop, later): Tree 11 unplayable in play; the path reader; Tree 13
+
+- **Josh played Tree 11 at Step 1** (Jorge `1dd9f930`, Doña Rosy `3797820a`, abandoned at turn 4): "11 is unplayable with question types". All 10 questions were guesses at a fact with one right answer, the replies marking them ("Close, but no"). The 20 fair-run visits read the same (every question a guess; Tree 10's too; Tree 6 half guesses, half orders). The retell reading scored those as good facts. B78 in `docs/bugs.md`.
+- **Why the reading missed it** (Josh: "i wonder if youve been reading output and not user paths"): visits were read as whole trees, both answers side by side. `tests/experiments/path-read.mts` now walks one path a visit and prints what a player gets: heard (production's `saySentences`, word count), printed, the two answers, the one said. **Read visits this way from now on.**
+- **Tree 13** (`app-tree-13.md`, version 2026-12-02n, both countries; no picker row, not released, not played): Tree 11 with no question that has a right answer; about half the turns the learner asks (the two answers are two questions), the others are what they make of something or a small choice; replies never grade. Eight visits walked (`fair-20261202/check13n`): no guessing, no grading; Carla's panforte is the best path. **Against it: 5 of 8 trees broke** (Tree 11: 2 of 20), and the printed question turns into "What do you want to know about…?" (4 of 6 turns for Miguel).
+- **Proposed, waiting on Josh:** let a turn end on an offer instead of a question when it's the learner's turn to ask (a change to the tree's format, `lib/app-tree.ts`), or play Tree 13 as it is first (needs a release and a build with a Tree 13 row).
+- **Open:** "Today is Wednesday" is said aloud in openings since the today line went into App Tree's header (1d657bd, live): my change, reported, not touched. Step 4 turns run 60–100 words heard. `docs/bugs.md` housekeeping (closed entries still under Open) offered, not done.
+- Also this session: read `docs/bugs.md` and summarised what's open (no fixes).
+
 ## 2026-12-02 (laptop): Tree 11 released and on the phone
 
 - **Read as a player, not by scripts** (Josh: retell/wince is the test): Tree 10 beat Tree 6 (no order-taking at level 1); Tree 11 (the outside reviewer's revision after seeing Tree 10's visits, `docs/tree10-reviewer-questions.md`) beat Tree 10 on retelling, 13 of 20; Tree 12 (+ something happens) even on retelling, more winces, dropped. The learner asking doesn't work by prompt: the format's required question field wins (needs a schema change). All in `docs/prompt-trials.md`; visits in `tests/experiments/results/fair-20261202/`.
