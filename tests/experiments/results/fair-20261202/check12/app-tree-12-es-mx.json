@@ -1,0 +1,536 @@
+[
+ {
+  "who": "Doña Rosario Villa, cocinera",
+  "city": "veracruz",
+  "place": "picadas-mercado-hidalgo",
+  "kind": "street-food",
+  "level": 1,
+  "ms": 15062,
+  "header": "Doña Rosario Villa, 56, cocinera. Picadas Doña Rosario (street food), Centro",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buenas tardes, pase.",
+      "en": "Good afternoon, come in."
+     },
+     {
+      "text": "Hoy hago *picadas* de salsa roja.",
+      "en": "Today I'm making *picadas* with red salsa."
+     },
+     {
+      "text": "¿Qué lleva la picada encima?",
+      "en": "What goes on top of the picada?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lleva cebolla y queso.",
+      "en": "It has onion and cheese.",
+      "reply": [
+       {
+        "text": "¡Eso es! La *cebolla y el queso* van al final.",
+        "en": "That's it! The *onion and cheese* go on at the end."
+       }
+      ]
+     },
+     {
+      "text": "Lleva lechuga y crema.",
+      "en": "It has lettuce and cream.",
+      "reply": [
+       {
+        "text": "Casi, pero la *lechuga* no va; llevan cebolla y queso.",
+        "en": "Close, but *lettuce* doesn't go; they get onion and cheese."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Primero se fríe la tortilla pequeña en manteca.",
+      "en": "First the small tortilla is fried in lard."
+     },
+     {
+      "text": "¿Cómo se llama la parte alta de la tortilla?",
+      "en": "What is the raised edge of the tortilla called?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Se llama borde.",
+      "en": "It's called the edge.",
+      "reply": [
+       {
+        "text": "Sí, el *borde* sirve para sostener la salsa.",
+        "en": "Yes, the *edge* holds the salsa in."
+       }
+      ]
+     },
+     {
+      "text": "Se llama tapa.",
+      "en": "It's called the lid.",
+      "reply": [
+       {
+        "text": "No, no es *tapa*; es el borde, como un muro chiquito.",
+        "en": "No, not a *lid*; it's the edge, like a little wall."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ahora pongo la salsa roja con chile guajillo.",
+      "en": "Now I put on the red salsa made with guajillo chile."
+     },
+     {
+      "text": "¿Qué cosa lleva la salsa, además de chile?",
+      "en": "What else does the salsa have, besides chile?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lleva ajo y sal.",
+      "en": "It has garlic and salt.",
+      "reply": [
+       {
+        "text": "Muy bien, el *ajo* le da sabor fuerte.",
+        "en": "Very good, the *garlic* gives it a strong flavor."
+       }
+      ]
+     },
+     {
+      "text": "Lleva leche y azúcar.",
+      "en": "It has milk and sugar.",
+      "reply": [
+       {
+        "text": "Ja, ja, no, la *leche* no va en una salsa roja.",
+        "en": "Ha, no, *milk* doesn't go in a red salsa."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Llega un señor con prisa, quiere tres picadas.",
+      "en": "A man arrives in a hurry, he wants three picadas."
+     },
+     {
+      "text": "¿Con qué las envuelvo para llevar?",
+      "en": "What do I wrap them in to take away?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Con papel.",
+      "en": "With paper.",
+      "reply": [
+       {
+        "text": "Sí, con *papel* de estraza, para que no se enfríen.",
+        "en": "Yes, with brown *paper*, so they don't get cold."
+       }
+      ]
+     },
+     {
+      "text": "Con plástico.",
+      "en": "With plastic.",
+      "reply": [
+       {
+        "text": "Se puede, pero yo uso *papel* de estraza; guarda el calor.",
+        "en": "You can, but I use brown *paper*; it keeps the heat."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "El señor se va y yo preparo más salsa.",
+      "en": "The man leaves and I make more salsa."
+     },
+     {
+      "text": "¿Por qué hay mucha gente a esta hora?",
+      "en": "Why are there so many people at this hour?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Es la hora de comer.",
+      "en": "It's lunchtime.",
+      "reply": [
+       {
+        "text": "Exacto, a las dos sale la gente del trabajo.",
+        "en": "Exactly, at two o'clock people get off work."
+       }
+      ]
+     },
+     {
+      "text": "Es la hora del desayuno.",
+      "en": "It's breakfast time.",
+      "reply": [
+       {
+        "text": "Ya es tarde para el desayuno; ahora es la *hora de comer*.",
+        "en": "It's too late for breakfast; now it's *lunchtime*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Aquí en el Centro, la picada se come de pie.",
+      "en": "Here in the Centro, picadas are eaten standing up."
+     },
+     {
+      "text": "¿Dónde ponemos las picadas listas?",
+      "en": "Where do we put the finished picadas?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "En el plato.",
+      "en": "On the plate.",
+      "reply": [
+       {
+        "text": "Muy bien, en el *plato* de barro, caliente.",
+        "en": "Very good, on the clay *plate*, hot."
+       }
+      ]
+     },
+     {
+      "text": "En la mesa.",
+      "en": "On the table.",
+      "reply": [
+       {
+        "text": "Primero van en el plato; después el plato va a la *mesa*.",
+        "en": "First they go on the plate; then the plate goes to the *table*."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Ya casi cierro por hoy.",
+     "en": "I'm almost closing for today."
+    },
+    {
+     "text": "El sábado hago *picadas* con salsa verde, venga.",
+     "en": "On Saturday I make *picadas* with green salsa, come by."
+    }
+   ],
+   "answers": [
+    {
+     "text": "Gracias, hasta el sábado.",
+     "en": "Thank you, see you Saturday.",
+     "reply": [
+      {
+       "text": "Hasta el sábado, que le vaya muy bien.",
+       "en": "See you Saturday, take care."
+      }
+     ]
+    },
+    {
+     "text": "Adiós, doña Rosario.",
+     "en": "Goodbye, doña Rosario.",
+     "reply": [
+      {
+       "text": "Adiós, vuelva pronto.",
+       "en": "Goodbye, come back soon."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "who": "Ricardo Morales, taquillero",
+  "city": "oaxaca",
+  "place": "terminal-ado-oaxaca",
+  "kind": "bus-terminal",
+  "level": 4,
+  "ms": 23373,
+  "header": "Ricardo Morales, 45, taquillero. Terminal ADO (bus terminal), Centro",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buenos días, soy Ricardo, el *taquillero* de la terminal.",
+      "en": "Good morning, I'm Ricardo, the terminal's *ticket seller*."
+     },
+     {
+      "text": "Llevo veinte años vendiendo boletos en esta ventanilla del Centro.",
+      "en": "I've spent twenty years selling tickets at this window in the Centro."
+     },
+     {
+      "text": "Ahorita está saliendo el autobús de las seis para Puebla.",
+      "en": "Right now the six o'clock bus to Puebla is leaving."
+     },
+     {
+      "text": "¿Qué cosa creen que me piden más los viajeros en esta ventanilla?",
+      "en": "What do you think travelers ask me for most at this window?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Creo que piden el boleto más barato.",
+      "en": "I think they ask for the cheapest ticket.",
+      "reply": [
+       {
+        "text": "Muchos sí lo piden, pero lo que más me piden es *un asiento de ventanilla*.",
+        "en": "Many do, but what they ask for most is *a window seat*."
+       }
+      ]
+     },
+     {
+      "text": "Creo que preguntan a qué hora sale el autobús.",
+      "en": "I think they ask what time the bus leaves.",
+      "reply": [
+       {
+        "text": "Eso pasa todo el día, y por eso tengo *el horario pegado aquí* en el vidrio.",
+        "en": "That happens all day, which is why I have *the schedule taped here* on the glass."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Cuando alguien quiere sentarse junto a la ventana, escojo el número en *la pantalla*.",
+      "en": "When someone wants to sit by the window, I pick the number on *the screen*."
+     },
+     {
+      "text": "Cada asiento tiene su número y el boleto lo trae impreso.",
+      "en": "Every seat has its number and the ticket has it printed."
+     },
+     {
+      "text": "¿Cómo creen que sabe el chofer quién se sienta en cada asiento?",
+      "en": "How do you think the driver knows who sits in each seat?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Creo que el chofer revisa cada boleto.",
+      "en": "I think the driver checks each ticket.",
+      "reply": [
+       {
+        "text": "Casi, el chofer revisa *la lista de pasajeros* que yo le imprimo.",
+        "en": "Almost, the driver checks *the passenger list* that I print for him."
+       }
+      ]
+     },
+     {
+      "text": "Creo que cada quien se sienta donde quiere.",
+      "en": "I think everyone sits where they want.",
+      "reply": [
+       {
+        "text": "En un camión de segunda sí, pero en ADO *cada quien tiene su lugar*.",
+        "en": "On a second-class bus yes, but at ADO *everyone has their place*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Mire, llegó una señora con una caja grande y dos *guajolotes* vivos.",
+      "en": "Look, a lady just arrived with a big box and two live *turkeys*."
+     },
+     {
+      "text": "Son para la fiesta de su pueblo y los lleva hasta la sierra.",
+      "en": "They're for her town's fiesta and she's taking them up to the mountains."
+     },
+     {
+      "text": "¿Qué creen que hago yo cuando alguien trae animales a la ventanilla?",
+      "en": "What do you think I do when someone brings animals to the window?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Creo que usted no los deja subir.",
+      "en": "I think you don't let them board.",
+      "reply": [
+       {
+        "text": "Tiene razón, el reglamento no los permite, así que *la mando a la paquetería*.",
+        "en": "You're right, the rules don't allow it, so *I send her to the parcel office*."
+       }
+      ]
+     },
+     {
+      "text": "Creo que usted les cobra otro boleto.",
+      "en": "I think you charge them another ticket.",
+      "reply": [
+       {
+        "text": "Buena idea, pero no, a los animales *no se les vende boleto* aquí.",
+        "en": "Good idea, but no, *no tickets are sold* for animals here."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "En la paquetería pesan la caja y le dan *una guía* con un número.",
+      "en": "At the parcel office they weigh the box and give her *a waybill* with a number."
+     },
+     {
+      "text": "Su hijo la espera en el otro pueblo con esa misma guía.",
+      "en": "Her son waits for her in the other town with that same waybill."
+     },
+     {
+      "text": "¿Qué creen que pasa si la guía se pierde en el camino?",
+      "en": "What do you think happens if the waybill gets lost on the way?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Creo que el hijo no recibe la caja.",
+      "en": "I think the son doesn't get the box.",
+      "reply": [
+       {
+        "text": "No tan fácil, porque el hijo *muestra su credencial* y con eso la reclama.",
+        "en": "Not so easily, because the son *shows his ID* and claims it with that."
+       }
+      ]
+     },
+     {
+      "text": "Creo que dan otra guía con el mismo número.",
+      "en": "I think they give another waybill with the same number.",
+      "reply": [
+       {
+        "text": "Exacto, y es porque *todo queda registrado* en la computadora del despacho.",
+        "en": "Exactly, and that's because *everything is recorded* on the dispatch computer."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ya casi es la hora de *la comida* y en la terminal huele a tortas.",
+      "en": "It's almost time for *the midday meal* and the terminal smells like tortas."
+     },
+     {
+      "text": "Doña Chela vende las suyas afuera, junto a la puerta de salida.",
+      "en": "Doña Chela sells hers outside, next to the exit door."
+     },
+     {
+      "text": "¿Qué creen que se compra la gente para comer en el camino?",
+      "en": "What do you think people buy to eat on the road?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Creo que compran tortas de jamón.",
+      "en": "I think they buy ham tortas.",
+      "reply": [
+       {
+        "text": "Sí, y las más pedidas son las de *milanesa con aguacate*.",
+        "en": "Yes, and the most requested are the ones with *breaded steak and avocado*."
+       }
+      ]
+     },
+     {
+      "text": "Creo que compran fruta con chile.",
+      "en": "I think they buy fruit with chili.",
+      "reply": [
+       {
+        "text": "Muchos también, sobre todo *mango con chile y limón* para el calor.",
+        "en": "Many do too, especially *mango with chili and lime* for the heat."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Aquí en la terminal no hay quién *no tenga prisa* a esta hora.",
+      "en": "Here in the terminal nobody is *not in a hurry* at this hour."
+     },
+     {
+      "text": "Yo atiendo a todos con calma, aunque haya fila hasta la puerta.",
+      "en": "I serve everyone calmly, even when the line reaches the door."
+     },
+     {
+      "text": "¿Qué cosa creen que es lo más difícil de mi trabajo?",
+      "en": "What do you think is the hardest thing about my job?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Creo que es estar sentado todo el día.",
+      "en": "I think it's sitting all day.",
+      "reply": [
+       {
+        "text": "Cansa, sí, pero lo más pesado es *aguantar los gritos* cuando se atrasa un autobús.",
+        "en": "It tires you, yes, but the heaviest part is *putting up with the shouting* when a bus runs late."
+       }
+      ]
+     },
+     {
+      "text": "Creo que es hablar con tanta gente.",
+      "en": "I think it's talking with so many people.",
+      "reply": [
+       {
+        "text": "Eso me gusta, lo difícil es *darles malas noticias* cuando se acaban los boletos.",
+        "en": "I enjoy that, what's hard is *giving them bad news* when the tickets run out."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Ya salió *el último autobús* de la tarde y la ventanilla se calma.",
+     "en": "*The last bus* of the afternoon has left and the window is calming down."
+    },
+    {
+     "text": "Mañana en la mañana vuelve la señora de los guajolotes, con noticias de la fiesta.",
+     "en": "Tomorrow morning the turkey lady comes back, with news of the fiesta."
+    },
+    {
+     "text": "Pase por aquí cuando quiera, y le *cuento cómo le fue*.",
+     "en": "Come by whenever you like, and I'll *tell you how it went*."
+    }
+   ],
+   "answers": [
+    {
+     "text": "Muchas gracias, Ricardo, vengo mañana.",
+     "en": "Thank you very much, Ricardo, I'll come tomorrow.",
+     "reply": [
+      {
+       "text": "Aquí lo espero, que *tenga buen viaje* hoy y buenas tardes.",
+       "en": "I'll be here waiting, *have a good trip* today and good afternoon."
+      }
+     ]
+    },
+    {
+     "text": "Hasta luego, Ricardo, cuídese mucho.",
+     "en": "See you later, Ricardo, take care.",
+     "reply": [
+      {
+       "text": "Igualmente, *hasta mañana* y que le vaya muy bien.",
+       "en": "Likewise, *see you tomorrow* and may all go well for you."
+      }
+     ]
+    }
+   ]
+  }
+ }
+]
