@@ -1,8 +1,9 @@
 # App Tree deployment candidate: Tree 3 in the Engine picker (2026-12-01)
 
 Josh, 2026-12-01: "Let's save that as is for a deployment candidate". 30c with tree edit's advice ("the consultant"),
-one call a visit, no editing step. Not in the game: it runs only in `tests/experiments/length-level.mts`
-(`CONSULTANT=1 KEEP_MORE=1 LEVEL=<n>`). Building it is the next step (below). Evidence: `docs/app-tree-edits.md`;
+one call a visit, no editing step. Built 2026-12-01 (ad31072c) as `content/<country>/prompts/app-tree-01b.md`, played as
+Tree 3 (`x-fuori-engine: tree:01b`); not released. The experiment version is `tests/experiments/length-level.mts`
+(`CONSULTANT=1 KEEP_MORE=1 LEVEL=<n>`); the built one is checked by `tests/experiments/built-check.mts`. Evidence: `docs/app-tree-edits.md`;
 results `tests/experiments/results/consultant-more-20261201/`, `vs-prod-20261201/`.
 
 ## What changes from 30c, word for word
@@ -44,7 +45,7 @@ The game's `app-tree.md` (2026-12-01a: 30c plus the B71 Complete block) with the
   sample, Josh's "level obsession" check).
 - Italian bars, all 19 (bar line alone): the cappuccino rule 14 → 5 of 19 visits.
 
-## To build (not done)
+## Built (2026-12-01): what it took
 
 - The five changes in `content/<country>/prompts/app-tree.md` (new version, changelog) and `lib/app-tree.ts` (the reply
   descriptions; the level's numbers; the place line by kind and the church field).
