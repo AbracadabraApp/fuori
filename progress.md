@@ -7,7 +7,7 @@
 - **Bugs closing at release, on built-engine counts:** B25, B46, B64, B71, B72, B73 (`docs/bugs.md`). B46, B25, B64 close for the candidate's players; production keeps them until the candidate replaces it for Beginners. Mostly: B67. Partly: B65, B69.
 - **Against production, same 20 characters:** questions about the learner 4/108 vs 70/94; yes/no 2 vs 60; culture taught per visit 12–13 vs 11 (judge); about half the tokens; later turns ~0.5 s vs 2.8 s.
 - **Decided today (Josh):** reading many visits decides most dialogue work, his play is the gold standard for production (CLAUDE.md); quiz questions and "almost" replies are fine; Beginner levels 1–6 (glossary); tree edit (the editing prompt) is the best quality but not usable live; level material indexed in `docs/levels.md`.
-- **Tree 2 is out (Josh):** "I only plan to compare prod to 1 & 3"; "I killed 2 because it wasn't looking better than 1 and appeared fragile". No work on Tree 2.
+- **Tree 2 is out (Josh):** "I only plan to compare prod to 1 & 3"; "I killed 2 because it wasn't looking better than 1 and appeared fragile". No work on Tree 2. If Tree 1 moves to production, Josh will audit or remove its traits (B72; `playsTraits` in lib/app-tree.ts).
 - **Open for Josh:** a phone build with the new picker and his yes to install, then `npm run release`. CLAUDE.md lines that cite him without his words (audit started, not changed).
 
 ## 2026-12-01 (laptop), later: Learn review; the Intermediate+ review card designed
