@@ -1,5 +1,11 @@
 # Fuori Development Progress
 
+## 2026-12-02 (laptop, later): main re-synced
+
+- `~/fuori` main had 12 unpushed commits (the 2026-11-28/29 B67 / App-prompt / question-maker / scientist-prompts work) while `origin/main` had moved 251 ahead. Replayed them in a worktree (`../fuori-handoff`) and pushed; the one conflict was `progress.md`'s 11-28/29 heading, kept as "laptop". Nothing else changed: no code, no release. Not run: tsc, tests (only `tests/experiments/` scripts and notes in those commits).
+- `~/fuori` has only the dev-server's `next-env.d.ts` change (`.next/dev/types`), left alone; its main fast-forwards to origin/main.
+- Next action unchanged: Josh plays Tree 13 (see the handoff below).
+
 ## 2026-12-02 (laptop, night): where it ends
 
 - **Live and on Josh's phone:** Tree 13 (picker row, Tree 11's gone), B79's mishear fix, B80's voice swap. Release 02541c5, smoke both countries OK, logs clean.
