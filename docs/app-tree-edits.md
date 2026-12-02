@@ -41,7 +41,7 @@ Write long and edit is the direction (Josh's idea; `tests/experiments/edit-tree.
 
 | # | Idea | From | State |
 |---|---|---|---|
-| E1 | Editor's culture line: keep what a local would tell a friend, not what a guidebook says; drop the fact every visitor knows (the cappuccino rule, candles, colours: B67) | Claude, after Josh's "demon" | Josh: "that's good", talk first. Not run |
+| E1 | Editor's culture line: keep what a local would tell a friend, not what a guidebook says; drop the fact every visitor knows (the cappuccino rule, candles, colours: B67) | Claude, after Josh's "demon" | Run on churches, artists, cafés (`e1-20261201`): little effect (Italy cappuccino rule 4/4/4, Mexico candles 4/4/3, colours 7/5/3: long/v3/E1). The cliché is the visit's spine; an editor can't remove it |
 | E2 | Writer told its draft will be cut: give several things particular to this person and place | Claude | Not run |
 | E3 | Draft at Beginner level 6, edit down | Josh | Run: richer at level 1, harder words (level judge 1/30 and 0/30 lines followable); level 3 barely shrinks in words |
 | E4 | Editor rewrites a wrong offered answer instead of dodging it | Claude | In v3 ("rewrite answers"): "almost" replies 0 |
