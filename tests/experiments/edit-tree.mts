@@ -1,4 +1,4 @@
-// Write long, then edit (Josh, 2026-12-01: "another idea i had is write long and edit"; "go"). 30c's long trees from
+// Tree edit (Josh, 2026-12-01: the name). Write long, then edit (Josh, 2026-12-01: "another idea i had is write long and edit"; "go"). 30c's long trees from
 // the length runs are cut to his band for the level by a second call that only edits: the reply one sentence, the
 // question following from the sentence before it, nothing a reply gives away of the next question, no wrong answers,
 // no question about what they like. Counted as length-level.mts counts (heard after an answer, sentences of three
