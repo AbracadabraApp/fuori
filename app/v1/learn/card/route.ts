@@ -9,10 +9,10 @@
  *   → 200 { groups: [{ problem, fixes: [{ question, segs: [{ text, kind: same|del|ins }], note }] }] } | 204
  *     the review's corrections, written on this first ask (Show corrections)
  *
- * The learn card (docs/learn-sheet-2-plan.md) is started at the wind-down turn by lib/learn-card-writer.ts and the
- * GET never waits for it. The review (lib/learn-review.ts) is started during the goodbye, so the GET waits a few
- * seconds for it; only an app that asks with review=1 can draw it (older builds get no card at those levels: the
- * learn card isn't written for them). No review, the learn card as before. The
+ * The learn card (docs/learn-sheet-2-plan.md) is started at the wind-down turn by lib/learn-card-writer.ts, the
+ * review (lib/learn-review.ts) at the learner's 7th line, and the GET never waits for either. Only an app that asks
+ * with review=1 can draw the review (older builds get no card at those levels: the learn card isn't written for
+ * them). No review, the learn card as before. The
  * learn card's source footnote is never sent.
  */
 import { z } from 'zod';

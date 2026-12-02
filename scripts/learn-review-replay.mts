@@ -1,12 +1,12 @@
 // The review card (lib/learn-review.ts) on real Intermediate and Advanced visits, as the game would write it at the
-// goodbye: the summary from the whole visit, then the corrections the tap would ask for. Writes JSON for a look,
+// goodbye: the summary from the visit's first REVIEW_LINES learner lines, then the corrections the tap would ask for. Writes JSON for a look,
 // nothing to the database.
 //   npx tsx --env-file=.env.local scripts/learn-review-replay.mts --archive=<file.json> [--ids=9bb475b3,a36c2a36] [--out=file.json] [visits, default 6]
 //   (COUNTRY=es-mx for Mexico; the archive is scripts/archive-conversations.mjs's, in ~/fuori-archive)
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pack, allCities as cities } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
-import { groupFixes, learnerLines, linesToCorrect, summaryCard, writeCorrections, writeSummary } from '@/lib/learn-review';
+import { groupFixes, learnerLines, linesToCorrect, REVIEW_LINES, summaryCard, writeCorrections, writeSummary } from '@/lib/learn-review';
 import type { CharacterSheet, Turn } from '@/lib/types';
 
 const arg = (k: string) => process.argv.find((a) => a.startsWith(`--${k}=`))?.slice(k.length + 3);
@@ -26,7 +26,11 @@ const visits = all
 
 const results = [];
 for (const c of visits) {
-  const transcript: Turn[] = c.turns.map((t) => ({ who: t.who, transcript: t.text }));
+  // As the game writes it: the visit up to the character's reply to the learner's REVIEW_LINES-th line
+  let seen = 0;
+  const upTo = c.turns.findIndex((t) => t.who === 'learner' && ++seen === REVIEW_LINES);
+  const cut = upTo < 0 ? c.turns : c.turns.slice(0, upTo + 2);
+  const transcript: Turn[] = cut.map((t) => ({ who: t.who, transcript: t.text }));
   // The person the visit was with, even if the place has someone else now
   const character = cities.flatMap((x) => x.characters ?? []).find((x) => x.id === c.character_id) as CharacterSheet | undefined ?? characterForVisit(c.city_id!, c.place_id!)!;
   const scene = { character, cityName: cities.find((x) => x.id === c.city_id)?.name ?? c.city_id!, level: 'intermediate' as const, transcript };

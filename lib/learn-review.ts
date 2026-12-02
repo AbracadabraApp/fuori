@@ -4,10 +4,9 @@
  * visit card"). Beginners keep lib/learn-card-writer.ts's card.
  *
  * Two calls (content/<country>/prompts/learn-review.md):
- * - The Summary, What worked and To work on, written the way the Learn 1.0 page is written ahead
- *   (lib/learn-ahead.ts): started from the turn route on the turns at the end of a visit (the turn before the
- *   wind-down, the wind-down, the goodbye, or any reply that ends the visit), each start replacing the last, so the
- *   newest has every learner line. Today's card starts once, before the wind-down, and misses the last lines.
+ * - The Summary, What worked and To work on, of the learner's first REVIEW_LINES lines (Josh: "you don't need more
+ *   than 6-7 to have a lot"), started from the turn route once that line is in (or on a reply ending a shorter
+ *   visit), so it's ready at the goodbye and the sheet comes up at once, as the Beginner card's does.
  * - The Corrections, only when the learner taps Show corrections (Josh: "the corrections could wait for the click.
  *   most people will never click"), for exactly the lines the Summary named, so they match its headings.
  *
@@ -23,7 +22,6 @@ import { anthropic, CLAUDE_MODEL, logUsage, noThinkingFor, replyText } from '@/l
 import { allCities as cities, language, pack } from '@/content';
 import { query } from '@/lib/db';
 import { readPromptFile, fill } from '@/lib/prompts/template';
-import { ENDING_AT } from '@/lib/dialogue/ending';
 import { ensureShownTable, getsReview, levelUpComing } from '@/lib/learn-card-writer';
 import type { Level } from '@/lib/onboarding';
 import type { CharacterSheet, Turn } from '@/lib/types';
@@ -217,16 +215,22 @@ export function linesToCorrect(w: WrittenSummary, count: number): { line: number
 // --- When it's written, and keeping it ----------------------------------------------------------------------------
 
 /**
- * Whether to start (again) on this turn: the turn before the wind-down, the wind-down, the goodbye, or any reply that
- * ends the visit. `before` is the character's lines before this reply (lib/dialogue/ending.ts counts the same way)
+ * The review covers the learner's first this-many lines (Josh, 2026-12-01: "reviewing 10 cards is a lot for the
+ * learner - you don't need more than 6-7 to have a lot"; "id also not worry about corrections after a certain turn")
  */
-export function reviewMoment(before: number, done: boolean): boolean {
-  return done || before >= ENDING_AT.intermediate.windDown - 1;
+export const REVIEW_LINES = 7;
+
+/**
+ * Whether to start on this turn, once a visit: when the learner's REVIEW_LINES-th line has come in, or on a reply that
+ * ends a shorter visit. Written then, it's ready long before the goodbye, so the sheet comes up at once, as the
+ * Beginner card's does (no wait: Josh, 2026-12-01, "match beginner level ux - perception")
+ */
+export function reviewMoment(learnerLinesSoFar: number, done: boolean): boolean {
+  return learnerLinesSoFar === REVIEW_LINES || (done && learnerLinesSoFar < REVIEW_LINES);
 }
 
 type Written = { summary: WrittenSummary; card: ReviewCard; scene: Scene };
-/** `earlier`: the start this one replaced, used when this one isn't ready in time */
-type Entry = { learnerId: string; lines: number; at: number; written: Promise<Written | null>; earlier?: Promise<Written | null>; corrections?: Promise<Corrections> };
+type Entry = { learnerId: string; at: number; written: Promise<Written | null>; corrections?: Promise<Corrections> };
 const pending = new Map<string, Entry>();
 const KEEP_MS = 30 * 60 * 1000;
 
@@ -235,9 +239,8 @@ function logOutcome(conversationId: string, outcome: string, extra: Record<strin
 }
 
 /**
- * Starts the summary for this visit as it now stands, when it's one of the moments (reviewMoment), for a learner at
- * Intermediate or Advanced (Beginners are let go once their level is read). A later start with more learner lines replaces it. `transcript` ends on this reply.
- * Returns whether it started.
+ * Starts the summary for this visit, once, at its moment (reviewMoment), for a learner at Intermediate or Advanced
+ * (Beginners are let go once their level is read). `transcript` ends on this reply. Returns whether it started.
  */
 export function startReview(p: {
   conversationId: string;
@@ -248,12 +251,9 @@ export function startReview(p: {
   done: boolean;
   onError: (err: unknown) => void;
 }): boolean {
-  if (!existsSync(join(process.cwd(), 'content', pack.id, 'prompts', 'learn-review.md'))) return false;
-  const before = p.transcript.filter((t) => t.who === 'npc').length - 1;
-  if (!reviewMoment(before, p.done)) return false;
+  if (pending.has(p.conversationId) || !existsSync(join(process.cwd(), 'content', pack.id, 'prompts', 'learn-review.md'))) return false;
   const lines = learnerLines(p.transcript).length;
-  const had = pending.get(p.conversationId);
-  if (had && had.lines >= lines) return false;
+  if (!reviewMoment(lines, p.done)) return false;
   const now = Date.now();
   for (const [k, v] of pending) if (now - v.at > KEEP_MS) pending.delete(k);
   const scene: Scene = { character: p.character, cityName: cities.find((c) => c.id === p.cityId)?.name ?? p.cityId, level: null, transcript: p.transcript };
@@ -262,7 +262,7 @@ export function startReview(p: {
     scene.level = r.rows[0]?.level ?? null;
     // Beginners get the learn card (lib/learn-card-writer.ts): no review for them
     if (!getsReview(scene.level)) {
-      if (pending.get(p.conversationId)?.at === now) pending.delete(p.conversationId);
+      pending.delete(p.conversationId);
       return null;
     }
     if (await levelUpComing(p.learnerId, scene.level)) {
@@ -277,7 +277,7 @@ export function startReview(p: {
     p.onError(err);
     return null;
   });
-  pending.set(p.conversationId, { learnerId: p.learnerId, lines, at: now, written, ...(had && had.learnerId === p.learnerId ? { earlier: had.written } : {}) });
+  pending.set(p.conversationId, { learnerId: p.learnerId, at: now, written });
   return true;
 }
 
@@ -286,25 +286,13 @@ export function reviewStarted(conversationId: string, learnerId: string): boolea
   return pending.get(conversationId)?.learnerId === learnerId;
 }
 
-/** How long the app's ask at the goodbye waits for a summary still being written (it's started during the goodbye) */
-export const WAIT_MS = 6000;
-
-/** The summary for this visit, waiting up to WAIT_MS for one being written; logged as shown. Null when there's none, or it isn't this learner's */
-export async function readyReview(conversationId: string, learnerId: string, waitMs = WAIT_MS): Promise<ReviewCard | null> {
+/** The summary for this visit if it's ready now (never waits, as the learn card), logged as shown; null otherwise, or when it isn't this learner's */
+export async function readyReview(conversationId: string, learnerId: string): Promise<ReviewCard | null> {
   const found = pending.get(conversationId);
   if (!found || found.learnerId !== learnerId) return null;
-  const timeout = new Promise<undefined>((r) => setTimeout(() => r(undefined), waitMs));
-  let out = await Promise.race([found.written, timeout]);
-  // Not ready in time: the summary started a turn earlier, if it's done (it lacks only the last lines)
-  if (out === undefined && found.earlier) {
-    out = await Promise.race([found.earlier, Promise.resolve(undefined)]);
-    if (out) {
-      found.written = found.earlier;
-      logOutcome(conversationId, 'earlier');
-    }
-  }
+  const out = await Promise.race([found.written, Promise.resolve(undefined)]);
   if (!out) {
-    if (out === undefined) logOutcome(conversationId, 'not-ready');
+    logOutcome(conversationId, out === undefined ? 'not-ready' : 'none');
     return null;
   }
   await ensureShownTable();

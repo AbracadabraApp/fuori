@@ -2,9 +2,8 @@
 // quotes checked against the learner's own line, fixes grouped under the summary's problems, and when it starts.
 // No Claude calls.
 //   npm run test:learn-review
-import { groupFixes, keepFix, linesToCorrect, questionBefore, redline, reviewMoment, summaryCard, type WrittenSummary } from '@/lib/learn-review';
+import { groupFixes, keepFix, linesToCorrect, questionBefore, redline, REVIEW_LINES, reviewMoment, summaryCard, type WrittenSummary } from '@/lib/learn-review';
 import { getsReview } from '@/lib/learn-card-writer';
-import { ENDING_AT } from '@/lib/dialogue/ending';
 import type { Turn } from '@/lib/types';
 
 const failures: string[] = [];
@@ -67,10 +66,11 @@ eq('groups', grouped.groups.map((g) => [g.problem, g.fixes.map((f) => f.question
 
 // Who and when
 if (getsReview('beginner') || getsReview(null) || !getsReview('intermediate') || !getsReview('advanced')) failures.push('getsReview: Intermediate and Advanced only');
-eq('not before the end', reviewMoment(ENDING_AT.intermediate.windDown - 2, false), false);
-eq('the turn before the wind-down', reviewMoment(ENDING_AT.intermediate.windDown - 1, false), true);
-eq('the goodbye', reviewMoment(ENDING_AT.intermediate.close, false), true);
-eq('a reply that ends the visit early', reviewMoment(2, true), true);
+eq('before the line', reviewMoment(REVIEW_LINES - 1, false), false);
+eq('the line', reviewMoment(REVIEW_LINES, false), true);
+eq('not again after it', reviewMoment(REVIEW_LINES + 2, false), false);
+eq('a short visit ending', reviewMoment(3, true), true);
+eq('a long visit ending: already started', reviewMoment(REVIEW_LINES + 3, true), false);
 
 if (failures.length) {
   console.error(failures.join('\n'));

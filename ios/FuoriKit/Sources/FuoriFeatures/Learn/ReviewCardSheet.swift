@@ -40,9 +40,11 @@ struct ReviewCardSheet: View {
             VStack(alignment: .leading, spacing: 0) {
                 header
                 VStack(alignment: .leading, spacing: 0) {
-                    label("What worked", color: Tokens.Colors.reviewBlue)
-                    ForEach(Array((card.worked ?? []).enumerated()), id: \.offset) { _, w in
-                        item(mark: "checkmark", color: Tokens.Colors.reviewBlue) { workedText(w) }
+                    if let worked = card.worked, !worked.isEmpty {
+                        label("What worked", color: Tokens.Colors.reviewBlue)
+                        ForEach(Array(worked.enumerated()), id: \.offset) { _, w in
+                            item(mark: "checkmark", color: Tokens.Colors.reviewBlue) { workedText(w) }
+                        }
                     }
                     if let work = card.work, !work.isEmpty {
                         label("To work on", color: Tokens.Colors.reviewRed).padding(.top, 14)

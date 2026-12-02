@@ -3,9 +3,9 @@
 version: 2026-12-01b
 
 The review card on the sheet after a visit's goodbye, for learners at Intermediate and Advanced (Beginners get
-learn-card.md's card; docs/learn.md → Magda's review leaves the lesson). lib/learn-review.ts calls the Summary on the
-wind-down turn and again on the goodbye turn, so the newest has every learner line; the Corrections only when the
-learner taps Show corrections (Josh, 2026-12-01: "the corrections could wait for the click. most people will never
+learn-card.md's card; docs/learn.md → Magda's review leaves the lesson). lib/learn-review.ts calls the Summary once the
+learner's 7th line is in, on the visit so far (Josh, 2026-12-01: "you don't need more than 6-7 to have a lot"); the
+Corrections only when the learner taps Show corrections (Josh, 2026-12-01: "the corrections could wait for the click. most people will never
 click"). Code quotes the learner's lines by number, draws the redline from the corrected line, finds the character's
 question and drops a "fix" that rewrites most of a line. The changelog is in changelog/learn-review.md.
 
