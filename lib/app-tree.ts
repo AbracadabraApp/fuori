@@ -294,13 +294,19 @@ const block = (file: string, name: string) => { try { return readPromptFile(file
 
 /** The system prompt for one visit: the file's, with the level's lengths, and the place's line where it has one (a
  *  church for clergy and sacristans, `parish` in the city file; an Italian bar). Files without them are unchanged */
-export function systemFor(file: string, step: number, character: CharacterSheet): string {
+// Tree 4's opening is written before the learner says anything, so the live-conversation rules (dialogue.md: speech-to-
+// text, selling, the goodbye) go only to its rewrites (an outside review, 2026-12-01; Josh: "Call it tree4")
+const OPENING_WITHOUT_LIVE_RULES = new Set(['app-tree-4.md', 'app-tree-5.md', 'app-tree-4b.md', 'app-tree-5b.md']);
+
+export function systemFor(file: string, step: number, character: CharacterSheet, rewrite = false): string {
   const f = readPromptFile(file);
   const rest = step <= 2 ? 1 : step <= 4 ? 2 : 3;
-  const system = fill(f.block('System'), { country: language.card.country, language: language.name, after: COUNT[rest], first: COUNT[rest + 1] });
+  // Tree 5's wording counts sentences as numbers too: the first turn, a later turn, and a reply plus the next turn
+  const system = fill(f.block('System'), { country: language.card.country, language: language.name, after: COUNT[rest], first: COUNT[rest + 1], firstTotal: String(rest + 2), turnTotal: String(rest + 1), total: String(rest + 2) });
   const kind = cities.flatMap((c) => c.places).find((p) => p.id === character.placeId)?.kind ?? '';
   const place = character.parish ? block(file, 'Place: church') : kind === 'bar' ? block(file, 'Place: bar') : '';
-  return withDialogueRules([system, place].filter(Boolean).join('\n\n'));
+  const prompt = [system, place].filter(Boolean).join('\n\n');
+  return OPENING_WITHOUT_LIVE_RULES.has(file) && !rewrite ? prompt : withDialogueRules(prompt);
 }
 
 export function appTreeVersion(step: number, file = 'app-tree.md'): string {
@@ -492,7 +498,7 @@ export async function treeTurn(p: {
   const cont = fill(readPromptFile(file).block('Continue'), { said, left: String(left), language: language.name });
   const next: Visit = { turns: visit?.turns.slice(0, k) ?? [], wait: async () => undefined };
   keep(key, next);
-  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true, p.onSay && ((ss) => p.onSay!(braced(ss))), left, file, undefined, systemFor(file, p.step, p.character));
+  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true, p.onSay && ((ss) => p.onSay!(braced(ss))), left, file, undefined, systemFor(file, p.step, p.character, true));
   writing.catch(() => undefined);
   const t = await next.wait(k);
   if (!t) { await writing; throw new Error('The rewrite ended before its first turn'); }

@@ -1,0 +1,941 @@
+{
+ "t3": [
+  {
+   "who": "Don Paolo Severi",
+   "level": 1,
+   "taught": [
+    "Don Paolo is a parish priest (parroco)",
+    "Santa Maria in Trastevere is a basilica in Rome",
+    "Mass is held in the church, e.g. at ten o'clock",
+    "The basilica has a very old golden mosaic above the altar",
+    "Parishes hold weddings",
+    "The groom waits in front of the altar for the bride",
+    "Baptisms of children are held on Sundays",
+    "In baptism the priest pours holy water on the child's head",
+    "Children attend catechism on Saturdays",
+    "Children make their first communion",
+    "White dresses are worn for first communion",
+    "In July there is a procession through the streets of Trastevere",
+    "A statue of the Madonna is carried in the procession",
+    "Men carry the heavy statue of the Madonna",
+    "The parish has a choir that sings after Mass"
+   ]
+  },
+  {
+   "who": "Sandro Pieri",
+   "level": 1,
+   "taught": [
+    "Italian bars (cafés) serve as neighborhood gathering places, and Sandro's bar is in Monti, a district of Rome",
+    "Croissants (cornetti) are a typical breakfast pastry, often delivered fresh from a nearby bakery",
+    "Regulars arrive early in the morning, around seven, for breakfast at the bar",
+    "Coffee is traditionally drunk quickly while standing at the counter",
+    "Many customers read the newspaper at the bar every day",
+    "Football is the constant topic of conversation in bars, and everyone supports a team",
+    "Bars are busy at lunchtime and serve sandwiches (panini), with ham being a favorite filling",
+    "Afternoons in bars are calmer, with only a few regulars",
+    "A macchiato is espresso with a drop of milk, and some people always order the same drink",
+    "The aperitivo is an early-evening ritual around seven o'clock, with drinks and snacks at the bar",
+    "Italian words: bar, caffè, cornetto, panino, tè, aperitivo, macchiato, calcio"
+   ]
+  },
+  {
+   "who": "Tommaso Ricci",
+   "level": 1,
+   "taught": [
+    "Piazza Navona in Rome is a famous square with a fountain",
+    "The Fountain of the Four Rivers is a famous fountain in Rome",
+    "Street painters paint Roman squares and landmarks",
+    "Pizza is a popular lunch food in Italy",
+    "Italian squares are quiet in the morning and crowded at noon",
+    "Rome has golden afternoon light"
+   ]
+  },
+  {
+   "who": "Carmela Gentile",
+   "level": 1,
+   "taught": [
+    "Piccianello is a place in Italy where Carmela has her market stall",
+    "Italian open-air markets sell fresh fruit and vegetables",
+    "Market vendors buy vegetables from local farmers",
+    "Markets open early in the morning, around seven",
+    "Apples are sold by the kilo, for example two euros a kilo",
+    "The market is busiest around noon",
+    "Customers at the market include both ladies and men",
+    "The Italian currency is the euro",
+    "Bread is a common item bought at the market"
+   ]
+  },
+  {
+   "who": "Maestro Gennaro Capuano",
+   "level": 1,
+   "taught": [
+    "Via San Gregorio Armeno in Naples is famous for its nativity-scene workshops",
+    "Nativity-scene craftsmen (presepe makers) make shepherd figurines",
+    "The shepherd is the heart of the nativity scene",
+    "Figures are made from clay, then hand-finished and painted",
+    "The nativity scene (presepe) is a great tradition in Naples",
+    "Mary and Joseph are in the stable with the baby Jesus",
+    "Neapolitan nativity scenes also include figurines of famous people, such as footballers",
+    "Footballers are especially loved in Naples",
+    "In December the street is full of people buying figures"
+   ]
+  },
+  {
+   "who": "Nadia Haddad",
+   "level": 4,
+   "taught": [
+    "Italians often have breakfast of coffee and a croissant standing at the bar counter",
+    "Croissants (cornetti) are delivered fresh each morning from a nearby bakery",
+    "Neighbourhood bars have regulars who come at the same time every day",
+    "Many Italians read the newspaper at the bar and discuss the Sunday football match",
+    "Football loyalty to the local city team is a common topic of conversation",
+    "Many Italian bars are family businesses run by the same family for decades",
+    "A good espresso is recognised by its dark, thick crema",
+    "Mid-morning, neighbourhood women stop at the bar for a quick coffee and a chat",
+    "Bar chatter often covers local gossip such as weddings and new babies",
+    "Office workers take a break around noon at the bar for a sandwich, a roll and another coffee",
+    "Italians usually drink coffee standing at the counter because it is quick and cheap",
+    "Around six in the evening comes the aperitivo, often with a spritz",
+    "Aperitivo is served with snacks such as crisps, olives and little pizzas"
+   ]
+  },
+  {
+   "who": "Nino Ferretti",
+   "level": 4,
+   "taught": [
+    "Garbatella is a Rome neighbourhood with low houses and courtyards",
+    "Carbonara is made with eggs, guanciale and pecorino",
+    "Authentic carbonara contains no cream",
+    "Guanciale (cured pork cheek) is cut into strips and browned slowly",
+    "Spaghetti is a classic pasta for carbonara, though rigatoni is also used",
+    "Sunday lunch is sacred in Rome: families gather and stay at the table for hours",
+    "Broth-based dishes and baked pasta are popular first courses, especially in winter",
+    "Roman-style tripe is a traditional Roman dish",
+    "Abbacchio is young lamb, roasted in the oven with potatoes and rosemary",
+    "Abbacchio is a staple of Roman tables at Easter",
+    "Side dishes such as artichokes accompany the second course",
+    "Artichokes in Rome are prepared alla romana or alla giudia",
+    "Carciofi alla giudia are fried whole and crispy, opening like a golden flower",
+    "A meal traditionally ends with coffee",
+    "Romans drink coffee standing at the bar counter in a couple of minutes",
+    "Italian meals are structured as first course, second course and side dish"
+   ]
+  },
+  {
+   "who": "Serena Lupi",
+   "level": 4,
+   "taught": [
+    "The Colosseum in Rome was originally called the Flavian Amphitheatre, because the Flavian family built it",
+    "Gladiators fought in the Colosseum in front of about fifty thousand people",
+    "Under the Colosseum's arena there were tunnels and wooden lifts used to bring animals up",
+    "Dozens of men turned big wooden winches to lift the animal cages",
+    "Monti is a neighbourhood in Rome, close to the Colosseum",
+    "Romans like to have coffee at a small bar counter and chat with everyone",
+    "Cappuccino is drunk only in the morning in Italy, never after lunch",
+    "Under almost every building in Rome there is something ancient",
+    "Building a metro line in Rome is difficult because digging uncovers ancient remains and work stops for archaeologists",
+    "A Roman barracks was found during metro work",
+    "Monti market is a place to find old books and objects",
+    "Trattorias in Rome's old narrow streets serve typical Roman dishes",
+    "Real carbonara never has cream",
+    "The Roman Forum, near the Colosseum, contains the Via Sacra, a street more than two thousand years old",
+    "Victorious Roman generals walked the Via Sacra in triumph while crowds shouted around them"
+   ]
+  },
+  {
+   "who": "Nonna Rina Fabbri",
+   "level": 4,
+   "taught": [
+    "Bologna's University Quarter has many students who buy fresh pasta",
+    "Tortellini are filled with meat and cheese: pork, prosciutto, mortadella and parmigiano",
+    "Fresh pasta sheet (sfoglia) is made with only flour and eggs, no water",
+    "Bolognese grandmothers measure the eggs by eye, not with a scale",
+    "The dough is rolled out by hand with a long wooden rolling pin",
+    "The pasta sheet is cut into small squares, filled, and closed",
+    "Tortellini are folded into a triangle and wrapped around the finger, giving the navel shape",
+    "In Bologna tortellini are eaten in broth, especially at Christmas",
+    "The broth is made with beef and capon and cooks for hours",
+    "Ragù is served with tagliatelle, never with spaghetti",
+    "Tagliatelle with ragù is the most famous dish of Bologna",
+    "Tagliatelle are cut in strips eight millimetres wide",
+    "Real Bolognese ragù cooks slowly for many hours",
+    "Pasta makers often work visibly at shop windows, and a nonna may affectionately call students \"my kids\""
+   ]
+  },
+  {
+   "who": "Andrea Tramontin",
+   "level": 4,
+   "taught": [
+    "The San Trovaso boatyard (squero) in Venice builds and repairs gondolas",
+    "Gondola-building is a trade passed down from father to son",
+    "A gondola is made of about 300 pieces of wood",
+    "Gondolas use eight different woods, including oak, walnut, cherry and larch",
+    "Planks are shaped by hand and bent over fire",
+    "A gondola is asymmetrical, with the right side wider than the left",
+    "The gondolier stands at the stern and rows almost straight",
+    "The forcola is the hand-carved walnut oarlock where the gondolier rests the oar",
+    "Each forcola is made to measure for the individual gondolier",
+    "The remèr is the craftsman who makes oars and forcole in his own workshop",
+    "A new gondola takes months of work and many different craftsmen",
+    "Gondolas are painted black with many coats of paint",
+    "Gondolas are black because of a law imposed by the Venetian Republic in the 1600s against luxury",
+    "San Trovaso is one of the last remaining gondola boatyards in Venice"
+   ]
+  }
+ ],
+ "t4": [
+  {
+   "who": "Don Paolo Severi",
+   "level": 1,
+   "taught": [
+    "Parish priests are addressed as \"Don\" (e.g., Don Paolo)",
+    "Families with children fill the church for Sunday Mass",
+    "Church choirs sing with the organ at Sunday Mass",
+    "Children attend catechism classes before first communion",
+    "First communion is celebrated in May, with children dressed all in white",
+    "Weddings are held in the parish church, and the bride's mother often brings the flowers",
+    "The feast of Santa Maria is celebrated in July",
+    "Strong men of the neighbourhood carry the saint's statue in the procession with pride",
+    "After Mass the faithful gather and chat in the village square",
+    "People go to the nearby bar after Mass for a drink"
+   ]
+  },
+  {
+   "who": "Sandro Pieri",
+   "level": 1,
+   "taught": [
+    "Italian bars open very early in the morning, around six",
+    "Workers are the first customers, arriving in a hurry around half past six",
+    "Croissants (cornetti) arrive warm from the local bakery each morning",
+    "People drink coffee standing at the counter, quickly, in about two minutes",
+    "Elderly regulars like Mr. Rossi visit the neighborhood bar every day",
+    "Customers read the newspaper at the bar and talk about football",
+    "On Sundays people talk about the football match",
+    "Rome fans support Roma, whose colors are yellow and red",
+    "In the evening the bar becomes a place for aperitivo",
+    "Aperitivo is an Italian evening custom of drinks with snacks",
+    "Italian words: bar, croissant, caffè, aperitivo"
+   ]
+  },
+  {
+   "who": "Tommaso Ricci",
+   "level": 1,
+   "taught": [
+    "Piazza Navona is a famous square in Rome",
+    "Piazza Navona has three big fountains",
+    "The Fountain of the Four Rivers is in the center of Piazza Navona and is the most famous and beautiful",
+    "Street painters work in Roman squares, painting the square and passersby",
+    "Romans have a coffee ritual every day, often with a sandwich at noon",
+    "The Roman sky is known for its blue color",
+    "The square is full of lights and music in the evening",
+    "Italian greeting: Nice to meet you (Piacere)"
+   ]
+  },
+  {
+   "who": "Carmela Gentile",
+   "level": 1,
+   "taught": [
+    "Italian open-air markets sell fresh local fruit and vegetables",
+    "Markets are held on Saturday mornings",
+    "Vendors and shoppers arrive early, around seven o'clock",
+    "The phrase for asking a price is \"how much does it cost?\"",
+    "Tomatoes cost about two euros a kilo",
+    "Produce is sold by the kilo",
+    "Families buy lots of tomatoes in summer to make sauce",
+    "Tomato sauce is made for pasta",
+    "Fresh basil is an essential ingredient in tomato sauce",
+    "Market vendors close their stalls around noon and go home for lunch",
+    "Italy uses the euro as its currency"
+   ]
+  },
+  {
+   "who": "Maestro Gennaro Capuano",
+   "level": 1,
+   "taught": [
+    "Naples is famous for its handmade nativity scenes (presepi)",
+    "San Gregorio Armeno is the street in Naples known for nativity scene workshops",
+    "Nativity figures are made by hand from terracotta",
+    "The nativity scene is an old tradition in Naples",
+    "The Madonna with the Baby in her arms is the central figure of the nativity scene",
+    "Neapolitan nativity scenes include everyday characters like the pizza maker and the fishmonger, making them look like a real market",
+    "Craftsmen make figures of famous contemporary people each year",
+    "Maradona is revered in Naples, almost like a saint",
+    "Neapolitans enjoy a good Neapolitan coffee after work"
+   ]
+  },
+  {
+   "who": "Nadia Haddad",
+   "level": 4,
+   "taught": [
+    "Italian bars (caffè) are small neighbourhood places with regular customers",
+    "Baristas serve coffee at the counter, where Italians often drink it standing up",
+    "Reading the daily paper at the bar in the morning is a common habit",
+    "Cappuccino with a sweet pastry is a typical breakfast",
+    "The cornetto is the Italian breakfast pastry, similar to a croissant, delivered warm from the local bakery",
+    "Bakeries deliver fresh pastries early in the morning to bars",
+    "Football fans gather in bars to watch matches on TV, often shouting loudly",
+    "Saturday is a match day when bars fill with football fans",
+    "The aperitivo is the early-evening ritual around six o'clock, often served with olives and chips",
+    "The spritz is the most requested aperitivo drink, especially in hot weather",
+    "Bars close with a metal roll-down shutter",
+    "Scooters are a typical sound of Italian streets"
+   ]
+  },
+  {
+   "who": "Serena Lupi",
+   "level": 4,
+   "taught": [
+    "The Colosseum in Rome has the hypogeum underneath the arena, a maze of tunnels, corridors and lifts",
+    "Monti is a historic neighborhood in the heart of Rome near the Colosseum",
+    "Monti was once a working-class district of craftsmen and workshops",
+    "Monti today has vintage shops and many places for an aperitivo",
+    "Piazza della Madonna dei Monti fills with young people in the evening, drinks in hand",
+    "A typical Roman breakfast is taken standing at the bar counter, quickly, often a cappuccino and a pastry",
+    "Ancient Romans ate bread, olives and cheese, and drank lots of watered-down wine",
+    "Italian idiom: 'hungry like wolves' means famished (and Lupi means wolves)",
+    "Roman carbonara is made with guanciale, eggs and pecorino, with no cream",
+    "Rome has hidden ancient excavations under buildings and streets, and metro construction often uncovers ancient walls and statues",
+    "Archaeologists in Rome dig, clean and study ancient pottery to understand how people lived"
+   ]
+  },
+  {
+   "who": "Nonna Rina Fabbri",
+   "level": 4,
+   "taught": [
+    "Bologna is famous for tortellini",
+    "Traditional fresh pasta dough is made from just eggs and flour (about ten eggs per kilo of flour)",
+    "Pasta dough is rolled out by hand with a long rolling pin (mattarello), often passed down through generations",
+    "Tortellini filling traditionally contains prosciutto, mortadella and Parmesan",
+    "Tortellini are folded around the finger and pinched closed",
+    "Tortellini in broth is a cheap, warming, popular dish",
+    "Traditionally tortellini are eaten at Christmas in capon broth, never with cream",
+    "Families gather to fold tortellini together before Christmas",
+    "Family recipes, such as tortellini filling, are kept secret",
+    "Fresh pasta shops are popular with university students in Italian university districts"
+   ]
+  },
+  {
+   "who": "Andrea Tramontin",
+   "level": 4,
+   "taught": [
+    "Gondolas are built and repaired at the San Trovaso boatyard (squero) in Dorsoduro, Venice",
+    "A gondola is made of more than 270 pieces of wood from eight different kinds, including oak, walnut, cherry and larch",
+    "A gondola's shape is asymmetrical, with the left side wider to balance the gondolier's weight and the oar's push",
+    "A gondola is about eleven meters long and weighs about 600 kilos",
+    "Building a new gondola takes almost two months",
+    "All gondolas are black because a law since the 1600s forbade flashy colors to limit luxury",
+    "The San Trovaso boatyard dates from the 1600s",
+    "The boatyard's wooden houses with balconies recall mountain houses",
+    "Larch and fir for gondolas come from the Cadore mountains",
+    "The gondola-building trade is learned young, beside a master, over many years",
+    "Gondola builders use hand tools, above all the plane and the adze",
+    "Few boatyards remain in Venice and young people choose other trades",
+    "Only about ten new gondolas are built each year"
+   ]
+  }
+ ],
+ "t5": [
+  {
+   "who": "Don Paolo Severi",
+   "level": 1,
+   "taught": [
+    "Trastevere is a neighborhood in Rome with a traditional parish church",
+    "Sunday Mass is held at ten o'clock in the parish church",
+    "Many weddings take place in churches on Saturdays",
+    "Churches often have old golden mosaics above the altar",
+    "Children attend catechism classes at the parish, here on Thursdays",
+    "Parish choirs sing at Sunday Mass",
+    "In July Trastevere celebrates the feast of Our Lady with a procession (Festa de Noantri)",
+    "The whole neighborhood comes out into the street for the feast",
+    "After Mass neighbors gather outside the church to chat",
+    "Don is the title used for a priest, as in Don Paolo",
+    "Parish priest is called parroco in Italian",
+    "Messa means Mass, and catechismo means catechism"
+   ]
+  },
+  {
+   "who": "Sandro Pieri",
+   "level": 1,
+   "taught": [
+    "Italian bars (cafés) in neighborhoods like Monti in Rome are often run by a local barista",
+    "Croissants (cornetti) are delivered fresh each morning from a nearby bakery",
+    "Mornings in an Italian bar are quick: people drink coffee standing at the counter and leave",
+    "Many Italians drink coffee standing at the bar counter",
+    "Regular customers come at the same time every day and have the same coffee order",
+    "Many Italians drink coffee without sugar",
+    "Monti is a lively Roman neighborhood with a street full of shops",
+    "Italian streets are lively even in the morning",
+    "In the afternoon, men often read the newspaper at the bar and talk about football",
+    "Football is a major topic of conversation in Italian bars",
+    "Many locals in Rome support the football team Roma",
+    "Aperitivo, a pre-dinner drink with friends, takes place toward evening",
+    "Aperitivo is a social custom shared with friends"
+   ]
+  },
+  {
+   "who": "Tommaso Ricci",
+   "level": 1,
+   "taught": [
+    "Piazza Navona is a famous square in Rome where artists paint",
+    "Piazza Navona has a big fountain, popular with painters",
+    "Painters work in the square early in the morning, when it is quiet",
+    "Italians often have a coffee and a croissant for breakfast at a bar",
+    "Italians often go to a bar on the corner for coffee",
+    "In Rome, coffee is small and strong",
+    "Yellow buildings are typical of Roman architecture",
+    "Many tourists visit Rome's squares and look at the paintings",
+    "Piazza Navona is crowded with people",
+    "Italians eat pizza with friends in the evening"
+   ]
+  },
+  {
+   "who": "Carmela Gentile",
+   "level": 1,
+   "taught": [
+    "Italian markets sell fresh fruit and vegetables from local vendors",
+    "Piano peaches are known for being sweet and juicy",
+    "Vendors arrive early and set up crates of fruit before the market opens",
+    "Markets open early in the morning (around seven)",
+    "Produce is often sourced from the nearby countryside",
+    "Customers commonly ask for a small discount when haggling",
+    "Fruit is sold by the kilo",
+    "Prices are in euros",
+    "The smell of warm bread fills the market at noon",
+    "Bread and cheese make a simple, typical lunch",
+    "Italians value eating well with simple, inexpensive food",
+    "Small local markets like Piccianello's are cheerful community places"
+   ]
+  },
+  {
+   "who": "Maestro Gennaro Capuano",
+   "level": 1,
+   "taught": [
+    "Naples is a city in Italy where Maestro Gennaro has his workshop",
+    "Via San Gregorio Armeno is a street in Naples where everyone makes nativity scenes",
+    "Nativity scenes (presepi) are a Christmas tradition in Naples",
+    "Nativity figurines such as shepherds and little houses are made of clay by hand",
+    "Handmade craftsmanship is valued; artisans can work for fifty years",
+    "The street is crowded with people at Christmas",
+    "Coffee is a part of daily life in Naples, enjoyed at a nearby café",
+    "Italian word: pastore (shepherd)",
+    "Italian word: casetta (little house)",
+    "Italian word: artigiano (artisan)"
+   ]
+  },
+  {
+   "who": "Nadia Haddad",
+   "level": 4,
+   "taught": [
+    "Neighborhood bars (like Caffè San Carlo) are busy in the morning, especially between eight and nine",
+    "Italians usually have just a coffee for breakfast",
+    "Customers drink coffee standing at the counter and then rush off",
+    "Regular customers are known by the barista, who makes their coffee without being asked",
+    "Bars are often family-run businesses",
+    "Many people read the newspaper and comment on the news at the bar",
+    "Local bakeries deliver fresh warm croissants to bars every morning",
+    "Jam-filled croissants are popular with customers",
+    "Football is a major topic of conversation, especially on Saturdays, with fans arguing in front of the TV",
+    "Students come to bars in the afternoon to study with books and laptops and stay for hours over a single coffee",
+    "Bars are social places where customers chat and baristas listen"
+   ]
+  },
+  {
+   "who": "Nino Ferretti",
+   "level": 4,
+   "taught": [
+    "Garbatella is a real neighborhood in Rome, known for its red-toned old buildings and tight-knit community",
+    "Amatriciana is a Roman pasta dish with tomato sauce and guanciale (cured pork cheek)",
+    "Guanciale is the traditional cured pork cheek used in amatriciana",
+    "Roman-style artichokes (carciofi alla romana) are a typical Roman dish, cleaned and prepared fresh",
+    "Taverns (osterie) are neighborhood places where locals gather, eat, and stay together",
+    "Many Italian taverns close on Sunday and serve mostly local regulars",
+    "Friends often gather at a tavern to play cards in the evening",
+    "The Castelli Romani area south of Rome produces wine for local taverns",
+    "House wine is often served from the tap or from large demijohns",
+    "A house red is the typical pairing for amatriciana",
+    "Ricotta tart is a traditional Roman dessert",
+    "Taverns often offer a small house dessert after the first course (primo)",
+    "Italian meals are structured in courses, starting with a first course (primo)",
+    "Italian dinner service in taverns gets busy around eight in the evening"
+   ]
+  },
+  {
+   "who": "Andrea Tramontin",
+   "level": 4,
+   "taught": [
+    "San Trovaso is a historic gondola boatyard (squero) in Venice that has built and repaired gondolas for over four centuries",
+    "A gondola is built from eight different kinds of wood, including oak, walnut, larch and cherry",
+    "Walnut is used for the finest pieces of a gondola",
+    "Gondolas are deliberately asymmetrical so the gondolier, standing on the right, can go straight with a single oar",
+    "Gondola builders shape the boat by eye and hand, without drawings, a skill learned over many years",
+    "A new gondola takes about four hundred hours of work",
+    "Gondola building requires patience and should not be hurried",
+    "Boatyards in Venice sit on canals, with neighbors passing by boat",
+    "The canal water laps softly against the stones of the boatyard",
+    "Cicchetto is a Venetian snack, eaten with a small glass of white wine",
+    "Workers traditionally have a cicchetto and white wine at midday by the canal",
+    "Italian words: gondola, cicchetto, gondoliere (gondolier)"
+   ]
+  }
+ ],
+ "t4b": [
+  {
+   "who": "Don Paolo Severi",
+   "level": 1,
+   "taught": [
+    "Churches often have old gold mosaics above the altar",
+    "Sunday Mass: the main Mass is at eleven",
+    "Church choirs are often made up mostly of the neighbourhood's grandparents",
+    "Weddings are commonly held on Saturdays",
+    "Wedding guests throw rice at the bride and groom",
+    "Babies are baptised, with blessed water poured on the head",
+    "In July there is a feast day for the Madonna"
+   ]
+  },
+  {
+   "who": "Sandro Pieri",
+   "level": 1,
+   "taught": [
+    "Italian bars serve warm croissants (cornetti) delivered fresh each morning from a nearby bakery",
+    "Italians often go to a neighborhood bar for a quick morning coffee at the counter",
+    "Many Italians read the newspaper at the bar, often starting with the sports pages",
+    "Football is a major topic of conversation in Italy, with Roma and Lazio as Rome's rival teams",
+    "On Monday mornings people loudly discuss Sunday's football matches",
+    "Aperitivo is an early-evening tradition around six o'clock, where a drink comes with snacks",
+    "Aperitivo snacks include chips, olives and little pizzas",
+    "Monti is a neighborhood in Rome",
+    "Many Italian bars are family-run businesses passed down through generations"
+   ]
+  },
+  {
+   "who": "Tommaso Ricci",
+   "level": 1,
+   "taught": [
+    "Piazza Navona is a famous square in Rome where street painters work",
+    "The Fountain of the Four Rivers is in Piazza Navona",
+    "Street painters paint the square and its fountain for tourists",
+    "Romans typically have coffee standing at the café counter",
+    "Italians often have a quick breakfast at a café in the morning",
+    "Italian words: street painter (pittore di strada), easel (cavalletto), breakfast (colazione), coffee (caffè)"
+   ]
+  },
+  {
+   "who": "Carmela Gentile",
+   "level": 1,
+   "taught": [
+    "Italian markets sell fresh seasonal produce such as tomatoes, peppers and peaches",
+    "Produce at markets is commonly sold and priced by the kilo",
+    "Italians eat seasonal fruit, with peaches being a summer fruit",
+    "Bread is often bought fresh in the morning from the local baker",
+    "Bread and cheese make a simple, traditional meal",
+    "Markets open early in the morning, around seven, and close around one in the afternoon",
+    "After the market closes, people go home to eat the midday meal",
+    "Piano is a place where locals shop at the market and eat seasonal food"
+   ]
+  },
+  {
+   "who": "Maestro Gennaro Capuano",
+   "level": 1,
+   "taught": [
+    "Naples makes nativity scenes (presepe) all year round",
+    "Via San Gregorio Armeno in Naples is a street full of nativity scene artisans",
+    "The baby Jesus is placed in the nativity scene only on 24 December",
+    "Neapolitan nativity scenes show everyday Naples life: the pizza maker, the fisherman, the washerwoman, not only the Three Kings",
+    "The sea is very important to Naples",
+    "Artisans make terracotta figures of modern celebrities such as footballers and singers",
+    "Maradona is almost a saint in Naples",
+    "Nativity figures are made from clay and painted with a brush",
+    "Italian artisans take an afternoon break at a nearby bar for an excellent coffee"
+   ]
+  },
+  {
+   "who": "Nadia Haddad",
+   "level": 4,
+   "taught": [
+    "Italian bars (like Caffè San Carlo) are social hubs, often on a town's central square",
+    "Baristas work in bars, serving coffee and food",
+    "Breakfast in Italy is typically a quick coffee at the bar in the morning",
+    "The cappuccino with a brioche (cornetto) is the classic Italian breakfast",
+    "Fresh croissants (cornetti) are delivered warm each morning from a local bakery",
+    "Neighbourhood bakers often know bar staff personally",
+    "Pensioners gather at the bar mid-morning to read the newspaper and talk football",
+    "Italians passionately argue about football, and the referee is always blamed after the Sunday match",
+    "Office workers come at lunchtime for a quick sandwich and coffee",
+    "Italians drink coffee standing at the counter",
+    "Aperitivo time begins around six in the afternoon",
+    "Aperitivo means spritz drinks served with free snacks on the counter",
+    "Typical aperitivo snacks include olives, crisps and peanuts; green olives go first",
+    "Bars are often family-run businesses (e.g., run by an uncle)",
+    "At closing, staff clean the coffee machine and count the takings"
+   ]
+  },
+  {
+   "who": "Nino Ferretti",
+   "level": 4,
+   "taught": [
+    "Authentic Roman carbonara contains no cream, only eggs, guanciale, pecorino and pasta",
+    "Guanciale comes from the pig's cheek and is crisped in the pan without oil",
+    "Pecorino romano is the salty, strong cheese used on pasta in Rome",
+    "Roman weekly saying: Thursday gnocchi, Friday fish, Saturday tripe",
+    "Thursday is traditionally gnocchi day",
+    "Tripe alla romana is made with mint and pecorino",
+    "Garbatella is a Rome neighborhood known for public housing and flower-filled courtyards",
+    "Neighbors in Garbatella know each other and chat outside in the evening",
+    "A quartino is a quarter liter of wine, often from the Castelli Romani, shared at an osteria",
+    "An osteria is a traditional inn/eatery serving simple local food and wine",
+    "In Rome coffee is drunk standing at the counter and is cheap",
+    "An amaro is often served after dinner to help digestion",
+    "Romans drink cappuccino only in the morning; after lunch only espresso",
+    "At Easter Romans eat abbacchio, oven-roasted lamb with potatoes",
+    "Pasquetta, the day after Easter, is spent on a day trip out of town with an outdoor lunch"
+   ]
+  },
+  {
+   "who": "Serena Lupi",
+   "level": 4,
+   "taught": [
+    "The Colosseum is almost 2,000 years old and opened in 80 AD",
+    "The Colosseum was originally called the Flavian Amphitheatre",
+    "The name \"Colosseum\" comes from a giant statue of Nero",
+    "The Colosseum hosted gladiator fights, animal hunts and shows",
+    "The hypogeum was the network of corridors and rooms under the arena where animals and gladiators waited",
+    "Animals were raised into the arena by rope-operated lifts worked by many men",
+    "Monti is a district of Rome near the Colosseum with lively evenings and many venues",
+    "Romans eat carbonara, gricia and amatriciana",
+    "Real carbonara has eggs, guanciale and pecorino, and no cream",
+    "In Rome people drink coffee standing at the counter, in about two minutes",
+    "Italians drink cappuccino only in the morning, and prefer an espresso after lunch",
+    "The Imperial Forums are in Rome near the Colosseum and are a place for a walk"
+   ]
+  },
+  {
+   "who": "Andrea Tramontin",
+   "level": 4,
+   "taught": [
+    "San Trovaso squero is a historic gondola workshop in Venice",
+    "Gondolas are built and repaired by hand in squeri",
+    "A gondola is made of about 280 pieces of wood",
+    "Gondolas use eight different woods, including oak, walnut, larch and cherry",
+    "The fasolèr is a wooden piece at the stern of a gondola",
+    "Gondolas are deliberately asymmetric, leaning slightly to the left",
+    "The gondolier rows standing on the right side of the boat",
+    "The forcola is the hand-carved oarlock that holds the oar",
+    "Venice once had thousands of gondolas, but only about 400 remain today",
+    "Building one gondola takes at least two months, usually longer",
+    "San Trovaso is one of the few remaining squeri in Venice",
+    "The workshop's wooden houses resemble mountain houses because the first boatbuilders came from Cadore",
+    "Gondolas are painted black, by a centuries-old law against excessive luxury",
+    "Gondolas are polished by hand, requiring great patience"
+   ]
+  }
+ ],
+ "t5b": [
+  {
+   "who": "Sandro Pieri",
+   "level": 1,
+   "taught": [
+    "Bar Angolo is a bar in the Monti district of Rome",
+    "Fresh croissants (cornetti) are delivered to bars every morning from a nearby bakery",
+    "The first customers arrive around seven in the morning",
+    "Workmen in overalls often stop at the bar first thing in the morning",
+    "Customers read the newspaper at the counter",
+    "Football is a favorite topic of conversation at the bar",
+    "Customers often complain that the referee got it wrong",
+    "Family-run bars are common, with relatives helping out, such as wife and son",
+    "Aperitivo time is around six in the evening and the bar fills up",
+    "A glass of white wine with olives is a typical aperitivo drink",
+    "Old buildings and cats are typical of the small streets of Monti"
+   ]
+  },
+  {
+   "who": "Tommaso Ricci",
+   "level": 1,
+   "taught": [
+    "Piazza Navona is a famous square in Rome",
+    "Street painters work in Piazza Navona",
+    "The Fountain of the Four Rivers is in Piazza Navona",
+    "Italians eat pasta for lunch",
+    "Italians go to a nearby bar at lunchtime",
+    "Rome's pasta is considered very good",
+    "The square gets crowded after ten o'clock",
+    "Piazza Navona is quiet early in the morning",
+    "Summer afternoons in Rome's squares are hot and sunny"
+   ]
+  },
+  {
+   "who": "Carmela Gentile",
+   "level": 1,
+   "taught": [
+    "Sweet oranges come from Sicily",
+    "Market stalls open early in the morning, around seven",
+    "Neighborhood people buy fresh tomatoes at the market",
+    "Families do their shopping at the local market",
+    "In small neighborhoods and communities, everyone knows each other",
+    "Fruit at the market is sold by the kilo, priced in euros",
+    "Market sellers close the stall at noon and go home to eat lunch"
+   ]
+  },
+  {
+   "who": "Maestro Gennaro Capuano",
+   "level": 1,
+   "taught": [
+    "Via San Gregorio Armeno in Naples is a street known for nativity-scene craftsmen",
+    "Nativity-scene making is a long-standing craft tradition in Naples",
+    "Nativity shepherd figurines are made of terracotta and painted by hand",
+    "In Naples the nativity scene is a serious matter and every family has one",
+    "Nativity scenes include shepherds, little sheep, moss and cork houses",
+    "Cork is used to make little houses for nativity scenes and is cut by hand",
+    "Via San Gregorio Armeno is very crowded and noisy in December",
+    "Italians often have a coffee at the corner bar after work",
+    "Coffee is commonly eaten with a pastry in Naples",
+    "The sfogliatella is a hot, sweet pastry typical of Naples",
+    "Craft trades are passed down in families, such as a grandson learning the trade"
+   ]
+  },
+  {
+   "who": "Nino Ferretti",
+   "level": 4,
+   "taught": [
+    "Garbatella is a Roman neighborhood built about a hundred years ago for workers, with low houses and courtyards full of plants",
+    "Osterie in Rome are small, neighborhood eateries where locals eat lunch",
+    "Pasta is central to Roman cuisine, and osterie often make a different pasta each day",
+    "Carbonara is made with guanciale, eggs and pecorino, and never cream",
+    "Fresh produce and fish are bought early at the local market, such as the one on via Passino",
+    "Market vendors set aside the best produce for loyal customers",
+    "Jewish-style artichokes (carciofi alla giudia) are a Roman classic, fried until crunchy outside and soft inside",
+    "Neighbors in Garbatella help each other, for example lending salt",
+    "Thursday is traditionally gnocchi day in Roman osterie",
+    "Saturday is traditionally Roman-style tripe (trippa alla romana)",
+    "Romans eat lunch early, with customers arriving around noon",
+    "Traditional osterie keep their menus unchanged for decades, and family recipes pass down through generations"
+   ]
+  },
+  {
+   "who": "Serena Lupi",
+   "level": 4,
+   "taught": [
+    "The Colosseum has underground tunnels beneath the arena that few people see",
+    "Archaeologists study the Colosseum's stones and dig patiently, one centimeter at a time",
+    "Digs can turn up coins, fragments and small pieces of everyday Roman life, such as a coin of Emperor Trajan",
+    "Monti is a Roman neighborhood close to the Colosseum that feels like a small village",
+    "Piazza della Madonna dei Monti is a little square with a beautiful fountain",
+    "In Rome coffee is drunk standing at the counter in two minutes",
+    "Cappuccino is drunk only in the morning, never after lunch",
+    "A croissant and coffee at the counter is the most Roman way to start the day",
+    "In the evening, when the tourists leave, peace returns to the Colosseum",
+    "Roman trattorias offer good food with honest prices and generous portions",
+    "Dinner with friends in a Monti trattoria is a typical evening"
+   ]
+  },
+  {
+   "who": "Nonna Rina Fabbri",
+   "level": 4,
+   "taught": [
+    "Fresh egg pasta dough is made with just flour and eggs, with no water",
+    "The thin sheet of pasta is called 'sfoglia' and is rolled out by hand with a long, thin rolling pin (mattarello)",
+    "Bologna's University Quarter is a lively student area with small food shops",
+    "Handmade pasta shops sell out quickly, often by late morning",
+    "Stuffed square pasta in Bologna is called tortelloni, while tortellini are the small ones",
+    "Tortelloni filling is traditionally ricotta, parmesan and a pinch of nutmeg",
+    "Butter and sage is a classic simple sauce for filled pasta that lets the filling stand out",
+    "Bologna is known for its porticoes, where one can eat well and cheaply in trattorie",
+    "Italians say handmade pasta has a soul, and you can taste the difference",
+    "Pasta-making skills and recipes are traditionally passed down in families, such as from mother to daughter"
+   ]
+  },
+  {
+   "who": "Andrea Tramontin",
+   "level": 4,
+   "taught": [
+    "San Trovaso is a historic gondola boatyard (squero) in Venice, building and repairing gondolas for over four hundred years",
+    "Gondolas are lifted onto wooden trestles for overhaul and repair",
+    "A gondola is made of about three hundred pieces",
+    "The gondola-making trade is learned by watching, often passed down within the family (e.g., to a grandson)",
+    "Wood for gondolas is bent with heat from fire, little by little",
+    "Gondolas are asymmetrical, with the right side wider than the left, to balance the push of the single oar so the boat goes straight",
+    "The gondolier stands at the stern and rows with one oar",
+    "Gondolas get eight coats of black paint, each needing to dry well, and painting cannot be rushed",
+    "Gondolas were once many colors until a law made them all black",
+    "The forcola is the gondola's oarlock or oar rest, made by a specialized craftsman (the oarlock maker)",
+    "Craftsmen in the Dorsoduro neighborhood know each other, help each other and pass on clients",
+    "Craftsmen work long hours with few holidays but meet in the evening for a spritz",
+    "The church of San Trovaso stands across the canal from the boatyard",
+    "Dorsoduro is a neighborhood of Venice known for its artisans"
+   ]
+  }
+ ],
+ "t6": [
+  {
+   "who": "Don Paolo Severi",
+   "level": 1,
+   "taught": [
+    "Parish priest (Don is the title used for Italian priests)",
+    "Golden mosaic above the church altar",
+    "Sunday Mass is a community custom",
+    "The main Sunday Mass is at eleven",
+    "Children attend catechism after Mass",
+    "Catechists teach catechism to children",
+    "First communions take place in May",
+    "Children wear white for first communion",
+    "The festa of Noantri is held in July",
+    "Festa processions through the streets",
+    "People carry a statue of the Madonna in procession",
+    "Churches host weddings and baptisms"
+   ]
+  },
+  {
+   "who": "Sandro Pieri",
+   "level": 1,
+   "taught": [
+    "Italians commonly start the morning with a coffee at a bar",
+    "Bars (like Bar Angolo) are neighbourhood meeting places with regular customers",
+    "Croissants (cornetti) are a typical breakfast pastry, often bought from a nearby bakery",
+    "Croissants are often filled with custard (crema pasticcera)",
+    "Bars open early in the morning, around half past six",
+    "Regular customers often read the newspaper at the bar every morning",
+    "Football is a favourite topic of conversation at the bar",
+    "Rome's neighbourhoods have many Roma football fans",
+    "Aperitivo is an evening custom at bars, with drinks before dinner"
+   ]
+  },
+  {
+   "who": "Tommaso Ricci",
+   "level": 1,
+   "taught": [
+    "Piazza Navona is a famous square in Rome",
+    "The Fountain of the Four Rivers is in Piazza Navona",
+    "Street painters paint in Roman squares",
+    "Many buildings in Rome are red and orange",
+    "Porchetta sandwiches are a common Italian lunch",
+    "Rome's afternoon light is warm and golden",
+    "Tourists stop to look at street artists' paintings"
+   ]
+  },
+  {
+   "who": "Carmela Gentile",
+   "level": 1,
+   "taught": [
+    "Piccianello is a small town with a small local market",
+    "Market stalls sell fresh fruit and vegetables from nearby fields (Piano)",
+    "Tomatoes are red and sweet, ideal for making sauce",
+    "Apples are in season at the market",
+    "Produce at the market is bought by weight, often by the kilo",
+    "Garlic and olive oil are the base of tomato sauce",
+    "On Sundays families eat together",
+    "Broccoli with pasta is a typical dish",
+    "Good olive oil is important, including for eating with bread"
+   ]
+  },
+  {
+   "who": "Maestro Gennaro Capuano",
+   "level": 1,
+   "taught": [
+    "Via San Gregorio Armeno is a famous street in Naples known for nativity-scene craftsmen",
+    "Naples is famous for handmade nativity scenes (presepi)",
+    "Nativity-scene shepherd figurines are made by hand from terracotta",
+    "Baby Jesus is placed in the nativity scene on Christmas night",
+    "Naples craftsmen also make figurines of famous people",
+    "Maradona is celebrated as the king of Naples",
+    "The street is packed with tourists and people in December",
+    "Nativity scenes include tiny miniature food such as bread",
+    "Figurines are hand-painted with a brush",
+    "Nativity scenes include vendor figurines with baskets of goods"
+   ]
+  },
+  {
+   "who": "Nadia Haddad",
+   "level": 4,
+   "taught": [
+    "Italian bars serve breakfast of coffee and a cornetto (Italian croissant), delivered warm from a nearby bakery",
+    "Regular customers at a neighborhood bar have a daily routine, such as reading the newspaper at a little table",
+    "Italian newspaper readers often read the city news (local news) first, then the sport",
+    "Office workers eat a quick sandwich (panino) with sparkling water on their lunch break",
+    "Aperitivo begins around six in the evening in bars, served with snacks like olives, crisps and small crostini",
+    "The spritz is the most requested aperitivo drink, especially in summer",
+    "On Sundays bars fill with fans watching football matches on TV, shouting loudly when their team scores",
+    "Bars are often family-run for generations and owners greet regular customers by name"
+   ]
+  },
+  {
+   "who": "Nino Ferretti",
+   "level": 4,
+   "taught": [
+    "Garbatella is a neighborhood in Rome",
+    "Osteria is a traditional Italian eatery",
+    "Carbonara is a classic Roman pasta dish",
+    "Authentic carbonara uses eggs, guanciale, pecorino and black pepper",
+    "Cream is never used in Roman carbonara",
+    "Guanciale (cured pork cheek) is browned slowly in the pan",
+    "Carbonara is usually made with spaghetti, but rigatoni is also used",
+    "The pasta goes into the water once it boils",
+    "Coarse salt is added to the pasta water",
+    "Pecorino romano is a salty, strong sheep's milk cheese",
+    "Black pepper, freshly ground and plentiful, gives carbonara its spicy flavor",
+    "Carbonara is mixed off the heat with a little pasta water so the eggs become creamy, not an omelette",
+    "Garbatella was born in the 1920s with public housing and gardens",
+    "In Garbatella neighbors greet each other from windows and courtyards"
+   ]
+  },
+  {
+   "who": "Serena Lupi",
+   "level": 4,
+   "taught": [
+    "The Colosseum is in the heart of Rome and was finished in 80 AD",
+    "Monti is a Roman neighborhood where people walk among ruins and ancient sites",
+    "Archaeologists at the Colosseum study remains to understand how the Romans lived",
+    "Under the Colosseum were underground cages for animals",
+    "Pottery shards are the most common finds and show what ancient people ate and drank",
+    "The Romans loved wine and olive oil, transported in large amphorae",
+    "Amphorae arrived by ship to the port on the Tiber",
+    "Monti has small shops and old fountains where people stop to chat",
+    "Neighborhood shops sell fresh sliced ham",
+    "Carbonara is a classic Roman dish made with eggs, cured pork cheek (guanciale) and pecorino",
+    "Romans never put cream in carbonara; doing so is almost an insult",
+    "The Imperial Forums are a popular weekend walk in Rome",
+    "Ancient stone in Rome looks golden in the sun"
+   ]
+  },
+  {
+   "who": "Nonna Rina Fabbri",
+   "level": 4,
+   "taught": [
+    "A sfoglina is a pasta-maker who rolls out the pasta sheet by hand with a rolling pin",
+    "Fresh pasta in Bologna is made by hand",
+    "Bologna's university quarter has pasta workshops",
+    "Traditional dough uses one egg for every hundred grams of flour",
+    "Flour is made into a volcano on the table with eggs broken into the middle",
+    "The dough is kneaded by hand for at least ten minutes",
+    "The dough is rolled out with a long rolling pin until thin as a sheet of paper",
+    "Tagliatelle are Bologna's most famous pasta cut",
+    "Tagliatelle are cut by hand with a knife, about eight millimeters wide",
+    "Bolognese ragù needs meat, soffritto and many hours of cooking",
+    "The soffritto of Bolognese ragù is onion, carrot and celery",
+    "Ragù cooks slowly for at least three hours and perfumes the neighborhood",
+    "University students buy fresh pasta daily in Bologna",
+    "Fresh pasta must be cooked the same day",
+    "Sunday lunch is sacred in Bologna, with the whole family at the table",
+    "Tortellini in broth are traditionally eaten on Saturday or Sunday in Bologna"
+   ]
+  },
+  {
+   "who": "Andrea Tramontin",
+   "level": 4,
+   "taught": [
+    "A master gondola builder is called a squerarolo",
+    "Gondolas are built and repaired in a squero, a traditional boatyard; the San Trovaso squero in Venice has done this for centuries",
+    "A gondola is made of about 280 pieces of wood",
+    "A gondola uses eight kinds of wood, such as oak, walnut, cherry and larch",
+    "The ribs of a gondola are made of oak, and the bottom of oak and larch",
+    "A gondola is asymmetrical, with the right side wider than the left, so it goes straight when rowed from one side",
+    "The gondolier's weight balances the asymmetrical boat so it stays straight on the water",
+    "Boats enter the canal by sliding down a slipway",
+    "Gondola builders still use traditional hand tools like the axe and the plane",
+    "The forcola is the gondola's oar rest",
+    "A specialised craftsman called a remèr makes the forcola",
+    "Every gondolier has his own forcola shape, adapted to his arm and rowing style",
+    "Gondolas are black, a rule in Venice for centuries",
+    "Gondolas are varnished many times by hand with patience"
+   ]
+  }
+ ]
+}
