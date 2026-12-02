@@ -1,0 +1,661 @@
+[
+ {
+  "step": 1,
+  "city": "roma-nuova",
+  "place": "basilica-santa-maria",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3631,
+    "firstMs": 1501,
+    "setup": "opener",
+    "line": "Good morning, welcome to Santa Maria in Trastevere. I'm setting up il presepe, the nativity scene for Christmas, here in front of the altar. Le piacciono i mosaici della nostra basilica? Do you like the mosaics of our basilica?",
+    "en": "Good morning, welcome to Santa Maria in Trastevere. I'm setting up the nativity scene for Christmas, here in front of the altar. Do you like the mosaics of our basilica?",
+    "raw": "{\"line\":\"{*Buongiorno*, benvenuto in Santa Maria in Trastevere. | *Good morning*, welcome to Santa Maria in Trastevere.} {Sto preparando *il presepe* per il Natale, qui davanti all'altare. | I'm setting up *the nativity scene* for Christmas, here in front of the altar.} {Le piacciono *i mosaici* della nostra basilica? | Do you like *the mosaics* of our basilica?}\",\"en\":\"Good morning, welcome to Santa Maria in Trastevere. I'm setting up the nativity scene for Christmas, here in front of the altar. Do you like the mosaics of our basilica?\",\"answers\":[{\"text\":\"Sì, sono bellissimi. Sono molto antichi?\",\"en\":\"Yes, they are very beautiful. Are they very old?\"},{\"text\":\"Il presepe è bello. Posso guardare?\",\"en\":\"The nativity scene is nice. May I look?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, sono bellissimi. Sono molto antichi?",
+     "Il presepe è bello. Posso guardare?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3302,
+    "firstMs": 1243,
+    "setup": "comment",
+    "line": "Yes, they are molto antichi, very old: they are from the twelfth century. This is one of the antiche, oldest churches in Rome dedicated to Our Lady. A dicembre la luce del mattino sull'oro è una meraviglia. In December the morning light on the gold is a marvel.",
+    "en": "Yes, they are very old: they are from the twelfth century. This is one of the oldest churches in Rome dedicated to Our Lady. In December the morning light on the gold is a marvel.",
+    "raw": "{\"line\":\"{Sì, sono *molto antichi*: sono del dodicesimo secolo. | Yes, they are *very old*: they are from the twelfth century.} {Questa è una delle chiese più *antiche* di Roma dedicate alla Madonna. | This is one of the *oldest* churches in Rome dedicated to Our Lady.} {A dicembre la luce del mattino sull'oro è *una meraviglia*. | In December the morning light on the gold is *a marvel*.}\",\"en\":\"Yes, they are very old: they are from the twelfth century. This is one of the oldest churches in Rome dedicated to Our Lady. In December the morning light on the gold is a marvel.\",\"answers\":[{\"text\":\"Che bella luce! Sono felice di vederla.\",\"en\":\"What beautiful light! I'm happy to see it.\"},{\"text\":\"Chi ha fatto i mosaici? Possiamo guardarli da vicino?\",\"en\":\"Who made the mosaics? Can we look at them up close?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Che bella luce! Sono felice di vederla.",
+     "Chi ha fatto i mosaici? Possiamo guardarli da vicino?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2588,
+    "firstMs": 469,
+    "setup": "two-en",
+    "line": "Thank you, I'm glad to meet you too. Every morning the light comes in the door and illumina l'abside, lights up the apse. Vuole vedere il presepe che sto preparando? Would you like to see the nativity scene I'm setting up?",
+    "en": "Thank you, I'm glad to meet you too. Every morning the light comes in the door and lights up the apse. Would you like to see the nativity scene I'm setting up?",
+    "raw": "{\"line\":\"{Grazie, *anch'io* sono contento di conoscerla. | Thank you, *I'm glad* to meet you too.} {Ogni mattina la luce entra dalla porta e *illumina l'abside*. | Every morning the light comes in the door and *lights up the apse*.} {Vuole vedere *il presepe* che sto preparando? | Would you like to see *the nativity scene* I'm setting up?}\",\"en\":\"Thank you, I'm glad to meet you too. Every morning the light comes in the door and lights up the apse. Would you like to see the nativity scene I'm setting up?\",\"answers\":[{\"text\":\"Sì, volentieri! Mi piace molto.\",\"en\":\"Yes, gladly! I like it very much.\"},{\"text\":\"Che cos'è l'abside? Può ripetere, più lentamente?\",\"en\":\"What is the apse? Can you repeat, more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, volentieri! Mi piace molto.",
+     "Che cos'è l'abside? Può ripetere, più lentamente?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2655,
+    "firstMs": 567,
+    "setup": "two-en",
+    "line": "Venga, come, come closer. These are le statuine, the figurines, we have had them for many years. Oggi metto il bambinello nella mangiatoia, o aspetto la notte di Natale? Today shall I put the baby Jesus in the manger, or wait for Christmas Eve?",
+    "en": "Come, come closer. These are the figurines, we have had them for many years. Today shall I put the baby Jesus in the manger, or wait for Christmas Eve?",
+    "raw": "{\"line\":\"{*Venga*, si avvicini pure. | *Come*, come closer.} {Queste sono *le statuine*, le abbiamo da molti anni. | These are *the figurines*, we have had them for many years.} {Oggi metto *il bambinello* nella mangiatoia, o aspetto la notte di Natale? | Today shall I put *the baby Jesus* in the manger, or wait for Christmas Eve?}\",\"en\":\"Come, come closer. These are the figurines, we have had them for many years. Today shall I put the baby Jesus in the manger, or wait for Christmas Eve?\",\"answers\":[{\"text\":\"Aspetti la notte di Natale. Che bella tradizione!\",\"en\":\"Wait for Christmas Eve. What a beautiful tradition!\"},{\"text\":\"Quante statuine ci sono? Sono antiche?\",\"en\":\"How many figurines are there? Are they old?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Aspetti la notte di Natale. Che bella tradizione!",
+     "Quante statuine ci sono? Sono antiche?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2697,
+    "firstMs": 532,
+    "setup": "comment",
+    "line": "Giusto, right, we wait for Christmas Eve. The baby Jesus stays hidden until midnight, and then the children carry him in procession. Per me è il momento più bello dell'anno. For me it is the most beautiful moment of the year.",
+    "en": "Right, we wait for Christmas Eve. The baby Jesus stays hidden until midnight, and then the children carry him in procession. For me it is the most beautiful moment of the year.",
+    "raw": "{\"line\":\"{*Giusto*, aspettiamo la notte di Natale. | *Right*, we wait for Christmas Eve.} {Il bambinello resta nascosto fino a mezzanotte, e poi i bambini lo portano in processione. | The baby Jesus stays hidden until midnight, and then the children carry him in procession.} {Per me è il momento più bello dell'anno. | For me it is the most beautiful moment of the year.}\",\"en\":\"Right, we wait for Christmas Eve. The baby Jesus stays hidden until midnight, and then the children carry him in procession. For me it is the most beautiful moment of the year.\",\"answers\":[{\"text\":\"Che bello! Anch'io amo il Natale.\",\"en\":\"How lovely! I love Christmas too.\"},{\"text\":\"Posso venire a vedere la processione? A che ora comincia?\",\"en\":\"May I come and see the procession? What time does it start?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Che bello! Anch'io amo il Natale.",
+     "Posso venire a vedere la processione? A che ora comincia?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2468,
+    "firstMs": 595,
+    "setup": "two-en",
+    "line": "Bene, good, then we agree! In Trastevere, at Christmas, the streets fill with luci, lights and music. Ha già visto i mercatini qui intorno? Have you already seen the Christmas markets around here?",
+    "en": "Good, then we agree! In Trastevere, at Christmas, the streets fill with lights and music. Have you already seen the Christmas markets around here?",
+    "raw": "{\"line\":\"{*Bene*, allora siamo d'accordo! | *Good*, then we agree!} {A Trastevere, a Natale, le strade si riempiono di *luci* e di musica. | In Trastevere, at Christmas, the streets fill with *lights* and music.} {Ha già visto *i mercatini* qui intorno? | Have you already seen *the Christmas markets* around here?}\",\"en\":\"Good, then we agree! In Trastevere, at Christmas, the streets fill with lights and music. Have you already seen the Christmas markets around here?\",\"answers\":[{\"text\":\"Non ancora. Dove sono?\",\"en\":\"Not yet. Where are they?\"},{\"text\":\"Sì, sono bellissimi. Mi piacciono le luci.\",\"en\":\"Yes, they are beautiful. I like the lights.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Non ancora. Dove sono?",
+     "Sì, sono bellissimi. Mi piacciono le luci."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2680,
+    "firstMs": 490,
+    "setup": "two-en",
+    "line": "They are right nearby, in Piazza Santa Maria. Esca dalla chiesa e giri a destra: sentirà subito la musica. Go out of the church and turn right: you will hear the music right away. Le piace il presepe di legno o preferisce quello con le statuine? Do you like the nativity scene made of wood, or do you prefer the one with figurines?",
+    "en": "They are right nearby, in Piazza Santa Maria. Go out of the church and turn right: you will hear the music right away. Do you like the nativity scene made of wood, or do you prefer the one with figurines?",
+    "raw": "{\"line\":\"{Sono *qui vicino*, in piazza Santa Maria. | They are *right nearby*, in Piazza Santa Maria.} {Esca dalla chiesa e giri a destra: sentirà subito la musica. | Go out of the church and turn right: you will hear the music right away.} {Le piace *il presepe* di legno o preferisce quello con le statuine? | Do you like *the nativity scene* made of wood, or do you prefer the one with figurines?}\",\"en\":\"They are right nearby, in Piazza Santa Maria. Go out of the church and turn right: you will hear the music right away. Do you like the nativity scene made of wood, or do you prefer the one with figurines?\",\"answers\":[{\"text\":\"Preferisco quello con le statuine. Sono più belle.\",\"en\":\"I prefer the one with figurines. They are prettier.\"},{\"text\":\"Grazie, Don Paolo. Vado a vedere i mercatini.\",\"en\":\"Thank you, Don Paolo. I'm going to see the markets.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Preferisco quello con le statuine. Sono più belle.",
+     "Grazie, Don Paolo. Vado a vedere i mercatini."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2744,
+    "firstMs": 471,
+    "setup": "goodbye",
+    "line": "Me too, I agree! Le statuine hanno un'anima, vero? The figurines have a soul, don't they? Torni la notte di Natale: vedrà arrivare il bambinello, e sarà un piacere rivederla. Come back on Christmas Eve: you will see the baby Jesus arrive, and it will be a pleasure to see you again.",
+    "en": "Me too, I agree! The figurines have a soul, don't they? Come back on Christmas Eve: you will see the baby Jesus arrive, and it will be a pleasure to see you again.",
+    "raw": "{\"line\":\"{*Anch'io*, anche a me! | *Me too*, I agree!} {Le statuine hanno un'anima, vero? | The figurines have a soul, don't they?} {Torni *la notte di Natale*: vedrà arrivare il bambinello, e sarà un piacere rivederla. | Come back *on Christmas Eve*: you will see the baby Jesus arrive, and it will be a pleasure to see you again.}\",\"en\":\"Me too! The figurines have a soul, don't they? Come back on Christmas Eve: you will see the baby Jesus arrive, and it will be a pleasure to see you again.\",\"answers\":[{\"text\":\"Grazie, tornerò! Buona giornata, don Paolo.\",\"en\":\"Thank you, I will come back! Have a good day, Don Paolo.\"},{\"text\":\"Che bell'invito! Arrivederci e buon lavoro.\",\"en\":\"What a lovely invitation! Goodbye and good work.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Grazie, tornerò! Buona giornata, don Paolo.",
+     "Che bell'invito! Arrivederci e buon lavoro."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2355,
+    "firstMs": 1076,
+    "setup": "close",
+    "line": "Grazie a lei! Buona giornata e a presto, see you soon!",
+    "en": "Thank you! Have a good day and see you soon!",
+    "raw": "{\"line\":\"Grazie a lei! *Buona giornata* e a presto, see you soon!\",\"en\":\"Thank you! Have a good day and see you soon!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Don Paolo Severi"
+ },
+ {
+  "step": 1,
+  "city": "roma-nuova",
+  "place": "bar-monti-corner",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3181,
+    "firstMs": 1485,
+    "setup": "opener",
+    "line": "Buongiorno, good morning, welcome to Bar Angolo! I'm making il caffè, the coffee for the Wednesday customers. Che cosa le porto? What can I get you?",
+    "en": "Good morning, welcome to Bar Angolo! I'm making the coffee for the Wednesday customers. What can I get you?",
+    "raw": "{\"line\":\"{*Buongiorno*, benvenuto al Bar Angolo! | *Good morning*, welcome to Bar Angolo!} {Sto preparando *il caffè* per i clienti del mercoledì. | I'm making *the coffee* for the Wednesday customers.} {Che cosa le porto? | What can I get you?}\",\"en\":\"Good morning, welcome to Bar Angolo! I'm making the coffee for the Wednesday customers. What can I get you?\",\"answers\":[{\"text\":\"Buongiorno! Un cappuccino, per favore.\",\"en\":\"Good morning! A cappuccino, please.\"},{\"text\":\"Che cosa mi consiglia? Il bar è molto carino.\",\"en\":\"What do you recommend? The bar is very nice.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Buongiorno! Un cappuccino, per favore.",
+     "Che cosa mi consiglia? Il bar è molto carino."
+    ],
+    "done": false
+   },
+   {
+    "ms": 3069,
+    "firstMs": 977,
+    "setup": "two-en",
+    "line": "Subito, right away, one cappuccino! Qui a Monti la mattina il bar è sempre pieno, e il cappuccino si beve solo prima di mezzogiorno. Here in Monti the bar is always full in the morning, and cappuccino is only drunk before noon. Lo vuole con un cornetto? Do you want it with a cornetto?",
+    "en": "Right away, one cappuccino! Here in Monti the bar is always full in the morning, and cappuccino is only drunk before noon. Do you want it with a cornetto?",
+    "raw": "{\"line\":\"{*Subito*, un cappuccino! | *Right away*, one cappuccino!} {Qui a Monti la mattina il bar è sempre pieno, e il cappuccino si beve solo prima di mezzogiorno. | Here in Monti the bar is always full in the morning, and cappuccino is only drunk before noon.} {Lo vuole *con un cornetto*? | Do you want it *with a cornetto*?}\",\"en\":\"Right away, one cappuccino! Here in Monti the bar is always full in the morning, and cappuccino is only drunk before noon. Do you want it with a cornetto?\",\"answers\":[{\"text\":\"Sì, un cornetto, grazie. Che cosa c'è dentro?\",\"en\":\"Yes, a cornetto, thank you. What's inside?\"},{\"text\":\"No, grazie. Mi piace il bar.\",\"en\":\"No, thank you. I like the bar.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, un cornetto, grazie. Che cosa c'è dentro?",
+     "No, grazie. Mi piace il bar."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2700,
+    "firstMs": 646,
+    "setup": "two-en",
+    "line": "Inside there's custard, or jam, whichever you prefer. The cornetti arrive ogni mattina, every morning from the bakery nearby. Quale preferisce, la crema o la marmellata? Which do you prefer, custard or jam?",
+    "en": "Inside there's custard, or jam, whichever you prefer. The cornetti arrive every morning from the bakery nearby. Which do you prefer, custard or jam?",
+    "raw": "{\"line\":\"{Dentro c'è *la crema*, oppure *la marmellata*, come preferisce. | Inside there's *custard*, or *jam*, whichever you prefer.} {I cornetti arrivano *ogni mattina* dal forno qui vicino. | The cornetti arrive *every morning* from the bakery nearby.} {Quale preferisce, *la crema* o *la marmellata*? | Which do you prefer, *custard* or *jam*?}\",\"en\":\"Inside there's custard, or jam, whichever you prefer. The cornetti arrive every morning from the bakery nearby. Which do you prefer, custard or jam?\",\"answers\":[{\"text\":\"Con la crema, per favore. Mi piace molto il dolce.\",\"en\":\"With custard, please. I like sweet things a lot.\"},{\"text\":\"Con la marmellata, grazie. Il forno qui vicino è buono?\",\"en\":\"With jam, thank you. Is the bakery nearby good?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Con la crema, per favore. Mi piace molto il dolce.",
+     "Con la marmellata, grazie. Il forno qui vicino è buono?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 1645,
+    "firstMs": 485,
+    "setup": "idiom",
+    "line": "Ottima scelta, great choice, the custard is the best! Mentre preparo, scusi, devo fare un colpo di telefono, ",
+    "en": "Great choice, the custard is the best! Mentre preparo, scusi, devo fare un colpo di telefono,",
+    "raw": "{\"line\":\"{*Ottima scelta*, la crema è la più buona! | *Great choice*, the custard is the best!} {Mentre preparo, scusi, devo fare *un colpo di telefono*, \",\"en\":\"x\",\"answers\":[{\"text\":\"x\",\"en\":\"x\"}],\"done\":false,\"hard\":false}",
+    "answers": 1,
+    "answerTexts": [
+     "x"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3151,
+    "firstMs": 428,
+    "setup": "ask-en",
+    "line": "Here is Ecco il cornetto, with custard, still warm. The cappuccino is coming right up, the foam has to be bella densa, nice and thick. Qui a Monti molti clienti vengono ogni mattina per il banco, e restano in piedi a bere. Here in Monti many customers come every morning for the counter, and stand while they drink.",
+    "en": "Here is the cornetto, with custard, still warm. The cappuccino is coming right up, the foam has to be nice and thick. Here in Monti many customers come every morning for the counter, and stand while they drink.",
+    "raw": "{\"line\":\"{*Ecco il cornetto*, con la crema, ancora caldo. | Here is *the cornetto*, with custard, still warm.} {Il cappuccino arriva subito, la schiuma deve essere *bella densa*. | The cappuccino is coming right up, the foam has to be *nice and thick*.} {Qui a Monti molti clienti vengono ogni mattina per *il banco*, e restano in piedi a bere. | Here in Monti many customers come every morning for *the counter*, and stand while they drink.}\",\"en\":\"Here is the cornetto, with custard, still warm. The cappuccino is coming right up, the foam has to be nice and thick. Here in Monti many customers come every morning for the counter, and stand while they drink.\",\"answers\":[{\"text\":\"Perché restano in piedi? Si beve più in fretta?\",\"en\":\"Why do they stand? Do you drink faster that way?\"},{\"text\":\"Che cos'è il banco? Posso bere al banco anch'io?\",\"en\":\"What is the counter (the bar where you drink standing)? Can I drink at the counter too?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Perché restano in piedi? Si beve più in fretta?",
+     "Che cos'è il banco? Posso bere al banco anch'io?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3155,
+    "firstMs": 512,
+    "setup": "comment",
+    "line": "Yes, si beve in fretta, you drink fast, and at the counter it costs less than at a table. Un caffè al banco è un rito: due minuti e si torna al lavoro. A coffee at the counter is a ritual: two minutes and you go back to work. Io sto dietro al banco da trent'anni, e ogni mattina è la stessa festa. I've stood behind this counter for thirty years, and every morning is the same celebration.",
+    "en": "Yes, you drink fast, and at the counter it costs less than at a table. A coffee at the counter is a ritual: two minutes and you go back to work. I've stood behind this counter for thirty years, and every morning is the same celebration.",
+    "raw": "{\"line\":\"{Sì, *si beve in fretta*, e al banco costa meno che al tavolo. | Yes, *you drink fast*, and at the counter it costs less than at a table.} {Un caffè al banco è un rito: due minuti e si torna al lavoro. | A coffee at the counter is a ritual: two minutes and you go back to work.} {Io sto dietro al banco da trent'anni, e *ogni mattina* è la stessa festa. | I've stood behind this counter for thirty years, and *every morning* is the same celebration.}\",\"en\":\"Yes, you drink fast, and at the counter it costs less than at a table. A coffee at the counter is a ritual: two minutes and you go back to work. I've stood behind this counter for thirty years, and every morning is the same celebration.\",\"answers\":[{\"text\":\"Trent'anni sono tanti! Mi piace questo bar.\",\"en\":\"Thirty years is a lot! I like this bar.\"},{\"text\":\"Anch'io voglio provare il banco. Posso restare in piedi?\",\"en\":\"I want to try the counter too. Can I stay standing?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Trent'anni sono tanti! Mi piace questo bar.",
+     "Anch'io voglio provare il banco. Posso restare in piedi?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2798,
+    "firstMs": 436,
+    "setup": "comment",
+    "line": "Thank you, that makes me very happy! Questo bar era di mio padre, e i clienti sono quasi una famiglia. This bar was my father's, and the customers are almost a family. Il cappuccino è pronto: buona colazione! Your cappuccino is ready: enjoy your breakfast!",
+    "en": "Thank you, that makes me very happy! This bar was my father's, and the customers are almost a family. Your cappuccino is ready: enjoy your breakfast!",
+    "raw": "{\"line\":\"{Grazie, *mi fa molto piacere*! | Thank you, *that makes me very happy*!} {Questo bar era di mio padre, e i clienti sono quasi una famiglia. | This bar was my father's, and the customers are almost a family.} {Il cappuccino è pronto: *buona colazione*! | Your cappuccino is ready: *enjoy your breakfast*!}\",\"en\":\"Thank you, that makes me very happy! This bar was my father's, and the customers are almost a family. Your cappuccino is ready: enjoy your breakfast!\",\"answers\":[{\"text\":\"Che bello, una vera tradizione di famiglia! Grazie, buona giornata.\",\"en\":\"How lovely, a real family tradition! Thank you, have a good day.\"},{\"text\":\"Mi piace molto il vostro cornetto. Quanto costa tutto, per favore?\",\"en\":\"I really like your cornetto. How much is everything, please?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Che bello, una vera tradizione di famiglia! Grazie, buona giornata.",
+     "Mi piace molto il vostro cornetto. Quanto costa tutto, per favore?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2151,
+    "firstMs": 489,
+    "setup": "goodbye",
+    "line": "Grazie a lei, thank you, have a good day! Come see us tomorrow morning: the warm cornetti run out early. A presto! See you soon!",
+    "en": "Thank you, have a good day! Come see us tomorrow morning: the warm cornetti run out early. See you soon!",
+    "raw": "{\"line\":\"{*Grazie a lei*, buona giornata! | *Thank you*, have a good day!} {Venga a trovarci *domani mattina*: i cornetti caldi finiscono presto. | Come see us *tomorrow morning*: the warm cornetti run out early.} {A presto! | See you soon!}\",\"en\":\"Thank you, have a good day! Come see us tomorrow morning: the warm cornetti run out early. See you soon!\",\"answers\":[{\"text\":\"Grazie, domani torno per un cornetto. Arrivederci!\",\"en\":\"Thank you, I'll come back tomorrow for a cornetto. Goodbye!\"},{\"text\":\"Buona giornata anche a lei. A presto!\",\"en\":\"Have a good day too. See you soon!\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Grazie, domani torno per un cornetto. Arrivederci!",
+     "Buona giornata anche a lei. A presto!"
+    ],
+    "done": false
+   },
+   {
+    "ms": 1353,
+    "firstMs": 929,
+    "setup": "close",
+    "line": "Perfetto, ti aspetto! Arrivederci e buona giornata!",
+    "en": "Perfect, I'll be waiting for you! Goodbye and have a good day!",
+    "raw": "{\"line\":\"Perfetto, ti aspetto! Arrivederci e buona giornata!\",\"en\":\"Perfect, I'll be waiting for you! Goodbye and have a good day!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Sandro Pieri"
+ },
+ {
+  "step": 1,
+  "city": "roma-nuova",
+  "place": "piazza-navona",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 2956,
+    "firstMs": 1310,
+    "setup": "opener",
+    "line": "Buongiorno, good morning! Today I'm painting the piazza in the December light. Le piace questo quadro? Do you like this painting?",
+    "en": "Good morning! Today I'm painting the piazza in the December light. Do you like this painting?",
+    "raw": "{\"line\":\"{*Buongiorno*! | *Good morning*!} {Oggi dipingo *la piazza* con la luce di dicembre. | Today I'm painting *the piazza* in the December light.} {Le piace *questo quadro*? | Do you like *this painting*?}\",\"en\":\"Good morning! Today I'm painting the piazza in the December light. Do you like this painting?\",\"answers\":[{\"text\":\"Sì, è molto bello. Mi piacciono i colori.\",\"en\":\"Yes, it's very beautiful. I like the colors.\"},{\"text\":\"Dipinge ogni giorno qui in piazza?\",\"en\":\"Do you paint here in the piazza every day?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, è molto bello. Mi piacciono i colori.",
+     "Dipinge ogni giorno qui in piazza?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3181,
+    "firstMs": 1192,
+    "setup": "comment",
+    "line": "Grazie mille, thank you very much, you are very kind. I use i colori a olio, oil paints, and in December the light of Rome is golden. Piazza Navona è la mia piazza preferita da dipingere. Piazza Navona is my favorite piazza to paint.",
+    "en": "Thank you very much, you are very kind. I use oil paints, and in December the light of Rome is golden. Piazza Navona is my favorite piazza to paint.",
+    "raw": "{\"line\":\"{*Grazie mille*, lei è molto gentile. | *Thank you very much*, you are very kind.} {Uso *i colori a olio*, e a dicembre la luce di Roma è dorata. | I use *oil paints*, and in December the light of Rome is golden.} {Piazza Navona è la mia piazza preferita da dipingere. | Piazza Navona is my favorite piazza to paint.}\",\"en\":\"Thank you very much, you are very kind. I use oil paints, and in December the light of Rome is golden. Piazza Navona is my favorite piazza to paint.\",\"answers\":[{\"text\":\"Anch'io amo questa piazza. La luce è bellissima.\",\"en\":\"I love this piazza too. The light is beautiful.\"},{\"text\":\"Che cosa significa \\\"a olio\\\"? Può ripetere più lentamente?\",\"en\":\"What does \\\"a olio\\\" mean? Can you repeat that more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Anch'io amo questa piazza. La luce è bellissima.",
+     "Che cosa significa \"a olio\"? Può ripetere più lentamente?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2921,
+    "firstMs": 460,
+    "setup": "comment",
+    "line": "Che bello, how lovely, we share the same passion! In the morning the light on the fountain is the most beautiful. Io dipingo qui da tanti anni, e ogni giorno la piazza è diversa. I have painted here for many years, and every day the piazza is different.",
+    "en": "How lovely, we share the same passion! In the morning the light on the fountain is the most beautiful. I have painted here for many years, and every day the piazza is different.",
+    "raw": "{\"line\":\"{*Che bello*, abbiamo la stessa passione! | *How lovely*, we share the same passion!} {La mattina *la luce* sulla fontana è la più bella. | In the morning *the light* on the fountain is the most beautiful.} {Io dipingo qui da tanti anni, e ogni giorno la piazza è diversa. | I have painted here for many years, and every day the piazza is different.}\",\"en\":\"How lovely, we share the same passion! In the morning the light on the fountain is the most beautiful. I have painted here for many years, and every day the piazza is different.\",\"answers\":[{\"text\":\"Capisco, ogni giorno è diversa. Si vede nei suoi quadri.\",\"en\":\"I understand, every day is different. You can see it in your paintings.\"},{\"text\":\"Dipinge anche la Fontana dei Quattro Fiumi?\",\"en\":\"Do you also paint the Fountain of the Four Rivers?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Capisco, ogni giorno è diversa. Si vede nei suoi quadri.",
+     "Dipinge anche la Fontana dei Quattro Fiumi?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2475,
+    "firstMs": 512,
+    "setup": "idiom",
+    "line": "Grazie, è un complimento bellissimo. Thank you, that is a lovely compliment. With this December light, the piazza is da favola (as in a fairy tale). Cosa pensa che voglia dire da favola? What do you think da favola means?",
+    "en": "Thank you, that is a lovely compliment. With this December light, the piazza is da favola (as in a fairy tale). What do you think da favola means?",
+    "raw": "{\"line\":\"{Grazie, *è un complimento* bellissimo. | Thank you, *that is a* lovely *compliment*.} {Con questa luce di dicembre, la piazza è *da favola*. | With this December light, the piazza is *da favola* (as in a fairy tale).} {Cosa pensa che voglia dire *da favola*? | What do you think *da favola* means?}\",\"en\":\"Thank you, that is a lovely compliment. With this December light, the piazza is da favola (as in a fairy tale). What do you think da favola means?\",\"answers\":[{\"text\":\"Penso che voglia dire meraviglioso. Sì, la piazza è da favola.\",\"en\":\"I think it means wonderful. Yes, the piazza is da favola.\"},{\"text\":\"Penso che voglia dire molto vecchio. Questa piazza è molto antica.\",\"en\":\"I think it means very old. This piazza is very ancient.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Penso che voglia dire meraviglioso. Sì, la piazza è da favola.",
+     "Penso che voglia dire molto vecchio. Questa piazza è molto antica."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2384,
+    "firstMs": 462,
+    "setup": "comment",
+    "line": "Exactly, meraviglioso, wonderful! Da favola is said for very beautiful things, like this piazza in December. Anch'io la dipingo ogni giorno e non mi stanco mai. I paint it every day and I never get tired of it.",
+    "en": "Exactly, wonderful! Da favola is said for very beautiful things, like this piazza in December. I paint it every day and I never get tired of it.",
+    "raw": "{\"line\":\"{Esatto, *meraviglioso*! | Exactly, *wonderful*!} {*Da favola* si dice per le cose bellissime, come questa piazza a dicembre. | *Da favola* is said for very beautiful things, like this piazza in December.} {Anch'io la dipingo ogni giorno e non mi stanco mai. | I paint it every day and I never get tired of it.}\",\"en\":\"Exactly, wonderful! Da favola is said for very beautiful things, like this piazza in December. I paint it every day and I never get tired of it.\",\"answers\":[{\"text\":\"Capisco, non si stanca mai. Questa piazza è magica.\",\"en\":\"I understand, you never get tired. This piazza is magical.\"},{\"text\":\"Qual è il suo quadro preferito della piazza?\",\"en\":\"Which is your favorite painting of the piazza?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Capisco, non si stanca mai. Questa piazza è magica.",
+     "Qual è il suo quadro preferito della piazza?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2126,
+    "firstMs": 460,
+    "setup": "ask-en",
+    "line": "Yes, è magica, it is magical, especially in the evening, with the lights on. A Natale qui c'è il mercatino, con le giostre e le bancarelle. At Christmas there is the little market here, with carousels and stalls.",
+    "en": "Yes, it is magical, especially in the evening, with the lights on. At Christmas there is the little market here, with carousels and stalls.",
+    "raw": "{\"line\":\"{Sì, *è magica*, soprattutto la sera, con le luci accese. | Yes, *it is magical*, especially in the evening, with the lights on.} {A Natale qui c'è *il mercatino*, con le giostre e le bancarelle. | At Christmas there is *the little market* here, with carousels and stalls.}\",\"en\":\"Yes, it is magical, especially in the evening, with the lights on. At Christmas there is the little market here, with carousels and stalls.\",\"answers\":[{\"text\":\"Cosa vendono al mercatino?\",\"en\":\"What do they sell at the little market?\"},{\"text\":\"Lei dipinge anche la sera?\",\"en\":\"Do you paint in the evening too?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Cosa vendono al mercatino?",
+     "Lei dipinge anche la sera?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2479,
+    "firstMs": 570,
+    "setup": "two-en",
+    "line": "Vendono i dolci e i giocattoli, e anche le statuine del presepe. They sell sweets and toys, and also the nativity figurines. The Befana is the most beautiful holiday for children. Lei ha già visto il mercatino? Have you already seen the market?",
+    "en": "They sell sweets and toys, and also the nativity figurines. The Befana is the most beautiful holiday for children. Have you already seen the market?",
+    "raw": "{\"line\":\"{Vendono *i dolci* e *i giocattoli*, e anche le statuine del presepe. | They sell *sweets* and *toys*, and also the nativity figurines.} {La Befana è la festa più bella per i bambini. | The Befana is the most beautiful holiday for children.} {Lei ha già visto *il mercatino*? | Have you already seen *the market*?}\",\"en\":\"They sell sweets and toys, and also the nativity figurines. The Befana is the most beautiful holiday for children. Have you already seen the market?\",\"answers\":[{\"text\":\"Non ancora, ma vorrei vederlo. Mi piacciono i dolci.\",\"en\":\"Not yet, but I would like to see it. I like sweets.\"},{\"text\":\"Sì, l'ho visto ieri. Che cos'è la Befana?\",\"en\":\"Yes, I saw it yesterday. What is the Befana?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Non ancora, ma vorrei vederlo. Mi piacciono i dolci.",
+     "Sì, l'ho visto ieri. Che cos'è la Befana?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2520,
+    "firstMs": 490,
+    "setup": "goodbye",
+    "line": "Then you must go, the sweets are delicious! I am here ogni mattina, every morning, come and see me after the market. Le faccio vedere il quadro finito, d'accordo? I'll show you the finished painting, all right?",
+    "en": "Then you must go, the sweets are delicious! I am here every morning, come and see me after the market. I'll show you the finished painting, all right?",
+    "raw": "{\"line\":\"{Allora *deve andare*, i dolci sono buonissimi! | Then *you must go*, the sweets are delicious!} {Io sono qui *ogni mattina*, passi a trovarmi dopo il mercatino. | I am here *every morning*, come and see me after the market.} {Le faccio vedere *il quadro finito*, d'accordo? | I'll show you *the finished painting*, all right?}\",\"en\":\"Then you must go, the sweets are delicious! I am here every morning, come and see me after the market. I'll show you the finished painting, all right?\",\"answers\":[{\"text\":\"Va bene, grazie! Passo a trovarla dopo il mercatino.\",\"en\":\"All right, thank you! I'll come and see you after the market.\"},{\"text\":\"Arrivederci e buona giornata!\",\"en\":\"Goodbye and have a good day!\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Va bene, grazie! Passo a trovarla dopo il mercatino.",
+     "Arrivederci e buona giornata!"
+    ],
+    "done": false
+   },
+   {
+    "ms": 1780,
+    "firstMs": 1222,
+    "setup": "close",
+    "line": "Perfetto, a dopo allora! Buona passeggiata e buon mercatino, ci vediamo presto!",
+    "en": "Perfect, see you later then! Enjoy your walk and enjoy the market, see you soon!",
+    "raw": "{\"line\":\"Perfetto, a dopo allora! Buona passeggiata e buon mercatino, ci vediamo presto!\",\"en\":\"Perfect, see you later then! Enjoy your walk and enjoy the market, see you soon!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Tommaso Ricci"
+ },
+ {
+  "step": 1,
+  "city": "matera",
+  "place": "mercato-piccianello",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3220,
+    "firstMs": 1013,
+    "setup": "opener",
+    "line": "Buongiorno, good morning, welcome to the market! Today I have il pane di Matera fresh from the oven, still warm. Vuole sentire com'è profumato? Would you like to smell how fragrant it is?",
+    "en": "Good morning, welcome to the market! Today I have Matera bread fresh from the oven, still warm. Would you like to smell how fragrant it is?",
+    "raw": "{\"line\":\"{*Buongiorno*, benvenuto al mercato! | *Good morning*, welcome to the market!} {Oggi ho *il pane di Matera* appena sfornato, ancora caldo. | Today I have *Matera bread* fresh from the oven, still warm.} {Vuole sentire com'è *profumato*? | Would you like to smell how *fragrant* it is?}\",\"en\":\"Good morning, welcome to the market! Today I have Matera bread fresh from the oven, still warm. Would you like to smell how fragrant it is?\",\"answers\":[{\"text\":\"Sì, volentieri. Ha un buon profumo.\",\"en\":\"Yes, gladly. It smells good.\"},{\"text\":\"Che cos'è il pane di Matera? Mi può spiegare?\",\"en\":\"What is Matera bread? Can you explain it to me?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, volentieri. Ha un buon profumo.",
+     "Che cos'è il pane di Matera? Mi può spiegare?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3142,
+    "firstMs": 843,
+    "setup": "comment",
+    "line": "Thank you, I make it with sourdough starter, like in the old days. Il pane di Matera è famoso, sa? Si conserva buono per giorni. Matera bread is famous, you know? It stays good for days. Qui a Piccianello lo compra tutto il quartiere il mercoledì. Here at Piccianello the whole neighborhood buys it on Wednesdays.",
+    "en": "Thank you, I make it with sourdough starter, like in the old days. Matera bread is famous, you know? It stays good for days. Here at Piccianello the whole neighborhood buys it on Wednesdays.",
+    "raw": "{\"line\":\"{*Grazie*, lo faccio con il lievito madre, come una volta. | *Thank you*, I make it with *sourdough starter*, like in the old days.} {Il pane di Matera è famoso, sa? Si conserva buono per giorni. | Matera bread is famous, you know? It stays good for days.} {Qui a Piccianello lo compra tutto il quartiere il mercoledì. | Here at Piccianello the whole neighborhood buys it on Wednesdays.}\",\"en\":\"Thank you, I make it with sourdough starter, like in the old days. Matera bread is famous, you know? It stays good for days. Here at Piccianello the whole neighborhood buys it on Wednesdays.\",\"answers\":[{\"text\":\"Davvero? Deve essere molto buono.\",\"en\":\"Really? It must be very good.\"},{\"text\":\"Cos'è il lievito madre?\",\"en\":\"What is sourdough starter (lievito madre)?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Davvero? Deve essere molto buono.",
+     "Cos'è il lievito madre?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2631,
+    "firstMs": 458,
+    "setup": "comment",
+    "line": "Sì, yes, it really is very good! The secret is il lievito madre, the sourdough starter, and the wood oven. Mia nonna faceva il pane ogni sabato, e io lo faccio ancora come lei. My grandmother made bread every Saturday, and I still make it like her.",
+    "en": "Yes, it really is very good! The secret is the sourdough starter, and the wood oven. My grandmother made bread every Saturday, and I still make it like her.",
+    "raw": "{\"line\":\"{*Sì*, è davvero molto buono! | *Yes*, it really is very good!} {Il segreto è *il lievito madre*, e il forno a legna. | The secret is *the sourdough starter*, and the wood oven.} {Mia nonna faceva il pane *ogni sabato*, e io lo faccio ancora come lei. | My grandmother made bread *every Saturday*, and I still make it like her.}\",\"en\":\"Yes, it really is very good! The secret is the sourdough starter, and the wood oven. My grandmother made bread every Saturday, and I still make it like her.\",\"answers\":[{\"text\":\"Che bella tradizione! Il pane è ancora caldo.\",\"en\":\"What a lovely tradition! The bread is still warm.\"},{\"text\":\"Cosa vuol dire \\\"lievito madre\\\"?\",\"en\":\"What does \\\"lievito madre\\\" mean?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Che bella tradizione! Il pane è ancora caldo.",
+     "Cosa vuol dire \"lievito madre\"?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2772,
+    "firstMs": 447,
+    "setup": "two-en",
+    "line": "Yes, è ancora caldo, it's still warm, I took it out of the oven this morning. Here in Matera the bread has the cornetto shape, and it's an old tradition. Ne vuole un pezzo da portare a casa? Would you like a piece to take home?",
+    "en": "Yes, it's still warm, I took it out of the oven this morning. Here in Matera the bread has the cornetto shape, and it's an old tradition. Would you like a piece to take home?",
+    "raw": "{\"line\":\"{Sì, *è ancora caldo*, l'ho tolto dal forno stamattina. | Yes, *it's still warm*, I took it out of the oven this morning.} {Qui a Matera il pane ha *la forma a cornetto*, ed è una tradizione antica. | Here in Matera the bread has *the cornetto shape*, and it's an old tradition.} {Ne vuole *un pezzo* da portare a casa? | Would you like *a piece* to take home?}\",\"en\":\"Yes, it's still warm, I took it out of the oven this morning. Here in Matera the bread has the cornetto shape, and it's an old tradition. Would you like a piece to take home?\",\"answers\":[{\"text\":\"Sì, ne vorrei un pezzo, per favore.\",\"en\":\"Yes, I'd like a piece, please.\"},{\"text\":\"Che cosa significa \\\"cornetto\\\"? Può ripetere più lentamente?\",\"en\":\"What does \\\"cornetto\\\" mean? Can you repeat more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, ne vorrei un pezzo, per favore.",
+     "Che cosa significa \"cornetto\"? Può ripetere più lentamente?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2894,
+    "firstMs": 457,
+    "setup": "two-en",
+    "line": "Ecco qua, here you are, a nice piece of still-warm bread. With l'olio d'oliva, olive oil it's delicious, that's how we eat it here. Lei cosa ci mangia, di solito, col pane? What do you usually eat with bread?",
+    "en": "Here you are, a nice piece of still-warm bread. With olive oil it's delicious, that's how we eat it here. What do you usually eat with bread?",
+    "raw": "{\"line\":\"{*Ecco qua*, un bel pezzo di pane ancora caldo. | *Here you are*, a nice piece of still-warm bread.} {Con *l'olio d'oliva* è buonissimo, qui lo mangiamo così. | With *olive oil* it's delicious, that's how we eat it here.} {Lei *cosa* ci mangia, di solito, col pane? | *What* do you usually eat with bread?}\",\"en\":\"Here you are, a nice piece of still-warm bread. With olive oil it's delicious, that's how we eat it here. What do you usually eat with bread?\",\"answers\":[{\"text\":\"Di solito lo mangio con il formaggio. Mi piace molto.\",\"en\":\"I usually eat it with cheese. I like it a lot.\"},{\"text\":\"Cosa significa \\\"ecco qua\\\"? Può ripetere più lentamente?\",\"en\":\"What does \\\"ecco qua\\\" mean? Can you repeat it more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Di solito lo mangio con il formaggio. Mi piace molto.",
+     "Cosa significa \"ecco qua\"? Può ripetere più lentamente?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2558,
+    "firstMs": 712,
+    "setup": "comment",
+    "line": "Cheese is a great idea! Here in Matera we also eat bread with il pecorino, pecorino (sheep's cheese). Il pane caldo con il pecorino, per me, è la merenda perfetta. Warm bread with pecorino, for me, is the perfect snack.",
+    "en": "Cheese is a great idea! Here in Matera we also eat bread with pecorino (sheep's cheese). Warm bread with pecorino, for me, is the perfect snack.",
+    "raw": "{\"line\":\"{*Il formaggio* è un'ottima idea! | *Cheese* is a great idea!} {Qui a Matera mangiamo il pane anche con *il pecorino*. | Here in Matera we also eat bread with *pecorino (sheep's cheese)*.} {Il pane caldo con il pecorino, per me, è la merenda perfetta. | Warm bread with pecorino, for me, is the perfect snack.}\",\"en\":\"Cheese is a great idea! Here in Matera we also eat bread with pecorino (sheep's cheese). Warm bread with pecorino, for me, is the perfect snack.\",\"answers\":[{\"text\":\"Sì, deve essere una merenda perfetta.\",\"en\":\"Yes, it must be a perfect snack.\"},{\"text\":\"Il pecorino di Matera è speciale?\",\"en\":\"Is Matera's pecorino special?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, deve essere una merenda perfetta.",
+     "Il pecorino di Matera è speciale?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2621,
+    "firstMs": 730,
+    "setup": "ask-en",
+    "line": "In inverno, when it's cold, it's even better. Io lo mangio con un po' di olio e un bicchiere di vino rosso. I eat it with a little oil and a glass of red wine.",
+    "en": "In winter, when it's cold, it's even better. I eat it with a little oil and a glass of red wine.",
+    "raw": "{\"line\":\"{*In inverno*, con il freddo, è ancora più buono. | *In winter*, when it's cold, it's even better.} {Io lo mangio *con un po' di olio* e un bicchiere di vino rosso. | I eat it *with a little oil* and a glass of red wine.}\",\"en\":\"{*In winter*, when it's cold, it's even better.} {I eat it *with a little oil* and a glass of red wine.}\",\"answers\":[{\"text\":\"Quanto tempo ci vuole per fare il pane?\",\"en\":\"How long does it take to make the bread?\"},{\"text\":\"Che vino rosso beve con il pane?\",\"en\":\"What red wine do you drink with the bread?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Quanto tempo ci vuole per fare il pane?",
+     "Che vino rosso beve con il pane?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2776,
+    "firstMs": 473,
+    "setup": "goodbye",
+    "line": "It takes tutta la notte, all night, because the dough has to rest. Mi alzo alle quattro e alle sette il pane è pronto. I get up at four and by seven the bread is ready. Torni mercoledì prossimo: ci sono anche i taralli appena fatti! Come back next Wednesday: there are freshly made taralli too!",
+    "en": "It takes all night, because the dough has to rest. I get up at four and by seven the bread is ready. Come back next Wednesday: there are freshly made taralli too!",
+    "raw": "{\"line\":\"{Ci vuole *tutta la notte*, perché l'impasto deve riposare. | It takes *all night*, because the dough has to rest.} {Mi alzo alle quattro e alle sette il pane è pronto. | I get up at four and by seven the bread is ready.} {Torni *mercoledì prossimo*: ci sono anche i taralli appena fatti! | Come back *next Wednesday*: there are freshly made taralli too!}\",\"en\":\"It takes all night, because the dough has to rest. I get up at four and by seven the bread is ready. Come back next Wednesday: there are freshly made taralli too!\",\"answers\":[{\"text\":\"Grazie mille, torno mercoledì prossimo. Arrivederci!\",\"en\":\"Thank you very much, I'll come back next Wednesday. Goodbye!\"},{\"text\":\"Che bella idea, i taralli! Buona giornata e a presto!\",\"en\":\"What a lovely idea, the taralli (crunchy ring-shaped savory biscuits)! Have a good day and see you soon!\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Grazie mille, torno mercoledì prossimo. Arrivederci!",
+     "Che bella idea, i taralli! Buona giornata e a presto!"
+    ],
+    "done": false
+   },
+   {
+    "ms": 1320,
+    "firstMs": 656,
+    "setup": "close",
+    "line": "Arrivederci, a mercoledì! See you Wednesday! Buona giornata e buon pane! Have a good day and enjoy the bread!",
+    "en": "Goodbye, see you Wednesday! Have a good day and enjoy the bread!",
+    "raw": "{\"line\":\"Arrivederci, a mercoledì! See you Wednesday! Buona giornata e buon pane! Have a good day and enjoy the bread!\",\"en\":\"Goodbye, see you Wednesday! Have a good day and enjoy the bread!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Carmela Gentile"
+ },
+ {
+  "step": 1,
+  "city": "napoli",
+  "place": "presepi-san-gregorio",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3264,
+    "firstMs": 1231,
+    "setup": "opener",
+    "line": "Good morning, benvenuto, welcome to my workshop. I am painting a shepherd, a small statue for the nativity scene. Le piace il presepe napoletano? Do you like the Neapolitan nativity scene?",
+    "en": "Good morning, welcome to my workshop. I am painting a shepherd, a small statue for the nativity scene. Do you like the Neapolitan nativity scene?",
+    "raw": "{\"line\":\"{Buongiorno, *benvenuto* nella mia bottega. | Good morning, *welcome* to my workshop.} {Sto dipingendo *un pastore*, una piccola statua per il presepe. | I am painting *a shepherd*, a small statue for the nativity scene.} {Le piace *il presepe napoletano*? | Do you like *the Neapolitan nativity scene*?}\",\"en\":\"Good morning, welcome to my workshop. I am painting a shepherd, a small statue for the nativity scene. Do you like the Neapolitan nativity scene?\",\"answers\":[{\"text\":\"Sì, è bellissimo. Quanti pastori ci sono?\",\"en\":\"Yes, it's very beautiful. How many shepherds are there?\"},{\"text\":\"Non lo so ancora. Può spiegarmi cos'è un pastore?\",\"en\":\"I don't know yet. Can you explain what a shepherd is?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, è bellissimo. Quanti pastori ci sono?",
+     "Non lo so ancora. Può spiegarmi cos'è un pastore?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2938,
+    "firstMs": 930,
+    "setup": "two-en",
+    "line": "Grazie, thank you, you are kind. There are centinaia, hundreds, and in a big nativity scene even a thousand. Vuole vedere come si dipinge un pastore? Would you like to see how a shepherd is painted?",
+    "en": "Thank you, you are kind. There are hundreds, and in a big nativity scene even a thousand. Would you like to see how a shepherd is painted?",
+    "raw": "{\"line\":\"{*Grazie*, lei è gentile. | *Thank you*, you are kind.} {Ce ne sono *centinaia*, in un presepe grande anche mille. | There are *hundreds*, and in a big nativity scene even a thousand.} {Vuole vedere *come si dipinge* un pastore? | Would you like to see *how a shepherd is painted*?}\",\"en\":\"Thank you, you are kind. There are hundreds, and in a big nativity scene even a thousand. Would you like to see how a shepherd is painted?\",\"answers\":[{\"text\":\"Sì, volentieri. Il pastore è molto bello.\",\"en\":\"Yes, gladly. The shepherd is very beautiful.\"},{\"text\":\"Cosa significa \\\"centinaia\\\"? Può ripetere più lentamente?\",\"en\":\"What does \\\"centinaia\\\" mean? Can you repeat it more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, volentieri. Il pastore è molto bello.",
+     "Cosa significa \"centinaia\"? Può ripetere più lentamente?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2703,
+    "firstMs": 483,
+    "setup": "comment",
+    "line": "Then, look here: first the face, then the hands. Every shepherd has una storia, a story, and I make it with patience. Questo qui è il mio preferito di tutta la bottega. This one here is my favorite in the whole workshop.",
+    "en": "Then, look here: first the face, then the hands. Every shepherd has a story, and I make it with patience. This one here is my favorite in the whole workshop.",
+    "raw": "{\"line\":\"{Allora, *guardi qui*: prima il viso, poi le mani. | Then, *look here*: first the face, then the hands.} {Ogni pastore ha *una storia*, e lo faccio con pazienza. | Every shepherd has *a story*, and I make it with patience.} {Questo qui è *il mio preferito* di tutta la bottega. | This one here is *my favorite* in the whole workshop.}\",\"en\":\"Then, look here: first the face, then the hands. Every shepherd has a story, and I make it with patience. This one here is my favorite in the whole workshop.\",\"answers\":[{\"text\":\"Capisco, ha molta pazienza. Il viso è proprio bello.\",\"en\":\"I see, you have a lot of patience. The face is really beautiful.\"},{\"text\":\"Perché è il suo preferito? Ha una storia speciale?\",\"en\":\"Why is it your favorite? Does it have a special story?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Capisco, ha molta pazienza. Il viso è proprio bello.",
+     "Perché è il suo preferito? Ha una storia speciale?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2475,
+    "firstMs": 458,
+    "setup": "idiom",
+    "line": "Thank you, il viso, the face is the hardest part. I cerco il pelo nell'uovo, look for the hair in the egg, my children say, because I never finish. Secondo Lei, che cosa vuol dire cercare il pelo nell'uovo? What do you think cercare il pelo nell'uovo means?",
+    "en": "Thank you, the face is the hardest part. I look for the hair in the egg, my children say, because I never finish. What do you think cercare il pelo nell'uovo means?",
+    "raw": "{\"line\":\"{Grazie, *il viso* è la parte più difficile. | Thank you, *the face* is the hardest part.} {Io *cerco il pelo nell'uovo*, dicono i miei figli, perché non finisco mai. | I *look for the hair in the egg*, my children say, because I never finish.} {Secondo Lei, che cosa vuol dire *cercare il pelo nell'uovo*? | What do you think *cercare il pelo nell'uovo* means?}\",\"en\":\"Thank you, the face is the hardest part. I look for the hair in the egg, my children say, because I never finish. What do you think cercare il pelo nell'uovo means?\",\"answers\":[{\"text\":\"Vuol dire guardare ogni piccolo dettaglio.\",\"en\":\"It means looking at every tiny detail.\"},{\"text\":\"Vuol dire cucinare un uovo.\",\"en\":\"It means cooking an egg.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Vuol dire guardare ogni piccolo dettaglio.",
+     "Vuol dire cucinare un uovo."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2718,
+    "firstMs": 493,
+    "setup": "comment",
+    "line": "Exactly, ogni piccolo dettaglio, every small detail, you understand very well. Here on San Gregorio Armeno, we artisans are all a bit like that. Per me, un buon presepe non finisce mai. For me, a good nativity scene is never finished.",
+    "en": "Exactly, every small detail, you understand very well. Here on San Gregorio Armeno, we artisans are all a bit like that. For me, a good nativity scene is never finished.",
+    "raw": "{\"line\":\"{Esatto, *ogni piccolo dettaglio*, you understand very well. | Exactly, *every small detail*, you understand very well.} {Qui a San Gregorio Armeno, noi artigiani siamo tutti un po' così. | Here on San Gregorio Armeno, we artisans are all a bit like that.} {Per me, un buon presepe *non finisce mai*. | For me, a good nativity scene *is never finished*.}\",\"en\":\"Exactly, every small detail, you understand very well. Here on San Gregorio Armeno, we artisans are all a bit like that. For me, a good nativity scene is never finished.\",\"answers\":[{\"text\":\"Capisco, un presepe non finisce mai. È un bel lavoro.\",\"en\":\"I understand, a nativity scene is never finished. It is beautiful work.\"},{\"text\":\"Quanto tempo ci vuole per un pastore?\",\"en\":\"How much time does it take for one shepherd?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Capisco, un presepe non finisce mai. È un bel lavoro.",
+     "Quanto tempo ci vuole per un pastore?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2558,
+    "firstMs": 440,
+    "setup": "ask-en",
+    "line": "Thank you, è un bel lavoro, it is a fine job, but also tiring. Every year I add a new figure, like a neighbor. A Napoli le persone amano mettere nel presepe anche i personaggi famosi. In Naples people love to put even famous people in the nativity scene.",
+    "en": "Thank you, it is a fine job, but also tiring. Every year I add a new figure, like a neighbor. In Naples people love to put even famous people in the nativity scene.",
+    "raw": "{\"line\":\"{Grazie, *è un bel lavoro*, ma anche faticoso. | Thank you, *it is a fine job*, but also tiring.} {Ogni anno aggiungo *un personaggio nuovo*, come un vicino di casa. | Every year I add *a new figure*, like a neighbor.} {A Napoli le persone amano mettere nel presepe anche *i personaggi famosi*. | In Naples people love to put even *famous people* in the nativity scene.}\",\"en\":\"Thank you, it is a fine job, but also tiring. Every year I add a new figure, like a neighbor. In Naples people love to put even famous people in the nativity scene.\",\"answers\":[{\"text\":\"Chi è il personaggio nuovo di quest'anno?\",\"en\":\"Who is this year's new figure?\"},{\"text\":\"Perché i napoletani amano i personaggi famosi?\",\"en\":\"Why do Neapolitans love famous people?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Chi è il personaggio nuovo di quest'anno?",
+     "Perché i napoletani amano i personaggi famosi?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3400,
+    "firstMs": 456,
+    "setup": "two-en",
+    "line": "This year I am making a pizza maker with the fire and the peel, you know, pizza is sacred in Naples. There on the table is already la sua faccia, his face, but the mustache is still not right. Vuole provare a dipingere un piccolo dettaglio? Would you like to try painting a small detail?",
+    "en": "This year I am making a pizza maker with the fire and the peel, you know, pizza is sacred in Naples. There on the table is already his face, but the mustache is still not right. Would you like to try painting a small detail?",
+    "raw": "{\"line\":\"{*Quest'anno* faccio un pizzaiolo con il fuoco e la pala, sa, la pizza è sacra a Napoli. | *This year* I am making a pizza maker with the fire and the peel, you know, pizza is sacred in Naples.} {Lì sul tavolo c'è già *la sua faccia*, ma i baffi non vanno ancora bene. | There on the table is already *his face*, but the mustache is still not right.} {Vuole provare a dipingere *un piccolo dettaglio*? | Would you like to try painting *a small detail*?}\",\"en\":\"This year I am making a pizza maker with the fire and the peel, you know, pizza is sacred in Naples. There on the table is already his face, but the mustache is still not right. Would you like to try painting a small detail?\",\"answers\":[{\"text\":\"Sì, volentieri! Ho una mano ferma.\",\"en\":\"Yes, gladly! I have a steady hand.\"},{\"text\":\"Il pizzaiolo è una bella idea. Quanti anni ha il presepe nella bottega?\",\"en\":\"The pizza maker is a nice idea. How old is the nativity scene in the workshop?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, volentieri! Ho una mano ferma.",
+     "Il pizzaiolo è una bella idea. Quanti anni ha il presepe nella bottega?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2742,
+    "firstMs": 475,
+    "setup": "goodbye",
+    "line": "Bravo, a steady hand is just what we need here! Ecco il pennello: un baffo piccolo, piano piano. Here is the brush: a small mustache, nice and slow. Torni prima di Natale, e vedrà il pizzaiolo finito nel presepe! Come back before Christmas, and you will see the pizza maker finished in the nativity scene!",
+    "en": "Bravo, a steady hand is just what we need here! Here is the brush: a small mustache, nice and slow. Come back before Christmas, and you will see the pizza maker finished in the nativity scene!",
+    "raw": "{\"line\":\"{*Bravo*, la mano ferma serve qui! | *Bravo*, a steady hand is just what we need here!} {Ecco il pennello: un baffo piccolo, piano piano. | Here is the brush: a small mustache, nice and slow.} {Torni *prima di Natale*, e vedrà il pizzaiolo finito nel presepe! | Come back *before Christmas*, and you will see the pizza maker finished in the nativity scene!}\",\"en\":\"{Bravo, a steady hand is just what we need here! Here is the brush: a small mustache, nice and slow. Come back before Christmas, and you will see the pizza maker finished in the nativity scene!}\",\"answers\":[{\"text\":\"Grazie, Maestro! Torno prima di Natale, a presto.\",\"en\":\"Thank you, Maestro! I will come back before Christmas, see you soon.\"},{\"text\":\"Che bella idea! Arrivederci e buon lavoro.\",\"en\":\"What a lovely idea! Goodbye and good work.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Grazie, Maestro! Torno prima di Natale, a presto.",
+     "Che bella idea! Arrivederci e buon lavoro."
+    ],
+    "done": false
+   },
+   {
+    "ms": 1631,
+    "firstMs": 702,
+    "setup": "close",
+    "line": "Grazie a Lei! Thank you! A presto, e buon Natale! See you soon, and Merry Christmas!",
+    "en": "Thank you! See you soon, and Merry Christmas!",
+    "raw": "{\"line\":\"{Grazie a Lei! | Thank you!} {*A presto*, e buon Natale! | *See you soon*, and Merry Christmas!}\",\"en\":\"Thank you! See you soon, and Merry Christmas!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Maestro Gennaro Capuano"
+ }
+]

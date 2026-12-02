@@ -75,14 +75,16 @@ async function run() {
     let conversationId: string | undefined;
     for (let t = 0; t < MAX_TURNS; t++) {
       try {
+        // Time per turn (Josh, 2026-12-01: "gather cost info and performance"): the whole call, and the first text
+        const t0 = Date.now(); let firstMs = 0;
         const r = await takeTurn({
           learnerId: v.step === 0 ? intermediateId : learnerId, character, cityId: v.city, transcript: transcript as never, learnerSaid: said,
           conversationId, onSoftError: () => {},
-          ...(v.step === 0 ? {} : { beginnerCluster: CLUSTERS[v.step - 1] }), onText: (s) => { raw = s; },
+          ...(v.step === 0 ? {} : { beginnerCluster: CLUSTERS[v.step - 1] }), onText: (s) => { raw = s; if (!firstMs) firstMs = Date.now() - t0; },
         });
         conversationId = r.conversationId ?? conversationId;
         const answers = (r.reply.parts ?? []).filter((p) => p.kind === 'answer');
-        v.turns.push({ setup: r.debug?.setup, line: r.reply.line, en: r.reply.en, raw, answers: answers.length, answerTexts: answers.map((a) => a.text), done: !!r.reply.done });
+        v.turns.push({ ms: Date.now() - t0, firstMs, setup: r.debug?.setup, line: r.reply.line, en: r.reply.en, raw, answers: answers.length, answerTexts: answers.map((a) => a.text), done: !!r.reply.done });
         if (said) transcript.push({ who: 'learner', transcript: said });
         transcript.push({ who: 'npc', transcript: r.reply.line, translation: r.reply.en });
         if (r.reply.done) break;
@@ -92,7 +94,7 @@ async function run() {
         break;
       }
     }
-    if (v.kind === 'long') {
+    if (v.kind === 'long' && !process.env.NO_CULTURE) {
       try { v.culture = await cultureCount([v.turns.map((t) => ({ who: 'npc' as const, text: t.line }))], character.name); } catch { v.culture = undefined; }
     }
     process.stderr.write('.');

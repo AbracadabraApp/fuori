@@ -1,0 +1,635 @@
+[
+ {
+  "step": 4,
+  "city": "torino",
+  "place": "caffe-san-carlo",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 2827,
+    "firstMs": 1014,
+    "setup": "opener",
+    "line": "Buongiorno! Benvenuto al Caffè San Carlo. Good morning! Welcome to Caffè San Carlo. Sto preparando i cappuccini per il banco. Cosa le preparo oggi? What can I make for you today?",
+    "en": "Good morning! Welcome to Caffè San Carlo. I'm making the cappuccinos for the counter. What can I make for you today?",
+    "raw": "{\"line\":\"{*Buongiorno*! Benvenuto al Caffè San Carlo. | *Good morning*! Welcome to Caffè San Carlo.} {Sto preparando *i cappuccini* per il banco. | I'm making *the cappuccinos* for the counter.} {Cosa le preparo oggi? | What can I make for you today?}\",\"en\":\"Good morning! Welcome to Caffè San Carlo. I'm making the cappuccinos for the counter. What can I make for you today?\",\"answers\":[{\"text\":\"Un cappuccino, per favore. Ha un profumo buonissimo.\",\"en\":\"A cappuccino, please. It smells so good.\"},{\"text\":\"Buongiorno! Cosa mi consiglia?\",\"en\":\"Good morning! What do you recommend?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Un cappuccino, per favore. Ha un profumo buonissimo.",
+     "Buongiorno! Cosa mi consiglia?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3224,
+    "firstMs": 1772,
+    "setup": "free",
+    "line": "Grazie, è il caffè di Torino! Qui da noi il cappuccino si prende al banco, in piedi, come fanno tutti. Lo vuole con un cornetto? Do you want it with a cornetto?",
+    "en": "Thank you, it's Turin's coffee! Here we have cappuccino at the counter, standing up, like everyone does. Do you want it with a cornetto?",
+    "raw": "{\"line\":\"{*Grazie*, è il caffè di Torino! | *Thank you*, it's Turin's coffee!} {Qui da noi il cappuccino si prende *al banco*, in piedi, come fanno tutti. | Here we have cappuccino *at the counter*, standing up, like everyone does.} {Lo vuole *con un cornetto*? | Do you want it *with a cornetto*?}\",\"en\":\"Thank you, it's Turin's coffee! Here we have cappuccino at the counter, standing up, like everyone does. Do you want it with a cornetto?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 3175,
+    "firstMs": 1184,
+    "setup": "two-en",
+    "line": "Perfetto, arriva subito! Il cornetto è caldo, appena uscito dal forno qui accanto. The cornetto is warm, just out of the oven next door. Le piace fare colazione al bar? Do you like having breakfast at a café?",
+    "en": "Perfect, coming right up! The cornetto is warm, just out of the oven next door. Do you like having breakfast at a café?",
+    "raw": "{\"line\":\"{*Perfetto*, arriva subito! | *Perfect*, coming right up!} {Il cornetto è caldo, appena uscito dal forno qui accanto. | The cornetto is warm, just out of the oven next door.} {Le piace fare colazione *al bar*? | Do you like having breakfast *at a café*?}\",\"en\":\"Perfect, coming right up! The cornetto is warm, just out of the oven next door. Do you like having breakfast at a café?\",\"answers\":[{\"text\":\"Sì, mi piace molto. Il cornetto sembra buonissimo.\",\"en\":\"Yes, I like it a lot. The cornetto looks delicious.\"},{\"text\":\"Di solito faccio colazione a casa. Qual è il cornetto migliore?\",\"en\":\"Usually I have breakfast at home. Which cornetto is the best?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, mi piace molto. Il cornetto sembra buonissimo.",
+     "Di solito faccio colazione a casa. Qual è il cornetto migliore?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2653,
+    "firstMs": 458,
+    "setup": "comment",
+    "line": "Ecco il suo cappuccino, con il cornetto caldo. Here is your cappuccino, with the warm cornetto. A Torino la colazione al bar è un piccolo rito del mattino. Io adoro il momento in cui il bar si riempie di clienti. I love the moment when the café fills up with customers.",
+    "en": "Here is your cappuccino, with the warm cornetto. In Turin, breakfast at the café is a little ritual of the morning. I love the moment when the café fills up with customers.",
+    "raw": "{\"line\":\"{*Ecco il suo cappuccino*, con il cornetto caldo. | Here is *your cappuccino*, with the warm cornetto.} {A Torino la colazione al bar è *un piccolo rito* del mattino. | In Turin, breakfast at the café is *a little ritual* of the morning.} {Io adoro il momento in cui *il bar si riempie* di clienti. | I love the moment when *the café fills up* with customers.}\",\"en\":\"Here is your cappuccino, with the warm cornetto. In Turin, breakfast at the café is a little ritual of the morning. I love the moment when the café fills up with customers.\",\"answers\":[{\"text\":\"Capisco, è un bel momento. Sembra un posto molto vivace.\",\"en\":\"I understand, it's a lovely moment. It seems like a very lively place.\"},{\"text\":\"Il bar è molto bello. Da quanto tempo lavora qui?\",\"en\":\"The café is very beautiful. How long have you worked here?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Capisco, è un bel momento. Sembra un posto molto vivace.",
+     "Il bar è molto bello. Da quanto tempo lavora qui?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2523,
+    "firstMs": 441,
+    "setup": "two-en",
+    "line": "Sì, è vivace, soprattutto la mattina presto. Il Caffè San Carlo è in piazza San Carlo, il salotto di Torino. Le piace il cappuccino? Do you like the cappuccino?",
+    "en": "Yes, it's lively, especially early in the morning. Caffè San Carlo is on Piazza San Carlo, Turin's living room. Do you like the cappuccino?",
+    "raw": "{\"line\":\"{Sì, *è vivace*, soprattutto la mattina presto. | Yes, it's *lively*, especially early in the morning.} {Il Caffè San Carlo è in *piazza San Carlo*, il salotto di Torino. | Caffè San Carlo is on *Piazza San Carlo*, Turin's living room.} {Le piace *il cappuccino*? | Do you like *the cappuccino*?}\",\"en\":\"Yes, it's lively, especially early in the morning. Caffè San Carlo is on Piazza San Carlo, Turin's living room. Do you like the cappuccino?\",\"answers\":[{\"text\":\"Sì, è davvero buono. Mi piace molto la schiuma.\",\"en\":\"Yes, it's really good. I like the foam a lot.\"},{\"text\":\"Che bella piazza! Cosa significa \\\"salotto\\\"?\",\"en\":\"What a beautiful square! What does \\\"salotto\\\" mean (living room)?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, è davvero buono. Mi piace molto la schiuma.",
+     "Che bella piazza! Cosa significa \"salotto\"?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2251,
+    "firstMs": 558,
+    "setup": "ask-en",
+    "line": "Che bello, la schiuma deve essere morbida e cremosa. Io la faccio con il latte freddo e il vapore della macchina. I make it with cold milk and the steam from the machine.",
+    "en": "How nice, the foam has to be soft and creamy. I make it with cold milk and the steam from the machine.",
+    "raw": "{\"line\":\"{Che bello, *la schiuma* deve essere morbida e cremosa. | How nice, *the foam* has to be soft and creamy.} {Io la faccio con il latte freddo e *il vapore* della macchina. | I make it with cold milk and *the steam* from the machine.}\",\"en\":\"How nice, the foam has to be soft and creamy. I make it with cold milk and the steam from the machine.\",\"answers\":[{\"text\":\"Quanto tempo ci vuole per farla?\",\"en\":\"How long does it take to make it?\"},{\"text\":\"Perché la piazza è chiamata il salotto?\",\"en\":\"Why is the piazza called the living room?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Quanto tempo ci vuole per farla?",
+     "Perché la piazza è chiamata il salotto?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2171,
+    "firstMs": 1172,
+    "setup": "free",
+    "line": "Ci vuole un minuto, non di più. Il segreto è il latte freddo e la mano giusta. The secret is cold milk and the right touch. Ha già provato a farla a casa? Have you ever tried making it at home?",
+    "en": "It takes a minute, no more. The secret is cold milk and the right touch. Have you ever tried making it at home?",
+    "raw": "{\"line\":\"{Ci vuole *un minuto*, non di più. | It takes *a minute*, no more.} {Il segreto è il latte freddo e la mano giusta. | The secret is cold milk and the right touch.} {Ha già provato a farla a casa? | Have you ever tried making it at home?}\",\"en\":\"It takes a minute, no more. The secret is cold milk and the right touch. Have you ever tried making it at home?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 2870,
+    "firstMs": 438,
+    "setup": "goodbye",
+    "line": "Allora è bravo, complimenti! So you're good, congratulations! Se torna a trovarci, le preparo il bicerin, la nostra specialità di Torino: caffè, cioccolato e crema di latte. If you come back, I'll make you a bicerin, our Turin specialty: coffee, chocolate and cream. Mi ha fatto piacere chiacchierare con lei. It was a pleasure chatting with you.",
+    "en": "So you're good, congratulations! If you come back to see us, I'll make you a bicerin, our Turin specialty: coffee, chocolate and cream. It was a pleasure chatting with you.",
+    "raw": "{\"line\":\"Allora è bravo, complimenti! So you're good, congratulations! Se torna a trovarci, le preparo il bicerin, la nostra specialità di Torino: caffè, cioccolato e crema di latte. If you come back, I'll make you a bicerin, our Turin specialty: coffee, chocolate and cream. Mi ha fatto piacere chiacchierare con lei. It was a pleasure chatting with you.\",\"en\":\"So you're good, congratulations! If you come back to see us, I'll make you a bicerin, our Turin specialty: coffee, chocolate and cream. It was a pleasure chatting with you.\",\"answers\":[{\"text\":\"Grazie mille, tornerò per il bicerin! Arrivederci!\",\"en\":\"Thank you so much, I'll come back for the bicerin! Goodbye!\"},{\"text\":\"Molto gentile, a presto! Buona giornata!\",\"en\":\"Very kind, see you soon! Have a good day!\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Grazie mille, tornerò per il bicerin! Arrivederci!",
+     "Molto gentile, a presto! Buona giornata!"
+    ],
+    "done": false
+   },
+   {
+    "ms": 880,
+    "firstMs": 503,
+    "setup": "close",
+    "line": "Perfetto, ti aspetto! Arrivederci e buona giornata!",
+    "en": "Perfect, I'll be waiting for you! Goodbye and have a good day!",
+    "raw": "{\"line\":\"Perfetto, ti aspetto! Arrivederci e buona giornata!\",\"en\":\"Perfect, I'll be waiting for you! Goodbye and have a good day!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Nadia Haddad"
+ },
+ {
+  "step": 4,
+  "city": "roma-nuova",
+  "place": "trattoria-garbatella",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3747,
+    "firstMs": 1494,
+    "setup": "opener",
+    "line": "Buongiorno, benvenuto all'osteria! Good morning, welcome to the osteria! Oggi è mercoledì, e in cucina c'è la pasta e ceci. Ha già visto il menù di oggi? Have you already seen today's menu?",
+    "en": "Good morning, welcome to the osteria! Today is Wednesday, and in the kitchen there is pasta and chickpeas. Have you already seen today's menu?",
+    "raw": "{\"line\":\"{*Buongiorno*, benvenuto all'osteria! | *Good morning*, welcome to the osteria!} {Oggi è mercoledì, e in cucina c'è *la pasta e ceci*. | Today is Wednesday, and in the kitchen there is *pasta and chickpeas*.} {Ha già visto *il menù* di oggi? | Have you already seen today's *menu*?}\",\"en\":\"Good morning, welcome to the osteria! Today is Wednesday, and in the kitchen there is pasta and chickpeas. Have you already seen today's menu?\",\"answers\":[{\"text\":\"Buongiorno! Non ancora, grazie.\",\"en\":\"Good morning! Not yet, thank you.\"},{\"text\":\"Che cos'è la pasta e ceci?\",\"en\":\"What is pasta e ceci (a thick Roman soup of pasta and chickpeas)?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Buongiorno! Non ancora, grazie.",
+     "Che cos'è la pasta e ceci?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3370,
+    "firstMs": 1266,
+    "setup": "free",
+    "line": "Prego, si accomodi qui, vicino alla finestra. Please, sit here, by the window. Il menù è scritto a mano, come una volta, perché qui in Garbatella si fa tutto con calma. Vuole un po' di vino della casa mentre guarda il menù? Would you like a little house wine while you look at the menu?",
+    "en": "Please, sit here, by the window. The menu is handwritten, like in the old days, because here in Garbatella everything is done slowly. Would you like a little house wine while you look at the menu?",
+    "raw": "{\"line\":\"{*Prego*, si accomodi qui, vicino alla finestra. | *Please*, sit here, by the window.} {Il menù è scritto a mano, come una volta, perché qui in Garbatella si fa tutto con calma. | The menu is handwritten, like in the old days, because here in Garbatella everything is done *slowly*.} {Vuole un po' di vino della casa mentre guarda il menù? | Would you like a little house wine while you look at the menu?}\",\"en\":\"Please, sit here, by the window. The menu is handwritten, like in the old days, because here in Garbatella everything is done slowly. Would you like a little house wine while you look at the menu?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 3521,
+    "firstMs": 1222,
+    "setup": "two-en",
+    "line": "Ecco, il vino della casa: un rosso dei Castelli, semplice e buono. Oggi in cucina faccio la pasta e ceci, come ogni mercoledì d'inverno. Le piace la cucina romana? Do you like Roman cooking?",
+    "en": "Here, the house wine: a red from the Castelli hills, simple and good. Today in the kitchen I'm making pasta and chickpeas, like every winter Wednesday. Do you like Roman cooking?",
+    "raw": "{\"line\":\"{Ecco, *il vino della casa*: un rosso dei Castelli, semplice e buono. | Here, *the house wine*: a red from the Castelli hills, simple and good.} {Oggi in cucina faccio *la pasta e ceci*, come ogni mercoledì d'inverno. | Today in the kitchen I'm making *pasta and chickpeas*, like every winter Wednesday.} {Le piace *la cucina romana*? | Do you like *Roman cooking*?}\",\"en\":\"Here, the house wine: a red from the Castelli hills, simple and good. Today in the kitchen I'm making pasta and chickpeas, like every winter Wednesday. Do you like Roman cooking?\",\"answers\":[{\"text\":\"Sì, mi piace molto. Prendo la pasta e ceci.\",\"en\":\"Yes, I like it a lot. I'll have the pasta and chickpeas.\"},{\"text\":\"Cosa vuol dire \\\"i Castelli\\\"?\",\"en\":\"What does \\\"i Castelli\\\" mean? (the Castelli Romani, the hill towns southeast of Rome known for their wine)\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, mi piace molto. Prendo la pasta e ceci.",
+     "Cosa vuol dire \"i Castelli\"?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2780,
+    "firstMs": 576,
+    "setup": "idiom",
+    "line": "Ottima scelta! La pasta e ceci qui è una tradizione, ma bisogna farla con calma, altrimenti va a rotoli. Letteralmente, andare a rotoli è «to go rolling». Literally, andare a rotoli is «to go rolling». Secondo Lei, cosa vuol dire? What do you think it means?",
+    "en": "Great choice! Pasta and chickpeas here is a tradition, but you have to make it slowly, otherwise it goes to ruin. Literally, andare a rotoli is «to go rolling». What do you think it means?",
+    "raw": "{\"line\":\"{Ottima scelta! *La pasta e ceci* qui è una tradizione, ma bisogna farla con calma, altrimenti *va a rotoli*. | Great choice! *Pasta and chickpeas* here is a tradition, but you have to make it slowly, otherwise it *goes to ruin*.} {Letteralmente, *andare a rotoli* è «to go rolling». | Literally, *andare a rotoli* is «to go rolling».} {Secondo Lei, cosa vuol dire? | What do you think it means?}\",\"en\":\"Great choice! Pasta and chickpeas here is a tradition, but you have to make it slowly, otherwise it goes to ruin. Literally, andare a rotoli is 'to go rolling'. What do you think it means?\",\"answers\":[{\"text\":\"Vuol dire andare in rovina. Che peccato!\",\"en\":\"It means to go to ruin. What a shame!\"},{\"text\":\"Vuol dire andare molto veloce. Mi piace!\",\"en\":\"It means to go very fast. I like it!\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Vuol dire andare in rovina. Che peccato!",
+     "Vuol dire andare molto veloce. Mi piace!"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2754,
+    "firstMs": 514,
+    "setup": "two-en",
+    "line": "Bravo, esatto! Bravo, exactly! Ma con la pasta e ceci non succede, perché la cucino io da cinquant'anni. Dopo la pasta, vuole un po' di pane con l'olio? After the pasta, would you like a little bread with oil?",
+    "en": "Bravo, exactly! But that doesn't happen with the pasta and chickpeas, because I've been cooking it for fifty years. After the pasta, would you like a little bread with oil?",
+    "raw": "{\"line\":\"{Bravo, *esatto*! | Bravo, *exactly*!} {Ma con la pasta e ceci non succede, perché la cucino io da cinquant'anni. | But that doesn't happen with the pasta and chickpeas, because I've been cooking it for fifty years.} {Dopo la pasta, vuole *un po' di pane* con l'olio? | After the pasta, would you like *a little bread* with oil?}\",\"en\":\"Bravo, exactly! But that doesn't happen with the pasta and chickpeas, because I've been cooking it for fifty years. After the pasta, would you like a little bread with oil?\",\"answers\":[{\"text\":\"Cinquant'anni! Che bravo!\",\"en\":\"Fifty years! How good you are!\"},{\"text\":\"Sì, volentieri. Il pane romano è buonissimo.\",\"en\":\"Yes, gladly. Roman bread is delicious.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Cinquant'anni! Che bravo!",
+     "Sì, volentieri. Il pane romano è buonissimo."
+    ],
+    "done": false
+   },
+   {
+    "ms": 1995,
+    "firstMs": 472,
+    "setup": "ask-en",
+    "line": "Grazie, è una vita in cucina! Thank you, it's a lifetime in the kitchen! La ricetta è di mia madre, e qui in Garbatella ci si conosce tutti. The recipe is my mother's, and here in Garbatella everybody knows everybody.",
+    "en": "Thank you, it's a lifetime in the kitchen! The recipe is my mother's, and here in Garbatella everybody knows everybody.",
+    "raw": "{\"line\":\"{Grazie, è *una vita* in cucina! | Thank you, it's *a lifetime* in the kitchen!} {La ricetta è di mia madre, e qui in Garbatella *ci si conosce tutti*. | The recipe is my mother's, and here in Garbatella *everybody knows everybody*.}\",\"en\":\"Thank you, it's a lifetime in the kitchen! The recipe is my mother's, and here in Garbatella everybody knows everybody.\",\"answers\":[{\"text\":\"Qual è il segreto della ricetta?\",\"en\":\"What is the secret of the recipe?\"},{\"text\":\"Sua madre cucinava qui all'osteria?\",\"en\":\"Did your mother cook here at the osteria?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Qual è il segreto della ricetta?",
+     "Sua madre cucinava qui all'osteria?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2623,
+    "firstMs": 939,
+    "setup": "free",
+    "line": "Il segreto è il rosmarino, e la pazienza. Mia madre lo metteva sempre nell'olio, a fuoco lento. My mother always put it in the oil, over a low flame. E a casa Sua, cosa cucina di solito? And at your home, what do you usually cook?",
+    "en": "The secret is the rosemary, and patience. My mother always put it in the oil, over a low flame. And at your home, what do you usually cook?",
+    "raw": "{\"line\":\"{Il segreto è *il rosmarino*, e la pazienza. | The secret is *the rosemary*, and patience.} {Mia madre lo metteva sempre nell'olio, a fuoco lento. | My mother always put it in the oil, over a low flame.} {E a casa Sua, cosa cucina di solito? | And at your home, what do you usually cook?}\",\"en\":\"The secret is the rosemary, and patience. My mother always put it in the oil, over a low flame. And at your home, what do you usually cook?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 3039,
+    "firstMs": 482,
+    "setup": "goodbye",
+    "line": "Ah, bene! Allora la pasta e ceci è quasi pronta, e il vino è sul tavolo. So the pasta and chickpeas is almost ready, and the wine is on the table. Venga a trovarmi giovedì: faccio la pasta all'amatriciana, e Le piacerà. Buon appetito, e a presto! Enjoy your meal, and see you soon!",
+    "en": "Ah, good! So the pasta and chickpeas is almost ready, and the wine is on the table. Come and see me on Thursday: I'm making pasta all'amatriciana, and you'll like it. Enjoy your meal, and see you soon!",
+    "raw": "{\"line\":\"{Ah, bene! | Ah, good!} {Allora la pasta e ceci è quasi pronta, e il vino è sul tavolo. | So the pasta and chickpeas is almost ready, and the wine is on the table.} {Venga *a trovarmi* giovedì: faccio la pasta all'amatriciana, e Le piacerà. | Come *and see me* on Thursday: I'm making pasta all'amatriciana, and you'll like it.} {Buon appetito, e *a presto*! | Enjoy your meal, and *see you soon*!}\",\"en\":\"Ah, good! So the pasta and chickpeas is almost ready, and the wine is on the table. Come and see me on Thursday: I'm making pasta all'amatriciana, and you'll like it. Enjoy your meal, and see you soon!\",\"answers\":[{\"text\":\"Grazie mille! Verrò giovedì, a presto!\",\"en\":\"Thank you very much! I'll come on Thursday, see you soon!\"},{\"text\":\"Grazie, Nino. Arrivederci e buona giornata!\",\"en\":\"Thank you, Nino. Goodbye and have a good day!\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Grazie mille! Verrò giovedì, a presto!",
+     "Grazie, Nino. Arrivederci e buona giornata!"
+    ],
+    "done": false
+   },
+   {
+    "ms": 1998,
+    "firstMs": 867,
+    "setup": "close",
+    "line": "A giovedì, allora! Buona giornata e a presto! Have a good day and see you soon!",
+    "en": "See you Thursday, then! Have a good day and see you soon!",
+    "raw": "{\"line\":\"{*A giovedì*, allora! | See you *Thursday*, then!} {Buona giornata e *a presto*! | Have a good day and *see you soon*!}\",\"en\":\"See you Thursday, then! Have a good day and see you soon!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Nino Ferretti"
+ },
+ {
+  "step": 4,
+  "city": "roma-nuova",
+  "place": "colosseo",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3633,
+    "firstMs": 1452,
+    "setup": "opener",
+    "line": "Buongiorno! Io sono un'archeologa, lavoro qui vicino al Colosseo. Good morning! I'm an archaeologist, I work here near the Colosseum. Oggi fa freddo, ma a dicembre il Colosseo è bellissimo. Le piace questo posto? Do you like this place?",
+    "en": "Good morning! I'm an archaeologist, I work here near the Colosseum. Today it's cold, but in December the Colosseum is beautiful. Do you like this place?",
+    "raw": "{\"line\":\"{Buongiorno! Io sono *un'archeologa*, lavoro qui vicino al Colosseo. | Good morning! I'm *an archaeologist*, I work here near the Colosseum.} {Oggi *fa freddo*, ma a dicembre il Colosseo è bellissimo. | Today *it's cold*, but in December the Colosseum is beautiful.} {Le piace questo posto? | Do you like this place?}\",\"en\":\"Good morning! I'm an archaeologist, I work here near the Colosseum. Today it's cold, but in December the Colosseum is beautiful. Do you like this place?\",\"answers\":[{\"text\":\"Sì, è bellissimo. Mi piace molto.\",\"en\":\"Yes, it's beautiful. I like it a lot.\"},{\"text\":\"Che cosa fa un'archeologa? Mi racconta il suo lavoro?\",\"en\":\"What does an archaeologist do? Will you tell me about your work?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, è bellissimo. Mi piace molto.",
+     "Che cosa fa un'archeologa? Mi racconta il suo lavoro?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2687,
+    "firstMs": 652,
+    "setup": "comment",
+    "line": "Sono contenta! Io lavoro qui da dieci anni, e ogni giorno scopro qualcosa di nuovo. I've been working here for ten years, and every day I discover something new. Il Colosseo è il mio posto preferito di Roma. The Colosseum is my favorite place in Rome.",
+    "en": "I'm glad! I've been working here for ten years, and every day I discover something new. The Colosseum is my favorite place in Rome.",
+    "raw": "{\"line\":\"{Sono contenta! | I'm glad!} {Io *lavoro qui* da dieci anni, e ogni giorno scopro qualcosa di nuovo. | I've been *working here* for ten years, and every day I discover something new.} {Il Colosseo è *il mio posto preferito* di Roma. | The Colosseum is *my favorite place* in Rome.}\",\"en\":\"I'm glad! I've been working here for ten years, and every day I discover something new. The Colosseum is my favorite place in Rome.\",\"answers\":[{\"text\":\"Anche per me è un posto speciale.\",\"en\":\"For me too, it's a special place.\"},{\"text\":\"Che cosa scopri di nuovo ogni giorno?\",\"en\":\"What do you discover that's new every day?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Anche per me è un posto speciale.",
+     "Che cosa scopri di nuovo ogni giorno?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3208,
+    "firstMs": 707,
+    "setup": "comment",
+    "line": "Che bello, speciale è la parola giusta! La sera, quando le luci si accendono, il Colosseo sembra quasi magico. A me piace camminare a Monti dopo il lavoro, è un quartiere tranquillo. I like to walk around Monti after work, it's a quiet neighborhood.",
+    "en": "How nice, special is the right word! In the evening, when the lights come on, the Colosseum looks almost magical. I like to walk around Monti after work, it's a quiet neighborhood.",
+    "raw": "{\"line\":\"{Che bello, *speciale* è la parola giusta! | How nice, *special* is the right word!} {La sera, quando le luci si accendono, il Colosseo sembra *quasi magico*. | In the evening, when the lights come on, the Colosseum looks *almost magical*.} {A me piace camminare a *Monti* dopo il lavoro, è un quartiere tranquillo. | I like to walk around *Monti* after work, it's a quiet neighborhood.}\",\"en\":\"How nice, *special* is the right word! In the evening, when the lights come on, the Colosseum looks *almost magical*. I like to walk around *Monti* after work, it's a quiet neighborhood.\",\"answers\":[{\"text\":\"Deve essere bellissimo di sera.\",\"en\":\"It must be beautiful in the evening.\"},{\"text\":\"Che cosa scopre di nuovo ogni giorno?\",\"en\":\"What do you discover that's new every day?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Deve essere bellissimo di sera.",
+     "Che cosa scopre di nuovo ogni giorno?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2520,
+    "firstMs": 894,
+    "setup": "free",
+    "line": "Lo è davvero, soprattutto con il cielo scuro d'inverno. It really is, especially with the dark winter sky. A Monti ci sono tante piccole trattorie, e la sera sono piene di gente. Lei che cosa le piace mangiare? What do you like to eat?",
+    "en": "It really is, especially with the dark winter sky. In Monti there are many small trattorias, and in the evening they are full of people. What do you like to eat?",
+    "raw": "{\"line\":\"{*Lo è davvero*, soprattutto con il cielo scuro d'inverno. | *It really is*, especially with the dark winter sky.} {A Monti ci sono tante piccole *trattorie*, e la sera sono piene di gente. | In Monti there are many small *trattorias*, and in the evening they are full of people.} {Lei che cosa le piace *mangiare*? | What do you like *to eat*?}\",\"en\":\"It really is, especially with the dark winter sky. In Monti there are many small trattorias, and in the evening they are full of people. What do you like to eat?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 2071,
+    "firstMs": 902,
+    "setup": "free",
+    "line": "Ah, forse la mia domanda era difficile! Ma niente paura. Qui a Roma la pasta è sempre una bella scelta. Le piace la pasta, magari la carbonara? Do you like pasta, maybe carbonara?",
+    "en": "Ah, maybe my question was hard! But no worries. Here in Rome pasta is always a good choice. Do you like pasta, maybe carbonara?",
+    "raw": "{\"line\":\"Ah, forse la mia domanda era difficile! Ma niente paura. Qui a Roma la pasta è sempre una bella scelta. Le piace la pasta, magari la carbonara?\",\"en\":\"Ah, maybe my question was hard! But no worries. Here in Rome pasta is always a good choice. Do you like pasta, maybe carbonara?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 3377,
+    "firstMs": 785,
+    "setup": "two-en",
+    "line": "Perfetto! La carbonara è un piatto romano: uova, guanciale e pecorino. Qui a Monti, dopo il lavoro, a volte ceno in una trattoria vicino al Colosseo. Here in Monti, after work, I sometimes have dinner in a trattoria near the Colosseum. Lei che cosa fa oggi qui a Roma? What are you doing today here in Rome?",
+    "en": "Perfect! Carbonara is a Roman dish: eggs, cured pork cheek and pecorino cheese. Here in Monti, after work, I sometimes have dinner in a trattoria near the Colosseum. What are you doing today here in Rome?",
+    "raw": "{\"line\":\"{Perfetto! *La carbonara* è un piatto romano: uova, guanciale e pecorino. | Perfect! *Carbonara* is a Roman dish: eggs, cured pork cheek and pecorino cheese.} {Qui a Monti, dopo il lavoro, a volte ceno in una trattoria vicino al Colosseo. | Here in Monti, after work, I sometimes have dinner in a trattoria near the Colosseum.} {Lei che cosa fa *oggi* qui a Roma? | What are you doing *today* here in Rome?}\",\"en\":\"{Perfect! *Carbonara* is a Roman dish: eggs, cured pork cheek and pecorino cheese.} {Here in Monti, after work, I sometimes have dinner in a trattoria near the Colosseum.} {What are you doing *today* here in Rome?}\",\"answers\":[{\"text\":\"Oggi visito il Colosseo. Voglio vedere tutto.\",\"en\":\"Today I'm visiting the Colosseum. I want to see everything.\"},{\"text\":\"Che cos'è il guanciale?\",\"en\":\"What is guanciale (cured pork cheek)?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Oggi visito il Colosseo. Voglio vedere tutto.",
+     "Che cos'è il guanciale?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3314,
+    "firstMs": 756,
+    "setup": "two-en",
+    "line": "Che bella idea! Io sono l'archeologa, quindi qui conosco ogni pietra. What a great idea! I am the archaeologist, so here I know every stone. Sotto l'arena ci sono i sotterranei, dove aspettavano i gladiatori. Le interessa di più la storia o le foto? Are you more interested in the history or the photos?",
+    "en": "What a great idea! I am the archaeologist, so here I know every stone. Under the arena there are the underground tunnels, where the gladiators waited. Are you more interested in the history or the photos?",
+    "raw": "{\"line\":\"{Che bella idea! Io sono *l'archeologa*, quindi qui conosco ogni pietra. | What a great idea! I am *the archaeologist*, so here I know every stone.} {Sotto l'arena ci sono *i sotterranei*, dove aspettavano i gladiatori. | Under the arena there are *the underground tunnels*, where the gladiators waited.} {Le interessa di più *la storia* o *le foto*? | Are you more interested in *the history* or *the photos*?}\",\"en\":\"What a great idea! I am the archaeologist, so here I know every stone. Under the arena there are the underground tunnels, where the gladiators waited. Are you more interested in the history or the photos?\",\"answers\":[{\"text\":\"Mi interessa di più la storia. Voglio vedere i sotterranei.\",\"en\":\"I'm more interested in the history. I want to see the underground tunnels.\"},{\"text\":\"Che cosa significa \\\"sotterranei\\\"? Può ripetere più lentamente?\",\"en\":\"What does \\\"sotterranei\\\" mean? Can you repeat more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Mi interessa di più la storia. Voglio vedere i sotterranei.",
+     "Che cosa significa \"sotterranei\"? Può ripetere più lentamente?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3375,
+    "firstMs": 671,
+    "setup": "goodbye",
+    "line": "Bravo, la storia è la parte migliore! I sotterranei sono magnifici, ma si visitano con un tour speciale. Torni a trovarmi domani: le racconto la storia dei gladiatori. Come see me again tomorrow: I'll tell you the story of the gladiators.",
+    "en": "Great, the history is the best part! The underground tunnels are magnificent, but you visit them with a special tour. Come see me again tomorrow: I'll tell you the story of the gladiators.",
+    "raw": "{\"line\":\"{Bravo, *la storia* è la parte migliore! | Great, *the history* is the best part!} {I sotterranei sono magnifici, ma si visitano con un tour speciale. | The underground tunnels are magnificent, but you visit them with a special tour.} {Torni a trovarmi domani: le racconto *la storia dei gladiatori*. | Come see me again tomorrow: I'll tell you *the story of the gladiators*.}\",\"en\":\"{Great, *the history* is the best part! | Great, *the history* is the best part!} {The underground tunnels are magnificent, but you visit them with a special tour. | The underground tunnels are magnificent, but you visit them with a special tour.} {Come see me again tomorrow: I'll tell you *the story of the gladiators*. | Come see me again tomorrow: I'll tell you *the story of the gladiators*.}\",\"answers\":[{\"text\":\"Grazie, domani torno volentieri! Arrivederci!\",\"en\":\"Thank you, I'll gladly come back tomorrow! Goodbye!\"},{\"text\":\"Che bell'invito, grazie mille! A domani!\",\"en\":\"What a lovely invitation, thank you so much! See you tomorrow!\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Grazie, domani torno volentieri! Arrivederci!",
+     "Che bell'invito, grazie mille! A domani!"
+    ],
+    "done": false
+   },
+   {
+    "ms": 1625,
+    "firstMs": 867,
+    "setup": "close",
+    "line": "Che bello, a domani allora! Buona visita e buona giornata! See you tomorrow then! Enjoy your visit and have a good day!",
+    "en": "How nice, see you tomorrow then! Enjoy your visit and have a good day!",
+    "raw": "{\"line\":\"Che bello, a domani allora! Buona visita e buona giornata! See you tomorrow then! Enjoy your visit and have a good day!\",\"en\":\"How nice, see you tomorrow then! Enjoy your visit and have a good day!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Serena Lupi"
+ },
+ {
+  "step": 4,
+  "city": "bologna",
+  "place": "sfoglia-rina",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 4393,
+    "firstMs": 2273,
+    "setup": "opener",
+    "line": "Buongiorno, venga pure! Sto tirando la sfoglia con il mattarello, come ogni mattina. Ha mai visto fare i tortellini a mano? Have you ever seen tortellini made by hand?",
+    "en": "Good morning, come in! I'm rolling out the sfoglia (the fresh pasta sheet) with the rolling pin, like every morning. Have you ever seen tortellini made by hand?",
+    "raw": "{\"line\":\"{*Buongiorno*, venga pure! | *Good morning*, come in!} {Sto tirando *la sfoglia* con il mattarello, come ogni mattina. | I'm rolling out *the sfoglia* (the fresh pasta sheet) with the rolling pin, like every morning.} {Ha mai visto fare *i tortellini* a mano? | Have you ever seen *tortellini* made by hand?}\",\"en\":\"Good morning, come in! I'm rolling out the sfoglia (the fresh pasta sheet) with the rolling pin, like every morning. Have you ever seen tortellini made by hand?\",\"answers\":[{\"text\":\"No, non l'ho mai visto. È molto interessante!\",\"en\":\"No, I've never seen it. It's very interesting!\"},{\"text\":\"Buongiorno! Che cos'è la sfoglia, per favore?\",\"en\":\"Good morning! What is the sfoglia, please?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "No, non l'ho mai visto. È molto interessante!",
+     "Buongiorno! Che cos'è la sfoglia, per favore?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2937,
+    "firstMs": 1228,
+    "setup": "ask-en",
+    "line": "Allora guardi, si chiudono uno alla volta, con le dita. Then look, they are closed up one at a time, with the fingers. A Bologna i tortellini si mangiano in brodo, soprattutto a Natale. In Bologna we eat tortellini in broth, especially at Christmas.",
+    "en": "Then look, they are closed up one at a time, with the fingers. In Bologna we eat tortellini in broth, especially at Christmas.",
+    "raw": "{\"line\":\"{Allora guardi, *si chiudono* uno alla volta, con le dita. | Then look, they are *closed up* one at a time, with the fingers.} {A Bologna i tortellini si mangiano *in brodo*, soprattutto a Natale. | In Bologna we eat tortellini *in broth*, especially at Christmas.}\",\"en\":\"Then look, they are closed up one at a time, with the fingers. In Bologna we eat tortellini in broth, especially at Christmas.\",\"answers\":[{\"text\":\"Quanto tempo ci vuole per farli?\",\"en\":\"How long does it take to make them?\"},{\"text\":\"Cosa c'è dentro i tortellini?\",\"en\":\"What is inside the tortellini?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Quanto tempo ci vuole per farli?",
+     "Cosa c'è dentro i tortellini?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3088,
+    "firstMs": 1008,
+    "setup": "free",
+    "line": "Per una porzione ci vuole circa un'ora, tra la sfoglia e il ripieno. Le mie mani sono veloci, ma a Natale lavoro dalla mattina alla sera. Lei cucina qualche volta a casa? Lei cucina qualche volta a casa?",
+    "en": "For one batch it takes about an hour, with the pasta sheet and the filling. My hands are quick, but at Christmas I work from morning to night. Lei cucina qualche volta a casa?",
+    "raw": "{\"line\":\"{Per una porzione ci vuole *circa un'ora*, tra la sfoglia e il ripieno. | For one batch it takes *about an hour*, with the pasta sheet and the filling.} {Le mie mani sono veloci, ma a Natale lavoro *dalla mattina alla sera*. | My hands are quick, but at Christmas I work *from morning to night*.} {Lei cucina qualche volta a casa?}\",\"en\":\"{For one batch it takes *about an hour*, with the pasta sheet and the filling. | Per una porzione ci vuole *circa un'ora*, tra la sfoglia e il ripieno.} {My hands are quick, but at Christmas I work *from morning to night*. | Le mie mani sono veloci, ma a Natale lavoro *dalla mattina alla sera*.} {Do you cook at home sometimes? | Lei cucina qualche volta a casa?}\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 3020,
+    "firstMs": 476,
+    "setup": "two-en",
+    "line": "Brava, o bravo! Allora capisce la fatica della pasta fresca. Qui in negozio faccio anche le tagliatelle e i tortelloni con la ricotta. Vuole provare a chiudere un tortellino con me? Do you want to try closing a tortellino with me?",
+    "en": "Well done! Then you understand the work of fresh pasta. Here in the shop I also make tagliatelle and tortelloni with ricotta. Do you want to try closing a tortellino with me?",
+    "raw": "{\"line\":\"{*Brava*, o bravo! Allora capisce la fatica della pasta fresca. | *Well done*! Then you understand the work of fresh pasta.} {Qui in negozio faccio anche *le tagliatelle* e *i tortelloni* con la ricotta. | Here in the shop I also make *tagliatelle* and *tortelloni* with ricotta.} {Vuole provare *a chiudere* un tortellino con me? | Do you want to try *closing* a tortellino with me?}\",\"en\":\"Well done! Then you understand the work of fresh pasta. Here in the shop I also make tagliatelle and tortelloni with ricotta. Do you want to try closing a tortellino with me?\",\"answers\":[{\"text\":\"Sì, volentieri! Mi faccia vedere come si fa.\",\"en\":\"Yes, gladly! Show me how it's done.\"},{\"text\":\"Forse più tardi. Che cosa sono i tortelloni?\",\"en\":\"Maybe later. What are tortelloni (big filled pasta, usually with ricotta)?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, volentieri! Mi faccia vedere come si fa.",
+     "Forse più tardi. Che cosa sono i tortelloni?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3002,
+    "firstMs": 598,
+    "setup": "comment",
+    "line": "Ecco, prenda un quadratino di sfoglia e metta un po' di ripieno al centro. Poi lo piega a triangolo e lo chiude attorno al dito. Then fold it into a triangle and close it around your finger. Mia nonna diceva che i tortellini somigliano all'ombelico di Venere. My grandmother used to say tortellini look like the navel of Venus.",
+    "en": "Here, take a little square of pasta and put a bit of filling in the center. Then fold it into a triangle and close it around your finger. My grandmother used to say tortellini look like the navel of Venus.",
+    "raw": "{\"line\":\"{Ecco, prenda *un quadratino* di sfoglia e metta un po' di ripieno al centro. | Here, take *a little square* of pasta and put a bit of filling in the center.} {Poi lo piega a triangolo e *lo chiude attorno al dito*. | Then fold it into a triangle and *close it around your finger*.} {Mia nonna diceva che i tortellini somigliano all'ombelico di Venere. | My grandmother used to say tortellini look like the navel of Venus.}\",\"en\":\"Here, take a little square of pasta and put a bit of filling in the center. Then fold it into a triangle and close it around your finger. My grandmother used to say tortellini look like the navel of Venus.\",\"answers\":[{\"text\":\"Che bella storia! Ci provo subito.\",\"en\":\"What a lovely story! I'll try right away.\"},{\"text\":\"Il ripieno cosa contiene? Mi dica, per favore.\",\"en\":\"What does the filling contain? Tell me, please.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Che bella storia! Ci provo subito.",
+     "Il ripieno cosa contiene? Mi dica, per favore."
+    ],
+    "done": false
+   },
+   {
+    "ms": 1826,
+    "firstMs": 925,
+    "setup": "free",
+    "line": "Brava, così, piano piano! Con le dita si sente quando la pasta è giusta. Le piace come viene? Do you like how it's turning out?",
+    "en": "Well done, like that, nice and slow! With your fingers you can feel when the pasta is right. Do you like how it's turning out?",
+    "raw": "{\"line\":\"Brava, così, piano piano! Con le dita si sente quando la pasta è giusta. Le piace come viene?\",\"en\":\"Well done, like that, nice and slow! With your fingers you can feel when the pasta is right. Do you like how it's turning out?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 3031,
+    "firstMs": 507,
+    "setup": "two-en",
+    "line": "Bravissima, il primo tortellino non è mai perfetto, ma è buono lo stesso. Well done, the first tortellino is never perfect, but it's good all the same. Qui nel quartiere, gli studenti passano sempre a prendere la pasta fresca. Vuole farne ancora qualcuno con me? Do you want to make a few more with me?",
+    "en": "Well done, the first tortellino is never perfect, but it's good all the same. Here in the neighborhood, the students always stop by to pick up fresh pasta. Do you want to make a few more with me?",
+    "raw": "{\"line\":\"{*Bravissima*, il primo tortellino non è mai perfetto, ma è buono lo stesso. | *Well done*, the first tortellino is never perfect, but it's good all the same.} {Qui nel quartiere, gli studenti passano sempre a *prendere la pasta fresca*. | Here in the neighborhood, the students always stop by to *pick up fresh pasta*.} {Vuole farne ancora qualcuno con me? | Do you want to make a few more with me?}\",\"en\":\"Well done, the first tortellino is never perfect, but it's good all the same. Here in the neighborhood, the students always stop by to pick up fresh pasta. Do you want to make a few more with me?\",\"answers\":[{\"text\":\"Sì, ne faccio ancora uno. È difficile, ma mi piace.\",\"en\":\"Yes, I'll make one more. It's hard, but I like it.\"},{\"text\":\"Gli studenti mangiano molta pasta? Cosa comprano di solito?\",\"en\":\"Do the students eat a lot of pasta? What do they usually buy?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, ne faccio ancora uno. È difficile, ma mi piace.",
+     "Gli studenti mangiano molta pasta? Cosa comprano di solito?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2531,
+    "firstMs": 479,
+    "setup": "goodbye",
+    "line": "Bravo, le mani imparano piano piano. Torni a trovarmi sabato mattina: faccio i tortelloni con la ricotta. Allora, a presto! So, see you soon!",
+    "en": "Well done, the hands learn little by little. Come see me again Saturday morning: I'm making tortelloni with ricotta. So, see you soon!",
+    "raw": "{\"line\":\"{Bravo, *le mani imparano* piano piano. | Well done, *the hands learn* little by little.} {Torni a trovarmi *sabato mattina*: faccio i tortelloni con la ricotta. | Come see me again *Saturday morning*: I'm making tortelloni with ricotta.} {Allora, *a presto*! | So, *see you soon*!}\",\"en\":\"Well done, the hands learn little by little. Come see me again Saturday morning: I'm making tortelloni with ricotta. So, see you soon!\",\"answers\":[{\"text\":\"Grazie mille, torno sabato. Arrivederci!\",\"en\":\"Thank you so much, I'll come back Saturday. Goodbye!\"},{\"text\":\"Che bella mattina! A presto, Nonna Rina.\",\"en\":\"What a lovely morning! See you soon, Nonna Rina.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Grazie mille, torno sabato. Arrivederci!",
+     "Che bella mattina! A presto, Nonna Rina."
+    ],
+    "done": false
+   },
+   {
+    "ms": 1634,
+    "firstMs": 1080,
+    "setup": "close",
+    "line": "A sabato, cara! Buona giornata e a presto! See you Saturday, dear! Have a good day and see you soon!",
+    "en": "See you Saturday, dear! Have a good day and see you soon!",
+    "raw": "{\"line\":\"A sabato, cara! Buona giornata e a presto! See you Saturday, dear! Have a good day and see you soon!\",\"en\":\"See you Saturday, dear! Have a good day and see you soon!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Nonna Rina Fabbri"
+ },
+ {
+  "step": 4,
+  "city": "venezia",
+  "place": "squero-san-trovaso",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3250,
+    "firstMs": 1239,
+    "setup": "opener",
+    "line": "Buongiorno! Oggi c'è la nebbia, ma qui nel squero si lavora lo stesso. Sto sistemando una gondola per l'inverno. I'm repairing a gondola for the winter. Le piacciono le barche? Do you like boats?",
+    "en": "Good morning! Today there's fog, but here in the boatyard we work all the same. I'm repairing a gondola for the winter. Do you like boats?",
+    "raw": "{\"line\":\"{Buongiorno! Oggi c'è *la nebbia*, ma qui nel squero si lavora lo stesso. | Good morning! Today there's *fog*, but here in the boatyard we work all the same.} {Sto sistemando *una gondola* per l'inverno. | I'm repairing *a gondola* for the winter.} {Le piacciono le barche? | Do you like boats?}\",\"en\":\"Good morning! Today there's fog, but here in the boatyard we work all the same. I'm repairing a gondola for the winter. Do you like boats?\",\"answers\":[{\"text\":\"Sì, mi piacciono molto. Che bella gondola!\",\"en\":\"Yes, I like them a lot. What a beautiful gondola!\"},{\"text\":\"Non so molto di barche. Che cosa fa?\",\"en\":\"I don't know much about boats. What are you doing?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, mi piacciono molto. Che bella gondola!",
+     "Non so molto di barche. Che cosa fa?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3535,
+    "firstMs": 1017,
+    "setup": "comment",
+    "line": "Grazie mille! Questa gondola ha quasi dieci anni. Thank you very much! This gondola is almost ten years old. Qui a Venezia ogni gondola è fatta a mano, con otto tipi di legno. Il mio lavoro mi piace, anche con questa nebbia. I love my work, even with this fog.",
+    "en": "Thank you very much! This gondola is almost ten years old. Here in Venice every gondola is made by hand, with eight kinds of wood. I love my work, even with this fog.",
+    "raw": "{\"line\":\"{*Grazie mille*! Questa gondola ha quasi dieci anni. | *Thank you very much*! This gondola is almost ten years old.} {Qui a Venezia *ogni gondola* è fatta a mano, con otto tipi di legno. | Here in Venice *every gondola* is made by hand, with eight kinds of wood.} {Il mio lavoro mi piace, anche con questa *nebbia*. | I love my work, even with this *fog*.}\",\"en\":\"Thank you very much! This gondola is almost ten years old. Here in Venice every gondola is made by hand, with eight kinds of wood. I love my work, even with this fog.\",\"answers\":[{\"text\":\"Otto tipi di legno? Che bel lavoro!\",\"en\":\"Eight kinds of wood? What a lovely job!\"},{\"text\":\"Posso guardare? Come si fa una gondola?\",\"en\":\"May I look? How do you make a gondola?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Otto tipi di legno? Che bel lavoro!",
+     "Posso guardare? Come si fa una gondola?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3545,
+    "firstMs": 797,
+    "setup": "comment",
+    "line": "Sì, otto tipi: rovere, larice, noce, ciliegio, olmo, abete, tiglio e mogano. Yes, eight kinds: oak, larch, walnut, cherry, elm, fir, linden and mahogany. Ogni legno ha il suo compito, e io li conosco uno per uno. Il mio nonno faceva questo lavoro, e adesso lo faccio io. My grandfather did this work, and now I do it.",
+    "en": "Yes, eight kinds: oak, larch, walnut, cherry, elm, fir, linden and mahogany. Each wood has its own job, and I know them one by one. My grandfather did this work, and now I do it.",
+    "raw": "{\"line\":\"{Sì, otto tipi: *rovere*, larice, noce, ciliegio, olmo, abete, tiglio e mogano. | Yes, eight kinds: *oak*, larch, walnut, cherry, elm, fir, linden and mahogany.} {Ogni legno ha il suo compito, e io li conosco uno per uno. | Each wood has its own job, and I know them one by one.} {Il mio nonno faceva questo lavoro, e adesso lo faccio io. | My grandfather did this work, and now I do it.}\",\"en\":\"Yes, eight kinds: oak, larch, walnut, cherry, elm, fir, linden and mahogany. Each wood has its own job, and I know them one by one. My grandfather did this work, and now I do it.\",\"answers\":[{\"text\":\"Che bella tradizione! Il legno ha un buon profumo.\",\"en\":\"What a beautiful tradition! The wood smells good.\"},{\"text\":\"Quale legno è il più importante per la gondola?\",\"en\":\"Which wood is the most important for the gondola?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Che bella tradizione! Il legno ha un buon profumo.",
+     "Quale legno è il più importante per la gondola?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3159,
+    "firstMs": 769,
+    "setup": "idiom",
+    "line": "Grazie! Il profumo del legno è la parte più bella del mestiere. Ma con la nebbia e l'umido, certi giorni io ho la luna storta. Secondo lei, cosa vuol dire \"avere la luna storta\"? What do you think \"avere la luna storta\" means?",
+    "en": "Thank you! The smell of the wood is the best part of the trade. But with the fog and the damp, some days I have the moon crooked. What do you think \"avere la luna storta\" means?",
+    "raw": "{\"line\":\"{Grazie! *Il profumo del legno* è la parte più bella del mestiere. | Thank you! *The smell of the wood* is the best part of the trade.} {Ma con la nebbia e l'umido, certi giorni io *ho la luna storta*. | But with the fog and the damp, some days I *have the moon crooked*.} {Secondo lei, cosa vuol dire \\\"avere la luna storta\\\"? | What do you think \\\"avere la luna storta\\\" means?}\",\"en\":\"Thank you! The smell of the wood is the best part of the trade. But with the fog and the damp, some days I have the moon crooked. What do you think \\\"avere la luna storta\\\" means?\",\"answers\":[{\"text\":\"Vuol dire essere di cattivo umore.\",\"en\":\"It means to be in a bad mood.\"},{\"text\":\"Vuol dire guardare la luna di notte.\",\"en\":\"It means to look at the moon at night.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Vuol dire essere di cattivo umore.",
+     "Vuol dire guardare la luna di notte."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2584,
+    "firstMs": 1221,
+    "setup": "free",
+    "line": "Bravissimo, esatto! Con la luna storta non si lavora bene il legno. E lei, che lavoro fa? And you, what do you do for work?",
+    "en": "Very good, exactly! In a bad mood you can't work wood well. And you, what do you do for work?",
+    "raw": "{\"line\":\"{Bravissimo, *esatto*! | Very good, *exactly*!} {*Con la luna storta* non si lavora bene il legno. | *In a bad mood* you can't work wood well.} {E lei, che lavoro fa? | And you, what do you do for work?}\",\"en\":\"Very good, exactly! In a bad mood you can't work wood well. And you, what do you do for work?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 3375,
+    "firstMs": 787,
+    "setup": "two-en",
+    "line": "Non importa, il lavoro lo lasciamo da parte. Never mind, we'll leave work aside. Qui al squero ogni gondola ha la sua storia. Vuole vedere gli attrezzi che uso per il legno? Do you want to see the tools I use for the wood?",
+    "en": "Never mind, we'll leave work aside. Here at the boatyard every gondola has its story. Do you want to see the tools I use for the wood?",
+    "raw": "{\"line\":\"{Non importa, il lavoro lo lasciamo da parte. | Never mind, we'll leave work aside.} {Qui al *squero* ogni gondola ha la sua storia. | Here at the *boatyard* every gondola has its story.} {Vuole vedere *gli attrezzi* che uso per il legno? | Do you want to see *the tools* I use for the wood?}\",\"en\":\"Never mind, we'll leave work aside. Here at the boatyard every gondola has its story. Do you want to see the tools I use for the wood?\",\"answers\":[{\"text\":\"Sì, volentieri. Mi piacciono gli attrezzi antichi.\",\"en\":\"Yes, gladly. I like old tools.\"},{\"text\":\"Che cosa vuol dire \\\"attrezzi\\\"? Più lentamente, per favore.\",\"en\":\"What does \\\"attrezzi\\\" mean? More slowly, please.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, volentieri. Mi piacciono gli attrezzi antichi.",
+     "Che cosa vuol dire \"attrezzi\"? Più lentamente, per favore."
+    ],
+    "done": false
+   },
+   {
+    "ms": 3191,
+    "firstMs": 695,
+    "setup": "two-en",
+    "line": "Venga, guardi qui. Questa è la pialla, ha più di cinquant'anni. Era di mio nonno, e la uso ancora ogni giorno. It was my grandfather's, and I still use it every day. Vuole toccarla? Would you like to touch it?",
+    "en": "Come, look here. This is the plane, it's more than fifty years old. It was my grandfather's, and I still use it every day. Would you like to touch it?",
+    "raw": "{\"line\":\"{*Venga*, guardi qui. | *Come*, look here.} {Questa è *la pialla*, ha più di cinquant'anni. | This is *the plane*, it's more than fifty years old.} {Era di mio nonno, e la uso ancora ogni giorno. | It was my grandfather's, and I still use it every day.} {Vuole *toccarla*? | Would you like *to touch it*?}\",\"en\":\"Come, look here. This is the plane, it's more than fifty years old. It was my grandfather's, and I still use it every day. Would you like to touch it?\",\"answers\":[{\"text\":\"Sì, grazie! È molto bella.\",\"en\":\"Yes, thank you! It's very beautiful.\"},{\"text\":\"Che cos'è una pialla? Può ripetere più lentamente?\",\"en\":\"What is a pialla (a plane, a tool for smoothing wood)? Can you repeat more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sì, grazie! È molto bella.",
+     "Che cos'è una pialla? Può ripetere più lentamente?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3290,
+    "firstMs": 812,
+    "setup": "goodbye",
+    "line": "Prego, la tocchi pure: il legno è liscio come seta. Torni a primavera: varo una gondola nuova, e c'è sempre bel tempo. Ci vediamo allora, a presto! See you then, see you soon!",
+    "en": "You're welcome, touch it: the wood is smooth as silk. Come back in spring: I'm launching a new gondola, and the weather is always nice. See you then, see you soon!",
+    "raw": "{\"line\":\"{*Prego*, la tocchi pure: il legno è liscio come seta. | *You're welcome*, touch it: the wood is smooth as silk.} {Torni *a primavera*: varo una gondola nuova, e c'è sempre bel tempo. | Come back *in spring*: I'm launching a new gondola, and the weather is always nice.} {Ci vediamo allora, *a presto*! | See you then, *see you soon*!}\",\"en\":\"You're welcome, touch it: the wood is smooth as silk. Come back in spring: I'm launching a new gondola, and the weather is always nice. See you then, see you soon!\",\"answers\":[{\"text\":\"Grazie di tutto! Torno a primavera.\",\"en\":\"Thank you for everything! I'll come back in spring.\"},{\"text\":\"Arrivederci, Andrea! A presto.\",\"en\":\"Goodbye, Andrea! See you soon.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Grazie di tutto! Torno a primavera.",
+     "Arrivederci, Andrea! A presto."
+    ],
+    "done": false
+   },
+   {
+    "ms": 1638,
+    "firstMs": 1188,
+    "setup": "close",
+    "line": "Perfetto, ci conto! Arrivederci e buona giornata!",
+    "en": "Perfect, I'm counting on it! Goodbye and have a good day!",
+    "raw": "{\"line\":\"Perfetto, ci conto! Arrivederci e buona giornata!\",\"en\":\"Perfect, I'm counting on it! Goodbye and have a good day!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Andrea Tramontin"
+ }
+]

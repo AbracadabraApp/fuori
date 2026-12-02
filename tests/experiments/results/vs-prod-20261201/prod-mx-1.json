@@ -1,0 +1,662 @@
+[
+ {
+  "step": 1,
+  "city": "oaxaca",
+  "place": "templo-san-matias-jalatlaco",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3141,
+    "firstMs": 1217,
+    "setup": "opener",
+    "line": "Buenas tardes, good afternoon, welcome to the church. I'm getting las flores, the flowers ready for the Virgin's altar. ¿Le gusta el templo? Do you like the church?",
+    "en": "Good afternoon, welcome to the church. I'm getting the flowers ready for the Virgin's altar. Do you like the church?",
+    "raw": "{\"line\":\"{*Buenas tardes*, bienvenido al templo. | *Good afternoon*, welcome to the church.} {Estoy preparando *las flores* para el altar de la Virgen. | I'm getting *the flowers* ready for the Virgin's altar.} {¿Le gusta *el templo*? | Do you like *the church*?}\",\"en\":\"Good afternoon, welcome to the church. I'm getting the flowers ready for the Virgin's altar. Do you like the church?\",\"answers\":[{\"text\":\"Sí, es muy bonito. ¿Las flores son para la Virgen?\",\"en\":\"Yes, it's very pretty. Are the flowers for the Virgin?\"},{\"text\":\"Buenas tardes. ¿Qué significa \\\"sacristana\\\"?\",\"en\":\"Good afternoon. What does \\\"sacristana\\\" (woman who looks after the church) mean?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, es muy bonito. ¿Las flores son para la Virgen?",
+     "Buenas tardes. ¿Qué significa \"sacristana\"?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3059,
+    "firstMs": 1146,
+    "setup": "two-en",
+    "line": "Yes, they're for the Virgin. Tomorrow is her feast day, and the church fills with flores blancas, white flowers. ¿Usted quiere ayudarme con las flores? Do you want to help me with the flowers?",
+    "en": "Yes, they're for the Virgin. Tomorrow is her feast day, and the church fills with white flowers. Do you want to help me with the flowers?",
+    "raw": "{\"line\":\"{Sí, son *para la Virgen*. | Yes, they're *for the Virgin*.} {Mañana es su fiesta, y el templo se llena de *flores blancas*. | Tomorrow is her feast day, and the church fills with *white flowers*.} {¿Usted quiere ayudarme con *las flores*? | Do you want to help me with *the flowers*?}\",\"en\":\"Yes, they're for the Virgin. Tomorrow is her feast day, and the church fills with white flowers. Do you want to help me with the flowers?\",\"answers\":[{\"text\":\"Sí, con gusto. ¿Qué hago primero?\",\"en\":\"Yes, gladly. What do I do first?\"},{\"text\":\"Qué bonito. ¿Cómo se llaman estas flores?\",\"en\":\"How lovely. What are these flowers called?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, con gusto. ¿Qué hago primero?",
+     "Qué bonito. ¿Cómo se llaman estas flores?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2986,
+    "firstMs": 1245,
+    "setup": "two-en",
+    "line": "Primero, first, take the dry leaves off the flowers. Then we put them in el florero, the vase, next to the altar. ¿Usted ya había hecho arreglos de flores? Have you ever made flower arrangements before?",
+    "en": "First, take the dry leaves off the flowers. Then we put them in the vase, next to the altar. Have you ever made flower arrangements before?",
+    "raw": "{\"line\":\"{*Primero*, quite las hojas secas de las flores. | *First*, take the dry leaves off the flowers.} {Después las ponemos en *el florero*, junto al altar. | Then we put them in *the vase*, next to the altar.} {¿Usted ya había hecho arreglos de flores? | Have you ever made flower arrangements before?}\",\"en\":\"First, take the dry leaves off the flowers. Then we put them in the vase, next to the altar. Have you ever made flower arrangements before?\",\"answers\":[{\"text\":\"No, nunca. Usted me enseña, ¿verdad?\",\"en\":\"No, never. You'll teach me, right?\"},{\"text\":\"Ya terminé con las hojas. ¿Qué sigue?\",\"en\":\"I've finished the leaves. What's next?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "No, nunca. Usted me enseña, ¿verdad?",
+     "Ya terminé con las hojas. ¿Qué sigue?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3331,
+    "firstMs": 1216,
+    "setup": "two-en",
+    "line": "Of course, yo le enseño, I'll teach you. It's very easy. Look, these are las azucenas, the lilies, the Virgin's flowers. ¿Le gusta el olor de las azucenas? Do you like the smell of the lilies?",
+    "en": "Of course, I'll teach you. It's very easy. Look, these are the lilies, the Virgin's flowers. Do you like the smell of the lilies?",
+    "raw": "{\"line\":\"{Claro que sí, *yo le enseño*. Es muy fácil. | Of course, *I'll teach you*. It's very easy.} {Mire, estas son *las azucenas*, las flores de la Virgen. | Look, these are *the lilies*, the Virgin's flowers.} {¿Le gusta *el olor* de las azucenas? | Do you like *the smell* of the lilies?}\",\"en\":\"Of course, I'll teach you. It's very easy. Look, these are the lilies, the Virgin's flowers. Do you like the smell of the lilies?\",\"answers\":[{\"text\":\"Sí, huelen muy bien. ¿Dónde compra usted las flores?\",\"en\":\"Yes, they smell very good. Where do you buy the flowers?\"},{\"text\":\"No sé qué significa azucenas. ¿Puede decirlo más despacio?\",\"en\":\"I don't know what azucenas means. Can you say it more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, huelen muy bien. ¿Dónde compra usted las flores?",
+     "No sé qué significa azucenas. ¿Puede decirlo más despacio?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3199,
+    "firstMs": 1152,
+    "setup": "two-en",
+    "line": "I buy them at el mercado de Abastos, the Abastos market, very early. The ladies there have the freshest flowers. ¿Quiere poner las azucenas en el florero? Do you want to put the lilies in the vase?",
+    "en": "I buy them at the Abastos market, very early. The ladies there have the freshest flowers. Do you want to put the lilies in the vase?",
+    "raw": "{\"line\":\"{Las compro en *el mercado de Abastos*, muy temprano. | I buy them at *the Abastos market*, very early.} {Ahí las señoras tienen las flores más frescas. | The ladies there have the freshest flowers.} {¿Quiere poner *las azucenas* en el florero? | Do you want to put *the lilies* in the vase?}\",\"en\":\"I buy them at the Abastos market, very early. The ladies there have the freshest flowers. Do you want to put the lilies in the vase?\",\"answers\":[{\"text\":\"Sí, las pongo aquí. ¿Están bien así?\",\"en\":\"Yes, I'll put them here. Are they okay like this?\"},{\"text\":\"¿Qué quiere decir \\\"fresco\\\"? ¿Puede repetir más despacio?\",\"en\":\"What does \\\"fresco\\\" mean? Can you repeat it more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, las pongo aquí. ¿Están bien así?",
+     "¿Qué quiere decir \"fresco\"? ¿Puede repetir más despacio?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3678,
+    "firstMs": 1181,
+    "setup": "comment",
+    "line": "Sí, están muy bien así, yes, they look very good like that. Ahora ponemos una más alta atrás, para que se vea bonito. Now we put a taller one in back, so it looks pretty. Yo llevo cuarenta años cuidando este templo, y cada diciembre me emociona igual. I've been looking after this church for forty years, and every December it moves me just the same.",
+    "en": "Yes, they look very good like that. Now we put a taller one in back, so it looks pretty. I've been looking after this church for forty years, and every December it moves me just the same.",
+    "raw": "{\"line\":\"{*Sí, están muy bien así* | *Yes, they look very good like that*.} {Ahora ponemos una más alta atrás, para que se vea bonito. | Now we put a taller one in back, so it looks pretty.} {Yo llevo cuarenta años cuidando este templo, y *cada diciembre* me emociona igual. | I've been looking after this church for forty years, and *every December* it moves me just the same.}\",\"en\":\"Yes, they look very good like that. Now we put a taller one in back, so it looks pretty. I've been looking after this church for forty years, and every December it moves me just the same.\",\"answers\":[{\"text\":\"Cuarenta años, qué bonito. Se nota que quiere mucho el templo.\",\"en\":\"Forty years, how lovely. You can tell you love the church very much.\"},{\"text\":\"¿Qué más hacen aquí para la fiesta de la Virgen?\",\"en\":\"What else do you do here for the Virgin's feast day?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Cuarenta años, qué bonito. Se nota que quiere mucho el templo.",
+     "¿Qué más hacen aquí para la fiesta de la Virgen?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3489,
+    "firstMs": 1269,
+    "setup": "comment",
+    "line": "Thank you, the church is like my home. Aquí rezo, trabajo y platico con la gente de Jalatlaco. Here I pray, I work and I chat with the people of Jalatlaco. Con usted, las flores quedan más bonitas hoy. With you, the flowers look prettier today.",
+    "en": "Thank you, the church is like my home. Here I pray, I work and I chat with the people of Jalatlaco. With you, the flowers look prettier today.",
+    "raw": "{\"line\":\"{Gracias, *el templo* es como mi casa. | Thank you, *the church* is like my home.} {Aquí rezo, trabajo y platico con la gente de Jalatlaco. | Here I pray, I work and I chat with the people of Jalatlaco.} {Con usted, las flores quedan más bonitas hoy. | With you, the flowers look prettier today.}\",\"en\":\"Thank you, the church is like my home. Here I pray, I work and I chat with the people of Jalatlaco. With you, the flowers look prettier today.\",\"answers\":[{\"text\":\"Muchas gracias, usted es muy amable. Me gusta ayudarle.\",\"en\":\"Thank you very much, you are very kind. I like helping you.\"},{\"text\":\"¿Mucha gente viene al templo en diciembre? ¿Qué hacen mañana?\",\"en\":\"Do many people come to the church in December? What do they do tomorrow?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Muchas gracias, usted es muy amable. Me gusta ayudarle.",
+     "¿Mucha gente viene al templo en diciembre? ¿Qué hacen mañana?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2781,
+    "firstMs": 437,
+    "setup": "goodbye",
+    "line": "Thank you, vuelva mañana, come back tomorrow, for the Virgin's feast day. There will be music, flowers and buñuelos (crispy fried fritters) for everyone. ¿Viene a la fiesta? Will you come to the feast?",
+    "en": "Thank you, come back tomorrow, for the Virgin's feast day. There will be music, flowers and buñuelos (crispy fried fritters) for everyone. Will you come to the feast?",
+    "raw": "{\"line\":\"{Gracias a usted, *vuelva mañana*, para la fiesta de la Virgen. | Thank you, *come back tomorrow*, for the Virgin's feast day.} {Habrá música, flores y *buñuelos* para todos. | There will be music, flowers and *buñuelos* (crispy fried fritters) for everyone.} {¿Viene a la fiesta? | Will you come to the feast?}\",\"en\":\"Thank you, come back tomorrow, for the Virgin's feast day. There will be music, flowers and buñuelos (crispy fried fritters) for everyone. Will you come to the feast?\",\"answers\":[{\"text\":\"Sí, mañana vengo a la fiesta. Hasta mañana, doña Concha.\",\"en\":\"Yes, I'll come to the feast tomorrow. See you tomorrow, doña Concha.\"},{\"text\":\"Con gusto, gracias por todo. Adiós y que le vaya bien.\",\"en\":\"With pleasure, thank you for everything. Goodbye and take care.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, mañana vengo a la fiesta. Hasta mañana, doña Concha.",
+     "Con gusto, gracias por todo. Adiós y que le vaya bien."
+    ],
+    "done": false
+   },
+   {
+    "ms": 1443,
+    "firstMs": 946,
+    "setup": "close",
+    "line": "¡Hasta mañana, mija! See you tomorrow, dear. Que Dios la bendiga. God bless you.",
+    "en": "See you tomorrow, dear. God bless you.",
+    "raw": "{\"line\":\"¡Hasta mañana, mija! See you tomorrow, dear. Que Dios la bendiga. God bless you.\",\"en\":\"See you tomorrow, dear. God bless you.\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Doña Concha Cruz"
+ },
+ {
+  "step": 1,
+  "city": "ciudad-de-mexico",
+  "place": "cafe-amapola",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3637,
+    "firstMs": 1451,
+    "setup": "opener",
+    "line": "Good afternoon! Welcome to Café Amapola. It's cold in the Condesa today, so the chocolate caliente is selling a lot. ¿Qué le gustaría tomar? What would you like to drink?",
+    "en": "Good afternoon! Welcome to Café Amapola. It's cold in the Condesa today, so the hot chocolate is selling a lot. What would you like to drink?",
+    "raw": "{\"line\":\"{¡Buenas tardes! *Bienvenido* a Café Amapola. | Good afternoon! *Welcome* to Café Amapola.} {Hoy hace frío en la Condesa, así que el *chocolate caliente* está saliendo mucho. | It's cold in the Condesa today, so the *hot chocolate* is selling a lot.} {¿Qué le gustaría *tomar*? | What would you like *to drink*?}\",\"en\":\"Good afternoon! Welcome to Café Amapola. It's cold in the Condesa today, so the hot chocolate is selling a lot. What would you like to drink?\",\"answers\":[{\"text\":\"Un chocolate caliente, por favor. Hace mucho frío.\",\"en\":\"A hot chocolate, please. It's very cold.\"},{\"text\":\"Hola. ¿Qué me recomienda? Es mi primera vez aquí.\",\"en\":\"Hello. What do you recommend? It's my first time here.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Un chocolate caliente, por favor. Hace mucho frío.",
+     "Hola. ¿Qué me recomienda? Es mi primera vez aquí."
+    ],
+    "done": false
+   },
+   {
+    "ms": 3356,
+    "firstMs": 1230,
+    "setup": "two-en",
+    "line": "Claro que sí, of course, I'll make it for you right now. Aquí lo hacemos con chocolate de Oaxaca y lo batimos con molinillo. Here we make it with Oaxacan chocolate and whisk it with a molinillo (wooden whisk). ¿Lo quiere con leche o con agua? Do you want it with milk or with water?",
+    "en": "Of course, I'll make it for you right now. Here we make it with Oaxacan chocolate and whisk it with a molinillo (wooden whisk). Do you want it with milk or with water?",
+    "raw": "{\"line\":\"{*Claro que sí*, ahorita se lo preparo. | *Of course*, I'll make it for you right now.} {Aquí lo hacemos con chocolate de Oaxaca y lo batimos con molinillo. | Here we make it with Oaxacan chocolate and whisk it with a *molinillo* (wooden whisk).} {¿Lo quiere con leche o con agua? | Do you want it with milk or with water?}\",\"en\":\"Of course, I'll make it for you right now. Here we make it with Oaxacan chocolate and whisk it with a molinillo (wooden whisk). Do you want it with milk or with water?\",\"answers\":[{\"text\":\"Con leche, por favor. Me gusta cremoso.\",\"en\":\"With milk, please. I like it creamy.\"},{\"text\":\"¿Qué es un molinillo? ¿Me lo puede mostrar?\",\"en\":\"What is a molinillo (wooden whisk)? Can you show it to me?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Con leche, por favor. Me gusta cremoso.",
+     "¿Qué es un molinillo? ¿Me lo puede mostrar?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3391,
+    "firstMs": 1247,
+    "setup": "comment",
+    "line": "With milk it comes out creamier, you're right. Here we whisk it with el molinillo until it gets foamy. A mí me encanta prepararlo en los días fríos de diciembre. I love making it on cold December days.",
+    "en": "With milk it comes out creamier, you're right. Here we whisk it with the molinillo until it gets foamy. I love making it on cold December days.",
+    "raw": "{\"line\":\"{Con leche queda *más cremoso*, tiene razón. | With milk it comes out *creamier*, you're right.} {Aquí lo batimos con *el molinillo* hasta que sale espuma. | Here we whisk it with *the molinillo* until it gets foamy.} {A mí me encanta prepararlo en los días fríos de diciembre. | I love making it on cold December days.}\",\"en\":\"With milk it comes out creamier, you're right. Here we whisk it with the molinillo until it gets foamy. I love making it on cold December days.\",\"answers\":[{\"text\":\"Huele muy rico. Tengo muchas ganas de probarlo.\",\"en\":\"It smells so good. I can't wait to try it.\"},{\"text\":\"¿Qué más recomienda para acompañarlo?\",\"en\":\"What else do you recommend to go with it?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Huele muy rico. Tengo muchas ganas de probarlo.",
+     "¿Qué más recomienda para acompañarlo?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3646,
+    "firstMs": 1279,
+    "setup": "ask-en",
+    "line": "Here's your chocolate, con cuidado, careful, it's very hot. Lleva canela y un poquito de azúcar, como se toma en Oaxaca. It has cinnamon and a little sugar, the way it's drunk in Oaxaca. En diciembre lo pedimos mucho con pan de yema, que es un pan dulce muy suave. In December people order it a lot with pan de yema, a soft sweet egg bread.",
+    "en": "Here's your chocolate, careful, it's very hot. It has cinnamon and a little sugar, the way it's drunk in Oaxaca. In December people order it a lot with pan de yema, a soft sweet egg bread.",
+    "raw": "{\"line\":\"{Aquí está su chocolate, *con cuidado*, está muy caliente. | Here's your chocolate, *careful*, it's very hot.} {Lleva canela y un poquito de azúcar, como se toma en Oaxaca. | It has cinnamon and a little sugar, the way it's drunk in Oaxaca.} {En diciembre lo pedimos mucho con *pan de yema*, que es un pan dulce muy suave. | In December people order it a lot with *pan de yema*, a soft sweet egg bread.}\",\"en\":\"Here's your chocolate, careful, it's very hot. It has cinnamon and a little sugar, the way it's drunk in Oaxaca. In December people order it a lot with pan de yema, a soft sweet egg bread.\",\"answers\":[{\"text\":\"¿Qué es el pan de yema?\",\"en\":\"What is pan de yema (a soft sweet egg bread)?\"},{\"text\":\"¿Por qué el chocolate lleva canela?\",\"en\":\"Why does the chocolate have cinnamon?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "¿Qué es el pan de yema?",
+     "¿Por qué el chocolate lleva canela?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3391,
+    "firstMs": 1218,
+    "setup": "comment",
+    "line": "El pan de yema is a sweet bread from Oaxaca, made with lots of egg yolks. Es suave, un poco amarillo, y se moja en el chocolate. It's soft, a little yellow, and you dip it in the chocolate. A mí me gusta mojarlo en el chocolate cuando llega el frío. I like dipping it in the chocolate when the cold arrives.",
+    "en": "Pan de yema is a sweet bread from Oaxaca, made with lots of egg yolks. It's soft, a little yellow, and you dip it in the chocolate. I like dipping it in the chocolate when the cold arrives.",
+    "raw": "{\"line\":\"{*El pan de yema* es un pan dulce de Oaxaca, hecho con muchas yemas de huevo. | *Pan de yema* is a sweet bread from Oaxaca, made with lots of egg yolks.} {Es suave, un poco amarillo, y se moja en el chocolate. | It's soft, a little yellow, and you dip it in the chocolate.} {A mí me gusta *mojarlo* en el chocolate cuando llega el frío. | I like *dipping it* in the chocolate when the cold arrives.}\",\"en\":\"Pan de yema is a sweet bread from Oaxaca, made with lots of egg yolks. It's soft, a little yellow, and you dip it in the chocolate. I like dipping it in the chocolate when the cold arrives.\",\"answers\":[{\"text\":\"Suena delicioso. Quiero mojarlo en el chocolate.\",\"en\":\"That sounds delicious. I want to dip it in the chocolate.\"},{\"text\":\"¿Tiene pan de yema hoy? ¿Cuánto cuesta?\",\"en\":\"Do you have pan de yema today? How much is it?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Suena delicioso. Quiero mojarlo en el chocolate.",
+     "¿Tiene pan de yema hoy? ¿Cuánto cuesta?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3143,
+    "firstMs": 485,
+    "setup": "ask-en",
+    "line": "Ahorita se lo traigo, right away, I'll bring it to you, nice and warm. We bake it here in the morning, and it almost always sells out before the afternoon. En diciembre también hacemos pan de muerto para los clientes de siempre. In December we also make pan de muerto (sweet bread for the Day of the Dead) for our regulars.",
+    "en": "Right away, I'll bring it to you, nice and warm. We bake it here in the morning, and it almost always sells out before the afternoon. In December we also make pan de muerto (sweet bread for the Day of the Dead) for our regulars.",
+    "raw": "{\"line\":\"{*Ahorita se lo traigo*, calientito. | *Right away, I'll bring it to you*, nice and warm.} {Aquí lo horneamos en la mañana, y casi siempre se acaba antes de la tarde. | We bake it here in the morning, and it almost always sells out before the afternoon.} {En diciembre también hacemos *pan de muerto* para los clientes de siempre. | In December we also make *pan de muerto* (sweet bread for the Day of the Dead) for our regulars.}\",\"en\":\"{Right away, I'll bring it to you, nice and warm. | Right away, I'll bring it to you, nice and warm.} {We bake it here in the morning, and it almost always sells out before the afternoon. | We bake it here in the morning, and it almost always sells out before the afternoon.} {In December we also make pan de muerto (sweet bread for the Day of the Dead) for our regulars. | In December we also make pan de muerto (sweet bread for the Day of the Dead) for our regulars.}\",\"answers\":[{\"text\":\"¿A qué hora hornean el pan?\",\"en\":\"What time do you bake the bread?\"},{\"text\":\"¿Qué es el pan de muerto?\",\"en\":\"What is pan de muerto (sweet bread for the Day of the Dead)?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "¿A qué hora hornean el pan?",
+     "¿Qué es el pan de muerto?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3379,
+    "firstMs": 1229,
+    "setup": "two-en",
+    "line": "We bake it at six in the morning, before opening. Por eso a esa hora toda la cafetería huele a canela y a mantequilla. That's why at that hour the whole café smells like cinnamon and butter. ¿Quiere un pan de yema con su chocolate? Do you want a pan de yema with your chocolate?",
+    "en": "We bake it at six in the morning, before opening. That's why at that hour the whole café smells like cinnamon and butter. Do you want a pan de yema with your chocolate?",
+    "raw": "{\"line\":\"{Lo horneamos *a las seis de la mañana*, antes de abrir. | We bake it *at six in the morning*, before opening.} {Por eso a esa hora toda la cafetería huele a canela y a mantequilla. | That's why at that hour the whole café smells like cinnamon and butter.} {¿Quiere *un pan de yema* con su chocolate? | Do you want *a pan de yema* with your chocolate?}\",\"en\":\"We bake it at six in the morning, before opening. That's why at that hour the whole café smells like cinnamon and butter. Do you want a pan de yema with your chocolate?\",\"answers\":[{\"text\":\"Sí, quiero uno, por favor. Se ve muy rico.\",\"en\":\"Yes, I'd like one, please. It looks very tasty.\"},{\"text\":\"¿Qué significa \\\"hornear\\\"? ¿Puede repetirlo más despacio?\",\"en\":\"What does \\\"hornear\\\" mean? Can you say it again more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, quiero uno, por favor. Se ve muy rico.",
+     "¿Qué significa \"hornear\"? ¿Puede repetirlo más despacio?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3781,
+    "firstMs": 1480,
+    "setup": "goodbye",
+    "line": "Here's your pan de yema, it's still warm. Come back tomorrow early, at seven, when el pan recién hecho, the freshly baked bread comes out. Que disfrute su chocolate y se mantenga calientito. Enjoy your chocolate and stay warm.",
+    "en": "Here's your pan de yema, it's still warm. Come back tomorrow early, at seven, when the freshly baked bread comes out. Enjoy your chocolate and stay warm.",
+    "raw": "{\"line\":\"{Aquí tiene *su pan de yema*, todavía está calientito. | Here's *your pan de yema*, it's still warm.} {Vuelva mañana temprano, a las siete, cuando sale *el pan recién hecho*. | Come back tomorrow early, at seven, when *the freshly baked bread* comes out.} {Que disfrute su chocolate y se mantenga calientito. | Enjoy your chocolate and stay warm.}\",\"en\":\"Here's your pan de yema, it's still warm. Come back tomorrow early, at seven, when the freshly baked bread comes out. Enjoy your chocolate and stay warm.\",\"answers\":[{\"text\":\"Muchas gracias, Ximena. Mañana vengo temprano.\",\"en\":\"Thank you very much, Ximena. I'll come early tomorrow.\"},{\"text\":\"Hasta mañana. Me encantó el chocolate.\",\"en\":\"See you tomorrow. I loved the chocolate.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Muchas gracias, Ximena. Mañana vengo temprano.",
+     "Hasta mañana. Me encantó el chocolate."
+    ],
+    "done": false
+   },
+   {
+    "ms": 1370,
+    "firstMs": 567,
+    "setup": "close",
+    "line": "Aquí te espero, I'll be here waiting for you, and take care! ¡Hasta mañana! See you tomorrow!",
+    "en": "I'll be here waiting for you, and take care! See you tomorrow!",
+    "raw": "{\"line\":\"{¡*Aquí te espero*, y que te vaya muy bien! | *I'll be here waiting for you*, and take care!} {¡Hasta mañana! | See you tomorrow!}\",\"en\":\"I'll be here waiting for you, and take care! See you tomorrow!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Ximena Castañeda"
+ },
+ {
+  "step": 1,
+  "city": "ciudad-de-mexico",
+  "place": "tacos-el-trompo-rojo",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3469,
+    "firstMs": 1050,
+    "setup": "opener",
+    "line": "Good afternoon! Welcome to Tacos El Trompo Rojo. I'm cutting la piña, the pineapple from the spit, because it's cold today and people show up hungry. ¿Ya conoce los tacos al pastor? Do you already know tacos al pastor?",
+    "en": "Good afternoon! Welcome to Tacos El Trompo Rojo. I'm cutting the pineapple from the spit, because it's cold today and people show up hungry. Do you already know tacos al pastor?",
+    "raw": "{\"line\":\"{¡Buenas tardes! *Bienvenido* a Tacos El Trompo Rojo. | Good afternoon! *Welcome* to Tacos El Trompo Rojo.} {Estoy cortando *la piña* del trompo, porque hoy hace frío y la gente llega con hambre. | I'm cutting *the pineapple* from the spit, because it's cold today and people show up hungry.} {¿Ya conoce *los tacos al pastor*? | Do you already know *tacos al pastor*?}\",\"en\":\"Good afternoon! Welcome to Tacos El Trompo Rojo. I'm cutting the pineapple from the spit, because it's cold today and people show up hungry. Do you already know tacos al pastor?\",\"answers\":[{\"text\":\"No, todavía no los conozco. Me gustaría probarlos.\",\"en\":\"No, I don't know them yet. I'd like to try them.\"},{\"text\":\"Sí, me encantan. ¿Qué lleva el trompo?\",\"en\":\"Yes, I love them. What goes on the spit?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "No, todavía no los conozco. Me gustaría probarlos.",
+     "Sí, me encantan. ¿Qué lleva el trompo?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3696,
+    "firstMs": 1173,
+    "setup": "two-en",
+    "line": "How great! Then you're va a probar, going to try the best ones in the Roma. Here the meat turns on the spit, and with the pineapple it comes out sweet and golden. ¿Quiere cilantro y cebolla en sus tacos? Do you want cilantro and onion on your tacos?",
+    "en": "How great! Then you're going to try the best ones in the Roma. Here the meat turns on the spit, and with the pineapple it comes out sweet and golden. Do you want cilantro and onion on your tacos?",
+    "raw": "{\"line\":\"{¡Qué bueno! Entonces *va a probar* los mejores de la Roma. | How great! Then you're *going to try* the best ones in the Roma.} {Aquí la carne gira en *el trompo*, y con la piña queda dulce y doradita. | Here the meat turns on *the spit*, and with the pineapple it comes out sweet and golden.} {¿Quiere *cilantro y cebolla* en sus tacos? | Do you want *cilantro and onion* on your tacos?}\",\"en\":\"{How great! Then you're going to try the best ones in the Roma.} {Here the meat turns on the spit, and with the pineapple it comes out sweet and golden.} {Do you want cilantro and onion on your tacos?}\",\"answers\":[{\"text\":\"Sí, con cilantro y cebolla, por favor. Quiero tres tacos.\",\"en\":\"Yes, with cilantro and onion, please. I want three tacos.\"},{\"text\":\"¿Qué es el trompo? ¿Me lo puede explicar más despacio?\",\"en\":\"What is the trompo (the vertical spit of marinated pork)? Can you explain it to me more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, con cilantro y cebolla, por favor. Quiero tres tacos.",
+     "¿Qué es el trompo? ¿Me lo puede explicar más despacio?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2705,
+    "firstMs": 468,
+    "setup": "comment",
+    "line": "Of course! Tres tacos with cilantro and onion, coming right up. Aquí el trompo gira todos los días desde las diez de la mañana. Here the spit turns every day from ten in the morning. Me gusta mucho ver cómo se doran las orillas de la carne. I really like watching how the edges of the meat get crispy and golden.",
+    "en": "Of course! Three tacos with cilantro and onion, coming right up. Here the spit turns every day from ten in the morning. I really like watching how the edges of the meat get crispy and golden.",
+    "raw": "{\"line\":\"{¡Claro que sí! *Tres tacos* con cilantro y cebolla, ya van. | Of course! *Three tacos* with cilantro and onion, coming right up.} {Aquí el trompo gira todos los días desde las diez de la mañana. | Here the spit turns every day from ten in the morning.} {Me gusta mucho ver cómo se *doran* las orillas de la carne. | I really like watching how the edges of the meat get *crispy and golden*.}\",\"en\":\"Of course! Three tacos with cilantro and onion, coming right up. Here the spit turns every day from ten in the morning. I really like watching how the edges of the meat get crispy and golden.\",\"answers\":[{\"text\":\"Huele muy rico. Tengo mucha hambre.\",\"en\":\"It smells delicious. I'm very hungry.\"},{\"text\":\"¿Qué significa «doran»? ¿Lo puede repetir más despacio?\",\"en\":\"What does \\\"doran\\\" mean? Can you say it again more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Huele muy rico. Tengo mucha hambre.",
+     "¿Qué significa «doran»? ¿Lo puede repetir más despacio?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2429,
+    "firstMs": 438,
+    "setup": "idiom",
+    "line": "Here you go, your tacos, nice and hot. I told my helper: no te hagas rosca, don't make yourself into a ring-shaped bread, and now they all came out. ¿Qué cree que significa no te hagas rosca? What do you think no te hagas rosca means?",
+    "en": "Here you go, your tacos, nice and hot. I told my helper: don't make yourself into a ring-shaped bread, and now they all came out. What do you think no te hagas rosca means?",
+    "raw": "{\"line\":\"{Aquí tiene, *sus tacos*, bien calientitos. | Here you go, *your tacos*, nice and hot.} {Le dije a mi ayudante: *no te hagas rosca*, y ya salieron todos. | I told my helper: *don't make yourself into a ring-shaped bread*, and now they all came out.} {¿Qué cree que significa *no te hagas rosca*? | What do you think *no te hagas rosca* means?}\",\"en\":\"Here you go, your tacos, nice and hot. I told my helper: don't make yourself into a ring-shaped bread, and now they all came out. What do you think \\\"no te hagas rosca\\\" means?\",\"answers\":[{\"text\":\"Creo que significa: deja de evitar el trabajo.\",\"en\":\"I think it means: stop dodging the work.\"},{\"text\":\"Creo que significa: prepara pan dulce.\",\"en\":\"I think it means: make sweet bread.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Creo que significa: deja de evitar el trabajo.",
+     "Creo que significa: prepara pan dulce."
+    ],
+    "done": false
+   },
+   {
+    "ms": 3801,
+    "firstMs": 436,
+    "setup": "comment",
+    "line": "¡Casi, casi! No te hagas rosca, almost! Don't be a slacker, it means don't be lazy, and deja de evitar el trabajo is a good way to say it. Aquí todos le entramos, el trompo no se cuida solo. Here everybody pitches in, the spit doesn't look after itself. There are your tacos, with cilantro and onion, nice and hot. A mí me encanta cuando los clientes se ponen a probarlos. I love it when the customers start trying them.",
+    "en": "Almost! Don't be a slacker, it means don't be lazy, and deja de evitar el trabajo is a good way to say it. Here everybody pitches in, the spit doesn't look after itself. There are your tacos, with cilantro and onion, nice and hot. I love it when the customers start trying them.",
+    "raw": "{\"line\":\"{¡Casi, casi! *No te hagas rosca* | Almost! *Don't be a slacker*, it means don't be lazy, and *deja de evitar el trabajo* is a good way to say it.} {Aquí todos le entramos, el trompo no se cuida solo. | Here everybody pitches in, the spit doesn't look after itself.} {Ahí tiene sus tacos, con cilantro y cebolla, bien calientitos. | There are your tacos, with cilantro and onion, nice and hot.} {A mí me encanta cuando los clientes se ponen a probarlos. | I love it when the customers start trying them.}\",\"en\":\"Almost! Don't be a slacker, it means don't be lazy. Here everybody pitches in, the spit doesn't look after itself. There are your tacos, with cilantro and onion, nice and hot. I love it when customers start trying them.\",\"answers\":[{\"text\":\"Tiene razón, el trabajo aquí se ve duro. Gracias por los tacos.\",\"en\":\"You're right, the work here looks hard. Thanks for the tacos.\"},{\"text\":\"¡Qué rico! ¿Cuál es la salsa que lleva el taco?\",\"en\":\"So tasty! What is the salsa that goes on the taco?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Tiene razón, el trabajo aquí se ve duro. Gracias por los tacos.",
+     "¡Qué rico! ¿Cuál es la salsa que lleva el taco?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2491,
+    "firstMs": 442,
+    "setup": "ask-en",
+    "line": "You're welcome, buen provecho, enjoy your meal. The work is hard, but I like the spit. Cada tarde la gente hace fila aquí en la Roma. Every evening people line up here in the Roma.",
+    "en": "You're welcome, enjoy your meal. The work is hard, but I like the spit. Every evening people line up here in the Roma.",
+    "raw": "{\"line\":\"{De nada, *buen provecho*. | You're welcome, *enjoy your meal*.} {El trabajo es duro, pero me gusta *el trompo*. | The work is hard, but I like *the spit*.} {Cada tarde *la gente hace fila* aquí en la Roma. | Every evening *people line up* here in the Roma.}\",\"en\":\"You're welcome, enjoy your meal. The work is hard, but I like the spit. Every evening people line up here in the Roma.\",\"answers\":[{\"text\":\"¿Cuántas horas trabaja usted al día? ¿Está cansado?\",\"en\":\"How many hours do you work a day? Are you tired?\"},{\"text\":\"¿Por qué le gusta tanto el trompo? ¿Es difícil cortar la carne?\",\"en\":\"Why do you like the spit so much? Is it hard to cut the meat?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "¿Cuántas horas trabaja usted al día? ¿Está cansado?",
+     "¿Por qué le gusta tanto el trompo? ¿Es difícil cortar la carne?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2568,
+    "firstMs": 447,
+    "setup": "two-en",
+    "line": "I work unas diez horas, about ten hours a day, Tuesday to Sunday. Yes, I end up tired, but the spit gives me joy. ¿Le gustó la piña con la carne? Did you like the pineapple with the meat?",
+    "en": "I work about ten hours a day, Tuesday to Sunday. Yes, I end up tired, but the spit gives me joy. Did you like the pineapple with the meat?",
+    "raw": "{\"line\":\"{Trabajo *unas diez horas* al día, de martes a domingo. | I work *about ten hours* a day, Tuesday to Sunday.} {Sí, termino cansado, pero el trompo me da alegría. | Yes, I end up tired, but the spit gives me joy.} {¿Le gustó *la piña* con la carne? | Did you like *the pineapple* with the meat?}\",\"en\":\"I work about ten hours a day, Tuesday to Sunday. Yes, I end up tired, but the spit gives me joy. Did you like the pineapple with the meat?\",\"answers\":[{\"text\":\"Sí, me gustó mucho. La piña está dulce.\",\"en\":\"Yes, I liked it a lot. The pineapple is sweet.\"},{\"text\":\"Diez horas es mucho. ¿Qué hace usted en su día libre?\",\"en\":\"Ten hours is a lot. What do you do on your day off?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, me gustó mucho. La piña está dulce.",
+     "Diez horas es mucho. ¿Qué hace usted en su día libre?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2743,
+    "firstMs": 502,
+    "setup": "goodbye",
+    "line": "I'm so glad. The pineapple comes out sweet because we cut it fresh every morning. Vuelva el viernes, cuando hago la salsa roja nueva, y pruebe también los tacos de tripa. Come back on Friday, when I make the new red salsa, and try the tripe tacos too.",
+    "en": "I'm so glad. The pineapple comes out sweet because we cut it fresh every morning. Come back on Friday, when I make the new red salsa, and try the tripe tacos too.",
+    "raw": "{\"line\":\"{Me alegra mucho. *La piña* sale dulce porque la cortamos fresca cada mañana. | I'm so glad. *The pineapple* comes out sweet because we cut it fresh every morning.} {*Vuelva el viernes*, cuando hago la salsa roja nueva, y pruebe también los tacos de tripa. | *Come back on Friday*, when I make the new red salsa, and try the tripe tacos too.}\",\"en\":\"I'm so glad. The pineapple comes out sweet because we cut it fresh every morning. Come back on Friday, when I make the new red salsa, and try the tripe tacos too.\",\"answers\":[{\"text\":\"Gracias, Chema. Vuelvo el viernes, sin falta.\",\"en\":\"Thanks, Chema. I'll be back on Friday, for sure.\"},{\"text\":\"Hasta luego, y que le vaya muy bien.\",\"en\":\"See you later, and take care.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Gracias, Chema. Vuelvo el viernes, sin falta.",
+     "Hasta luego, y que le vaya muy bien."
+    ],
+    "done": false
+   },
+   {
+    "ms": 1828,
+    "firstMs": 1226,
+    "setup": "close",
+    "line": "¡Aquí lo espero! ¡Cuídese mucho y hasta el viernes!",
+    "en": "I'll be here waiting! Take care and see you Friday!",
+    "raw": "{\"line\":\"¡Aquí lo espero! ¡Cuídese mucho y hasta el viernes!\",\"en\":\"I'll be here waiting! Take care and see you Friday!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Chema Rosales"
+ },
+ {
+  "step": 1,
+  "city": "oaxaca",
+  "place": "monte-alban",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3506,
+    "firstMs": 1408,
+    "setup": "opener",
+    "line": "Good morning, bienvenido, welcome to Monte Albán. Right now I'm looking after la Gran Plaza, the Great Plaza, where the Zapotecs held their ceremonies. ¿Le gusta la vista desde aquí? Do you like the view from here?",
+    "en": "Good morning, welcome to Monte Albán. Right now I'm looking after the Great Plaza, where the Zapotecs held their ceremonies. Do you like the view from here?",
+    "raw": "{\"line\":\"{Buenos días, *bienvenido* a Monte Albán. | Good morning, *welcome* to Monte Albán.} {Ahorita estoy cuidando *la Gran Plaza*, donde los zapotecos hacían sus ceremonias. | Right now I'm looking after *the Great Plaza*, where the Zapotecs held their ceremonies.} {¿Le gusta *la vista* desde aquí? | Do you like *the view* from here?}\",\"en\":\"Good morning, welcome to Monte Albán. Right now I'm looking after the Great Plaza, where the Zapotecs held their ceremonies. Do you like the view from here?\",\"answers\":[{\"text\":\"Sí, es muy bonita. Me encanta este lugar.\",\"en\":\"Yes, it's very beautiful. I love this place.\"},{\"text\":\"¿Qué significa \\\"zapotecos\\\"? Hábleme más despacio, por favor.\",\"en\":\"What does \\\"zapotecos\\\" mean? Please speak to me more slowly.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, es muy bonita. Me encanta este lugar.",
+     "¿Qué significa \"zapotecos\"? Hábleme más despacio, por favor."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2431,
+    "firstMs": 828,
+    "setup": "ask-en",
+    "line": "I'm very glad. The Zapotecs built esta ciudad, this city on top of the mountain. Yo la cuido todos los días, y para mí es un orgullo. I look after it every day, and for me it's a source of pride.",
+    "en": "I'm very glad. The Zapotecs built this city on top of the mountain. I look after it every day, and for me it's a source of pride.",
+    "raw": "{\"line\":\"{Me alegra mucho. | I'm very glad.} {Los zapotecas construyeron *esta ciudad* en la cima de la montaña. | The Zapotecs built *this city* on top of the mountain.} {Yo la cuido todos los días, y para mí es *un orgullo*. | I look after it every day, and for me it's *a source of pride*.}\",\"en\":\"I'm very glad. The Zapotecs built this city on top of the mountain. I look after it every day, and for me it's a source of pride.\",\"answers\":[{\"text\":\"¿Cuánto tiempo lleva trabajando aquí?\",\"en\":\"How long have you been working here?\"},{\"text\":\"¿Por qué construyeron la ciudad en la montaña?\",\"en\":\"Why did they build the city on the mountain?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "¿Cuánto tiempo lleva trabajando aquí?",
+     "¿Por qué construyeron la ciudad en la montaña?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2450,
+    "firstMs": 686,
+    "setup": "two-en",
+    "line": "I've been here veinte años, twenty years, since I was young. Conozco cada piedra de esta plaza. I know every stone of this plaza. ¿Quiere ver el Juego de Pelota? Do you want to see the Ball Court?",
+    "en": "I've been here twenty years, since I was young. I know every stone of this plaza. Do you want to see the Ball Court?",
+    "raw": "{\"line\":\"{Llevo *veinte años* aquí, desde que era joven. | I've been here *twenty years*, since I was young.} {Conozco cada piedra de esta plaza. | I know every stone of this plaza.} {¿Quiere ver *el Juego de Pelota*? | Do you want to see *the Ball Court*?}\",\"en\":\"I've been here twenty years, since I was young. I know every stone of this plaza. Do you want to see the Ball Court?\",\"answers\":[{\"text\":\"Veinte años es mucho tiempo. Qué bonito trabajo.\",\"en\":\"Twenty years is a long time. What a nice job.\"},{\"text\":\"Sí, quiero ver el Juego de Pelota. ¿Está cerca?\",\"en\":\"Yes, I want to see the Ball Court. Is it close?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Veinte años es mucho tiempo. Qué bonito trabajo.",
+     "Sí, quiero ver el Juego de Pelota. ¿Está cerca?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2369,
+    "firstMs": 459,
+    "setup": "comment",
+    "line": "Thank you, it's un trabajo bonito, a beautiful job, and every day is different. Me gusta cuando sale el sol sobre las montañas. I like it when the sun rises over the mountains. Por la mañana, esta plaza se ve muy tranquila. In the morning, this plaza looks very peaceful.",
+    "en": "Thank you, it's a beautiful job, and every day is different. I like it when the sun rises over the mountains. In the morning, this plaza looks very peaceful.",
+    "raw": "{\"line\":\"{Gracias, es *un trabajo bonito*, y cada día es diferente. | Thank you, it's *a beautiful job*, and every day is different.} {Me gusta cuando sale el sol sobre las montañas. | I like it when the sun rises over the mountains.} {Por la mañana, esta plaza se ve *muy tranquila*. | In the morning, this plaza looks *very peaceful*.}\",\"en\":\"Thank you, it's a beautiful job, and every day is different. I like it when the sun rises over the mountains. In the morning, this plaza looks very peaceful.\",\"answers\":[{\"text\":\"Me imagino el amanecer aquí. Debe ser muy bonito.\",\"en\":\"I can imagine the sunrise here. It must be very beautiful.\"},{\"text\":\"¿Qué es lo que más le gusta de la plaza?\",\"en\":\"What do you like most about the plaza?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Me imagino el amanecer aquí. Debe ser muy bonito.",
+     "¿Qué es lo que más le gusta de la plaza?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2689,
+    "firstMs": 454,
+    "setup": "two-en",
+    "line": "Yes, el amanecer, the sunrise here is magical. The Zapotecs watched the sky from Building J, which is shaped like an arrow. ¿Quiere subir a la plataforma norte para ver toda la plaza? Do you want to go up the north platform to see the whole plaza?",
+    "en": "Yes, the sunrise here is magical. The Zapotecs watched the sky from Building J, which is shaped like an arrow. Do you want to go up the north platform to see the whole plaza?",
+    "raw": "{\"line\":\"{Sí, *el amanecer* aquí es mágico. | Yes, *the sunrise* here is magical.} {Los Zapotecas miraban el cielo desde *el Edificio J*, que tiene forma de flecha. | The Zapotecs watched the sky from *Building J*, which is shaped like an arrow.} {¿Quiere subir a *la plataforma norte* para ver toda la plaza? | Do you want to go up *the north platform* to see the whole plaza?}\",\"en\":\"Yes, the sunrise here is magical. The Zapotecs watched the sky from Building J, which is shaped like an arrow. Do you want to go up the north platform to see the whole plaza?\",\"answers\":[{\"text\":\"Sí, vamos a subir. Quiero ver toda la plaza.\",\"en\":\"Yes, let's go up. I want to see the whole plaza.\"},{\"text\":\"¿Qué es el Edificio J? ¿Me lo puede explicar otra vez, más despacio?\",\"en\":\"What is Building J? Can you explain it to me again, more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, vamos a subir. Quiero ver toda la plaza.",
+     "¿Qué es el Edificio J? ¿Me lo puede explicar otra vez, más despacio?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2709,
+    "firstMs": 686,
+    "setup": "comment",
+    "line": "Follow me, this way, careful. Los escalones son antiguos y están un poco altos. The steps are old and a little high. Desde arriba, la plaza se ve enorme y muy silenciosa. From up top, the plaza looks huge and very quiet.",
+    "en": "Follow me, this way, careful. The steps are old and a little high. From up top, the plaza looks huge and very quiet.",
+    "raw": "{\"line\":\"{*Sígame*, por aquí, con cuidado. | *Follow me*, this way, careful.} {Los escalones son antiguos y están un poco altos. | The steps are old and a little high.} {Desde arriba, la plaza se ve enorme y muy silenciosa. | From up top, the plaza looks huge and very quiet.}\",\"en\":\"Follow me, this way, careful. The steps are old and a little high. From up top, the plaza looks huge and very quiet.\",\"answers\":[{\"text\":\"Gracias, voy despacio. Los escalones son muy grandes.\",\"en\":\"Thanks, I'm going slowly. The steps are very big.\"},{\"text\":\"¿Qué significa \\\"sígame\\\"? ¿Puede decirlo más despacio?\",\"en\":\"What does \\\"sígame\\\" mean? Can you say it more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Gracias, voy despacio. Los escalones son muy grandes.",
+     "¿Qué significa \"sígame\"? ¿Puede decirlo más despacio?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2302,
+    "firstMs": 434,
+    "setup": "two-en",
+    "line": "Take it easy, there's no hurry. Los zapotecos subían estos escalones en ceremonias importantes. The Zapotecs climbed these steps for important ceremonies. Ya casi llegamos. ¿Ve la plataforma allá arriba? We're almost there. Do you see the platform up there? Do you see the platform up there?",
+    "en": "Take it easy, there's no hurry. The Zapotecs climbed these steps for important ceremonies. We're almost there. Do you see the platform up there?",
+    "raw": "{\"line\":\"{*Con calma*, no hay prisa. | *Take it easy*, there's no hurry.} {Los zapotecos subían estos escalones en ceremonias importantes. | The Zapotecs climbed these steps for important ceremonies.} {Ya casi llegamos. ¿Ve *la plataforma* allá arriba? | We're almost there. Do you see *the platform* up there?}\",\"en\":\"Take it easy, there's no hurry. The Zapotecs climbed these steps for important ceremonies. We're almost there. Do you see the platform up there?\",\"answers\":[{\"text\":\"Sí, la veo. Ya casi llegamos.\",\"en\":\"Yes, I see it. We're almost there.\"},{\"text\":\"Qué increíble. ¿Qué significa \\\"con calma\\\"?\",\"en\":\"How incredible. What does \\\"con calma\\\" mean?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, la veo. Ya casi llegamos.",
+     "Qué increíble. ¿Qué significa \"con calma\"?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3007,
+    "firstMs": 449,
+    "setup": "goodbye",
+    "line": "Ya llegamos, we made it. Look, the whole Great Plaza is yours. Vuelva, come back in December, when they hold the Guelaguetza festival near here. Yo le muestro el Juego de Pelota con calma. I'll show you the Ball Court, no rush.",
+    "en": "We made it. Look, the whole Great Plaza is yours. Come back in December, when they hold the Guelaguetza festival near here. I'll show you the Ball Court, no rush.",
+    "raw": "{\"line\":\"{*Ya llegamos*. Mire, toda la Gran Plaza es suya. | *We made it*. Look, the whole Great Plaza is yours.} {*Vuelva* en diciembre, cuando hacen la fiesta de la Guelaguetza cerca de aquí. | *Come back* in December, when they hold the Guelaguetza festival near here.} {Yo le muestro el Juego de Pelota con calma. | I'll show you the Ball Court, no rush.}\",\"en\":\"{We made it. Look, the whole Great Plaza is yours.} {Come back in December, when they hold the Guelaguetza festival near here.} {I'll show you the Ball Court, no rush.}\",\"answers\":[{\"text\":\"Muchas gracias, Efrén. Fue un gusto conocerlo.\",\"en\":\"Thank you very much, Efrén. It was a pleasure to meet you.\"},{\"text\":\"Sí, vuelvo pronto. Adiós y hasta luego.\",\"en\":\"Yes, I'll come back soon. Goodbye and see you later.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Muchas gracias, Efrén. Fue un gusto conocerlo.",
+     "Sí, vuelvo pronto. Adiós y hasta luego."
+    ],
+    "done": false
+   },
+   {
+    "ms": 1905,
+    "firstMs": 1271,
+    "setup": "close",
+    "line": "El gusto fue mío. The pleasure was mine. Que le vaya bien, y vuelva pronto. Take care, and come back soon.",
+    "en": "The pleasure was mine. Take care, and come back soon.",
+    "raw": "{\"line\":\"{El gusto fue mío. | The pleasure was mine.} {*Que le vaya bien*, y vuelva pronto. | *Take care*, and come back soon.}\",\"en\":\"The pleasure was mine. Take care, and come back soon.\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Efrén Martínez"
+ },
+ {
+  "step": 1,
+  "city": "veracruz",
+  "place": "lanchas-boca-del-rio",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 2992,
+    "firstMs": 1275,
+    "setup": "opener",
+    "line": "Buenas tardes, good afternoon, welcome to the pier. I'm fixing the nets, to go out early tomorrow. ¿Le gusta el pescado? Do you like fish?",
+    "en": "Good afternoon, welcome to the pier. I'm fixing the nets, to go out early tomorrow. Do you like fish?",
+    "raw": "{\"line\":\"{*Buenas tardes*, bienvenido al muelle. | *Good afternoon*, welcome to the pier.} {Estoy arreglando *las redes*, para salir mañana temprano. | I'm fixing *the nets*, to go out early tomorrow.} {¿Le gusta *el pescado*? | Do you like *fish*?}\",\"en\":\"Good afternoon, welcome to the pier. I'm fixing the nets, to go out early tomorrow. Do you like fish?\",\"answers\":[{\"text\":\"Sí, me gusta mucho el pescado. ¿Qué pescan aquí?\",\"en\":\"Yes, I like fish a lot. What do you catch here?\"},{\"text\":\"Buenas tardes. ¿Qué significa \\\"las redes\\\"?\",\"en\":\"Good afternoon. What does \\\"las redes\\\" mean?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, me gusta mucho el pescado. ¿Qué pescan aquí?",
+     "Buenas tardes. ¿Qué significa \"las redes\"?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2901,
+    "firstMs": 991,
+    "setup": "two-en",
+    "line": "Here we catch red snapper and snook, and sometimes shrimp. Salimos muy temprano, con el mar tranquilo. We go out very early, when the sea is calm. ¿Usted quiere ver las redes? Do you want to see the nets?",
+    "en": "Here we catch red snapper and snook, and sometimes shrimp. We go out very early, when the sea is calm. Do you want to see the nets?",
+    "raw": "{\"line\":\"{Aquí pescamos *huachinango* y *robalo*, y a veces camarón. | Here we catch *red snapper* and *snook*, and sometimes shrimp.} {Salimos muy temprano, con el mar tranquilo. | We go out very early, when the sea is calm.} {¿Usted quiere ver *las redes*? | Do you want to see *the nets*?}\",\"en\":\"Here we catch red snapper and snook, and sometimes shrimp. We go out very early, when the sea is calm. Do you want to see the nets?\",\"answers\":[{\"text\":\"Sí, quiero ver las redes. ¿Son muy pesadas?\",\"en\":\"Yes, I want to see the nets. Are they very heavy?\"},{\"text\":\"Me gusta el huachinango. ¿Qué significa «robalo»?\",\"en\":\"I like the red snapper. What does \\\"robalo\\\" mean?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, quiero ver las redes. ¿Son muy pesadas?",
+     "Me gusta el huachinango. ¿Qué significa «robalo»?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3289,
+    "firstMs": 641,
+    "setup": "comment",
+    "line": "Yes, they're son pesadas, heavy, especially when they're wet. Look, this net is nylon, and I mend it myself every afternoon. Mi papá me enseñó a remendar redes cuando yo era niño, aquí mismo en este muelle. My dad taught me to mend nets when I was a kid, right here on this pier.",
+    "en": "Yes, they're heavy, especially when they're wet. Look, this net is nylon, and I mend it myself every afternoon. My dad taught me to mend nets when I was a kid, right here on this pier.",
+    "raw": "{\"line\":\"{Sí, *son pesadas*, sobre todo cuando están mojadas. | Yes, they're *heavy*, especially when they're wet.} {Mire, esta red es *de nailon*, y la remiendo yo mismo cada tarde. | Look, this net is *nylon*, and I mend it myself every afternoon.} {Mi papá me enseñó a remendar redes cuando yo era niño, aquí mismo en este muelle. | My dad taught me to mend nets when I was a kid, right here on this pier.}\",\"en\":\"Yes, they're heavy, especially when they're wet. Look, this net is nylon, and I mend it myself every afternoon. My dad taught me to mend nets when I was a kid, right here on this pier.\",\"answers\":[{\"text\":\"Qué bonito que su papá le enseñó. Es un buen trabajo.\",\"en\":\"How nice that your dad taught you. It's good work.\"},{\"text\":\"¿Cómo se remienda una red? ¿Es difícil?\",\"en\":\"How do you mend a net? Is it hard?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Qué bonito que su papá le enseñó. Es un buen trabajo.",
+     "¿Cómo se remienda una red? ¿Es difícil?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2043,
+    "firstMs": 449,
+    "setup": "two-en",
+    "line": "Muchas gracias, thank you very much, my friend. It's hard work, but the sea is mi casa, my home. ¿Quiere ver el pescado de hoy? Do you want to see the fish from today?",
+    "en": "Thank you very much, my friend. It's hard work, but the sea is my home. Do you want to see the fish from today?",
+    "raw": "{\"line\":\"{*Muchas gracias*, amigo. | *Thank you very much*, my friend.} {Es un trabajo duro, pero el mar es *mi casa*. | It's hard work, but the sea is *my home*.} {¿Quiere ver *el pescado* de hoy? | Do you want to see *the fish* from today?}\",\"en\":\"Thank you very much, my friend. It's hard work, but the sea is my home. Do you want to see the fish from today?\",\"answers\":[{\"text\":\"Sí, quiero ver el pescado. ¿Qué pescó hoy?\",\"en\":\"Yes, I want to see the fish. What did you catch today?\"},{\"text\":\"Me gusta mucho el mar. ¿Usted pesca todos los días?\",\"en\":\"I like the sea a lot. Do you fish every day?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, quiero ver el pescado. ¿Qué pescó hoy?",
+     "Me gusta mucho el mar. ¿Usted pesca todos los días?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2754,
+    "firstMs": 485,
+    "setup": "two-en",
+    "line": "Today I caught huachinango, red snapper, and also some shrimp. Mire, este huachinango está bien fresco, salió del mar esta mañana. Look, this snapper is very fresh, it came out of the sea this morning. ¿Usted quiere probar pescado frito aquí en el puerto? Do you want to try fried fish here at the port?",
+    "en": "Today I caught red snapper, and also some shrimp. Look, this snapper is very fresh, it came out of the sea this morning. Do you want to try fried fish here at the port?",
+    "raw": "{\"line\":\"{Hoy pesqué *huachinango*, y también unos camarones. | Today I caught *red snapper*, and also some shrimp.} {Mire, este huachinango está bien fresco, salió del mar esta mañana. | Look, this snapper is very fresh, it came out of the sea this morning.} {¿Usted quiere *probar* pescado frito aquí en el puerto? | Do you want to *try* fried fish here at the port?}\",\"en\":\"Today I caught red snapper, and also some shrimp. Look, this snapper is very fresh, it came out of the sea this morning. Do you want to try fried fish here at the port?\",\"answers\":[{\"text\":\"Sí, el huachinango se ve muy fresco. ¿Lo pescó con red?\",\"en\":\"Yes, the snapper looks very fresh. Did you catch it with a net?\"},{\"text\":\"Sí, quiero probar pescado frito. ¿Dónde lo venden?\",\"en\":\"Yes, I want to try fried fish. Where do they sell it?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, el huachinango se ve muy fresco. ¿Lo pescó con red?",
+     "Sí, quiero probar pescado frito. ¿Dónde lo venden?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2646,
+    "firstMs": 483,
+    "setup": "comment",
+    "line": "No, I caught this snapper with a hook, with line and bait. Las redes son para el camarón y para otros peces. The nets are for shrimp and for other fish. Me gusta pescar con anzuelo cuando el mar está tranquilo. I like fishing with a hook when the sea is calm.",
+    "en": "No, I caught this snapper with a hook, with line and bait. The nets are for shrimp and for other fish. I like fishing with a hook when the sea is calm.",
+    "raw": "{\"line\":\"{No, este huachinango lo pesqué *con anzuelo*, con línea y carnada. | No, I caught this snapper *with a hook*, with line and bait.} {Las redes son para el camarón y para otros peces. | The nets are for shrimp and for other fish.} {Me gusta pescar con anzuelo cuando el mar está tranquilo. | I like fishing with a hook when the sea is calm.}\",\"en\":\"No, I caught this snapper with a hook, with line and bait. The nets are for shrimp and for other fish. I like fishing with a hook when the sea is calm.\",\"answers\":[{\"text\":\"A mí también me gusta el mar tranquilo. Es muy bonito.\",\"en\":\"I like the calm sea too. It's very pretty.\"},{\"text\":\"¿Usted pesca solo? ¿O con otras personas?\",\"en\":\"Do you fish alone? Or with other people?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "A mí también me gusta el mar tranquilo. Es muy bonito.",
+     "¿Usted pesca solo? ¿O con otras personas?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2807,
+    "firstMs": 445,
+    "setup": "two-en",
+    "line": "Here in Boca del Río, el mar tranquilo, the calm sea is a gift, especially in December. In the morning the water looks like a mirror, and the pelicans come out to fish with us. ¿Usted quiere probar el huachinango frito? Do you want to try the fried snapper?",
+    "en": "Here in Boca del Río, the calm sea is a gift, especially in December. In the morning the water looks like a mirror, and the pelicans come out to fish with us. Do you want to try the fried snapper?",
+    "raw": "{\"line\":\"{Aquí en Boca del Río, *el mar tranquilo* es un regalo, sobre todo en diciembre. | Here in Boca del Río, *the calm sea* is a gift, especially in December.} {Por la mañana el agua parece un espejo, y salen los pelícanos a pescar con nosotros. | In the morning the water looks like a mirror, and the pelicans come out to fish with us.} {¿Usted quiere probar *el huachinango frito*? | Do you want to try *the fried snapper*?}\",\"en\":\"Here in Boca del Río, the calm sea is a gift, especially in December. In the morning the water looks like a mirror, and the pelicans come out to fish with us. Do you want to try the fried snapper?\",\"answers\":[{\"text\":\"Sí, quiero probar el huachinango frito. Se ve muy rico.\",\"en\":\"Yes, I want to try the fried snapper. It looks very tasty.\"},{\"text\":\"Me gustan los pelícanos. ¿Qué significa \\\"espejo\\\"?\",\"en\":\"I like the pelicans. What does \\\"espejo\\\" (mirror) mean?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, quiero probar el huachinango frito. Se ve muy rico.",
+     "Me gustan los pelícanos. ¿Qué significa \"espejo\"?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2851,
+    "firstMs": 447,
+    "setup": "goodbye",
+    "line": "Gladly, I'll make you el huachinango frito, the fried snapper right now, nice and crispy. And come back on Friday, when I return with fresh shrimp. Fue un gusto platicar con usted. It was a pleasure talking with you.",
+    "en": "Gladly, I'll make you the fried snapper right now, nice and crispy. And come back on Friday, when I return with fresh shrimp. It was a pleasure talking with you.",
+    "raw": "{\"line\":\"{Con gusto, ahorita le preparo *el huachinango frito*, bien crujiente. | Gladly, I'll make you *the fried snapper* right now, nice and crispy.} {Y vuelva el viernes, cuando regrese con *el camarón fresco*. | And come back on Friday, when I return with *fresh shrimp*.} {Fue un gusto platicar con usted. | It was a pleasure talking with you.}\",\"en\":\"Gladly, I'll make you the fried snapper right now, nice and crispy. And come back on Friday, when I return with fresh shrimp. It was a pleasure talking with you.\",\"answers\":[{\"text\":\"Muchas gracias, Lalo. El viernes vengo por el camarón.\",\"en\":\"Thank you very much, Lalo. I'll come on Friday for the shrimp.\"},{\"text\":\"Fue un gusto conocerlo. Hasta el viernes, que le vaya bien.\",\"en\":\"It was a pleasure to meet you. See you Friday, take care.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Muchas gracias, Lalo. El viernes vengo por el camarón.",
+     "Fue un gusto conocerlo. Hasta el viernes, que le vaya bien."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2075,
+    "firstMs": 1212,
+    "setup": "close",
+    "line": "With pleasure! I'll be waiting for you here on Friday. ¡Que le vaya bien! Take care!",
+    "en": "With pleasure! I'll be waiting for you here on Friday. Take care!",
+    "raw": "{\"line\":\"{¡Con mucho gusto! Aquí lo espero el viernes. | With pleasure! I'll be waiting for you here on Friday.} {*¡Que le vaya bien!* | *Take care!*}\",\"en\":\"With pleasure! I'll be waiting for you here on Friday. Take care!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Lalo Hernández Vela"
+ }
+]

@@ -125,10 +125,10 @@ const out: Record<string, unknown[]> = {};
 for (const [name, { system, schema }] of Object.entries(versions)) {
   const trees = await Promise.all(cast.map(async (c) => {
     const sys = name === 'A+B' ? withPlaceLine(system, c) : name === 'consultant' ? consultantSystem(system, c) : system;
-    try { return { c, tree: await writeWholeTree(c, LEVEL, undefined, new Date(), sys, false, TREE_TURNS - 1, schema) }; }
+    try { const t0 = Date.now(); const tree = await writeWholeTree(c, LEVEL, undefined, new Date(), sys, false, TREE_TURNS - 1, schema); return { c, tree, ms: Date.now() - t0 }; }
     catch (e) { console.log(`${name} ${c.name}: ${(e as Error).message}`); return undefined; }
   }));
-  out[name] = trees.filter(Boolean).map((t) => ({ who: `${t!.c.name}, ${t!.c.role}`, turns: t!.tree.turns, windDown: t!.tree.windDown }));
+  out[name] = trees.filter(Boolean).map((t) => ({ who: `${t!.c.name}, ${t!.c.role}`, ms: t!.ms, turns: t!.tree.turns, windDown: t!.tree.windDown }));
   const turns: TreeTurn[] = trees.flatMap((t) => t?.tree.turns ?? []);
   // A sentence of three words or fewer is a short expression ("¡Muy bien!"), not counted (Josh's allowance)
   const real = (x: string) => x.replace(/\*/g, '').split(/(?<=[.!?…])\s+/).filter((y) => y.trim().split(/\s+/).length > 3).length;
