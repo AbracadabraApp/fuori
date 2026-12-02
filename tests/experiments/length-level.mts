@@ -79,13 +79,17 @@ function withPlaceLine(system: string, c: { city: string; placeId?: string }): s
   const kind = /church|chiesa/i.test(place?.kind ?? '') ? 'church' : place?.kind === 'bar' && process.env.COUNTRY !== 'es-mx' ? 'bar' : '';
   return kind ? `${system}\n\n${PLACE_LINES[kind]}` : system;
 }
+// The bar line alone, fixed (Josh, 2026-12-01: "its the particular rule"; "ok"): "as you would to a regular" out, since
+// it turned the questions onto the learner's own habits
+const BAR_LINE = 'This is a neighbourhood bar. They don\'t need the rules a guidebook tells tourists about Italian bars. Its life is its regulars and the rhythm of the day: who comes in when, the pastries from the bakery nearby, the newspaper and the football, the aperitivo, the family that runs it, the street outside.';
+if (process.env.BAR_RUN) { for (const k of Object.keys(versions)) if (k !== '30c') delete versions[k]; versions['bar-line'] = { system: `${base}\n\n${BAR_LINE}` }; }
 if (process.env.AB_ONLY) { for (const k of Object.keys(versions)) delete versions[k]; versions['A+B'] = { system: base }; }
 if (process.env.ONLY_30C) for (const k of Object.keys(versions)) if (k !== '30c') delete versions[k];
 if (process.env.ONLY_NEW) { delete versions['reply-1']; delete versions['L1-L5']; }
 if (false) versions['line+question'] = { system: versions['level-line'].system, schema: withQuestion };
 
 // One character from each of the first N shown cities, the first place that has one
-const cast = process.env.CAST ? process.env.CAST.split(',').map((x) => { const [c, p] = x.split('/'); const ch = characterForVisit(c, p); if (!ch) throw new Error(`no character at ${x}`); return ch; }) : cities.flatMap((c) => { const p = c.places.find((pl) => characterForVisit(c.id, pl.id)); return p ? [characterForVisit(c.id, p.id)!] : []; }).slice(0, N);
+const cast = process.env.ALL_BARS ? cities.flatMap((c) => c.places.filter((p) => (p as { kind?: string }).kind === 'bar').flatMap((p) => { const ch = characterForVisit(c.id, p.id); return ch ? [ch] : []; })) : process.env.CAST ? process.env.CAST.split(',').map((x) => { const [c, p] = x.split('/'); const ch = characterForVisit(c, p); if (!ch) throw new Error(`no character at ${x}`); return ch; }) : cities.flatMap((c) => { const p = c.places.find((pl) => characterForVisit(c.id, pl.id)); return p ? [characterForVisit(c.id, p.id)!] : []; }).slice(0, N);
 
 const words = (ss: Sentence[]) => ss.reduce((n, s) => n + s.text.replace(/\*/g, '').split(/\s+/).filter(Boolean).length, 0);
 const rows: string[] = [];
