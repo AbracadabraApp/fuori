@@ -32,20 +32,28 @@ check(sayWritten(stream.slice(0, firstEnd), 0).length === 1 && sayWritten(stream
 check(sayWritten(stream, 0).length === 2, 'sayWritten: both sentences of turn 0, not its reply sentences');
 check(sayWritten(stream, 1).length === 1 && sayWritten(stream, 1)[0].text === 'Tre', 'sayWritten: turn 1 read on its own');
 // Fixed fields (B71): turns t1…tn with answers a and b, each reply's first sentence its own field, read back as TreeTurns
-const fixed = (t: TreeTurn) => ({ say: t.say, answers: { a: { text: t.answers[0].text, en: t.answers[0].en, reply: t.answers[0].reply[0], more: t.answers[0].reply.slice(1) }, b: { text: 'B', en: 'B', reply: { text: 'RB', en: 'RB' }, more: [] } } });
+const fixed = (t: TreeTurn) => ({ lead: t.say.slice(0, -1), question: t.say[t.say.length - 1], answers: { a: { text: t.answers[0].text, en: t.answers[0].en, reply: t.answers[0].reply[0], more: t.answers[0].reply.slice(1) }, b: { text: 'B', en: 'B', reply: { text: 'RB', en: 'RB' }, more: [] } } });
 const twoReplies: TreeTurn = { say: [{ text: 'Uno {x} "y"?', en: 'One?' }], answers: [{ text: 'A', en: 'A', reply: [{ text: 'R1}', en: 'R1' }, { text: 'R2', en: 'R2' }] }, { text: 'B', en: 'B', reply: [{ text: 'RB', en: 'RB' }] }] };
 const fixedStream = JSON.stringify({ hard: false, turns: { t1: fixed(twoReplies), t2: fixed(twoReplies) }, windDown: t2 });
 check(JSON.stringify(closedTurns(fixedStream)[0]) === JSON.stringify(twoReplies) && closedTurns(fixedStream).length === 2, 'closedTurns: fixed fields t1, t2 come back as TreeTurns, reply sentences in order');
 check(closedTurns(fixedStream.slice(0, fixedStream.indexOf('"t2"'))).length === 1, 'closedTurns: fixed fields, t1 as soon as it closes');
 check(sayWritten(fixedStream, 0).length === 1 && sayWritten(fixedStream, 1)[0].text === twoReplies.say[0].text, 'sayWritten: fixed fields, each turn read on its own');
 check(JSON.stringify(toTurns({ t2: fixed(twoReplies), t1: fixed(t1) })[0].say) === JSON.stringify(t1.say), 'toTurns: fixed fields in order t1, t2 whatever order they arrive');
+// B76 at its source: the lead, then the question in its own field; the early voice reads both as they close
+const led: TreeTurn = { say: [{ text: 'Prima {a}.', en: 'First.' }, { text: 'Poi "b".', en: 'Then.' }, { text: 'Domanda?', en: 'Question?' }], answers: twoReplies.answers };
+const ledStream = JSON.stringify({ hard: false, turns: { t1: fixed(led), t2: fixed(twoReplies) }, windDown: t2 });
+check(JSON.stringify(closedTurns(ledStream)[0].say) === JSON.stringify(led.say), 'closedTurns: lead and question come back as one say list, the question last');
+const qAt = ledStream.indexOf('"question"');
+check(sayWritten(ledStream.slice(0, qAt), 0).length === 2, 'sayWritten: the lead sentences before the question is written');
+check(sayWritten(ledStream, 0).length === 3 && sayWritten(ledStream, 0)[2].text === 'Domanda?', 'sayWritten: then the question, last');
+check(sayWritten(ledStream, 1).length === 1 && sayWritten(ledStream, 1)[0].text === twoReplies.say[0].text, 'sayWritten: a turn with no lead is its question');
 const sch = treeSchema(6) as { properties: { turns: { required: string[] } } };
 check(sch.properties.turns.required.join() === 't1,t2,t3,t4,t5,t6', 'treeSchema: six turns, all required');
 // B71's empty trees (2026-12-01): turn 1 whole, then every field an empty string. The format refuses blank text and a turn with no sentence
 const schemaText = JSON.stringify(treeSchema(6));
-const turnDef = (treeSchema(6) as { $defs: { turn: { properties: { say: { minItems?: number; items: { properties: { text: { pattern?: string } } } }; answers: { properties: { a: { properties: { text: { pattern?: string }; reply: { properties: { text: { pattern?: string } } } } } } } } } } }).$defs.turn;
-check(turnDef.properties.say.minItems === 1, 'treeSchema: a trunk turn says at least one sentence (B71)');
-check(turnDef.properties.say.items.properties.text.pattern === '\\S' && turnDef.properties.answers.properties.a.properties.reply.properties.text.pattern === '\\S', 'treeSchema: a sentence and a reply can\'t be blank (B71)');
+const turnDef = (treeSchema(6) as { $defs: { turn: { required: string[]; properties: { lead: { items: { properties: { text: { pattern?: string } } } }; question: { properties: { text: { pattern?: string } } }; answers: { properties: { a: { properties: { text: { pattern?: string }; reply: { properties: { text: { pattern?: string } } } } } } } } } } }).$defs.turn;
+check(turnDef.required.includes('question') && turnDef.properties.question.properties.text.pattern === '\\S', 'treeSchema: a trunk turn ends on its own question, which can\'t be blank (B76, B71)');
+check(turnDef.properties.lead.items.properties.text.pattern === '\\S' && turnDef.properties.answers.properties.a.properties.reply.properties.text.pattern === '\\S', 'treeSchema: a sentence and a reply can\'t be blank (B71)');
 check(!/"minItems":\s*([2-9]|\d\d)/.test(schemaText), 'treeSchema: no minItems above 1 (the API refuses them)');
 // The prompt picker: no name is the current prompt, 30a is kept as its own file, an unknown or unsafe name has none
 check(treePromptFile() === 'app-tree.md', 'treePromptFile: no name gives the current prompt');
@@ -81,10 +89,14 @@ check(braced([{ text: 'Hola, *amigo*.', en: 'Hi, *friend*.' }, { text: ' ', en: 
 const turn = (reply: boolean): TreeTurn => ({ say: [{ text: 'T', en: 'T' }], answers: [{ text: 'A', en: 'A', reply: reply ? [{ text: 'R', en: 'R' }] : [] }, { text: 'B', en: 'B', reply: reply ? [{ text: 'R', en: 'R' }] : [] }] });
 const bye: TreeTurn = { say: [{ text: 'Adiós', en: 'Bye' }], answers: [] };
 check(treeProblems({ turns: [turn(false)], windDown: bye }, TREE_TURNS - 1).length >= 2, 'treeProblems: a one-turn tree with no replies should be caught');
-check(treeProblems({ turns: Array.from({ length: TREE_TURNS - 1 }, () => turn(true)), windDown: bye }, TREE_TURNS - 1).length === 0, 'treeProblems: a whole tree should pass');
+check(treeProblems({ turns: Array.from({ length: TREE_TURNS - 1 }, () => ({ ...turn(true), say: [{ text: 'T?', en: 'T?' }] })), windDown: bye }, TREE_TURNS - 1).length === 0, 'treeProblems: a whole tree should pass');
 check(treeProblems({ turns: [], windDown: bye }, 3).length === 0, 'treeProblems: a goodbye for a learner who is leaving is whole');
 const blank: TreeTurn = { say: [{ text: '', en: '' }], answers: [{ text: '', en: '', reply: [{ text: '', en: '' }] }, { text: '', en: '', reply: [{ text: '', en: '' }] }] };
 check(treeProblems({ turns: [turn(true), ...Array.from({ length: TREE_TURNS - 2 }, () => blank)], windDown: bye }, TREE_TURNS - 1).some((x) => /says nothing/.test(x)), 'treeProblems: turn 1 whole, the rest blank, should be caught (B71, 2026-12-01)');
+const filler: TreeTurn = { say: [{ text: 'x', en: 'x' }], answers: [{ text: 'x', en: 'x', reply: [{ text: 'x', en: 'x' }] }, { text: 'x', en: 'x', reply: [{ text: 'x', en: 'x' }] }] };
+const asked: TreeTurn = { say: [{ text: 'Che cosa?', en: 'What?' }], answers: turn(true).answers };
+check(treeProblems({ turns: [asked, ...Array.from({ length: TREE_TURNS - 2 }, () => filler)], windDown: bye }, TREE_TURNS - 1).some((x) => /end on its question/.test(x)), 'treeProblems: turns written as "x" should be caught (2026-12-01)');
+check(treeProblems({ turns: Array.from({ length: TREE_TURNS - 1 }, () => asked), windDown: bye }, TREE_TURNS - 1).length === 0, 'treeProblems: turns ending on their question pass');
 const asWritten = firstTurnAsWritten(turn(true));
 check(/^You: /.test(asWritten) && /A\) They: /.test(asWritten) && /B\) They: /.test(asWritten), 'firstTurnAsWritten: what was said, then both answers with their replies');
 // The prompt: both blocks there, filled without leftovers

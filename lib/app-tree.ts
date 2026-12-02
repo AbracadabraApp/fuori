@@ -99,13 +99,17 @@ const fixedAnswer = {
   additionalProperties: false,
 } as const;
 
+// B76 at its source (Josh, 2026-12-01: "Go - but at source"): a trunk turn is its lead sentences, then its question in
+// a field of its own, so the question never shares a sentence item and its English isn't said twice at Beginner levels
+// 1 and 3. The question is required and can't be blank, which also keeps a turn from being empty (B71)
 const fixedTurnWith = (answer: object) => ({
   type: 'object',
   properties: {
-    say: { ...turnSchema.properties.say, minItems: 1 },
+    lead: { type: 'array', items: sentence, description: 'The character\'s turn before its question, sentence by sentence' },
+    question: { ...sentence, description: 'The question the turn ends on, alone: one sentence in the language, with its English' },
     answers: { type: 'object', description: 'Two things the learner could say, each with the character\'s reply', properties: { a: answer, b: answer }, required: ['a', 'b'], additionalProperties: false },
   },
-  required: ['say', 'answers'],
+  required: ['lead', 'question', 'answers'],
   additionalProperties: false,
 });
 
@@ -194,7 +198,7 @@ export function closedTurns(snapshot: string): TreeTurn[] {
 export function sayWritten(snapshot: string, index: number): Sentence[] {
   const open = turnsOpen(snapshot);
   if (open < 0) return [];
-  let depth = 0, inString = false, escaped = false, turn = -1, sayAt = -1, sayDepth = -1, start = -1;
+  let depth = 0, inString = false, escaped = false, turn = -1, sayAt = -1, sayDepth = -1, start = -1, questionAt = -1, qStart = -1;
   const out: Sentence[] = [];
   for (let i = open + 1; i < snapshot.length; i++) {
     const ch = snapshot[i];
@@ -206,10 +210,13 @@ export function sayWritten(snapshot: string, index: number): Sentence[] {
     }
     if (ch === '"') {
       inString = true;
-      if (turn === index && depth === 1 && sayAt < 0 && snapshot.startsWith('"say"', i)) sayAt = i;
+      if (turn === index && depth === 1 && sayAt < 0 && (snapshot.startsWith('"say"', i) || snapshot.startsWith('"lead"', i))) sayAt = i;
+      // The question field (B76): one sentence object after the lead
+      if (turn === index && depth === 1 && snapshot.startsWith('"question"', i)) questionAt = i;
     } else if (ch === '{' || ch === '[') {
       if (depth === 0 && ch === '{') turn++;
-      if (turn === index && sayAt >= 0 && sayDepth < 0 && ch === '[') sayDepth = depth + 1;
+      if (turn === index && questionAt >= 0 && qStart < 0 && depth === 1 && ch === '{') qStart = i;
+      else if (turn === index && sayAt >= 0 && sayDepth < 0 && ch === '[') sayDepth = depth + 1;
       else if (turn === index && sayDepth >= 0 && depth === sayDepth && ch === '{') start = i;
       depth++;
     } else if (ch === '}' || ch === ']') {
@@ -219,7 +226,12 @@ export function sayWritten(snapshot: string, index: number): Sentence[] {
         try { out.push(JSON.parse(snapshot.slice(start, i + 1)) as Sentence); } catch { /* not whole yet */ }
         start = -1;
       }
-      if (turn === index && sayDepth >= 0 && depth === sayDepth - 1 && ch === ']') return out; // its say is complete
+      if (turn === index && qStart >= 0 && depth === 1 && ch === '}') {
+        try { out.push(JSON.parse(snapshot.slice(qStart, i + 1)) as Sentence); } catch { /* not whole yet */ }
+        return out; // the lead and its question are complete
+      }
+      // A turn written as one say list is complete when the list closes; one with a lead goes on to its question
+      if (turn === index && sayDepth >= 0 && depth === sayDepth - 1 && ch === ']' && questionAt < 0 && !snapshot.startsWith('"lead"', sayAt)) return out;
       if (depth === 0 && turn >= index) return out;
     }
   }
@@ -312,6 +324,10 @@ function soFar(transcript: Turn[], learnerSaid: string): string {
 /** Start one streamed call; each trunk turn is put at `base + i` in the visit's turns as its JSON closes */
 /** What's wrong with a whole tree the model returned (B71: a visit of one turn whose answers had no replies, in trial
  *  runs): fewer trunk turns than `expect`, an answer with no reply, a turn with no answers. Empty when it's whole */
+/** A trunk turn ends on its question. One that doesn't is broken: 2026-12-01, a tree with the blank-text pattern came
+ *  back with turns 3–6 written as "x" (1 of 100 visits), which got past "can't be blank" */
+const endsOnQuestion = (t: TreeTurn) => /\?["'»”’)*]*$/.test(t.say[t.say.length - 1]?.text.trim() ?? '');
+
 export function treeProblems(whole: { turns: TreeTurn[]; windDown?: TreeTurn }, expect: number): string[] {
   const out: string[] = [];
   // A rewrite for a learner who's leaving writes no turns, only a goodbye with no answers: that's whole
@@ -319,6 +335,7 @@ export function treeProblems(whole: { turns: TreeTurn[]; windDown?: TreeTurn }, 
   if (whole.turns.length < expect) out.push(`${whole.turns.length} of ${expect} turns`);
   whole.turns.forEach((t, i) => {
     if (!t.say.some((x) => x.text.trim())) out.push(`turn ${i + 1} says nothing`);
+    else if (!endsOnQuestion(t)) out.push(`turn ${i + 1} doesn't end on its question`);
     if (!t.answers.length) out.push(`turn ${i + 1} has no answers`);
     t.answers.forEach((a, k) => { if (!a.reply.some((x) => x.text.trim())) out.push(`turn ${i + 1}, answer ${k + 1} has no reply`); });
   });
@@ -339,7 +356,7 @@ const canComplete = (file: string) => { try { return !!readPromptFile(file).bloc
 function write(visit: Visit, base: number, user: string, setHard: boolean, onSay?: (ss: Sentence[]) => void, expect = 0, file = 'app-tree.md', first?: string, system = systemPrompt(file)): Promise<void> {
   const waiting = new Map<number, ((t: TreeTurn | undefined) => void)[]>();
   let ended = false;
-  // A turn that closes saying nothing (B71) isn't served; neither is anything after it
+  // A turn that closes saying nothing, or not ending on its question (B71), isn't served; neither is anything after it
   let broken = false;
   let completing = false;
   const settle = () => {
@@ -361,7 +378,7 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
     if (onSay && !visit.turns[base]) { const ss = sayWritten(snapshot, 0); if (ss.length > said) { said = ss.length; onSay(ss); } }
     const closed = closedTurns(snapshot);
     for (; !broken && seen < closed.length; seen++) {
-      if (!closed[seen].say.some((x) => x.text.trim())) { broken = true; break; }
+      if (!closed[seen].say.some((x) => x.text.trim()) || !endsOnQuestion(closed[seen])) { broken = true; break; }
       visit.turns[base + seen] = closed[seen];
     }
     if (setHard && visit.hard === undefined) { const m = snapshot.match(/"hard"\s*:\s*(true|false)/); if (m) visit.hard = m[1] === 'true'; }
