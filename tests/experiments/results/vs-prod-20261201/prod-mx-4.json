@@ -1,0 +1,641 @@
+[
+ {
+  "step": 4,
+  "city": "puebla",
+  "place": "barrio-xanenetla",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3122,
+    "firstMs": 1014,
+    "setup": "opener",
+    "line": "Buenas tardes, bienvenido. Estoy pintando un mural en esta pared, aquí en Xanenetla. I'm painting a mural on this wall, here in Xanenetla. ¿Le gusta el color azul? Do you like the color blue?",
+    "en": "Good afternoon, welcome. I'm painting a mural on this wall, here in Xanenetla. Do you like the color blue?",
+    "raw": "{\"line\":\"{*Buenas tardes*, bienvenido. | *Good afternoon*, welcome.} {Estoy pintando *un mural* en esta pared, aquí en Xanenetla. | I'm painting *a mural* on this wall, here in Xanenetla.} {¿Le gusta *el color azul*? | Do you like *the color blue*?}\",\"en\":\"Good afternoon, welcome. I'm painting a mural on this wall, here in Xanenetla. Do you like the color blue?\",\"answers\":[{\"text\":\"Sí, me gusta mucho. Es un mural muy bonito.\",\"en\":\"Yes, I like it a lot. It's a very pretty mural.\"},{\"text\":\"Buenas tardes. ¿Cuánto tiempo tarda en pintar un mural?\",\"en\":\"Good afternoon. How long does it take to paint a mural?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, me gusta mucho. Es un mural muy bonito.",
+     "Buenas tardes. ¿Cuánto tiempo tarda en pintar un mural?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2841,
+    "firstMs": 926,
+    "setup": "ask-en",
+    "line": "Muchas gracias, qué amable. En Xanenetla hay muchos murales en las calles, y cada uno cuenta una historia. Este lo pinto con pintura de aerosol y brochas, poco a poco. I paint this one with spray paint and brushes, little by little.",
+    "en": "Thank you so much, how kind. In Xanenetla there are many murals on the streets, and each one tells a story. I paint this one with spray paint and brushes, little by little.",
+    "raw": "{\"line\":\"{Muchas gracias, qué amable. | Thank you so much, how kind.} {En Xanenetla hay *muchos murales* en las calles, y cada uno cuenta una historia. | In Xanenetla there are *many murals* on the streets, and each one tells a story.} {Este lo pinto con *pintura de aerosol* y brochas, poco a poco. | I paint this one with *spray paint* and brushes, little by little.}\",\"en\":\"Thank you so much, how kind. In Xanenetla there are many murals on the streets, and each one tells a story. I paint this one with spray paint and brushes, little by little.\",\"answers\":[{\"text\":\"¿Qué historia cuenta este mural?\",\"en\":\"What story does this mural tell?\"},{\"text\":\"¿Cuánto tiempo tarda en pintar un mural?\",\"en\":\"How long does it take you to paint a mural?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "¿Qué historia cuenta este mural?",
+     "¿Cuánto tiempo tarda en pintar un mural?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2190,
+    "firstMs": 725,
+    "setup": "free",
+    "line": "Este mural cuenta la historia del barrio. Pinto a las familias de Xanenetla y las flores de Puebla. I paint the families of Xanenetla and the flowers of Puebla. ¿Ve las flores en la pared? Do you see the flowers on the wall?",
+    "en": "This mural tells the story of the neighborhood. I paint the families of Xanenetla and the flowers of Puebla. Do you see the flowers on the wall?",
+    "raw": "{\"line\":\"{Este mural cuenta *la historia del barrio*. | This mural tells *the story of the neighborhood*.} {Pinto a las familias de Xanenetla y las flores de Puebla. | I paint the families of Xanenetla and the flowers of Puebla.} {¿Ve *las flores* en la pared? | Do you see *the flowers* on the wall?}\",\"en\":\"This mural tells the story of the neighborhood. I paint the families of Xanenetla and the flowers of Puebla. Do you see the flowers on the wall?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 3493,
+    "firstMs": 887,
+    "setup": "idiom",
+    "line": "Qué bueno. Las flores son mi parte favorita del mural. How nice. The flowers are my favorite part of the mural. Mientras pinto, los vecinos me hablan y me dan consejos, y yo les digo: «Calladitos, nos vemos más bonitos». ¿Qué cree que quiere decir? What do you think it means?",
+    "en": "How nice. The flowers are my favorite part of the mural. While I paint, the neighbors talk to me and give me advice, and I tell them: \"Calladitos, nos vemos más bonitos\" (we look prettier quiet). What do you think it means?",
+    "raw": "{\"line\":\"{Qué bueno. Las flores son mi parte favorita del mural. | How nice. The flowers are my favorite part of the mural.} {Mientras pinto, los vecinos me hablan y me dan consejos, y yo les digo: *«Calladitos, nos vemos más bonitos»*. | While I paint, the neighbors talk to me and give me advice, and I tell them: *\\\"Calladitos, nos vemos más bonitos\\\"* (we look prettier quiet).} {¿Qué cree que quiere decir? | What do you think it means?}\",\"en\":\"How nice. The flowers are my favorite part of the mural. While I paint, the neighbors talk to me and give me advice, and I tell them: \\\"Calladitos, nos vemos más bonitos\\\" (we look prettier quiet). What do you think it means?\",\"answers\":[{\"text\":\"Creo que es mejor no hablar. A veces es mejor callarse.\",\"en\":\"I think it's better not to talk. Sometimes it's better to keep quiet.\"},{\"text\":\"Creo que es sobre pintar flores. Las flores se ven más bonitas con colores.\",\"en\":\"I think it's about painting flowers. Flowers look prettier with colors.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Creo que es mejor no hablar. A veces es mejor callarse.",
+     "Creo que es sobre pintar flores. Las flores se ven más bonitas con colores."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2602,
+    "firstMs": 727,
+    "setup": "comment",
+    "line": "Exacto, a veces es mejor callarse. Exactly, sometimes it's better to keep quiet. Pero aquí en Xanenetla los vecinos casi nunca se callan, y me encanta. Me hacen compañía mientras pinto. They keep me company while I paint.",
+    "en": "Exactly, sometimes it's better to keep quiet. But here in Xanenetla the neighbors almost never keep quiet, and I love it. They keep me company while I paint.",
+    "raw": "{\"line\":\"{*Exacto*, a veces es mejor callarse. | *Exactly*, sometimes it's better to keep quiet.} {Pero aquí en Xanenetla los vecinos casi nunca se callan, y me encanta. | But here in Xanenetla the neighbors almost never keep quiet, and I love it.} {Me hacen compañía mientras pinto. | They keep me company while I paint.}\",\"en\":\"Exactly, sometimes it's better to keep quiet. But here in Xanenetla the neighbors almost never keep quiet, and I love it. They keep me company while I paint.\",\"answers\":[{\"text\":\"Qué bonito. Los vecinos son muy amables.\",\"en\":\"How nice. The neighbors are very kind.\"},{\"text\":\"¿Los vecinos también pintan?\",\"en\":\"Do the neighbors paint too?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Qué bonito. Los vecinos son muy amables.",
+     "¿Los vecinos también pintan?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2011,
+    "firstMs": 890,
+    "setup": "free",
+    "line": "Sí, son muy amables. A veces me traen un café o una torta cuando trabajo todo el día. ¿Y usted, qué le gusta hacer por aquí? And you, what do you like to do around here?",
+    "en": "Yes, they are very kind. Sometimes they bring me a coffee or a torta (sandwich on a roll) when I work all day. And you, what do you like to do around here?",
+    "raw": "{\"line\":\"Sí, son muy amables. A veces me traen un café o una torta cuando trabajo todo el día. ¿Y usted, qué le gusta hacer por aquí?\",\"en\":\"Yes, they are very kind. Sometimes they bring me a coffee or a torta (sandwich on a roll) when I work all day. And you, what do you like to do around here?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 3126,
+    "firstMs": 1246,
+    "setup": "two-en",
+    "line": "Ja, ja, está bien. Mire, la pared de al lado también tiene un mural, de otro artista. Look, the wall next door also has a mural, by another artist. ¿Le gustaría ver ese también? Would you like to see that one too?",
+    "en": "Ha, ha, that's fine. Look, the wall next door also has a mural, by another artist. Would you like to see that one too?",
+    "raw": "{\"line\":\"{Ja, ja, está bien. | Ha, ha, that's fine.} {Mire, *la pared de al lado* también tiene un mural, de otro artista. | Look, *the wall next door* also has a mural, by another artist.} {¿Le gustaría *ver* ese también? | Would you like to *see* that one too?}\",\"en\":\"Ha, ha, that's fine. Look, the wall next door also has a mural, by another artist. Would you like to see that one too?\",\"answers\":[{\"text\":\"Sí, quiero verlo. ¿Está cerca?\",\"en\":\"Yes, I want to see it. Is it close?\"},{\"text\":\"Me gusta este mural. ¿Cuánto tiempo toma pintarlo?\",\"en\":\"I like this mural. How long does it take to paint it?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, quiero verlo. ¿Está cerca?",
+     "Me gusta este mural. ¿Cuánto tiempo toma pintarlo?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2328,
+    "firstMs": 472,
+    "setup": "goodbye",
+    "line": "Sí, está muy cerca, a unos pasos, en la misma calle. Yes, it's very close, a few steps away, on the same street. Venga otro día y verá mi mural terminado, con todas las flores. Come another day and you'll see my mural finished, with all the flowers.",
+    "en": "Yes, it's very close, a few steps away, on the same street. Come another day and you'll see my mural finished, with all the flowers.",
+    "raw": "{\"line\":\"Sí, está muy cerca, a unos pasos, en la misma calle. Yes, it's very close, a few steps away, on the same street. Venga otro día y verá mi mural terminado, con todas las flores. Come another day and you'll see my mural finished, with all the flowers.\",\"en\":\"Yes, it's very close, a few steps away, on the same street. Come another day and you'll see my mural finished, with all the flowers.\",\"answers\":[{\"text\":\"Gracias, Hugo. Vengo pronto para ver el mural terminado.\",\"en\":\"Thanks, Hugo. I'll come soon to see the finished mural.\"},{\"text\":\"Qué bueno. Hasta luego, y suerte con las flores.\",\"en\":\"Great. See you later, and good luck with the flowers.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Gracias, Hugo. Vengo pronto para ver el mural terminado.",
+     "Qué bueno. Hasta luego, y suerte con las flores."
+    ],
+    "done": false
+   },
+   {
+    "ms": 1692,
+    "firstMs": 646,
+    "setup": "close",
+    "line": "¡Aquí lo espero, con gusto! Cuídese mucho y que le vaya bonito. Take care, and may it go well for you. ¡Hasta pronto!",
+    "en": "I'll be here waiting, gladly! Take care, and may it go well for you. See you soon!",
+    "raw": "{\"line\":\"¡Aquí lo espero, con gusto! Cuídese mucho y que le vaya bonito. Take care, and may it go well for you. ¡Hasta pronto!\",\"en\":\"I'll be here waiting, gladly! Take care, and may it go well for you. See you soon!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Hugo Sosa"
+ },
+ {
+  "step": 4,
+  "city": "oaxaca",
+  "place": "chocolate-mayordomo-mina",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3250,
+    "firstMs": 1458,
+    "setup": "opener",
+    "line": "Buenas tardes, bienvenido al molino. Good afternoon, welcome to the mill. Estoy moliendo el cacao con canela y almendra. ¿Le gusta el chocolate? Do you like chocolate?",
+    "en": "Good afternoon, welcome to the mill. I'm grinding the cacao with cinnamon and almonds. Do you like chocolate?",
+    "raw": "{\"line\":\"{*Buenas tardes*, bienvenido al molino. | *Good afternoon*, welcome to the mill.} {Estoy moliendo *el cacao* con canela y almendra. | I'm grinding *the cacao* with cinnamon and almonds.} {¿Le gusta *el chocolate*? | Do you like *chocolate*?}\",\"en\":\"Good afternoon, welcome to the mill. I'm grinding the cacao with cinnamon and almonds. Do you like chocolate?\",\"answers\":[{\"text\":\"Sí, me gusta mucho. Huele muy rico aquí.\",\"en\":\"Yes, I like it a lot. It smells very good in here.\"},{\"text\":\"¿Qué es el cacao? ¿Puede repetir más despacio, por favor?\",\"en\":\"What is cacao? Can you repeat that more slowly, please?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, me gusta mucho. Huele muy rico aquí.",
+     "¿Qué es el cacao? ¿Puede repetir más despacio, por favor?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2603,
+    "firstMs": 1337,
+    "setup": "free",
+    "line": "Gracias, huele a cacao tostado, ¿verdad? Thank you, it smells like toasted cacao, doesn't it? Aquí en Oaxaca el chocolate se muele con piedra y fuego. Here in Oaxaca the chocolate is ground with stone and fire. ¿Quiere probar un poquito? Would you like to try a little?",
+    "en": "Thank you, it smells like toasted cacao, doesn't it? Here in Oaxaca the chocolate is ground with stone and fire. Would you like to try a little?",
+    "raw": "{\"line\":\"{Gracias, *huele a cacao tostado*, ¿verdad? | Thank you, it *smells like toasted cacao*, doesn't it?} {Aquí en Oaxaca *el chocolate se muele* con piedra y fuego. | Here in Oaxaca *the chocolate is ground* with stone and fire.} {¿Quiere probar un poquito? | Would you like to try a little?}\",\"en\":\"Thank you, it smells like toasted cacao, doesn't it? Here in Oaxaca the chocolate is ground with stone and fire. Would you like to try a little?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 2841,
+    "firstMs": 953,
+    "setup": "two-en",
+    "line": "Aquí tiene, pruebe un poquito. Here you go, taste a little. Este es el metate, la piedra donde molemos el cacao. ¿Le gusta dulce o más amargo? Do you like it sweet or more bitter?",
+    "en": "Here you go, taste a little. This is the metate, the stone where we grind the cacao. Do you like it sweet or more bitter?",
+    "raw": "{\"line\":\"{Aquí tiene, *pruebe un poquito*. | Here you go, *taste a little*.} {Este es *el metate*, la piedra donde molemos el cacao. | This is *the metate*, the stone where we grind the cacao.} {¿Le gusta *dulce* o más amargo? | Do you like it *sweet* or more bitter?}\",\"en\":\"Here you go, taste a little. This is the metate, the stone where we grind the cacao. Do you like it sweet or more bitter?\",\"answers\":[{\"text\":\"Está muy rico. Me gusta dulce.\",\"en\":\"It's very tasty. I like it sweet.\"},{\"text\":\"¿Qué es el metate? ¿Puede repetir más despacio?\",\"en\":\"What is the metate? Can you say it again more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Está muy rico. Me gusta dulce.",
+     "¿Qué es el metate? ¿Puede repetir más despacio?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2561,
+    "firstMs": 474,
+    "setup": "comment",
+    "line": "Qué bueno que le gustó. Para el chocolate dulce, le pongo más azúcar y canela. Mi mamá me enseñó a moler así, con mucha paciencia. My mom taught me to grind this way, with a lot of patience.",
+    "en": "I'm glad you liked it. For sweet chocolate, I add more sugar and cinnamon. My mom taught me to grind this way, with a lot of patience.",
+    "raw": "{\"line\":\"{Qué bueno que le gustó. | I'm glad you liked it.} {Para el chocolate dulce, le pongo más *azúcar y canela*. | For sweet chocolate, I add more *sugar and cinnamon*.} {Mi mamá me enseñó a moler así, con *mucha paciencia*. | My mom taught me to grind this way, with *a lot of patience*.}\",\"en\":\"I'm glad you liked it. For sweet chocolate, I add more sugar and cinnamon. My mom taught me to grind this way, with a lot of patience.\",\"answers\":[{\"text\":\"Qué bonito. Su mamá le enseñó bien.\",\"en\":\"How nice. Your mom taught you well.\"},{\"text\":\"Quiero llevar chocolate dulce. ¿Cuánto cuesta?\",\"en\":\"I want to take some sweet chocolate. How much is it?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Qué bonito. Su mamá le enseñó bien.",
+     "Quiero llevar chocolate dulce. ¿Cuánto cuesta?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2418,
+    "firstMs": 437,
+    "setup": "two-en",
+    "line": "Gracias, aquí en el molino aprendí todo. Hoy muelo el cacao para el chocolate de mesa. Today I'm grinding the cacao for table chocolate. ¿Quiere llevar un poquito para su casa? Would you like to take a little home?",
+    "en": "Thank you, I learned everything here at the mill. Today I'm grinding the cacao for table chocolate. Would you like to take a little home?",
+    "raw": "{\"line\":\"{Gracias, *aquí en el molino* aprendí todo. | Thank you, I learned everything *here at the mill*.} {Hoy muelo el cacao para *el chocolate de mesa*. | Today I'm grinding the cacao for *table chocolate*.} {¿Quiere llevar un poquito para su casa? | Would you like to take a little home?}\",\"en\":\"Thank you, I learned everything here at the mill. Today I'm grinding the cacao for table chocolate. Would you like to take a little home?\",\"answers\":[{\"text\":\"Sí, me gustaría llevar chocolate dulce. ¿Cuánto cuesta?\",\"en\":\"Yes, I'd like to take some sweet chocolate. How much does it cost?\"},{\"text\":\"¿Qué es el chocolate de mesa? ¿Cómo se prepara?\",\"en\":\"What is table chocolate (chocolate tablets for making hot chocolate)? How do you prepare it?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, me gustaría llevar chocolate dulce. ¿Cuánto cuesta?",
+     "¿Qué es el chocolate de mesa? ¿Cómo se prepara?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2504,
+    "firstMs": 443,
+    "setup": "two-en",
+    "line": "Un kilo cuesta doscientos pesos. One kilo costs two hundred pesos. El de medio kilo son cien pesos. The half kilo is a hundred pesos. ¿Quiere el chocolate de mesa para hacer en agua o en leche? Do you want the table chocolate to make with water or with milk?",
+    "en": "One kilo costs two hundred pesos. The half kilo is a hundred pesos. Do you want the table chocolate to make with water or with milk?",
+    "raw": "{\"line\":\"{*Un kilo* cuesta doscientos pesos. | *One kilo* costs two hundred pesos.} {El de medio kilo son cien pesos. | The half kilo is a hundred pesos.} {¿Quiere *el chocolate de mesa* para hacer en agua o en leche? | Do you want the *table chocolate* to make with water or with milk?}\",\"en\":\"One kilo costs two hundred pesos. The half kilo is a hundred pesos. Do you want the table chocolate to make with water or with milk?\",\"answers\":[{\"text\":\"Quiero medio kilo, por favor. Lo voy a hacer en leche.\",\"en\":\"I want a half kilo, please. I'm going to make it with milk.\"},{\"text\":\"Me gusta mucho el metate. ¿Puedo ver cómo muele el cacao?\",\"en\":\"I really like the metate (stone grinding slab). Can I see how you grind the cacao?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Quiero medio kilo, por favor. Lo voy a hacer en leche.",
+     "Me gusta mucho el metate. ¿Puedo ver cómo muele el cacao?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2566,
+    "firstMs": 1175,
+    "setup": "free",
+    "line": "Muy bien, aquí tiene su medio kilo. Very good, here is your half kilo. Son cien pesos, por favor. En leche queda cremoso y muy rico. Made with milk it comes out creamy and delicious. ¿Lo quiere con canela o sin canela? Do you want it with cinnamon or without cinnamon?",
+    "en": "Very good, here is your half kilo. That's a hundred pesos, please. Made with milk it comes out creamy and delicious. Do you want it with cinnamon or without cinnamon?",
+    "raw": "{\"line\":\"{Muy bien, aquí tiene su *medio kilo*. | Very good, here is your *half kilo*.} {Son *cien pesos*, por favor. | That's *a hundred pesos*, please.} {En leche queda cremoso y muy rico. | Made with milk it comes out creamy and delicious.} {¿Lo quiere con *canela* o sin canela? | Do you want it with *cinnamon* or without cinnamon?}\",\"en\":\"Very good, here is your half kilo. That's a hundred pesos, please. Made with milk it comes out creamy and delicious. Do you want it with cinnamon or without cinnamon?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 2698,
+    "firstMs": 435,
+    "setup": "goodbye",
+    "line": "Perfecto, lleva canela, como se hace en Oaxaca. Vuelva la próxima semana, cuando muela cacao nuevo, y le doy otro poquito para probar. Que le vaya muy bien. Take care.",
+    "en": "Perfect, you're getting cinnamon, the Oaxacan way. Come back next week, when I grind new cacao, and I'll give you another little taste. Take care.",
+    "raw": "{\"line\":\"{Perfecto, *lleva canela*, como se hace en Oaxaca. | Perfect, you're getting *cinnamon*, the Oaxacan way.} {Vuelva *la próxima semana*, cuando muela cacao nuevo, y le doy otro poquito para probar. | Come back *next week*, when I grind new cacao, and I'll give you another little taste.} {Que le vaya muy bien. | Take care.}\",\"en\":\"Perfect, you're getting cinnamon, the Oaxacan way. Come back next week, when I grind new cacao, and I'll give you another little taste. Take care.\",\"answers\":[{\"text\":\"Gracias, doña Rufina. Vuelvo la próxima semana.\",\"en\":\"Thank you, doña Rufina. I'll be back next week.\"},{\"text\":\"Muchas gracias por todo. ¡Hasta luego!\",\"en\":\"Thank you so much for everything. See you later!\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Gracias, doña Rufina. Vuelvo la próxima semana.",
+     "Muchas gracias por todo. ¡Hasta luego!"
+    ],
+    "done": false
+   },
+   {
+    "ms": 1328,
+    "firstMs": 738,
+    "setup": "close",
+    "line": "Aquí la espero, ¡hasta la próxima, que le vaya muy bien! I'll be here waiting for you, until next time, take care!",
+    "en": "I'll be here waiting for you, until next time, take care!",
+    "raw": "{\"line\":\"Aquí la espero, ¡hasta la próxima, que le vaya muy bien! I'll be here waiting for you, until next time, take care!\",\"en\":\"I'll be here waiting for you, until next time, take care!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Doña Rufina García"
+ },
+ {
+  "step": 4,
+  "city": "ciudad-de-mexico",
+  "place": "cantina-la-opera",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3122,
+    "firstMs": 1172,
+    "setup": "opener",
+    "line": "Buenas tardes, bienvenido a la Cantina La Ópera. Aquí hay botanas con cada bebida, y hoy hace frío. Here you get snacks with every drink, and it's cold today. ¿Le gusta la mesa junto a la ventana? Do you like the table by the window?",
+    "en": "Good afternoon, welcome to Cantina La Ópera. Here you get snacks with every drink, and it's cold today. Do you like the table by the window?",
+    "raw": "{\"line\":\"{*Buenas tardes*, bienvenido a la Cantina La Ópera. | *Good afternoon*, welcome to Cantina La Ópera.} {Aquí hay botanas con cada bebida, y hoy hace frío. | Here you get snacks with every drink, and it's cold today.} {¿Le gusta *la mesa junto a la ventana*? | Do you like *the table by the window*?}\",\"en\":\"Good afternoon, welcome to Cantina La Ópera. Here you get snacks with every drink, and it's cold today. Do you like the table by the window?\",\"answers\":[{\"text\":\"Sí, me gusta. Gracias.\",\"en\":\"Yes, I like it. Thank you.\"},{\"text\":\"Prefiero otra mesa. ¿Qué botanas hay?\",\"en\":\"I prefer another table. What snacks are there?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, me gusta. Gracias.",
+     "Prefiero otra mesa. ¿Qué botanas hay?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3237,
+    "firstMs": 1025,
+    "setup": "two-en",
+    "line": "Muy bien, siéntese aquí. Esta cantina es muy vieja, de mil novecientos diez y siete. ¿Qué le gustaría tomar? What would you like to drink?",
+    "en": "Very good, have a seat here. This cantina is very old, from nineteen seventeen. What would you like to drink?",
+    "raw": "{\"line\":\"{Muy bien, *siéntese* aquí. | Very good, *have a seat* here.} {Esta cantina es muy vieja, de mil novecientos diez y siete. | This cantina is very old, from nineteen seventeen.} {¿Qué le gustaría *tomar*? | What would you like *to drink*?}\",\"en\":\"Very good, have a seat here. This cantina is very old, from nineteen seventeen. What would you like to drink?\",\"answers\":[{\"text\":\"Una cerveza, por favor. Tiene un lugar muy bonito.\",\"en\":\"A beer, please. You have a very nice place.\"},{\"text\":\"¿Qué me recomienda? ¿Qué botanas hay hoy?\",\"en\":\"What do you recommend? What snacks are there today?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Una cerveza, por favor. Tiene un lugar muy bonito.",
+     "¿Qué me recomienda? ¿Qué botanas hay hoy?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2967,
+    "firstMs": 676,
+    "setup": "two-en",
+    "line": "Ahorita se la traigo, bien fría. Gracias, aquí hay botanas con cada bebida, así es la costumbre. Thank you, here there are snacks with each drink, that's the custom. ¿Le gustan las botanas? Do you like snacks?",
+    "en": "Right away, I'll bring it, nice and cold. Thank you, here there are snacks with each drink, that's the custom. Do you like snacks?",
+    "raw": "{\"line\":\"{*Ahorita se la traigo*, bien fría. | *Right away*, I'll bring it, nice and cold.} {Gracias, aquí hay *botanas* con cada bebida, así es la costumbre. | Thank you, here there are *snacks* with each drink, that's the custom.} {¿Le gustan *las botanas*? | Do you like *snacks*?}\",\"en\":\"Right away, I'll bring it, nice and cold. Thank you, here there are snacks with each drink, that's the custom. Do you like snacks?\",\"answers\":[{\"text\":\"Sí, me gustan mucho. ¿Qué botanas hay hoy?\",\"en\":\"Yes, I like them a lot. What snacks are there today?\"},{\"text\":\"No sé qué son. ¿Me puede decir qué es una botana?\",\"en\":\"I don't know what they are. Can you tell me what a botana is?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, me gustan mucho. ¿Qué botanas hay hoy?",
+     "No sé qué son. ¿Me puede decir qué es una botana?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3403,
+    "firstMs": 997,
+    "setup": "comment",
+    "line": "Hoy hay tacos de bistec, cacahuates y chicharrón. Con la cerveza van muy bien, ya verá. They go very well with the beer, you'll see. Yo llevo muchos años aquí, y los tacos de bistec son mis favoritos. I've been here many years, and the steak tacos are my favorites.",
+    "en": "Today there are steak tacos, peanuts and pork rinds. They go very well with the beer, you'll see. I've been here many years, and the steak tacos are my favorites.",
+    "raw": "{\"line\":\"{Hoy hay *tacos de bistec*, *cacahuates* y *chicharrón*. | Today there are *steak tacos*, *peanuts* and *pork rinds*.} {Con la cerveza van muy bien, ya verá. | They go very well with the beer, you'll see.} {Yo llevo muchos años aquí, y los *tacos de bistec* son mis favoritos. | I've been here many years, and the *steak tacos* are my favorites.}\",\"en\":\"Today there are steak tacos, peanuts and pork rinds. They go very well with the beer, you'll see. I've been here many years, and the steak tacos are my favorites.\",\"answers\":[{\"text\":\"Entonces quiero los tacos de bistec.\",\"en\":\"Then I want the steak tacos.\"},{\"text\":\"¿Qué es el chicharrón?\",\"en\":\"What is chicharrón (fried pork rind)?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Entonces quiero los tacos de bistec.",
+     "¿Qué es el chicharrón?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3279,
+    "firstMs": 1014,
+    "setup": "two-en",
+    "line": "Muy buena elección, ahorita se los traigo con su cerveza. Very good choice, I'll bring them right away with your beer. Aquí los tacos se hacen en la plancha, bien calientitos. ¿Le gusta el picante? Do you like spicy food?",
+    "en": "Very good choice, I'll bring them right away with your beer. Here the tacos are made on the flat grill, nice and hot. Do you like spicy food?",
+    "raw": "{\"line\":\"{*Muy buena elección*, ahorita se los traigo con su cerveza. | *Very good choice*, I'll bring them right away with your beer.} {Aquí los tacos se hacen en *la plancha*, bien calientitos. | Here the tacos are made on *the flat grill*, nice and hot.} {¿Le gusta *el picante*? | Do you like *spicy food*?}\",\"en\":\"Very good choice, I'll bring them right away with your beer. Here the tacos are made on the flat grill, nice and hot. Do you like spicy food?\",\"answers\":[{\"text\":\"Sí, me gusta el picante. Quiero salsa, por favor.\",\"en\":\"Yes, I like spicy food. I want salsa, please.\"},{\"text\":\"No mucho. ¿Qué significa \\\"la plancha\\\"?\",\"en\":\"Not much. What does \\\"la plancha\\\" mean?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, me gusta el picante. Quiero salsa, por favor.",
+     "No mucho. ¿Qué significa \"la plancha\"?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3297,
+    "firstMs": 874,
+    "setup": "comment",
+    "line": "Con gusto, le traigo salsa roja, bien picosa. Gladly, I'll bring you red salsa, nice and spicy. La hacen aquí en la cocina, con chile de árbol. Es mi salsa favorita para los tacos de bistec. It's my favorite salsa for the steak tacos.",
+    "en": "Gladly, I'll bring you red salsa, nice and spicy. They make it here in the kitchen, with chile de árbol. It's my favorite salsa for the steak tacos.",
+    "raw": "{\"line\":\"{Con gusto, le traigo *salsa roja*, bien picosa. | Gladly, I'll bring you *red salsa*, nice and spicy.} {La hacen aquí en la cocina, con chile de árbol. | They make it here in the kitchen, with chile de árbol.} {Es mi salsa favorita para los tacos de bistec. | It's my favorite salsa for the steak tacos.}\",\"en\":\"Gladly, I'll bring you red salsa, nice and spicy. They make it here in the kitchen, with chile de árbol. It's my favorite salsa for the steak tacos.\",\"answers\":[{\"text\":\"Qué rico, me gusta mucho el chile de árbol.\",\"en\":\"How delicious, I like chile de árbol (a thin, very hot red chile) a lot.\"},{\"text\":\"¿Es muy picosa la salsa roja?\",\"en\":\"Is the red salsa very spicy?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Qué rico, me gusta mucho el chile de árbol.",
+     "¿Es muy picosa la salsa roja?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3231,
+    "firstMs": 1028,
+    "setup": "comment",
+    "line": "¡Qué bueno! Aquí la salsa siempre se acaba rápido. Yo la como con todo, hasta con los cacahuates. I eat it with everything, even with the peanuts.",
+    "en": "How nice! Here the salsa always runs out fast. I eat it with everything, even with the peanuts.",
+    "raw": "{\"line\":\"{¡Qué bueno! *Aquí la salsa* siempre se acaba rápido. | How nice! *Here the salsa* always runs out fast.} {Yo la como con todo, hasta con los cacahuates. | I eat it with everything, even with the peanuts.}\",\"en\":\"How nice! Here the salsa always runs out fast. I eat it with everything, even with the peanuts.\",\"answers\":[{\"text\":\"Ja, ja, qué bien. Me gusta mucho su salsa.\",\"en\":\"Ha, ha, how nice. I like your salsa a lot.\"},{\"text\":\"¿Con los cacahuates? ¿Es una costumbre aquí?\",\"en\":\"With the peanuts? Is that a custom here?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Ja, ja, qué bien. Me gusta mucho su salsa.",
+     "¿Con los cacahuates? ¿Es una costumbre aquí?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2721,
+    "firstMs": 633,
+    "setup": "goodbye",
+    "line": "Me da mucho gusto, de veras. Aquí lo espero otro día, porque los jueves hay música y la cantina se pone muy alegre. Vuelva con calma, y le traigo más salsa.",
+    "en": "I'm really glad, truly. I'll be here waiting for you another day, because on Thursdays there's music and the cantina gets very lively. Come back anytime, and I'll bring you more salsa.",
+    "raw": "{\"line\":\"Me da mucho gusto, de veras. Aquí lo espero otro día, porque los jueves hay música y la cantina se pone muy alegre. Vuelva con calma, y le traigo más salsa.\",\"en\":\"I'm really glad, truly. I'll be here waiting for you another day, because on Thursdays there's music and the cantina gets very lively. Come back anytime, and I'll bring you more salsa.\",\"answers\":[{\"text\":\"Muchas gracias, don Efraín. Vengo el jueves.\",\"en\":\"Thank you very much, don Efraín. I'll come on Thursday.\"},{\"text\":\"Adiós, hasta luego. Fue un gusto.\",\"en\":\"Goodbye, see you later. It was a pleasure.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Muchas gracias, don Efraín. Vengo el jueves.",
+     "Adiós, hasta luego. Fue un gusto."
+    ],
+    "done": false
+   },
+   {
+    "ms": 1484,
+    "firstMs": 910,
+    "setup": "close",
+    "line": "¡Aquí lo espero, que le vaya muy bien! Hasta el jueves.",
+    "en": "I'll be waiting for you here, take care! See you Thursday.",
+    "raw": "{\"line\":\"¡Aquí lo espero, que le vaya muy bien! Hasta el jueves.\",\"en\":\"I'll be waiting for you here, take care! See you Thursday.\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Don Efraín Olvera"
+ },
+ {
+  "step": 4,
+  "city": "guadalajara",
+  "place": "taller-ceramica-tlaquepaque",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 3544,
+    "firstMs": 1435,
+    "setup": "opener",
+    "line": "¡Buenas tardes! Bienvenida, bienvenido al taller. Estoy pintando unas tazas para la Navidad. I'm painting some mugs for Christmas. ¿Quiere ver cómo las hacemos? Do you want to see how we make them?",
+    "en": "Good afternoon! Welcome to the workshop. I'm painting some mugs for Christmas. Do you want to see how we make them?",
+    "raw": "{\"line\":\"{¡Buenas tardes! *Bienvenida*, bienvenido al taller. | Good afternoon! *Welcome* to the workshop.} {Estoy pintando *unas tazas* para la Navidad. | I'm painting *some mugs* for Christmas.} {¿Quiere ver cómo las hacemos? | Do you want to see how we make them?}\",\"en\":\"Good afternoon! Welcome to the workshop. I'm painting some mugs for Christmas. Do you want to see how we make them?\",\"answers\":[{\"text\":\"Sí, me gustaría ver. Las tazas son muy bonitas.\",\"en\":\"Yes, I'd like to see. The mugs are very pretty.\"},{\"text\":\"¿Qué significa «alfarera»? ¿Puede hablar más despacio?\",\"en\":\"What does 'alfarera' (woman potter) mean? Can you speak more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, me gustaría ver. Las tazas son muy bonitas.",
+     "¿Qué significa «alfarera»? ¿Puede hablar más despacio?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3203,
+    "firstMs": 1196,
+    "setup": "two-en",
+    "line": "¡Gracias! Aquí todo se hace a mano, con barro de la región. Primero se moldea la taza, y después se pinta con esmalte. First the mug is shaped, and then it's painted with glaze. ¿Quiere probar a pintar una? Do you want to try painting one?",
+    "en": "Thank you! Everything here is made by hand, with local clay. First the mug is shaped, and then it's painted with glaze. Do you want to try painting one?",
+    "raw": "{\"line\":\"{¡Gracias! Aquí todo se hace *a mano*, con barro de la región. | Thank you! Everything here is made *by hand*, with local clay.} {Primero se moldea la taza, y después se pinta con *esmalte*. | First the mug is shaped, and then it's painted with *glaze*.} {¿Quiere probar a pintar una? | Do you want to try painting one?}\",\"en\":\"Thank you! Everything here is made by hand, with local clay. First the mug is shaped, and then it's painted with glaze. Do you want to try painting one?\",\"answers\":[{\"text\":\"Sí, me gustaría probar. ¿Es difícil?\",\"en\":\"Yes, I'd like to try. Is it hard?\"},{\"text\":\"¿Qué significa esmalte? ¿Puede repetir más despacio?\",\"en\":\"What does esmalte mean? Can you say it again more slowly?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, me gustaría probar. ¿Es difícil?",
+     "¿Qué significa esmalte? ¿Puede repetir más despacio?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3324,
+    "firstMs": 1236,
+    "setup": "two-en",
+    "line": "No, no es difícil. Yo le enseño paso a paso. No, it's not hard. I'll show you step by step. Aquí en Tlaquepaque, casi todos pintamos con pincel y mucha paciencia. ¿Qué color le gusta más para su taza? What color do you like most for your mug?",
+    "en": "No, it's not hard. I'll show you step by step. Here in Tlaquepaque, almost all of us paint with a brush and lots of patience. What color do you like most for your mug?",
+    "raw": "{\"line\":\"{No, *no es difícil*. Yo le enseño paso a paso. | No, *it's not hard*. I'll show you step by step.} {Aquí en Tlaquepaque, casi todos pintamos con pincel y mucha paciencia. | Here in Tlaquepaque, almost all of us paint with a brush and lots of patience.} {¿Qué *color* le gusta más para su taza? | What *color* do you like most for your mug?}\",\"en\":\"No, it's not hard. I'll show you step by step. Here in Tlaquepaque, almost all of us paint with a brush and lots of patience. What color do you like most for your mug?\",\"answers\":[{\"text\":\"Me gusta el azul. Es mi color favorito.\",\"en\":\"I like blue. It's my favorite color.\"},{\"text\":\"Me gusta el rojo. ¿Usted qué color usa más?\",\"en\":\"I like red. What color do you use the most?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Me gusta el azul. Es mi color favorito.",
+     "Me gusta el rojo. ¿Usted qué color usa más?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3151,
+    "firstMs": 1125,
+    "setup": "free",
+    "line": "¡Qué bien! El azul es muy popular aquí, sobre todo en las flores y los pájaros. How nice! Blue is very popular here, especially in the flowers and the birds. Tome este pincel y póngase el delantal para no mancharse. ¿Quiere pintar una flor o un pájaro? Do you want to paint a flower or a bird?",
+    "en": "How nice! Blue is very popular here, especially in the flowers and the birds. Take this brush and put on the apron so you don't get stained. Do you want to paint a flower or a bird?",
+    "raw": "{\"line\":\"{¡Qué bien! *El azul* es muy popular aquí, sobre todo en las flores y los pájaros. | How nice! *Blue* is very popular here, especially in the flowers and the birds.} {Tome este pincel y póngase el delantal para no mancharse. | Take this brush and put on the apron so you don't get stained.} {¿Quiere pintar *una flor* o *un pájaro*? | Do you want to paint *a flower* or *a bird*?}\",\"en\":\"{How nice! Blue is very popular here, especially in the flowers and the birds.} {Take this brush and put on the apron so you don't get stained.} {Do you want to paint a flower or a bird?}\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 2367,
+    "firstMs": 554,
+    "setup": "two-en",
+    "line": "Ja, ja, \"sí\" no me dice cuál. Yo le recomiendo un pájaro, es más fácil con el pincel. I recommend a bird, it's easier with the brush. ¿Prefiere una flor o un pájaro? Do you prefer a flower or a bird?",
+    "en": "Ha, ha, \"yes\" doesn't tell me which one. I recommend a bird, it's easier with the brush. Do you prefer a flower or a bird?",
+    "raw": "{\"line\":\"{Ja, ja, \\\"sí\\\" no me dice cuál. | Ha, ha, \\\"yes\\\" doesn't tell me which one.} {Yo le recomiendo *un pájaro*, es más fácil con el pincel. | I recommend *a bird*, it's easier with the brush.} {¿Prefiere *una flor* o un pájaro? | Do you prefer *a flower* or a bird?}\",\"en\":\"Ha, ha, \\\"yes\\\" doesn't tell me which one. I recommend a bird, it's easier with the brush. Do you prefer a flower or a bird?\",\"answers\":[{\"text\":\"Prefiero un pájaro. ¿Cómo empiezo?\",\"en\":\"I prefer a bird. How do I start?\"},{\"text\":\"Una flor, por favor. ¿Qué significa \\\"esmalte\\\"?\",\"en\":\"A flower, please. What does \\\"esmalte\\\" mean? (glaze)\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Prefiero un pájaro. ¿Cómo empiezo?",
+     "Una flor, por favor. ¿Qué significa \"esmalte\"?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3271,
+    "firstMs": 1190,
+    "setup": "comment",
+    "line": "Primero haga una línea suave para el cuerpo del pájaro. Después ponga el pincel despacio y dibuje el ala y la cola. Then set the brush down slowly and draw the wing and the tail. A mí me gusta pintar pájaros porque cada uno sale distinto. I like painting birds because each one comes out different.",
+    "en": "First make a soft line for the bird's body. Then set the brush down slowly and draw the wing and the tail. I like painting birds because each one comes out different.",
+    "raw": "{\"line\":\"{Primero haga *una línea suave* para el cuerpo del pájaro. | First make *a soft line* for the bird's body.} {Después ponga el pincel despacio y dibuje el ala y la cola. | Then set the brush down slowly and draw the wing and the tail.} {A mí me gusta pintar pájaros porque cada uno sale distinto. | I like painting birds because each one comes out different.}\",\"en\":\"First make a soft line for the bird's body. Then set the brush down slowly and draw the wing and the tail. I like painting birds because each one comes out different.\",\"answers\":[{\"text\":\"Sí, cada pájaro es único. Me gusta eso.\",\"en\":\"Yes, every bird is unique. I like that.\"},{\"text\":\"¿Cuántos pájaros pinta usted al día?\",\"en\":\"How many birds do you paint a day?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, cada pájaro es único. Me gusta eso.",
+     "¿Cuántos pájaros pinta usted al día?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3523,
+    "firstMs": 1216,
+    "setup": "comment",
+    "line": "Sí, por eso aquí en el taller nunca hay dos tazas iguales. That's why here in the workshop there are never two mugs alike. Esa es la magia de lo hecho a mano. That's the magic of handmade things. Mi abuela decía que cada taza tiene su propia historia. My grandmother used to say that each mug has its own story.",
+    "en": "Yes, that's why here in the workshop there are never two mugs alike. That's the magic of handmade things. My grandmother used to say that each mug has its own story.",
+    "raw": "{\"line\":\"Sí, por eso aquí en el taller nunca hay dos tazas iguales. That's why here in the workshop there are never two mugs alike. Esa es la magia de lo hecho a mano. That's the magic of handmade things. Mi abuela decía que cada taza tiene su propia historia. My grandmother used to say that each mug has its own story.\",\"en\":\"Yes, that's why here in the workshop there are never two mugs alike. That's the magic of handmade things. My grandmother used to say that each mug has its own story.\",\"answers\":[{\"text\":\"Qué bonito lo que decía su abuela. Yo quiero que mi taza tenga una historia.\",\"en\":\"How lovely what your grandmother said. I want my mug to have a story.\"},{\"text\":\"¿Su abuela también era alfarera? ¿Ella le enseñó a pintar?\",\"en\":\"Was your grandmother a potter too? Did she teach you to paint?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Qué bonito lo que decía su abuela. Yo quiero que mi taza tenga una historia.",
+     "¿Su abuela también era alfarera? ¿Ella le enseñó a pintar?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 4250,
+    "firstMs": 1190,
+    "setup": "goodbye",
+    "line": "Qué lindo, ya la está haciendo: es su taza, su pájaro azul, su tarde en Tlaquepaque. | How lovely, you're already making it: it's your mug, your blue bird, your afternoon in Tlaquepaque. Cuando se seque, la meto al horno, y estará lista en una semana. | When it dries, I put it in the kiln, and it'll be ready in a week. Vuelva por ella y pintamos otra para su familia, con flores para la Navidad. | Come back for it and we'll paint another one for your family, with flowers for Christmas.",
+    "en": "How lovely, you're already making it: it's your mug, your blue bird, your afternoon in Tlaquepaque. When it dries, I put it in the kiln, and it'll be ready in a week. Come back for it and we'll paint another one for your family, with flowers for Christmas.",
+    "raw": "{\"line\":\"Qué lindo, ya la está haciendo: es su taza, su pájaro azul, su tarde en Tlaquepaque. | How lovely, you're already making it: it's your mug, your blue bird, your afternoon in Tlaquepaque. Cuando se seque, la meto al horno, y estará lista en una semana. | When it dries, I put it in the kiln, and it'll be ready in a week. Vuelva por ella y pintamos otra para su familia, con flores para la Navidad. | Come back for it and we'll paint another one for your family, with flowers for Christmas.\",\"en\":\"How lovely, you're already making it: it's your mug, your blue bird, your afternoon in Tlaquepaque. When it dries, I put it in the kiln, and it'll be ready in a week. Come back for it and we'll paint another one for your family, with flowers for Christmas.\",\"answers\":[{\"text\":\"Gracias, Ximena. Vuelvo la próxima semana. ¡Hasta pronto!\",\"en\":\"Thank you, Ximena. I'll come back next week. See you soon!\"},{\"text\":\"Me encantó el taller. ¡Hasta luego y feliz Navidad!\",\"en\":\"I loved the workshop. See you later and merry Christmas!\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Gracias, Ximena. Vuelvo la próxima semana. ¡Hasta pronto!",
+     "Me encantó el taller. ¡Hasta luego y feliz Navidad!"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2546,
+    "firstMs": 1174,
+    "setup": "close",
+    "line": "¡Con mucho gusto! Aquí la espero. ¡Hasta pronto y feliz Navidad!",
+    "en": "My pleasure! I'll be here waiting for you. See you soon and Merry Christmas!",
+    "raw": "{\"line\":\"¡Con mucho gusto! Aquí la espero. ¡Hasta pronto y feliz Navidad!\",\"en\":\"My pleasure! I'll be here waiting for you. See you soon and Merry Christmas!\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Ximena Godínez"
+ },
+ {
+  "step": 4,
+  "city": "san-miguel-de-allende",
+  "place": "parroquia-san-miguel-arcangel",
+  "kind": "long",
+  "turns": [
+   {
+    "ms": 2554,
+    "firstMs": 1214,
+    "setup": "opener",
+    "line": "Buenos días, bienvenido. Estoy preparando las velas para la misa de hoy. I'm getting the candles ready for today's Mass. ¿Quiere ver la iglesia por dentro? Do you want to see the church inside?",
+    "en": "Good morning, welcome. I'm getting the candles ready for today's Mass. Do you want to see the church inside?",
+    "raw": "{\"line\":\"{*Buenos días*, bienvenido. | *Good morning*, welcome.} {Estoy preparando *las velas* para la misa de hoy. | I'm getting *the candles* ready for today's Mass.} {¿Quiere ver *la iglesia* por dentro? | Do you want to see *the church* inside?}\",\"en\":\"Good morning, welcome. I'm getting the candles ready for today's Mass. Do you want to see the church inside?\",\"answers\":[{\"text\":\"Sí, gracias. Es muy bonita.\",\"en\":\"Yes, thank you. It's very beautiful.\"},{\"text\":\"¿Qué significa \\\"las velas\\\"?\",\"en\":\"What does \\\"las velas\\\" mean?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, gracias. Es muy bonita.",
+     "¿Qué significa \"las velas\"?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3170,
+    "firstMs": 1164,
+    "setup": "two-en",
+    "line": "Pase, pase. Esta es la torre, la más famosa de San Miguel. En diciembre ponemos las posadas aquí, y la plaza se llena de gente. In December we hold the posadas here, and the plaza fills with people. ¿Quiere ver el altar de cerca? Do you want to see the altar up close?",
+    "en": "Come in, come in. This is the tower, the most famous one in San Miguel. In December we hold the posadas here, and the plaza fills with people. Do you want to see the altar up close?",
+    "raw": "{\"line\":\"{Pase, pase. Esta es *la torre*, la más famosa de San Miguel. | Come in, come in. This is *the tower*, the most famous one in San Miguel.} {En diciembre ponemos *las posadas* aquí, y la plaza se llena de gente. | In December we hold *the posadas* here, and the plaza fills with people.} {¿Quiere ver *el altar* de cerca? | Do you want to see *the altar* up close?}\",\"en\":\"Come in, come in. This is the tower, the most famous one in San Miguel. In December we hold the posadas here, and the plaza fills with people. Do you want to see the altar up close?\",\"answers\":[{\"text\":\"Sí, quiero ver el altar. Es muy bonito.\",\"en\":\"Yes, I want to see the altar. It's very beautiful.\"},{\"text\":\"¿Qué son las posadas? No sé qué significa.\",\"en\":\"What are the posadas? I don't know what it means.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, quiero ver el altar. Es muy bonito.",
+     "¿Qué son las posadas? No sé qué significa."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2885,
+    "firstMs": 1206,
+    "setup": "free",
+    "line": "Venga conmigo, con cuidado, el piso está pulido. Este es el altar, con flores frescas de la plaza. This is the altar, with fresh flowers from the plaza. ¿Qué le parece la luz de la mañana aquí? What do you think of the light of the morning here?",
+    "en": "Come with me, carefully, the floor is polished. This is the altar, with fresh flowers from the plaza. What do you think of the light of the morning here?",
+    "raw": "{\"line\":\"{Venga conmigo, *con cuidado*, el piso está pulido. | Come with me, *carefully*, the floor is polished.} {Este es *el altar*, con flores frescas de la plaza. | This is *the altar*, with fresh flowers from the plaza.} {¿Qué le parece *la luz* de la mañana aquí? | What do you think of *the light* of the morning here?}\",\"en\":\"Come with me, carefully, the floor is polished. This is the altar, with fresh flowers from the plaza. What do you think of the light of the morning here?\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 3168,
+    "firstMs": 1164,
+    "setup": "comment",
+    "line": "Me alegra que le guste. I'm glad you like it. Cada mañana, a las ocho, la luz entra por esas ventanas y todo se pone dorado. Yo prendo las velas despacito, antes de que llegue la gente. I light the candles slowly, before the people arrive.",
+    "en": "I'm glad you like it. Every morning at eight, the light comes in through those windows and everything turns golden. I light the candles slowly, before the people arrive.",
+    "raw": "{\"line\":\"{Me alegra que le guste. | I'm glad you like it.} {Cada mañana, a las ocho, *la luz entra por esas ventanas* y todo se pone dorado. | Every morning at eight, *the light comes in through those windows* and everything turns golden.} {Yo prendo las velas despacito, antes de que llegue la gente. | I light the candles slowly, before the people arrive.}\",\"en\":\"I'm glad you like it. Every morning at eight, the light comes in through those windows and everything turns golden. I light the candles slowly, before the people arrive.\",\"answers\":[{\"text\":\"Qué bonito. Me gusta la luz dorada.\",\"en\":\"How lovely. I like the golden light.\"},{\"text\":\"¿Usted trabaja aquí todos los días?\",\"en\":\"Do you work here every day?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Qué bonito. Me gusta la luz dorada.",
+     "¿Usted trabaja aquí todos los días?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2863,
+    "firstMs": 1240,
+    "setup": "two-en",
+    "line": "Muchas gracias, a mí también me gusta. Thank you very much, I like it too. Las velas son de cera de abeja, las hacen aquí en San Miguel. The candles are made of beeswax, they make them here in San Miguel. ¿Quiere prender una vela conmigo? Do you want to light a candle with me?",
+    "en": "Thank you very much, I like it too. The candles are made of beeswax, they make them here in San Miguel. Do you want to light a candle with me?",
+    "raw": "{\"line\":\"{*Muchas gracias*, a mí también me gusta. | *Thank you very much*, I like it too.} {Las velas son de cera de abeja, las hacen aquí en San Miguel. | The candles are made of beeswax, they make them here in San Miguel.} {¿Quiere *prender una vela* conmigo? | Do you want to *light a candle* with me?}\",\"en\":\"Thank you very much, I like it too. The candles are made of beeswax, they make them here in San Miguel. Do you want to light a candle with me?\",\"answers\":[{\"text\":\"Sí, quiero prender una vela.\",\"en\":\"Yes, I want to light a candle.\"},{\"text\":\"¿Qué significa \\\"prender\\\"?\",\"en\":\"What does \\\"prender\\\" mean?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Sí, quiero prender una vela.",
+     "¿Qué significa \"prender\"?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 2251,
+    "firstMs": 727,
+    "setup": "free",
+    "line": "Tome esta vela, con cuidado. Se prende con esta llama, y se pone aquí, frente a la Virgen. You light it from this flame, and you set it here, in front of the Virgin. ¿Para quién quiere prender la vela? Who do you want to light the candle for?",
+    "en": "Take this candle, carefully. You light it from this flame, and you set it here, in front of the Virgin. Who do you want to light the candle for?",
+    "raw": "{\"line\":\"{*Tome* esta vela, con cuidado. | *Take* this candle, carefully.} {Se prende con esta llama, y se pone aquí, frente a la Virgen. | You light it from this flame, and you set it here, in front of the Virgin.} {¿Para quién quiere prender la vela? | Who do you want to light the candle for?}\",\"en\":\"{*Take* this candle, carefully.} {You light it from this flame, and you set it here, in front of the Virgin.} {Who do you want to light the candle for?}\",\"done\":false,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": false
+   },
+   {
+    "ms": 3092,
+    "firstMs": 1180,
+    "setup": "ask-en",
+    "line": "Con calma, no hay prisa. La gente deja velas por su familia, y a veces por un deseo. Cuando se acaban, yo las cambio por otras nuevas. When they burn down, I replace them with new ones.",
+    "en": "Take your time, there's no rush. People leave candles for their family, and sometimes for a wish. When they burn down, I replace them with new ones.",
+    "raw": "{\"line\":\"{*Con calma*, no hay prisa. | *Take your time*, there's no rush.} {La gente deja velas por su familia, y a veces por un deseo. | People leave candles for their family, and sometimes for a wish.} {Cuando se acaban, yo las cambio por otras nuevas. | When they burn down, I replace them with new ones.}\",\"en\":\"Take your time, there's no rush. People leave candles for their family, and sometimes for a wish. When they burn down, I replace them with new ones.\",\"answers\":[{\"text\":\"¿Cuántas velas prende usted cada día?\",\"en\":\"How many candles do you light each day?\"},{\"text\":\"¿La gente prende velas por un deseo?\",\"en\":\"Do people light candles for a wish?\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "¿Cuántas velas prende usted cada día?",
+     "¿La gente prende velas por un deseo?"
+    ],
+    "done": false
+   },
+   {
+    "ms": 3431,
+    "firstMs": 1185,
+    "setup": "goodbye",
+    "line": "Prendo unas cincuenta velas cada día. I light about fifty candles every day. Mañana empiezan las posadas, y la plaza se llena de gente y de luces. Ha sido un gusto, vuelva mañana por la tarde y vemos juntos la procesión. It has been a pleasure, come back tomorrow afternoon and we'll watch the procession together.",
+    "en": "I light about fifty candles every day. Tomorrow the posadas begin, and the plaza fills with people and lights. It has been a pleasure, come back tomorrow afternoon and we'll watch the procession together.",
+    "raw": "{\"line\":\"{Prendo *unas cincuenta velas* cada día. | I light *about fifty candles* every day.} {Mañana empiezan las posadas, y la plaza se llena de gente y de luces. | Tomorrow the posadas begin, and the plaza fills with people and lights.} {Ha sido un gusto, vuelva *mañana por la tarde* y vemos juntos la procesión. | It has been a pleasure, come back *tomorrow afternoon* and we'll watch the procession together.}\",\"en\":\"I light about fifty candles every day. Tomorrow the posadas begin, and the plaza fills with people and lights. It has been a pleasure, come back tomorrow afternoon and we'll watch the procession together.\",\"answers\":[{\"text\":\"Muchas gracias, don Aurelio. Vuelvo mañana.\",\"en\":\"Thank you very much, don Aurelio. I'll come back tomorrow.\"},{\"text\":\"Ha sido un gusto. Hasta luego.\",\"en\":\"It was a pleasure. See you later.\"}],\"done\":false,\"hard\":false}",
+    "answers": 2,
+    "answerTexts": [
+     "Muchas gracias, don Aurelio. Vuelvo mañana.",
+     "Ha sido un gusto. Hasta luego."
+    ],
+    "done": false
+   },
+   {
+    "ms": 2253,
+    "firstMs": 1324,
+    "setup": "close",
+    "line": "¡Hasta mañana, pues! Que Dios lo bendiga. Until tomorrow, then! God bless you.",
+    "en": "Until tomorrow, then! God bless you.",
+    "raw": "{\"line\":\"¡Hasta mañana, pues! Que Dios lo bendiga. Until tomorrow, then! God bless you.\",\"en\":\"Until tomorrow, then! God bless you.\",\"done\":true,\"hard\":false}",
+    "answers": 0,
+    "answerTexts": [],
+    "done": true
+   }
+  ],
+  "person": "Don Aurelio Becerra"
+ }
+]
