@@ -33,6 +33,9 @@ export interface CharacterSheet {
 
   englishAbility?: 'fluent' | 'basic' | 'none';
 
+  /** From the city file (CityCharacter.parish): App Tree's church line */
+  parish?: boolean;
+
   gender?: Gender; // picks a male or female voice
 
   appearance: {
@@ -90,6 +93,9 @@ export interface CityCharacter {
    *  stored so it never moves (scripts/assign-voices.mts; Josh, 2026-11-07).
    *  Without it the voice is picked from content/<country>/voices.ts */
   voice?: string;
+  /** Clergy and sacristans: App Tree tells them their church is a living parish (its Place: church line; Josh,
+   *  2026-12-01: churches for these, not for "restorers, etc"; B67's candles) */
+  parish?: boolean;
 }
 
 export interface CityPantry {

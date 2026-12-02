@@ -176,6 +176,7 @@ export const sanMiguelDeAllende: CityPantry = {
       age: 68,
       voice: 'Rt1JHkPO27QCUX6Nd5bV', // Jorge
       role: 'sacristán',
+      parish: true,
       placeId: 'parroquia-san-miguel-arcangel',
       personality: ['gentle', 'formal', 'patient with visitors'],
       portraitPrompt: 'Gouache portrait of a man of 68 with white hair, round glasses and a dark cardigan over a pressed white shirt, with a ring of heavy keys in his hand and a calm, kindly expression, who is the sacristan at the Parroquia de San Miguel Arcángel, Centro, San Miguel de Allende. Include the pink Parroquia facade behind him. Bold, saturated colour: rose pink, deep blue and gold. Flat, simple shapes, full of character. Tall portrait format, 1200 × 1800 pixels (2:3).',

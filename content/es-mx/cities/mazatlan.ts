@@ -206,6 +206,7 @@ export const mazatlan: CityPantry = {
       age: 64,
       voice: '68nvxRVrtyK9nd4hTKmR', // Pablo Macias
       role: 'sacristán',
+      parish: true,
       placeId: 'catedral-de-mazatlan',
       personality: ['soft-spoken', 'meticulous', 'likes a good question'],
       portraitPrompt: 'Gouache portrait of a slight man of 64 with thinning grey hair and gentle eyes, in a white short-sleeved shirt, holding a ring of keys, who is the sacristan of the cathedral of Mazatlán, Centro Histórico. Include a stained-glass window and one of the yellow-tiled towers behind him. Bold, saturated colour: tile yellow, glass blue and white. Flat, simple shapes, full of character. Tall portrait format, 1200 × 1800 pixels (2:3).',

@@ -435,6 +435,7 @@ export const romaNuova: CityPantry = {
       age: 70,
       voice: 'ipT4u0Omn6M1PjJcECNG', // Giuseppe Galassi
       role: 'parroco',
+      parish: true,
       placeId: 'basilica-santa-maria',
       personality: ['gentle'],
       portraitPrompt: "Pencil and watercolour portrait on textured paper, loose confident hand-drawn line, sunlit. A compact man of 70, round rosy face, bald crown with thin white hair at the sides, kind pale eyes behind small glasses, a black clerical shirt with a white collar tab under a grey knitted cardigan, a ring of keys at his belt. He stands under a portico by an open door, one hand outstretched to take someone's hand, and turns to look straight at the viewer with a gentle, unhurried expression. He is the parish priest at the Basilica di Santa Maria in Trastevere, Trastevere, Roma. Include behind him the portico of columns, the band of gold mosaic figures glowing across the top of the facade, the tall brick bell tower, and people going in and out of the open doors. Colour from his place: travertine buff, burnt sienna, dark umber, gold ochre, sky blue. Full of character. Tall portrait format.",

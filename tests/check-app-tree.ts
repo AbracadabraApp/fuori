@@ -2,8 +2,8 @@
 // prompt's blocks, no API calls. With --live (loads .env.local): one visit played against Claude through treeTurn:
 // the opening, answers said back, a line of their own, a request for help, then answers said back to the goodbye.
 //   npm run test:app-tree            COUNTRY=es-mx npm run test:app-tree
-//   npm run test:app-tree -- --live
-import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, treePromptFile, playsTraits, firstTurnAsWritten, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
+//   npm run test:app-tree -- --live      (TREE_FILE=app-tree-01b.md plays the candidate)
+import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, treePromptFile, playsTraits, firstTurnAsWritten, systemFor, writesOneSentenceReply, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
 import { readPromptFile } from '@/lib/prompts/template';
 import { cities, pack } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -53,6 +53,25 @@ check(treePromptFile('30a') === 'app-tree-30a.md', 'treePromptFile: 30a is kept 
 check(treePromptFile('nope') === undefined && treePromptFile('../x') === undefined, 'treePromptFile: an unknown or unsafe name has no file');
 check(readPromptFile('app-tree-30a.md').version === '2026-11-30a', 'app-tree-30a.md is 30a');
 check(playsTraits('app-tree-30a.md') && !playsTraits('app-tree.md'), 'playsTraits: 30a is played with traits as it was live, the current prompt without (B72)');
+// The deployment candidate (2026-12-01b, docs/app-tree-candidate.md), beside App Tree, which stays as it is
+check(treePromptFile('01b') === 'app-tree-01b.md' && readPromptFile('app-tree-01b.md').version === '2026-12-01b', 'treePromptFile: the candidate is app-tree-01b.md');
+check(writesOneSentenceReply('app-tree-01b.md') && !writesOneSentenceReply('app-tree.md') && !writesOneSentenceReply('app-tree-30a.md'), 'writesOneSentenceReply: only the candidate');
+const replyDesc = (n: boolean) => JSON.stringify(treeSchema(6, n));
+check(replyDesc(true).includes('Leave empty: the reply is one sentence') && !replyDesc(false).includes('Leave empty'), 'treeSchema: the candidate keeps more, told to stay empty; App Tree keeps its own');
+const people = cities.flatMap((c) => c.places.flatMap((p) => { const ch = characterForVisit(c.id, p.id); return ch ? [{ ch, kind: p.kind }] : []; }));
+const anyone = people.find((x) => !x.ch.parish && x.kind !== 'bar')!.ch;
+const s1 = systemFor('app-tree-01b.md', 1, anyone), s4 = systemFor('app-tree-01b.md', 4, anyone), s6 = systemFor('app-tree-01b.md', 6, anyone);
+check(s1.includes('then one short sentence and its question') && s1.includes('The first turn is two short sentences'), 'systemFor: Beginner level 1 hears a reply, one sentence and the question (Josh\'s table: 3)');
+check(s4.includes('then two short sentences and its question') && s6.includes('then three short sentences and its question'), 'systemFor: levels 3–4 and 5–6 one and two sentences more');
+check(!/\{\w+\}/.test(s1) && s1.includes('Questions keep the conversation going'), 'systemFor: every placeholder filled, Josh\'s question line in');
+check(systemFor('app-tree.md', 1, anyone).includes('Speak briefly.'), 'systemFor: App Tree itself is unchanged');
+const parish = people.filter((x) => x.ch.parish);
+check(parish.length === 5, `parish: five clergy or sacristans in ${pack.id} (found ${parish.length})`);
+check(parish.every((x) => systemFor('app-tree-01b.md', 1, x.ch).includes('living parish')), 'systemFor: clergy and sacristans get the church line');
+const otherChurch = people.find((x) => /church|chiesa/.test(x.kind) && !x.ch.parish);
+check(!otherChurch || !systemFor('app-tree-01b.md', 1, otherChurch.ch).includes('living parish'), 'systemFor: other people at a church (a restorer, a catechist) don\'t');
+const bar = people.find((x) => x.kind === 'bar');
+check(pack.id === 'it' ? !!bar && systemFor('app-tree-01b.md', 1, bar.ch).includes('neighbourhood bar') : !bar || !systemFor('app-tree-01b.md', 1, bar.ch).includes('neighbourhood bar'), 'systemFor: the bar line for Italian bars only');
 check(braced([{ text: 'Hola, *amigo*.', en: 'Hi, *friend*.' }, { text: ' ', en: '' }]) === '{Hola, *amigo*. | Hi, *friend*.}', 'braced: sentences as {text | en}, blank ones dropped');
 
 // B71: a tree of one turn whose answers have no replies (trial runs, 2026-11-30) is caught; a whole one passes; a
@@ -81,7 +100,7 @@ async function live() {
   const play = async (said?: string) => {
     const t0 = Date.now();
     let firstSay = 0;
-    const r = await treeTurn({ learnerId: null, character, transcript, learnerSaid: said, step: 2, onSay: () => { firstSay ||= Date.now() - t0; } });
+    const r = await treeTurn({ learnerId: null, character, transcript, learnerSaid: said, step: 2, onSay: () => { firstSay ||= Date.now() - t0; }, ...(process.env.TREE_FILE ? { file: process.env.TREE_FILE } : {}) });
     if (firstSay) console.log(`      first sentence for the voice at ${(firstSay / 1000).toFixed(1)}s`);
     if (said) transcript.push({ who: 'learner', transcript: said } as Turn);
     transcript.push({ who: 'npc', transcript: r.line, translation: r.en, ...(r.hard ? { hard: true } : {}), offered: r.answers.map((a) => a.text) } as Turn);

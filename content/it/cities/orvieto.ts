@@ -635,6 +635,7 @@ export const orvieto: CityPantry = {
       age: 64,
       voice: 'w3aQQZqtgGo2o2fsmvQ2', // Nonno Ben
       role: 'sacerdote',
+      parish: true,
       placeId: 'duomo-orvieto',
       personality: ['gentle', 'art-lover'],
       portraitPrompt: "Soft pastel portrait on white paper, textured, sunlight catching gold. A slender priest of 64 with thin white hair, long gentle face, round wire glasses, a plain black clerical shirt with a white collar and a worn grey cardigan. His careful hands hold open a small art book on the Signorelli frescoes, one finger marking the page. He looks up from it straight at the viewer with a soft, patient expression and kind tired eyes, as if a visitor he knows has just come in. He is a priest at the Duomo di Orvieto, Duomo, Orvieto. Include behind him the Gothic cathedral façade with its golden mosaics, intricate rose window, striped marble columns and hints of blue mosaic. Colour from their place: cream, pale gold, warm sand, umber. Full of character. Tall portrait format.",

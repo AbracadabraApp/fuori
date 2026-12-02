@@ -235,6 +235,7 @@ export const oaxaca: CityPantry = {
       age: 70,
       voice: 'iBGVhgcEZS6A5gTOjqSJ', // Gabiyoya
       role: 'sacristana',
+      parish: true,
       placeId: 'templo-san-matias-jalatlaco',
       personality: ['devout', 'knows everyone in the barrio'],
       portraitPrompt: 'Gouache portrait of a woman of 70 with white hair under a dark rebozo, a cardigan, a ring of heavy keys in her hand and a gentle, knowing expression, who looks after the church as sacristan at the Templo de San Matías Jalatlaco, Jalatlaco, Oaxaca. Include the church door with candles and the stone facade. Bold, saturated colour: stone pink, cobalt blue and marigold. Flat, simple shapes, full of character. Tall portrait format, 1200 × 1800 pixels (2:3).',

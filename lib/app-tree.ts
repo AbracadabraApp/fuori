@@ -17,7 +17,7 @@ import { anthropic, TURN_MODEL, logUsage, noThinkingFor } from '@/lib/claude';
 import type Anthropic from '@anthropic-ai/sdk';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { language, pack } from '@/content';
+import { language, pack, cities } from '@/content';
 import { readPromptFile, fill } from '@/lib/prompts/template';
 import { loadTemplate, relationshipLine, personLine, type RememberedLearner } from '@/lib/prompts/build-turn-prompt';
 import { withDialogueRules, helpNote } from '@/lib/dialogue/rules';
@@ -74,6 +74,16 @@ const turnSchema = {
 // first turn whose answers had no replies and nothing after it (B71). Structured outputs can't require an array's length,
 // so the turns are named fields t1…tn, each with answers a and b, each answer with its reply's first sentence required:
 // a tree can't end early. toTurns turns them back into TreeTurns.
+// The candidate (2026-12-01b): the reply is one sentence, and `more` stays required but told to stay empty (removing it
+// left 8 of 60 trees empty after turn 1; kept and described so, 0 of 24, and filled 0 of 288). 30c and 30a keep theirs
+const oneSentence = (a: typeof fixedAnswer) => ({
+  ...a,
+  properties: {
+    ...a.properties,
+    reply: { ...a.properties.reply, description: 'The character\'s reply to this answer: one sentence; a short expression before it is fine' },
+    more: { ...a.properties.more, description: 'Leave empty: the reply is one sentence' },
+  },
+});
 const fixedAnswer = {
   type: 'object',
   properties: {
@@ -86,22 +96,24 @@ const fixedAnswer = {
   additionalProperties: false,
 } as const;
 
-const fixedTurn = {
+const fixedTurnWith = (answer: object) => ({
   type: 'object',
   properties: {
     say: { ...turnSchema.properties.say, minItems: 1 },
-    answers: { type: 'object', description: 'Two things the learner could say, each with the character\'s reply', properties: { a: fixedAnswer, b: fixedAnswer }, required: ['a', 'b'], additionalProperties: false },
+    answers: { type: 'object', description: 'Two things the learner could say, each with the character\'s reply', properties: { a: answer, b: answer }, required: ['a', 'b'], additionalProperties: false },
   },
   required: ['say', 'answers'],
   additionalProperties: false,
-} as const;
+});
 
-const schemas = new Map<number, object>();
-/** The tree's schema for `n` trunk turns before the wind-down (the opening's, or a rewrite's `left`) */
-export function treeSchema(n: number): object {
-  if (!schemas.has(n)) {
+const schemas = new Map<string, object>();
+/** The tree's schema for `n` trunk turns before the wind-down (the opening's, or a rewrite's `left`); `oneSentenceReply`
+ *  for the current prompt (2026-12-01b) */
+export function treeSchema(n: number, oneSentenceReply = false): object {
+  const key = `${n}:${oneSentenceReply}`;
+  if (!schemas.has(key)) {
     const keys = Array.from({ length: n }, (_, i) => `t${i + 1}`);
-    schemas.set(n, {
+    schemas.set(key, {
       type: 'object',
       properties: {
         hard: { type: 'boolean', description: 'True when their last line asked for help, said they did not understand, or said it is hard' },
@@ -111,10 +123,10 @@ export function treeSchema(n: number): object {
       },
       required: ['hard', 'turns', 'windDown'],
       additionalProperties: false,
-      $defs: { turn: fixedTurn },
+      $defs: { turn: fixedTurnWith(oneSentenceReply ? oneSentence(fixedAnswer) : fixedAnswer) },
     });
   }
-  return schemas.get(n)!;
+  return schemas.get(key)!;
 }
 
 type FixedAnswer = { text: string; en: string; reply?: Sentence; more?: Sentence[] };
@@ -257,6 +269,25 @@ function systemPrompt(file = 'app-tree.md'): string {
   return withDialogueRules(fill(f.block('System'), { country: language.card.country, language: language.name }));
 }
 
+/** Whether a prompt file writes the one-sentence reply (its System has the level's {after}): the candidate, not 30c or 30a */
+export const writesOneSentenceReply = (file: string) => readPromptFile(file).block('System').includes('{after}');
+
+// Josh's length table (2026-12-01): sentences heard after an answer, the reply and the question included: Beginner
+// levels 1–2: 3; 3–4: 4; 5–6: 5. A one-sentence reply, then the rest, then the question
+const COUNT = ['', 'one short sentence', 'two short sentences', 'three short sentences', 'four short sentences'];
+const block = (file: string, name: string) => { try { return readPromptFile(file).block(name); } catch { return ''; } };
+
+/** The system prompt for one visit: the file's, with the level's lengths, and the place's line where it has one (a
+ *  church for clergy and sacristans, `parish` in the city file; an Italian bar). Files without them are unchanged */
+export function systemFor(file: string, step: number, character: CharacterSheet): string {
+  const f = readPromptFile(file);
+  const rest = step <= 2 ? 1 : step <= 4 ? 2 : 3;
+  const system = fill(f.block('System'), { country: language.card.country, language: language.name, after: COUNT[rest], first: COUNT[rest + 1] });
+  const kind = cities.flatMap((c) => c.places).find((p) => p.id === character.placeId)?.kind ?? '';
+  const place = character.parish ? block(file, 'Place: church') : kind === 'bar' ? block(file, 'Place: bar') : '';
+  return withDialogueRules([system, place].filter(Boolean).join('\n\n'));
+}
+
 export function appTreeVersion(step: number, file = 'app-tree.md'): string {
   return `app-tree-${readPromptFile(file).version}/s${step}`;
 }
@@ -302,7 +333,7 @@ export function firstTurnAsWritten(t: TreeTurn): string {
 /** Whether a prompt file can complete a broken tree (its Complete block); 30a, kept as it was, can't */
 const canComplete = (file: string) => { try { return !!readPromptFile(file).block('Complete'); } catch { return false; } };
 
-function write(visit: Visit, base: number, user: string, setHard: boolean, onSay?: (ss: Sentence[]) => void, expect = 0, file = 'app-tree.md', first?: string): Promise<void> {
+function write(visit: Visit, base: number, user: string, setHard: boolean, onSay?: (ss: Sentence[]) => void, expect = 0, file = 'app-tree.md', first?: string, system = systemPrompt(file)): Promise<void> {
   const waiting = new Map<number, ((t: TreeTurn | undefined) => void)[]>();
   let ended = false;
   // A turn that closes saying nothing (B71) isn't served; neither is anything after it
@@ -317,9 +348,9 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
     max_tokens: 8000,
     temperature: 1.0,
     ...noThinkingFor(TURN_MODEL),
-    system: systemPrompt(file),
+    system,
     messages: [{ role: 'user', content: user }],
-    output_config: { format: { type: 'json_schema', schema: treeSchema(expect) } },
+    output_config: { format: { type: 'json_schema', schema: treeSchema(expect, writesOneSentenceReply(file)) } },
   } as Parameters<typeof anthropic.messages.stream>[0], { timeout: 120_000 });
   let seen = 0, said = 0;
   stream.on('text', (_d, snapshot) => {
@@ -352,7 +383,7 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
       completing = true;
       visit.turns.length = 1;
       const left = TREE_TURNS - 2;
-      const done = write(visit, 1, `${first}\n\nYour first turn, as written:\n${firstTurnAsWritten(t0)}\n\n${fill(readPromptFile(file).block('Complete'), { left: String(left) })}`, false, undefined, left, file);
+      const done = write(visit, 1, `${first}\n\nYour first turn, as written:\n${firstTurnAsWritten(t0)}\n\n${fill(readPromptFile(file).block('Complete'), { left: String(left) })}`, false, undefined, left, file, undefined, system);
       done.catch(() => { visit.short = true; });
       return;
     }
@@ -366,7 +397,7 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
 
 /** A whole visit's tree in one call, as the engine writes an opening (same system unless one is given, first message and schema), for
  * experiments that read what a header or a prompt produces without playing it (tests/experiments/genius-headers.mts) */
-export async function writeWholeTree(character: CharacterSheet, step: number, memory?: RememberedLearner, now = new Date(), system = systemPrompt(), traits = false, turns = TREE_TURNS - 1, schema = treeSchema(turns)): Promise<{ header: string; turns: TreeTurn[]; windDown: TreeTurn }> {
+export async function writeWholeTree(character: CharacterSheet, step: number, memory?: RememberedLearner, now = new Date(), system = systemFor('app-tree.md', step, character), traits = false, turns = TREE_TURNS - 1, schema = treeSchema(turns, writesOneSentenceReply('app-tree.md'))): Promise<{ header: string; turns: TreeTurn[]; windDown: TreeTurn }> {
   const user = opening(character, memory, undefined, step, now, traits);
   const res = await anthropic.messages.create({
     model: TURN_MODEL,
@@ -416,7 +447,8 @@ export async function treeTurn(p: {
   if (!p.transcript.length) {
     const visit: Visit = { turns: [], wait: async () => undefined };
     keep(key, visit);
-    const writing = write(visit, 0, first, false, p.onSay && ((ss) => p.onSay!(braced(ss))), TREE_TURNS - 1, file, first);
+    const system = systemFor(file, p.step, p.character);
+    const writing = write(visit, 0, first, false, p.onSay && ((ss) => p.onSay!(braced(ss))), TREE_TURNS - 1, file, first, system);
     writing.catch(() => undefined);
     const t0 = await visit.wait(0);
     if (!t0) { await writing; throw new Error('The tree ended before its first turn'); }
@@ -440,7 +472,7 @@ export async function treeTurn(p: {
   const cont = fill(readPromptFile(file).block('Continue'), { said, left: String(left), language: language.name });
   const next: Visit = { turns: visit?.turns.slice(0, k) ?? [], wait: async () => undefined };
   keep(key, next);
-  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true, p.onSay && ((ss) => p.onSay!(braced(ss))), left, file);
+  const writing = write(next, k, `${first}\n\nThe visit so far:\n${soFar(p.transcript, said)}\n\n${cont}${help}`, true, p.onSay && ((ss) => p.onSay!(braced(ss))), left, file, undefined, systemFor(file, p.step, p.character));
   writing.catch(() => undefined);
   const t = await next.wait(k);
   if (!t) { await writing; throw new Error('The rewrite ended before its first turn'); }

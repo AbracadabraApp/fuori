@@ -203,6 +203,7 @@ export const sanCristobalDeLasCasas: CityPantry = {
       age: 68,
       voice: 'gUzzwyvvop8GQmnl2Akf', // Roberto
       role: "sacristán",
+      parish: true,
       placeId: 'catedral-de-san-cristobal',
       personality: ["gentle", "stubborn", "remembers everything"],
       portraitPrompt: "Gouache portrait of a man of 68 with white hair, a lined gentle face and a woollen jacket over a sweater, holding a broom, who is the sacristan of the cathedral of San Cristóbal de las Casas. Include the yellow and red cathedral front. Bold, saturated colour: cathedral yellow, red and mountain blue. Flat, simple shapes, full of character. Tall portrait format, 1200 × 1800 pixels (2:3).",

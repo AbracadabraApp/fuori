@@ -624,6 +624,7 @@ export const milano: CityPantry = {
       age: 67,
       voice: 'OcIrXHpOMgy1jqfJ2I8o', // Criss
       role: 'sacerdote',
+      parish: true,
       placeId: 'duomo-milano',
       personality: ["inspiring", "gentle", "Milanese to the core"],
       portraitPrompt: "Soft pastel sketch on white paper, textured, warm afternoon light. An elderly priest of sixty-seven with a round, lined face, thin silver hair, wire-rimmed glasses and soft, tired, kind eyes, in a black clerical shirt with a white collar under a worn black cardigan. He holds a small chip of white marble in his open palm, turning it gently with his thumb, and looks up from it straight at the viewer, as if someone he knows has just come in, gentle and quietly warm. He is the priest at Duomo di Milano, Brera, Milano. Include behind him the Gothic cathedral with its intricate spires, the white marble facade, pigeons and people crossing the piazza. Colour from their place: warm marble white, dusty taupe, pale stone pink, soft blue-grey. Full of character. Tall portrait format.",

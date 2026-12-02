@@ -482,6 +482,7 @@ export const bologna: CityPantry = {
       age: 59,
       voice: 'PSp7S6ST9fDNXDwEzX0m', // Alessandro
       role: 'sacerdote',
+      parish: true,
       placeId: 'santo-stefano',
       personality: ['contemplative', 'gentle'],
       portraitPrompt: "Pencil and watercolour portrait on textured paper, confident hand-drawn line, rich and warm, in warm late-afternoon light. A broad-shouldered, soft-spoken priest of 59 with a high balding forehead, a clean-shaven, gentle, lined face and tired kind eyes, in a plain black cassock worn at the cuffs, a small wooden cross at his chest. He sits on a low step by the church door, a small closed prayer book resting in his folded hands, listening to a passer-by. He looks up from it straight at the viewer, as if someone he knows has just come in, calm and contemplative. He is a priest at the Basilica di Santo Stefano, Santo Stefano, Bologna. Include behind him the plain old brick fronts of the linked churches with arched doorways, open pale paving, red-brick palazzi with deep arcades. Colour from their place: pale stone, burnt umber, buff, burnt sienna. Full of character. Tall portrait format.",

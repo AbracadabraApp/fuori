@@ -43,6 +43,7 @@ export function cityCharacterToSheet(
     },
     appearance: { description: '', setting },
     portrait: { kind: 'illustrated', prompt: person.portraitPrompt },
+    ...(person.parish ? { parish: true } : {}),
   };
 }
 

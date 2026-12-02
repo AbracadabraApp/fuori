@@ -630,6 +630,7 @@ export const lucca: CityPantry = {
       age: 68,
       voice: 'ipT4u0Omn6M1PjJcECNG', // Giuseppe Galassi
       role: 'parroco',
+      parish: true,
       placeId: 'duomo-san-martino',
       personality: ['gentle', 'art historian'],
       portraitPrompt: "Soft pastel sketch on white paper, soft chalky strokes, pale golden daylight. A gentle, tall, slightly stooped man of 68 with thin white hair, a long kind face, deep-set eyes behind round wire glasses, in a black clerical shirt with a white collar and a worn grey cardigan. He holds a small art-history book open on one palm, a finger marking the page, and looks up from it straight at the viewer with a mild, attentive expression, as if a parishioner he knows has just come in. He is the parish priest at the Duomo di San Martino, San Martino, Lucca. Include behind him the asymmetrical Romanesque façade in green and white marble, carved columns, the arched doorway and pigeons on the steps. Colour from their place: warm cream, pale stone, soft ochre, umber. Full of character. Tall portrait format.",

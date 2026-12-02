@@ -191,6 +191,7 @@ export const merida: CityPantry = {
       age: 74,
       voice: '68nvxRVrtyK9nd4hTKmR', // Pablo Macias
       role: 'sacristán',
+      parish: true,
       placeId: 'ermita-de-santa-isabel',
       personality: ['calm', 'devout', 'fond of the old stories'],
       portraitPrompt: 'Gouache portrait of an elderly man of 74 with white hair, a lined kind face and a white guayabera, holding a watering can, who looks after the Ermita de Santa Isabel, Mérida. Include the small stone chapel and its garden. Bold, saturated colour: stone grey, garden green and white. Flat, simple shapes, full of character. Tall portrait format, 1200 × 1800 pixels (2:3).',

@@ -1,5 +1,8 @@
 # app-tree.md changelog
 
+### 2026-12-01b (app-tree-01b.md, the candidate; app-tree.md stays 2026-12-01a)
+New file: the deployment candidate (docs/app-tree-candidate.md), beside the current App Tree in the Engine picker, which stays as it is (Josh: "App tree is already used"). "Speak briefly." became the turn's length by level, the reply included: the reply is one sentence (a short expression allowed), then {after} and the question, the first turn {first} (lib/app-tree.ts fills them from Josh's table: Beginner levels 1–2, 3–4, 5–6). Josh's question line added ("Questions keep the conversation going…"). Place lines: a church line for clergy and sacristans. The reply format's `more` field is told to stay empty (lib/app-tree.ts). Why: B46 (yes/no 4 of 252 questions against production's 60 of 94), B25, B64, B67 (cappuccino rule 14 → 5 of 19 Italian bars), B69, B72, B73; length in Josh's bands. Prompted by Josh: "Let's save that as is for a deployment candidate", then "Yes" to building it.
+
 ### 2026-12-01a
 New: a Complete block, sent only when an opening tree comes back broken after a whole first turn (B71: every later field an empty string, 2 of 20 visits in the 2026-12-01 runs). The rest of the visit is written at once from that turn, while it's still being said, instead of being rewritten when the learner answers. The schema also no longer lets a sentence or an answer be blank, and a trunk turn must say at least one sentence (lib/app-tree.ts). Nothing the character says on a whole tree changes. Prompted by Josh: "Can you belt and suspenders the problem with one and two".
 
