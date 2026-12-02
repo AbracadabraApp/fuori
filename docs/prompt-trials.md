@@ -1167,3 +1167,17 @@ Josh: "treat the app writer as the creator with theses ideas. The character is j
 
 ### Length at level 1 (2026-12-01, laptop, a count): one length line for the learner's level
 Josh: "lets see if it can hold length"; his table, sentences before the question: levels 1–2 one or two, 3–4 two or three, 5–6 three or four; "pick a level to solve first"; the sentences and question as one unit. Tried at level 1 only: 30c's "Speak briefly." replaced by "At this level, each turn is one or two short sentences that lead into its question." (`tests/experiments/length-level.mts`, `results/length-level-20261201/`; six characters per country, one tree each, side by side with 30c). Counted by code, real sentences (split on . ! ?) per trunk turn, question included, in 2–3: Italy 30c 17/36, line 29/36; Mexico 30c 29/36, line 28/36. Words per turn: Italy 25.7 → 22.2, Mexico 19.8 → 19.9. The model mostly met the line by packing two sentences into one of the tree's sentence items (items holding two or more: Italy 17 → 35, Mexico 6 → 38), which is how B76 (the question's English said twice) happens. Not shipped.
+
+### Trees 8 and 9: the outside reviews of Tree 6, saved (2026-12-02, cloud): not run
+Josh's route after Tree 4 (docs/handoff-2026-12-02.md): `docs/tree6-improve-request.md` pasted to outside reviewers.
+**Tree 8** (`app-tree-8.md`, version 2026-12-02f, tag `tree:8` by file name, no picker row): the first review's rewrite
+of Tree 6 — a culture paragraph (particular things with their names, told as to a neighbour; particular over typical),
+the two question paragraphs merged into one with nothing dropped, the guess question added positively and tied to the
+two answers and their replies, the answers told what a good one is, the persona's don't turned into a do; the length,
+asterisk and bridge rules, the Continue, Complete and Place sections and the reply format untouched. Placeholders
+restored; checked in both countries: `treePromptFile('8')` resolves, `systemFor` fills every placeholder at steps 1, 4
+and 6, church line and shared rules present, the one-sentence reply detected. **Tree 9** (`app-tree-9.md`, version
+2026-12-02g): a second review's prompt, saved word for word on Josh's "Save this as 9 … Don't wire anything just save":
+headed sections in capitals, its own placeholder names (not the engine's), the shared rules reworded inline, no
+Continue or Complete; it can't play until the changed-only-to-run pass. Neither has run; next is the run against Tree 6
+on a fair cast.

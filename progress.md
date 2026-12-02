@@ -1,5 +1,20 @@
 # Fuori Development Progress
 
+## 2026-12-02 (cloud): Trees 8 and 9 saved from the outside reviews of Tree 6
+
+- The review request (`docs/tree6-improve-request.md`) came back twice; both prompts are saved, neither wired or run
+  (Josh: "For now just save as 8"; "Save this as 9 … Don't wire anything just save"). No picker rows; the engine finds
+  both by file name (`treePromptFile`).
+- **Tree 8** (`content/<country>/prompts/app-tree-8.md`): the first review's rewrite of Tree 6 — culture paragraph,
+  question paragraphs merged, guess questions tied to the answers, answers' quality line, persona's don't made a do;
+  length/asterisk/bridge rules, Continue/Complete/Place and the format untouched. Placeholders restored and checked in
+  both countries (resolves, fills at steps 1/4/6, church line and shared rules present, one-sentence reply detected);
+  `npx tsc --noEmit` passes.
+- **Tree 9** (`app-tree-9.md`): the second review's prompt word for word; its placeholders aren't the engine's, so it
+  can't play until the changed-only-to-run pass. The file header says so.
+- Row for both in `docs/prompt-trials.md`; `docs/handoff-2026-12-02.md` table and item 1 updated.
+- Next: the run against Tree 6 (and the fair comparison on ~40 random characters, handoff item 3), on Josh's word.
+
 ## 2026-12-02 (laptop), night: Trees 4–7, two outside reviews, Tree 6 on main
 
 - **Read first:** `docs/handoff-2026-12-02.md` (state, the trees, what the runs showed, Josh's decisions, next).
