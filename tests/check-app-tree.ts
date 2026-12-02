@@ -3,7 +3,7 @@
 // the opening, answers said back, a line of their own, a request for help, then answers said back to the goodbye.
 //   npm run test:app-tree            COUNTRY=es-mx npm run test:app-tree
 //   npm run test:app-tree -- --live
-import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, treePromptFile, playsTraits, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
+import { closedTurns, sayWritten, braced, treeTurn, clearTreeVisits, treeProblems, toTurns, treeSchema, treePromptFile, playsTraits, firstTurnAsWritten, TREE_TURNS, type TreeTurn } from '@/lib/app-tree';
 import { readPromptFile } from '@/lib/prompts/template';
 import { cities, pack } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -41,6 +41,12 @@ check(sayWritten(fixedStream, 0).length === 1 && sayWritten(fixedStream, 1)[0].t
 check(JSON.stringify(toTurns({ t2: fixed(twoReplies), t1: fixed(t1) })[0].say) === JSON.stringify(t1.say), 'toTurns: fixed fields in order t1, t2 whatever order they arrive');
 const sch = treeSchema(6) as { properties: { turns: { required: string[] } } };
 check(sch.properties.turns.required.join() === 't1,t2,t3,t4,t5,t6', 'treeSchema: six turns, all required');
+// B71's empty trees (2026-12-01): turn 1 whole, then every field an empty string. The format refuses blank text and a turn with no sentence
+const schemaText = JSON.stringify(treeSchema(6));
+const turnDef = (treeSchema(6) as { $defs: { turn: { properties: { say: { minItems?: number; items: { properties: { text: { pattern?: string } } } }; answers: { properties: { a: { properties: { text: { pattern?: string }; reply: { properties: { text: { pattern?: string } } } } } } } } } } }).$defs.turn;
+check(turnDef.properties.say.minItems === 1, 'treeSchema: a trunk turn says at least one sentence (B71)');
+check(turnDef.properties.say.items.properties.text.pattern === '\\S' && turnDef.properties.answers.properties.a.properties.text.pattern === '\\S' && turnDef.properties.answers.properties.a.properties.reply.properties.text.pattern === '\\S', 'treeSchema: a sentence, an answer and a reply can\'t be blank (B71)');
+check(!/"minItems":\s*([2-9]|\d\d)/.test(schemaText), 'treeSchema: no minItems above 1 (the API refuses them)');
 // The prompt picker: no name is the current prompt, 30a is kept as its own file, an unknown or unsafe name has none
 check(treePromptFile() === 'app-tree.md', 'treePromptFile: no name gives the current prompt');
 check(treePromptFile('30a') === 'app-tree-30a.md', 'treePromptFile: 30a is kept as app-tree-30a.md');
@@ -56,10 +62,15 @@ const bye: TreeTurn = { say: [{ text: 'Adiós', en: 'Bye' }], answers: [] };
 check(treeProblems({ turns: [turn(false)], windDown: bye }, TREE_TURNS - 1).length >= 2, 'treeProblems: a one-turn tree with no replies should be caught');
 check(treeProblems({ turns: Array.from({ length: TREE_TURNS - 1 }, () => turn(true)), windDown: bye }, TREE_TURNS - 1).length === 0, 'treeProblems: a whole tree should pass');
 check(treeProblems({ turns: [], windDown: bye }, 3).length === 0, 'treeProblems: a goodbye for a learner who is leaving is whole');
+const blank: TreeTurn = { say: [{ text: '', en: '' }], answers: [{ text: '', en: '', reply: [{ text: '', en: '' }] }, { text: '', en: '', reply: [{ text: '', en: '' }] }] };
+check(treeProblems({ turns: [turn(true), ...Array.from({ length: TREE_TURNS - 2 }, () => blank)], windDown: bye }, TREE_TURNS - 1).some((x) => /says nothing/.test(x)), 'treeProblems: turn 1 whole, the rest blank, should be caught (B71, 2026-12-01)');
+const asWritten = firstTurnAsWritten(turn(true));
+check(/^You: /.test(asWritten) && /A\) They: /.test(asWritten) && /B\) They: /.test(asWritten), 'firstTurnAsWritten: what was said, then both answers with their replies');
 // The prompt: both blocks there, filled without leftovers
 const f = readPromptFile('app-tree.md');
 check(/\{country\}/.test(f.block('System')) && /\{language\}/.test(f.block('System')), 'app-tree.md System: {country} and {language} placeholders');
 check(/\{said\}/.test(f.block('Continue')) && /\{left\}/.test(f.block('Continue')), 'app-tree.md Continue: {said} and {left} placeholders');
+check(/\{left\}/.test(f.block('Complete')), 'app-tree.md Complete: {left} placeholder (B71)');
 
 async function live() {
   const city = cities.find((c) => c.places.some((p) => characterForVisit(c.id, p.id)?.origin === 'generated'))!;

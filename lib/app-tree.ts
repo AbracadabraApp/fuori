@@ -31,11 +31,15 @@ export interface Sentence { text: string; en: string }
 export interface TreeAnswer { text: string; en: string; reply: Sentence[] }
 export interface TreeTurn { say: Sentence[]; answers: TreeAnswer[] }
 
+// B71's empty trees (2026-12-01: turn 1 whole, every later field an empty string, 2 of 20 visits): a string must hold
+// something other than spaces. The API takes a pattern (a minLength of 1 came back as " "); and a trunk turn says at
+// least one sentence (minItems above 1 is refused)
+const FILLED = '\\S';
 const sentence = {
   type: 'object',
   properties: {
-    text: { type: 'string', description: 'One sentence in the language, with the phrase most worth catching in *asterisks*' },
-    en: { type: 'string', description: 'Its English, with the same phrase in *asterisks*' },
+    text: { type: 'string', pattern: FILLED, description: 'One sentence in the language, with the phrase most worth catching in *asterisks*' },
+    en: { type: 'string', pattern: FILLED, description: 'Its English, with the same phrase in *asterisks*' },
   },
   required: ['text', 'en'],
   additionalProperties: false,
@@ -73,8 +77,8 @@ const turnSchema = {
 const fixedAnswer = {
   type: 'object',
   properties: {
-    text: { type: 'string', description: 'What they can say, in the language' },
-    en: { type: 'string', description: 'Its English' },
+    text: { type: 'string', pattern: FILLED, description: 'What they can say, in the language' },
+    en: { type: 'string', pattern: FILLED, description: 'Its English' },
     reply: { ...sentence, description: 'The first sentence of the character\'s reply to this answer, before the trunk goes on' },
     more: { type: 'array', items: sentence, description: 'The rest of that reply, if any' },
   },
@@ -85,7 +89,7 @@ const fixedAnswer = {
 const fixedTurn = {
   type: 'object',
   properties: {
-    say: turnSchema.properties.say,
+    say: { ...turnSchema.properties.say, minItems: 1 },
     answers: { type: 'object', description: 'Two things the learner could say, each with the character\'s reply', properties: { a: fixedAnswer, b: fixedAnswer }, required: ['a', 'b'], additionalProperties: false },
   },
   required: ['say', 'answers'],
@@ -280,6 +284,7 @@ export function treeProblems(whole: { turns: TreeTurn[]; windDown?: TreeTurn }, 
   if (!whole.turns.length && whole.windDown && !whole.windDown.answers.length) return out;
   if (whole.turns.length < expect) out.push(`${whole.turns.length} of ${expect} turns`);
   whole.turns.forEach((t, i) => {
+    if (!t.say.some((x) => x.text.trim())) out.push(`turn ${i + 1} says nothing`);
     if (!t.answers.length) out.push(`turn ${i + 1} has no answers`);
     t.answers.forEach((a, k) => { if (!a.reply.some((x) => x.text.trim())) out.push(`turn ${i + 1}, answer ${k + 1} has no reply`); });
   });
@@ -287,9 +292,22 @@ export function treeProblems(whole: { turns: TreeTurn[]; windDown?: TreeTurn }, 
   return out;
 }
 
-function write(visit: Visit, base: number, user: string, setHard: boolean, onSay?: (ss: Sentence[]) => void, expect = 0, file = 'app-tree.md'): Promise<void> {
+/** The written first turn as the model reads it when completing a tree that broke after it: what was said, the two
+ *  answers offered and the reply written to each */
+export function firstTurnAsWritten(t: TreeTurn): string {
+  const said = (ss: Sentence[]) => ss.map((x) => `${x.text} (${x.en})`).join(' ');
+  return [`You: ${said(t.say)}`, ...t.answers.map((a, i) => `${'AB'[i]}) They: ${a.text} (${a.en}) — You: ${said(a.reply)}`)].join('\n');
+}
+
+/** Whether a prompt file can complete a broken tree (its Complete block); 30a, kept as it was, can't */
+const canComplete = (file: string) => { try { return !!readPromptFile(file).block('Complete'); } catch { return false; } };
+
+function write(visit: Visit, base: number, user: string, setHard: boolean, onSay?: (ss: Sentence[]) => void, expect = 0, file = 'app-tree.md', first?: string): Promise<void> {
   const waiting = new Map<number, ((t: TreeTurn | undefined) => void)[]>();
   let ended = false;
+  // A turn that closes saying nothing (B71) isn't served; neither is anything after it
+  let broken = false;
+  let completing = false;
   const settle = () => {
     for (const [k, fns] of waiting) if (visit.turns[k] || ended) { fns.forEach((f) => f(visit.turns[k])); waiting.delete(k); }
   };
@@ -308,7 +326,10 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
     // The awaited turn (the first this call writes), sentence by sentence, until it's whole
     if (onSay && !visit.turns[base]) { const ss = sayWritten(snapshot, 0); if (ss.length > said) { said = ss.length; onSay(ss); } }
     const closed = closedTurns(snapshot);
-    for (; seen < closed.length; seen++) visit.turns[base + seen] = closed[seen];
+    for (; !broken && seen < closed.length; seen++) {
+      if (!closed[seen].say.some((x) => x.text.trim())) { broken = true; break; }
+      visit.turns[base + seen] = closed[seen];
+    }
     if (setHard && visit.hard === undefined) { const m = snapshot.match(/"hard"\s*:\s*(true|false)/); if (m) visit.hard = m[1] === 'true'; }
     settle();
   });
@@ -316,15 +337,31 @@ function write(visit: Visit, base: number, user: string, setHard: boolean, onSay
     logUsage('app-tree', res);
     const raw = JSON.parse(res.content.filter((b) => b.type === 'text').map((b) => (b as { text: string }).text).join('')) as { turns: unknown; windDown?: TreeTurn };
     const whole = { turns: toTurns(raw.turns), windDown: raw.windDown };
-    whole.turns.forEach((t, i) => { visit.turns[base + i] ??= t; });
-    if (whole.windDown) visit.turns[base + whole.turns.length] = whole.windDown;
-    // B71: a short tree isn't served past what's already gone out; the next turn rewrites the rest. Logged, not hidden
     const problems = treeProblems(whole, expect);
-    if (problems.length) {
-      visit.short = true;
-      console.log(JSON.stringify({ level: 'warn', event: 'app-tree-short', base, problems }));
+    if (!broken) {
+      whole.turns.forEach((t, i) => { visit.turns[base + i] ??= t; });
+      if (whole.windDown) visit.turns[base + whole.turns.length] = whole.windDown;
     }
-  }).finally(() => { ended = true; settle(); });
+    if (!problems.length) return;
+    // B71: logged, not hidden. An opening whose first turn is whole is completed now, while that turn is still being
+    // said, so the learner doesn't wait for a rewrite when they answer (Josh, 2026-12-01: "belt and suspenders").
+    // Otherwise a short tree isn't served past what's already gone out, and the next turn rewrites the rest
+    console.log(JSON.stringify({ level: 'warn', event: 'app-tree-short', base, problems }));
+    const t0 = visit.turns[0];
+    if (base === 0 && first && t0 && t0.answers.length && t0.answers.every((a) => a.reply.some((x) => x.text.trim())) && canComplete(file)) {
+      completing = true;
+      visit.turns.length = 1;
+      const left = TREE_TURNS - 2;
+      const done = write(visit, 1, `${first}\n\nYour first turn, as written:\n${firstTurnAsWritten(t0)}\n\n${fill(readPromptFile(file).block('Complete'), { left: String(left) })}`, false, undefined, left, file);
+      done.catch(() => { visit.short = true; });
+      return;
+    }
+    visit.short = true;
+  }).finally(() => {
+    // Waiting for a turn the completion is writing: wait on it instead (write gave visit.wait to the completion)
+    if (completing) { for (const [k, fns] of waiting) fns.forEach((f) => visit.wait(k).then(f)); waiting.clear(); return; }
+    ended = true; settle();
+  });
 }
 
 /** A whole visit's tree in one call, as the engine writes an opening (same system unless one is given, first message and schema), for
@@ -379,7 +416,7 @@ export async function treeTurn(p: {
   if (!p.transcript.length) {
     const visit: Visit = { turns: [], wait: async () => undefined };
     keep(key, visit);
-    const writing = write(visit, 0, first, false, p.onSay && ((ss) => p.onSay!(braced(ss))), TREE_TURNS - 1, file);
+    const writing = write(visit, 0, first, false, p.onSay && ((ss) => p.onSay!(braced(ss))), TREE_TURNS - 1, file, first);
     writing.catch(() => undefined);
     const t0 = await visit.wait(0);
     if (!t0) { await writing; throw new Error('The tree ended before its first turn'); }

@@ -1,6 +1,6 @@
 # App Tree: a Beginner's visit written ahead as a trunk with forks
 
-version: 2026-11-30c
+version: 2026-12-01a
 
 The trial engine beside production for Beginner visits (docs/app-tree-plan.md; B67), on only when the app's hidden
 switch sends x-fuori-engine: tree (lib/app-tree.ts). One call writes the whole visit; a second prompt continues it when
@@ -33,3 +33,12 @@ Write every sentence in {language} with its English. In each, put asterisks arou
 ```
 They said something the visit didn't expect: "{said}". Go on from here: {left} more turns, then the wind-down. The first thing you write answers what they said, as you would, then carries on. If they asked for help or said it's hard, help in English as much as it takes, then go back to {language}, and set hard. If they're leaving, write no turns, and make the wind-down a short, warm goodbye with no answers.
 ```
+
+## Complete
+
+```
+Your visit stopped after its first turn. Write the rest of it now, from there: {left} more turns, then the wind-down. Your next turn follows either reply above.
+```
+
+Sent only when a tree breaks after a whole first turn (B71, lib/app-tree.ts write): the rest is written while that turn is
+still being said. Its first turn and the two replies are in the message, so the trunk goes on from them.

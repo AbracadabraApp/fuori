@@ -1,5 +1,8 @@
 # app-tree.md changelog
 
+### 2026-12-01a
+New: a Complete block, sent only when an opening tree comes back broken after a whole first turn (B71: every later field an empty string, 2 of 20 visits in the 2026-12-01 runs). The rest of the visit is written at once from that turn, while it's still being said, instead of being rewritten when the learner answers. The schema also no longer lets a sentence or an answer be blank, and a trunk turn must say at least one sentence (lib/app-tree.ts). Nothing the character says on a whole tree changes. Prompted by Josh: "Can you belt and suspenders the problem with one and two".
+
 ### 2026-11-30c
 Changed: the turn-length line goes back to 30a's "Speak briefly." Everything else from 30b stays: no traits in the header (B72) and the B71 check that rewrites a short tree (both in lib/app-tree.ts). Why: 30b's line ("at most two short sentences before each question, fewer at the lower levels … listening by ear … one short sentence" of reply) was a cap written in the creator trials; Josh had said yes to short turns, not to that cap, and rejected it because it caps dialogue (Josh: "No. Because I just learned. It caps dialogue"). Long turns (B69) stay open until Josh decides what short means. Prompted by Josh: "Just edit 30a with no traits and B71".
 
