@@ -1181,3 +1181,9 @@ and 6, church line and shared rules present, the one-sentence reply detected. **
 headed sections in capitals, its own placeholder names (not the engine's), the shared rules reworded inline, no
 Continue or Complete; it can't play until the changed-only-to-run pass. Neither has run; next is the run against Tree 6
 on a fair cast.
+**Tree 10** (`app-tree-10.md`, 2026-12-02h, both countries): Tree 8 plus the four things Tree 9 did better, from the
+evaluation Josh asked for ("evaluate this prompt vs prompt 9 and improve"): a tool of your work in the culture list;
+"when" among the openers and "or are doing right now"; the wind-down's concrete reason (a day, an event, something
+that will be ready); the answers-are-clean line said positively. Not taken from 9: field names in prose, its reworded
+shared rules, "vary openers", the early-exit bullet (reasons in the file header). Loads and fills in both countries;
+not run.
