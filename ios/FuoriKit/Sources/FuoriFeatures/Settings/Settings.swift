@@ -243,10 +243,10 @@ struct SettingsSheet: View {
                         Picker("Engine", selection: $engine) {
                             Text("Production").tag("")
                             // Named by what each is, not its version (Josh, 2026-12-01: "The names are not helpful")
-                            Text("App Tree").tag("tree")
+                            Text("App Tree, long turns").tag("tree")
                             // The deployment candidate (docs/app-tree-candidate.md; app-tree-01b.md)
-                            Text("App Tree candidate").tag("tree:01b")
-                            Text("App Tree original").tag("tree:30a")
+                            Text("App Tree, short turns").tag("tree:01b")
+                            Text("App Tree, first version").tag("tree:30a")
                         }
                         // Back to the country choice, as on first launch (applied once the sheet has closed)
                         Button("Restart onboarding") {
