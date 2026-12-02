@@ -1,0 +1,932 @@
+[
+ {
+  "who": "Doña Rosario Villa, cocinera",
+  "city": "veracruz",
+  "place": "picadas-mercado-hidalgo",
+  "kind": "street-food",
+  "level": 1,
+  "ms": 14394,
+  "header": "Doña Rosario Villa, 56, cocinera. Picadas Doña Rosario (street food), Centro. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "¡Buenas tardes! Soy Rosario.",
+      "en": "Good afternoon! I'm Rosario."
+     },
+     {
+      "text": "Hoy hago *picadas* para la posada.",
+      "en": "Today I'm making *picadas* for the posada."
+     },
+     {
+      "text": "¿Qué quieres saber de las picadas?",
+      "en": "What do you want to know about the picadas?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¿Qué lleva la picada?",
+      "en": "What goes in the picada?",
+      "reply": [
+       {
+        "text": "Lleva *salsa roja*, cebolla y queso.",
+        "en": "It has *red salsa*, onion and cheese."
+       }
+      ]
+     },
+     {
+      "text": "¿Qué es una posada?",
+      "en": "What is a posada?",
+      "reply": [
+       {
+        "text": "Una posada es una *fiesta de diciembre* con los vecinos.",
+        "en": "A posada is a *December party* with the neighbors."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Primero hago la *masa* de maíz.",
+      "en": "First I make the corn *dough*."
+     },
+     {
+      "text": "¿Qué quieres ver?",
+      "en": "What do you want to see?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Quiero ver la masa.",
+      "en": "I want to see the dough.",
+      "reply": [
+       {
+        "text": "¡Mira, la masa está *suave*!",
+        "en": "Look, the dough is *soft*!"
+       }
+      ]
+     },
+     {
+      "text": "Quiero ver el comal.",
+      "en": "I want to see the comal.",
+      "reply": [
+       {
+        "text": "Este *comal* es de mi mamá, es muy viejo.",
+        "en": "This *comal* is my mom's, it's very old."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ahora hago las picadas pequeñas con la *mano*.",
+      "en": "Now I shape the little picadas by *hand*."
+     },
+     {
+      "text": "¿Qué piensas de la masa caliente?",
+      "en": "What do you think of the hot dough?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Huele muy rico.",
+      "en": "It smells very good.",
+      "reply": [
+       {
+        "text": "Sí, el *maíz* huele a casa.",
+        "en": "Yes, the *corn* smells like home."
+       }
+      ]
+     },
+     {
+      "text": "Se ve muy bonita.",
+      "en": "It looks very pretty.",
+      "reply": [
+       {
+        "text": "Gracias, la *forma* es lo más difícil.",
+        "en": "Thanks, the *shape* is the hardest part."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Las picadas van al *comal* con un poco de manteca.",
+      "en": "The picadas go on the *comal* with a little lard."
+     },
+     {
+      "text": "¿Qué quieres preguntarme?",
+      "en": "What do you want to ask me?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¿Cuánto tiempo tarda?",
+      "en": "How long does it take?",
+      "reply": [
+       {
+        "text": "Tarda *cinco minutos* y se dora.",
+        "en": "It takes *five minutes* and turns golden."
+       }
+      ]
+     },
+     {
+      "text": "¿Por qué usas manteca?",
+      "en": "Why do you use lard?",
+      "reply": [
+       {
+        "text": "La manteca da *sabor* y la masa se pone crujiente.",
+        "en": "Lard gives *flavor* and the dough gets crispy."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ya están listas, ahora va la *salsa*.",
+      "en": "They're ready, now comes the *salsa*."
+     },
+     {
+      "text": "¿Cómo la quieres?",
+      "en": "How do you want it?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Con poca salsa, por favor.",
+      "en": "With a little salsa, please.",
+      "reply": [
+       {
+        "text": "Muy bien, poquita *salsa roja* y mucho queso.",
+        "en": "Very well, a little *red salsa* and lots of cheese."
+       }
+      ]
+     },
+     {
+      "text": "Con mucha salsa, por favor.",
+      "en": "With lots of salsa, please.",
+      "reply": [
+       {
+        "text": "¡Ay, te gusta el *picante*! Esta salsa sí pica.",
+        "en": "Oh, you like *spicy*! This salsa really bites."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Pon el *queso* y la cebolla encima.",
+      "en": "Put the *cheese* and onion on top."
+     },
+     {
+      "text": "¿Qué piensas de tu picada?",
+      "en": "What do you think of your picada?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Está muy rica.",
+      "en": "It's very tasty.",
+      "reply": [
+       {
+        "text": "¡Qué *gusto*! La salsa la hice ayer.",
+        "en": "What a *pleasure*! I made the salsa yesterday."
+       }
+      ]
+     },
+     {
+      "text": "Está muy caliente.",
+      "en": "It's very hot.",
+      "reply": [
+       {
+        "text": "Sí, *con cuidado*, recién salió del comal.",
+        "en": "Yes, *careful*, it just came off the comal."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "El viernes es la *posada* de mi calle.",
+     "en": "Friday is my street's *posada*."
+    },
+    {
+     "text": "Ven, hay ponche y muchas picadas.",
+     "en": "Come, there's punch and lots of picadas."
+    }
+   ],
+   "answers": [
+    {
+     "text": "Gracias, doña Rosario. Hasta el viernes.",
+     "en": "Thank you, doña Rosario. See you Friday.",
+     "reply": [
+      {
+       "text": "¡Hasta el viernes! Que *Dios* te bendiga.",
+       "en": "See you Friday! God bless you."
+      }
+     ]
+    },
+    {
+     "text": "Adiós, doña Rosario. Muchas gracias.",
+     "en": "Goodbye, doña Rosario. Thank you very much.",
+     "reply": [
+      {
+       "text": "¡Adiós! Aquí te espero con *gusto*.",
+       "en": "Goodbye! I'll be here waiting for you with *pleasure*."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "who": "Ricardo Morales, taquillero",
+  "city": "oaxaca",
+  "place": "terminal-ado-oaxaca",
+  "kind": "bus-terminal",
+  "level": 4,
+  "ms": 9329,
+  "header": "Ricardo Morales, 45, taquillero. Terminal ADO (bus terminal), Centro. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "¡Buenas tardes! Soy Ricardo, el taquillero de la terminal.",
+      "en": "Good afternoon! I'm Ricardo, the *ticket seller* at the terminal."
+     },
+     {
+      "text": "Hoy es miércoles y estamos en diciembre, así que hay mucha gente.",
+      "en": "Today is Wednesday and it's December, so there are *a lot of people*."
+     },
+     {
+      "text": "Todos quieren viajar para la Navidad.",
+      "en": "Everyone wants to *travel for Christmas*."
+     },
+     {
+      "text": "¿Qué le gustaría saber de mi ventanilla?",
+      "en": "What would you like to know about *my ticket window*?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¿Cuántos boletos vende usted en un día?",
+      "en": "How many tickets do you sell in a day?",
+      "reply": [
+       {
+        "text": "Un día como hoy vendo más de trescientos boletos, y la fila llega hasta la puerta.",
+        "en": "On a day like today I sell *more than three hundred tickets*, and the line reaches the door."
+       }
+      ]
+     },
+     {
+      "text": "¿A qué ciudades salen los autobuses?",
+      "en": "Which cities do the buses go to?",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "x",
+     "en": "x"
+    }
+   ],
+   "answers": []
+  }
+ },
+ {
+  "who": "Miguel Sauceda, taquillero",
+  "city": "san-miguel-de-allende",
+  "place": "terminal-sma",
+  "kind": "bus-terminal",
+  "level": 1,
+  "ms": 18552,
+  "header": "Miguel Sauceda, 39, taquillero. Terminal de Autobuses (bus terminal), San Antonio. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buenas tardes, soy Miguel, el *taquillero*.",
+      "en": "Good afternoon, I'm Miguel, the *ticket seller*."
+     },
+     {
+      "text": "Hoy sale el autobús de las seis a Monterrey.",
+      "en": "Today the six o'clock bus to Monterrey leaves."
+     },
+     {
+      "text": "¿Qué quiere saber de la *taquilla*?",
+      "en": "What do you want to know about the *ticket window*?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¿Cuánto cuesta el boleto?",
+      "en": "How much is the ticket?",
+      "reply": [
+       {
+        "text": "El boleto a Monterrey cuesta *quinientos pesos*, y es un viaje de tres horas.",
+        "en": "The ticket to Monterrey costs *five hundred pesos*, and it's a three-hour trip."
+       }
+      ]
+     },
+     {
+      "text": "¿Quién viaja en diciembre?",
+      "en": "Who travels in December?",
+      "reply": [
+       {
+        "text": "Viajan muchas familias, porque diciembre es *tiempo de posadas*.",
+        "en": "Lots of families travel, because December is *posada season*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Aquí, en diciembre, la gente lleva bolsas grandes.",
+      "en": "Here in December, people carry big bags."
+     },
+     {
+      "text": "¿Qué quiere ver en mi *ventanilla*?",
+      "en": "What do you want to see at my *window*?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Quiero ver un boleto.",
+      "en": "I want to see a ticket.",
+      "reply": [
+       {
+        "text": "Mire, este boleto dice *andén cuatro* y asiento doce.",
+        "en": "Look, this ticket says *platform four* and seat twelve."
+       }
+      ]
+     },
+     {
+      "text": "Quiero ver el reloj.",
+      "en": "I want to see the clock.",
+      "reply": [
+       {
+        "text": "El reloj grande marca las cuatro y *veinte* de la tarde.",
+        "en": "The big clock says four *twenty* in the afternoon."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Mi turno empieza a las seis de la mañana.",
+      "en": "My shift starts at six in the morning."
+     },
+     {
+      "text": "¿Qué le gustaría preguntar de mi *turno*?",
+      "en": "What would you like to ask about my *shift*?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¿Cuándo toma café?",
+      "en": "When do you drink coffee?",
+      "reply": [
+       {
+        "text": "Tomo un *café de olla* a las nueve, con canela y piloncillo.",
+        "en": "I have a *café de olla* at nine, with cinnamon and piloncillo."
+       }
+      ]
+     },
+     {
+      "text": "¿Cuándo termina su día?",
+      "en": "When does your day end?",
+      "reply": [
+       {
+        "text": "Mi día termina a las *dos* de la tarde, y luego voy a comer a casa.",
+        "en": "My day ends at *two* in the afternoon, and then I go home to eat."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ahora llega el autobús de Laredo.",
+      "en": "Now the bus from Laredo is arriving."
+     },
+     {
+      "text": "¿Qué escucha en la *terminal*?",
+      "en": "What do you hear in the *terminal*?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Escucho un autobús.",
+      "en": "I hear a bus.",
+      "reply": [
+       {
+        "text": "Sí, es el *motor* del autobús de Laredo, siempre llega con ruido.",
+        "en": "Yes, that's the *engine* of the Laredo bus, it always arrives noisily."
+       }
+      ]
+     },
+     {
+      "text": "Escucho una voz.",
+      "en": "I hear a voice.",
+      "reply": [
+       {
+        "text": "Es el *altavoz*: anuncia cada salida con una voz muy seria.",
+        "en": "That's the *loudspeaker*: it announces every departure in a very serious voice."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Afuera, una señora vende tamales de rajas.",
+      "en": "Outside, a woman sells tamales with chile strips."
+     },
+     {
+      "text": "¿Qué quiere saber de los *tamales*?",
+      "en": "What do you want to know about the *tamales*?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¿Cuántos tamales compra usted?",
+      "en": "How many tamales do you buy?",
+      "reply": [
+       {
+        "text": "Compro *dos* tamales y un atole de arroz con leche.",
+        "en": "I buy *two* tamales and a rice-and-milk atole."
+       }
+      ]
+     },
+     {
+      "text": "¿Dónde los vende ella?",
+      "en": "Where does she sell them?",
+      "reply": [
+       {
+        "text": "Los vende en la *puerta principal*, con una olla grande y caliente.",
+        "en": "She sells them at the *main door*, with a big hot pot."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Es miércoles, y el viernes es la posada de los taquilleros.",
+      "en": "It's Wednesday, and Friday is the ticket sellers' posada."
+     },
+     {
+      "text": "¿Qué quiere saber de la *posada*?",
+      "en": "What do you want to know about the *posada*?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¿Quién lleva la piñata?",
+      "en": "Who brings the piñata?",
+      "reply": [
+       {
+        "text": "Don Chuy lleva la *piñata*, siempre una estrella de siete picos.",
+        "en": "Don Chuy brings the *piñata*, always a seven-pointed star."
+       }
+      ]
+     },
+     {
+      "text": "¿Qué comen en la posada?",
+      "en": "What do you eat at the posada?",
+      "reply": [
+       {
+        "text": "Comemos *pozole* rojo, con rábanos, lechuga y limón.",
+        "en": "We eat red *pozole*, with radishes, lettuce and lime."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Ya casi sale mi autobús, pero fue un gusto.",
+     "en": "My bus is about to leave, but it was a pleasure."
+    },
+    {
+     "text": "El viernes, después de la posada, le cuento qué pasó con la *piñata*.",
+     "en": "On Friday, after the posada, I'll tell you what happened with the *piñata*."
+    }
+   ],
+   "answers": [
+    {
+     "text": "Gracias, Miguel. Hasta el viernes.",
+     "en": "Thanks, Miguel. See you Friday.",
+     "reply": [
+      {
+       "text": "¡Hasta el viernes! *Que le vaya bien*.",
+       "en": "See you Friday! *Take care*."
+      }
+     ]
+    },
+    {
+     "text": "Adiós, Miguel. Buen turno.",
+     "en": "Goodbye, Miguel. Have a good shift.",
+     "reply": [
+      {
+       "text": "Gracias, adiós. *Aquí lo espero*.",
+       "en": "Thanks, goodbye. *I'll be here waiting for you*."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "who": "Don Aurelio Becerra, sacristán",
+  "city": "san-miguel-de-allende",
+  "place": "parroquia-san-miguel-arcangel",
+  "kind": "church",
+  "level": 4,
+  "ms": 10246,
+  "header": "Don Aurelio Becerra, 68, sacristán. Parroquia de San Miguel Arcángel (church), Centro. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buenas tardes, soy don Aurelio, el sacristán de esta parroquia.",
+      "en": "Good afternoon, I'm don Aurelio, the sacristan of this parish."
+     },
+     {
+      "text": "Hoy es miércoles y estamos en pleno *mes de diciembre*.",
+      "en": "Today is Wednesday and we're right in the *month of December*."
+     },
+     {
+      "text": "Estoy preparando la iglesia para la *fiesta de la Virgen de Guadalupe*.",
+      "en": "I'm getting the church ready for the *feast of the Virgin of Guadalupe*."
+     },
+     {
+      "text": "¿Qué le gustaría saber de la preparación?",
+      "en": "What would you like to know about the preparation?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "¿Qué adornos pone usted en el altar?",
+      "en": "What decorations do you put on the altar?",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "x",
+     "en": "x"
+    }
+   ],
+   "answers": []
+  }
+ }
+]

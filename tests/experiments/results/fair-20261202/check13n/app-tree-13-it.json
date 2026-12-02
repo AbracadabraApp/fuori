@@ -1,0 +1,907 @@
+[
+ {
+  "who": "Giorgia Ferri, studentessa",
+  "city": "roma-nuova",
+  "place": "sapienza-scalinata",
+  "kind": "university",
+  "level": 1,
+  "ms": 16628,
+  "header": "Giorgia Ferri, 23, studentessa. La Sapienza (university), San Lorenzo. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Ciao, io sono Giorgia, e studio qui a *La Sapienza*.",
+      "en": "Hi, I'm Giorgia, and I study here at *La Sapienza*."
+     },
+     {
+      "text": "Oggi è mercoledì e dopo la lezione preparo un *esame di storia*.",
+      "en": "Today is Wednesday and after class I'm preparing a *history exam*."
+     },
+     {
+      "text": "Che cosa vuoi sapere di San Lorenzo?",
+      "en": "What do you want to know about San Lorenzo?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Dove mangi qui?",
+      "en": "Where do you eat here?",
+      "reply": [
+       {
+        "text": "Io mangio spesso da *Pommidoro*, vicino alla piazza, perché è buono e non costa tanto.",
+        "en": "I often eat at *Pommidoro*, near the square, because it's good and doesn't cost much."
+       }
+      ]
+     },
+     {
+      "text": "Com'è la sera qui?",
+      "en": "What is the evening like here?",
+      "reply": [
+       {
+        "text": "La sera il quartiere è pieno di studenti nei *bar di via dei Volsci*.",
+        "en": "In the evening the neighbourhood is full of students in the *bars on via dei Volsci*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Adesso vado alla *biblioteca* di facoltà, e dentro fa caldo.",
+      "en": "Now I'm going to the faculty *library*, and it's warm inside."
+     },
+     {
+      "text": "Che cosa vuoi vedere in biblioteca?",
+      "en": "What do you want to see in the library?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Voglio vedere i tuoi libri.",
+      "en": "I want to see your books.",
+      "reply": [
+       {
+        "text": "Ecco, questo è il mio libro di *storia romana*, ed è molto grande.",
+        "en": "Here, this is my *Roman history* book, and it's very big."
+       }
+      ]
+     },
+     {
+      "text": "Voglio vedere la sala grande.",
+      "en": "I want to see the big room.",
+      "reply": [
+       {
+        "text": "Ecco la *sala di lettura*: qui tutti studiano e nessuno parla.",
+        "en": "Here is the *reading room*: everybody studies here and nobody talks."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ho fame, e alle undici io prendo sempre un *caffè* al banco.",
+      "en": "I'm hungry, and at eleven I always have a *coffee* at the counter."
+     },
+     {
+      "text": "Che cosa vuoi chiedere al barista?",
+      "en": "What do you want to ask the barista?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Un cappuccino, per favore.",
+      "en": "A cappuccino, please.",
+      "reply": [
+       {
+        "text": "Bene, ma qui il cappuccino è solo per la *mattina*, dopo di solito prendiamo un caffè.",
+        "en": "Good, but here cappuccino is only for the *morning*, afterwards we usually have a coffee."
+       }
+      ]
+     },
+     {
+      "text": "Quanto costa il caffè?",
+      "en": "How much is the coffee?",
+      "reply": [
+       {
+        "text": "Al banco costa circa un euro, ma al tavolo costa di più, per questo io sto in *piedi*.",
+        "en": "At the counter it costs about one euro, but at the table it costs more, so I stay *standing*."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Dopo il caffè compro un *cornetto*, e ancora caldo è il migliore.",
+      "en": "After the coffee I buy a *cornetto*, and still warm it's the best."
+     },
+     {
+      "text": "Come lo vuoi, il cornetto?",
+      "en": "How do you want your cornetto?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Lo voglio con la crema.",
+      "en": "I want it with custard.",
+      "reply": [
+       {
+        "text": "Buona idea, la *crema pasticcera* qui è dolce e gialla.",
+        "en": "Good idea, the *pastry cream* here is sweet and yellow."
+       }
+      ]
+     },
+     {
+      "text": "Lo voglio vuoto, senza niente.",
+      "en": "I want it plain, with nothing.",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "x",
+     "en": "x"
+    }
+   ],
+   "answers": []
+  }
+ },
+ {
+  "who": "Alberto Messina, pensionato",
+  "city": "siracusa",
+  "place": "piazza-archimede",
+  "kind": "piazza",
+  "level": 4,
+  "ms": 13163,
+  "header": "Alberto Messina, 72, pensionato. Piazza Archimede (piazza), Ortigia. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buongiorno, io sono *Alberto*, abito qui vicino.",
+      "en": "Good morning, I'm *Alberto*, I live right nearby."
+     },
+     {
+      "text": "Ogni mercoledì mattina porto un sacchetto di pane per i piccioni di *Piazza Archimede*.",
+      "en": "Every Wednesday morning I bring a bag of bread for the pigeons of *Piazza Archimede*."
+     },
+     {
+      "text": "Oggi fa fresco, ma il sole sulla fontana di Diana è bellissimo.",
+      "en": "Today it's cool, but the sun on Diana's fountain is beautiful."
+     },
+     {
+      "text": "Cosa volete sapere su questa piazza?",
+      "en": "What would you like to know about this square?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Chi è la signora al centro della fontana?",
+      "en": "Who is the lady in the middle of the fountain?",
+      "reply": [
+       {
+        "text": "È *Artemide*, la dea della caccia: la fontana la mostra con i tritoni e i cavalli marini, e a Siracusa la chiamiamo Diana.",
+        "en": "She is *Artemis*, the goddess of the hunt: the fountain shows her with tritons and sea horses, and in Syracuse we call her Diana."
+       }
+      ]
+     },
+     {
+      "text": "Perché la piazza si chiama Archimede?",
+      "en": "Why is the square called Archimedes?",
+      "reply": [
+       {
+        "text": "Perché *Archimede* era siracusano, il più famoso scienziato della nostra città, e qui i bambini imparano subito il suo nome.",
+        "en": "Because *Archimedes* was from Syracuse, our city's most famous scientist, and children here learn his name right away."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Intanto, vedete l'orologio sul palazzo di fronte?",
+      "en": "Meanwhile, do you see the clock on the building opposite?"
+     },
+     {
+      "text": "Alle undici apre il *bar Condorelli*, e io ho un appuntamento con il mio caffè.",
+      "en": "At eleven the *Condorelli bar* opens, and I have an appointment with my coffee."
+     },
+     {
+      "text": "Come preferite iniziare la giornata?",
+      "en": "How do you prefer to start the day?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Con un cappuccino e una brioche, per favore.",
+      "en": "With a cappuccino and a brioche, please.",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "Con un caffè al banco, veloce.",
+      "en": "With a quick coffee at the counter.",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "x",
+     "en": "x"
+    }
+   ],
+   "answers": []
+  }
+ },
+ {
+  "who": "Carla Nesti, mamma",
+  "city": "siena",
+  "place": "orto-de-pecci",
+  "kind": "park",
+  "level": 1,
+  "ms": 15255,
+  "header": "Carla Nesti, 38, mamma. Orto de' Pecci (park), Terzo di San Martino. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Ciao, sono Carla.",
+      "en": "Hi, I'm Carla."
+     },
+     {
+      "text": "Oggi preparo il *panforte* per Natale.",
+      "en": "Today I'm making *panforte* for Christmas."
+     },
+     {
+      "text": "Cosa vuoi sapere del panforte?",
+      "en": "What do you want to know about the panforte?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Cosa c'è dentro?",
+      "en": "What's in it?",
+      "reply": [
+       {
+        "text": "Dentro ci sono *mandorle*, miele e canditi.",
+        "en": "Inside there are *almonds*, honey and candied fruit."
+       }
+      ]
+     },
+     {
+      "text": "Quanto tempo ci vuole?",
+      "en": "How long does it take?",
+      "reply": [
+       {
+        "text": "Ci vuole un'ora in forno, ma il miele lo scaldo prima.",
+        "en": "It takes an hour in the oven, but I warm the honey first."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Ora scaldo il miele nella pentola.",
+      "en": "Now I'm warming the honey in the pot."
+     },
+     {
+      "text": "Cosa senti?",
+      "en": "What do you smell?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sento il miele, che buono!",
+      "en": "I smell the honey, how good!",
+      "reply": [
+       {
+        "text": "Sì, è il miele di acacia, dolce e chiaro.",
+        "en": "Yes, it's *acacia honey*, sweet and light."
+       }
+      ]
+     },
+     {
+      "text": "Sento anche le spezie.",
+      "en": "I smell the spices too.",
+      "reply": [
+       {
+        "text": "Bravo, c'è un po' di *cannella* e di pepe.",
+        "en": "Well done, there's a little *cinnamon* and pepper."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Poi mescolo il miele con le mandorle.",
+      "en": "Then I mix the honey with the almonds."
+     },
+     {
+      "text": "Cosa vuoi chiedermi del lavoro?",
+      "en": "What do you want to ask me about the work?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "È difficile mescolare?",
+      "en": "Is it hard to mix?",
+      "reply": [
+       {
+        "text": "Sì, è *pesante*: il miele è caldo e appiccica tutto.",
+        "en": "Yes, it's *heavy*: the honey is hot and sticks to everything."
+       }
+      ]
+     },
+     {
+      "text": "Chi mangia il panforte?",
+      "en": "Who eats the panforte?",
+      "reply": [
+       {
+        "text": "Lo mangiamo con la famiglia, il giorno di *Natale*.",
+        "en": "We eat it with the family, on *Christmas* day."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Metto il composto nello stampo con la carta.",
+      "en": "I put the mixture in the mold with the paper."
+     },
+     {
+      "text": "Cosa fai tu, prima di me?",
+      "en": "What do you do first, before me?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Premo il panforte con la mano.",
+      "en": "I press the panforte with my hand.",
+      "reply": [
+       {
+        "text": "Premi bene, così resta *compatto* e non si rompe.",
+        "en": "Press well, so it stays *compact* and doesn't break."
+       }
+      ]
+     },
+     {
+      "text": "Taglio la carta.",
+      "en": "I cut the paper.",
+      "reply": [
+       {
+        "text": "Perfetto, la carta *bianca* va sul fondo dello stampo.",
+        "en": "Perfect, the *white* paper goes on the bottom of the mold."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Adesso il panforte va in forno.",
+      "en": "Now the panforte goes in the oven."
+     },
+     {
+      "text": "Cosa vuoi sapere della Contrada?",
+      "en": "What do you want to know about the Contrada?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Dove siete, voi?",
+      "en": "Where are you?",
+      "reply": [
+       {
+        "text": "Siamo nel *Terzo di San Martino*, vicino all'Orto de' Pecci.",
+        "en": "We are in the *Terzo di San Martino*, near the Orto de' Pecci."
+       }
+      ]
+     },
+     {
+      "text": "Cosa fate a dicembre?",
+      "en": "What do you do in December?",
+      "reply": [
+       {
+        "text": "A dicembre prepariamo i dolci e le *luci* per Natale.",
+        "en": "In December we prepare sweets and the *lights* for Christmas."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "Il forno è caldo, aspettiamo un'ora.",
+      "en": "The oven is hot, we wait an hour."
+     },
+     {
+      "text": "Cosa vuoi fare mentre aspettiamo?",
+      "en": "What do you want to do while we wait?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Voglio guardare il forno.",
+      "en": "I want to watch the oven.",
+      "reply": [
+       {
+        "text": "Va bene, guardiamo: la crosta diventa *scura* piano piano.",
+        "en": "Fine, let's watch: the crust turns *dark* little by little."
+       }
+      ]
+     },
+     {
+      "text": "Voglio bere un caffè.",
+      "en": "I want to drink a coffee.",
+      "reply": [
+       {
+        "text": "Ottima idea, il caffè con il *dolce* è perfetto.",
+        "en": "Great idea, coffee with *sweets* is perfect."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "Il panforte è pronto per *Natale*.",
+     "en": "The panforte is ready for *Christmas*."
+    },
+    {
+     "text": "Torna a trovarmi il *ventiquattro* dicembre, assaggiamo insieme!",
+     "en": "Come see me again on *the twenty-fourth* of December, let's taste it together!"
+    }
+   ],
+   "answers": [
+    {
+     "text": "Grazie, a presto!",
+     "en": "Thanks, see you soon!",
+     "reply": [
+      {
+       "text": "A presto, e *buon Natale*!",
+       "en": "See you soon, and *Merry Christmas*!"
+      }
+     ]
+    },
+    {
+     "text": "Arrivederci, Carla!",
+     "en": "Goodbye, Carla!",
+     "reply": [
+      {
+       "text": "Arrivederci, ti aspetto *con il panforte*!",
+       "en": "Goodbye, I'll be waiting *with the panforte*!"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "who": "Lorenzo Marchi, pensionato",
+  "city": "firenze",
+  "place": "santa-croce-piazza",
+  "kind": "piazza",
+  "level": 4,
+  "ms": 8342,
+  "header": "Lorenzo Marchi, 76, pensionato. Piazza Santa Croce (piazza), Santa Croce. It's Wednesday, in December.",
+  "turns": [
+   {
+    "say": [
+     {
+      "text": "Buongiorno, io sono Lorenzo e vivo qui in *Piazza Santa Croce* da una vita.",
+      "en": "Good morning, I'm Lorenzo and I've lived here in *Piazza Santa Croce* all my life."
+     },
+     {
+      "text": "Oggi è mercoledì e a dicembre la piazza si veste a festa.",
+      "en": "Today is Wednesday and in December the square dresses up for the holidays."
+     },
+     {
+      "text": "Ogni anno, da metà dicembre, arrivano i *mercatini di Natale* e la piazza si riempie di casette di legno.",
+      "en": "Every year, from mid-December, the *Christmas markets* arrive and the square fills with little wooden huts."
+     },
+     {
+      "text": "Che cosa vuoi sapere dei mercatini?",
+      "en": "What would you like to know about the markets?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Che cosa vendono nelle casette di legno?",
+      "en": "What do they sell in the wooden huts?",
+      "reply": [
+       {
+        "text": "Vendono soprattutto dolci, candele e giocattoli di legno, e c'è chi vende anche *vin brûlé* caldo.",
+        "en": "They sell mostly sweets, candles and wooden toys, and there's even someone selling hot *mulled wine*."
+       }
+      ]
+     },
+     {
+      "text": "Quando montano le casette in piazza?",
+      "en": "When do they set up the huts in the square?",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     {
+      "text": "x",
+      "en": "x"
+     }
+    ],
+    "answers": [
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     },
+     {
+      "text": "x",
+      "en": "x",
+      "reply": [
+       {
+        "text": "x",
+        "en": "x"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "windDown": {
+   "say": [
+    {
+     "text": "x",
+     "en": "x"
+    }
+   ],
+   "answers": []
+  }
+ }
+]
