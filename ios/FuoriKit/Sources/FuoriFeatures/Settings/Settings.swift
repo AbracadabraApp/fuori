@@ -249,6 +249,8 @@ struct SettingsSheet: View {
                             Text("Tree 3").tag("tree:01b")
                             // Tree 6: Tree 3 with three lines added (content/<country>/prompts/app-tree-6.md)
                             Text("Tree 6").tag("tree:6")
+                            // Tree 11: the outside reviewer's revision of Tree 10 after reading its visits (app-tree-11.md)
+                            Text("Tree 11").tag("tree:11")
                         }
                         // Back to the country choice, as on first launch (applied once the sheet has closed)
                         Button("Restart onboarding") {
