@@ -1,0 +1,21 @@
+L1 san-cristobal-de-las-casas/templo-de-san-juan-chamula (church) Mariano Gómez Pérez, mayordomo
+L4 merida/paseo-de-montejo (street) Josué May Tun, arquitecto restaurador
+L1 tijuana/parque-teniente-guerrero (park) Don Fermín Valenzuela, jubilado
+L4 puebla/fonda-dona-tere (fonda) Doña Chayo Sánchez, cocinera y dueña
+L1 puebla/barrio-xanenetla (street) Hugo Sosa, muralista
+L4 tijuana/centro-cultural-tijuana (cultural centre) Ana Lucía Félix, chelista
+L1 tijuana/plaza-santa-cecilia (plaza) Don Rosendo Meza, acordeonista
+L4 veracruz/lanchas-boca-del-rio (pier) Lalo Hernández Vela, pescador
+L1 ciudad-de-mexico/libros-tecolote (bookshop) Vale Ortiz, librera
+L4 guanajuato/jardin-de-la-union (plaza) Rubén Olmos, estudiantino
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":91,"outputTokens":1043,"cacheReadTokens":0,"cacheWriteTokens":4503,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":98,"outputTokens":2048,"cacheReadTokens":0,"cacheWriteTokens":4503,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":89,"outputTokens":2099,"cacheReadTokens":0,"cacheWriteTokens":4503,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":83,"outputTokens":2284,"cacheReadTokens":0,"cacheWriteTokens":4503,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":88,"outputTokens":2452,"cacheReadTokens":0,"cacheWriteTokens":4503,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":81,"outputTokens":2294,"cacheReadTokens":0,"cacheWriteTokens":4503,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":99,"outputTokens":3368,"cacheReadTokens":0,"cacheWriteTokens":4503,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":88,"outputTokens":3464,"cacheReadTokens":0,"cacheWriteTokens":4503,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":89,"outputTokens":3517,"cacheReadTokens":0,"cacheWriteTokens":4503,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":92,"outputTokens":3438,"cacheReadTokens":0,"cacheWriteTokens":4503,"stop":"end_turn"}
+app-tree-13.md: 10 visits

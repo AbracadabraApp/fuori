@@ -1,0 +1,21 @@
+L1 bologna/due-torri (landmark) Professor Alberti, ingegnere in pensione
+L4 roma-nuova/colosseo (landmark) Serena Lupi, archeologa
+L1 firenze/santa-croce-piazza (piazza) Lorenzo Marchi, pensionato
+L4 mantova/piazza-sordello (piazza) Vincenzo Monteverdi, musicista
+L1 napoli/caffe-gambrinus (bar) Sofia Esposito, cameriera
+L4 bergamo/teatro-donizetti (landmark) Maestro Grassi, direttore d'orchestra
+L1 roma-nuova/trattoria-garbatella (osteria) Nino Ferretti, oste
+L4 matera/sassi-belvedere (landmark) Giovanni Montemurro, pensionato
+L1 venezia/mercato-rialto (market) Mirela Dumitru, pescivendola
+L4 mantova/mercato-erbe-mantova (market) Stefano Gardoni, venditore
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":86,"outputTokens":1079,"cacheReadTokens":0,"cacheWriteTokens":4500,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":84,"outputTokens":1660,"cacheReadTokens":0,"cacheWriteTokens":4500,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":82,"outputTokens":2363,"cacheReadTokens":0,"cacheWriteTokens":4500,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":78,"outputTokens":2400,"cacheReadTokens":0,"cacheWriteTokens":4500,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":79,"outputTokens":2474,"cacheReadTokens":0,"cacheWriteTokens":4601,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":75,"outputTokens":2482,"cacheReadTokens":0,"cacheWriteTokens":4500,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":83,"outputTokens":2653,"cacheReadTokens":0,"cacheWriteTokens":4500,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":80,"outputTokens":3477,"cacheReadTokens":0,"cacheWriteTokens":4500,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":82,"outputTokens":3844,"cacheReadTokens":0,"cacheWriteTokens":4500,"stop":"end_turn"}
+{"level":"info","event":"claude-usage","call":"app-tree-experiment","model":"claude-sonnet-5-5","inputTokens":71,"outputTokens":3782,"cacheReadTokens":0,"cacheWriteTokens":4500,"stop":"end_turn"}
+app-tree-13.md: 10 visits

@@ -1,5 +1,12 @@
 # Fuori Development Progress
 
+## 2026-12-02 (laptop, night): where it ends
+
+- **Live and on Josh's phone:** Tree 13 (picker row, Tree 11's gone), B79's mishear fix, B80's voice swap. Release 02541c5, smoke both countries OK, logs clean.
+- **Next action:** Josh plays Tree 13; nothing changes in it until he has. Handoff: docs/handoff-2026-12-02.md (top part).
+- **Open:** the step-1 "what do you see" questions (no go yet); two failing checks in untouched files (test:language, test:shown-content); a second hear-button voice for Alejandro's five characters (needs an app build).
+- The day's run results (check13o–r) are now in git.
+
 ## 2026-12-02 (laptop, night): mishears on the tree (B79)
 
 - **Josh: "reread last nights transcripts for mishear issues".** His two Tree 11 visits (Jorge `1dd9f930`, Doña Rosy `3797820a`): 11 answers said back, every one bent by speech-to-text, 4 off the tree (waits 4–19 s; "Ah, I think you said it has meat and rice", "Casi, ¡carne con nueces!", "Ha, ha! Aciote, Achiote, yes"). Logged as B79.
