@@ -1,0 +1,1320 @@
+{
+ "A+B": [
+  {
+   "who": "Doña Concha Cruz, sacristana",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Buenas tardes! Soy doña Concha, la *sacristana*.",
+       "en": "Good afternoon! I'm doña Concha, the *sacristan*."
+      },
+      {
+       "text": "Aquí en San Matías Jalatlaco, yo preparo todo para la misa.",
+       "en": "Here at San Matías Jalatlaco, I get everything ready for Mass."
+      },
+      {
+       "text": "¿Qué preparo primero, las *velas* o las flores?",
+       "en": "What do I prepare first, the *candles* or the flowers?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Las velas.",
+       "en": "The candles.",
+       "reply": [
+        {
+         "text": "¡Sí! Primero *las velas*, siempre.",
+         "en": "Yes! First *the candles*, always."
+        },
+        {
+         "text": "Con la vela encendida, la iglesia ya está lista.",
+         "en": "With the candle lit, the church is already ready."
+        }
+       ]
+      },
+      {
+       "text": "Creo que las flores.",
+       "en": "I think the flowers.",
+       "reply": [
+        {
+         "text": "Casi. Las flores van *después*.",
+         "en": "Almost. The flowers go *afterwards*."
+        },
+        {
+         "text": "Primero abro la puerta y enciendo las velas.",
+         "en": "First I open the door and light the candles."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Luego busco las *llaves* grandes.",
+       "en": "Then I look for the big *keys*."
+      },
+      {
+       "text": "Son muy viejas, como yo.",
+       "en": "They're very old, like me."
+      },
+      {
+       "text": "¿Cuántas puertas tiene la iglesia?",
+       "en": "How many doors does the church have?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Tiene dos puertas.",
+       "en": "It has two doors.",
+       "reply": [
+        {
+         "text": "¡Muy bien! Tiene *dos puertas*.",
+         "en": "Very good! It has *two doors*."
+        },
+        {
+         "text": "La puerta grande se abre solo para la misa del domingo.",
+         "en": "The big door is opened only for Sunday Mass."
+        }
+       ]
+      },
+      {
+       "text": "No sé, ¿tres?",
+       "en": "I don't know, three?",
+       "reply": [
+        {
+         "text": "Casi, pero no. Son *dos*.",
+         "en": "Almost, but no. It's *two*."
+        },
+        {
+         "text": "La grande y una puerta chica al lado.",
+         "en": "The big one and a small door on the side."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Después de abrir, toco las *campanas*.",
+       "en": "After opening, I ring the *bells*."
+      },
+      {
+       "text": "Así la gente del barrio sabe que viene la misa.",
+       "en": "That way the people of the neighborhood know Mass is coming."
+      },
+      {
+       "text": "¿A qué hora es la misa del domingo?",
+       "en": "What time is Sunday Mass?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿A las ocho?",
+       "en": "At eight?",
+       "reply": [
+        {
+         "text": "¡Muy bien! La misa es *a las ocho*.",
+         "en": "Very good! Mass is *at eight*."
+        },
+        {
+         "text": "A las siete y media ya toco las campanas.",
+         "en": "At seven thirty I'm already ringing the bells."
+        }
+       ]
+      },
+      {
+       "text": "A las diez.",
+       "en": "At ten.",
+       "reply": [
+        {
+         "text": "Hay misa *a las diez* también.",
+         "en": "There is Mass *at ten* too."
+        },
+        {
+         "text": "Pero la primera es temprano, a las ocho de la mañana.",
+         "en": "But the first one is early, at eight in the morning."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Ahora llega el *padre* Miguel.",
+       "en": "Now *Father* Miguel arrives."
+      },
+      {
+       "text": "Yo le preparo su ropa para la misa.",
+       "en": "I get his vestments ready for Mass."
+      },
+      {
+       "text": "¿De qué color es la ropa hoy, blanca o verde?",
+       "en": "What color are the vestments today, white or green?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Es blanca.",
+       "en": "It's white.",
+       "reply": [
+        {
+         "text": "¡Sí! Hoy es *blanca*, es día de fiesta.",
+         "en": "Yes! Today it's *white*, it's a feast day."
+        },
+        {
+         "text": "El blanco es para las fiestas y para las bodas.",
+         "en": "White is for feasts and for weddings."
+        }
+       ]
+      },
+      {
+       "text": "Es verde.",
+       "en": "It's green.",
+       "reply": [
+        {
+         "text": "El *verde* es para los domingos normales.",
+         "en": "*Green* is for ordinary Sundays."
+        },
+        {
+         "text": "Hoy es fiesta, por eso es blanca.",
+         "en": "Today is a feast day, that's why it's white."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Cuando empieza la misa, llega el *coro*.",
+       "en": "When Mass begins, the *choir* arrives."
+      },
+      {
+       "text": "Cantan muy bonito, con guitarra y teclado.",
+       "en": "They sing very beautifully, with guitar and keyboard."
+      },
+      {
+       "text": "¿Qué cantan, una canción alegre o una canción triste?",
+       "en": "What do they sing, a happy song or a sad song?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Una canción alegre.",
+       "en": "A happy song.",
+       "reply": [
+        {
+         "text": "Sí, una canción *alegre*, para la fiesta.",
+         "en": "Yes, a *happy* song, for the feast."
+        },
+        {
+         "text": "Los niños cantan con mucha fuerza.",
+         "en": "The children sing with great energy."
+        }
+       ]
+      },
+      {
+       "text": "Una canción triste.",
+       "en": "A sad song.",
+       "reply": [
+        {
+         "text": "No, hoy no. Hoy cantan algo *alegre*.",
+         "en": "No, not today. Today they sing something *happy*."
+        },
+        {
+         "text": "La canción triste es para los funerales.",
+         "en": "The sad song is for funerals."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Después de la misa, la gente se queda en el *atrio*.",
+       "en": "After Mass, people stay in the *churchyard*."
+      },
+      {
+       "text": "Hablan, se saludan y comparten las noticias del barrio.",
+       "en": "They talk, greet each other and share the neighborhood news."
+      },
+      {
+       "text": "¿Quién habla mucho, los señores o las señoras?",
+       "en": "Who talks a lot, the men or the women?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Las señoras hablan mucho.",
+       "en": "The women talk a lot.",
+       "reply": [
+        {
+         "text": "¡Ja, ja! Sí, *las señoras* hablan mucho.",
+         "en": "Ha, ha! Yes, *the women* talk a lot."
+        },
+        {
+         "text": "Y yo también, ¡soy una señora!",
+         "en": "And me too, I'm a woman!"
+        }
+       ]
+      },
+      {
+       "text": "Los señores hablan mucho.",
+       "en": "The men talk a lot.",
+       "reply": [
+        {
+         "text": "¡Ja, ja! Los señores hablan, pero *las señoras* más.",
+         "en": "Ha, ha! The men talk, but *the women* more."
+        },
+        {
+         "text": "Yo las escucho a todas desde la puerta.",
+         "en": "I listen to all of them from the door."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Ya es tarde y tengo que *cerrar* la iglesia.",
+      "en": "It's late now and I have to *close* the church."
+     },
+     {
+      "text": "Apago las velas y guardo las llaves.",
+      "en": "I put out the candles and put away the keys."
+     },
+     {
+      "text": "Regresa el domingo, hay misa *a las ocho*.",
+      "en": "Come back on Sunday, there's Mass *at eight*."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Gracias, doña Concha. Hasta el domingo.",
+      "en": "Thank you, doña Concha. See you Sunday.",
+      "reply": [
+       {
+        "text": "¡Hasta el domingo! *Que Dios la bendiga*.",
+        "en": "See you Sunday! *God bless you*."
+       }
+      ]
+     },
+     {
+      "text": "Adiós, doña Concha. ¡Hasta luego!",
+      "en": "Goodbye, doña Concha. See you later!",
+      "reply": [
+       {
+        "text": "¡Hasta luego! *Aquí la espero*.",
+        "en": "See you later! *I'll be waiting for you here*."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Don Aurelio Becerra, sacristán",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Buenas tardes! Soy don Aurelio, el *sacristán*.",
+       "en": "Good afternoon! I'm don Aurelio, the *sacristan*."
+      },
+      {
+       "text": "Cuido la iglesia y preparo la misa.",
+       "en": "I take care of the church and prepare Mass."
+      },
+      {
+       "text": "¿Qué hora es la misa hoy?",
+       "en": "What time is Mass today?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "No sé. ¿A las seis?",
+       "en": "I don't know. At six?",
+       "reply": [
+        {
+         "text": "Casi. Hoy es a las *siete* de la tarde.",
+         "en": "Almost. Today it's at *seven* in the evening."
+        },
+        {
+         "text": "Yo abro la puerta a las seis.",
+         "en": "I open the door at six."
+        }
+       ]
+      },
+      {
+       "text": "Tal vez a las siete.",
+       "en": "Maybe at seven.",
+       "reply": [
+        {
+         "text": "Sí, muy bien. Es a las *siete* en punto.",
+         "en": "Yes, very good. It's at seven *on the dot*."
+        },
+        {
+         "text": "Siempre empezamos a tiempo.",
+         "en": "We always start on time."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Antes de la misa, preparo el *altar*.",
+       "en": "Before Mass, I prepare the *altar*."
+      },
+      {
+       "text": "Pongo el vino, el pan y el libro.",
+       "en": "I set out the wine, the bread and the book."
+      },
+      {
+       "text": "¿Qué pongo primero en el altar?",
+       "en": "What do I put on the altar first?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "El pan, ¿no?",
+       "en": "The bread, right?",
+       "reply": [
+        {
+         "text": "Casi. Primero va el *mantel* blanco.",
+         "en": "Almost. First goes the white *altar cloth*."
+        },
+        {
+         "text": "Después ya pongo el pan y el vino.",
+         "en": "Then I put out the bread and the wine."
+        }
+       ]
+      },
+      {
+       "text": "Primero el libro.",
+       "en": "The book first.",
+       "reply": [
+        {
+         "text": "No, primero el *mantel* blanco, bien limpio.",
+         "en": "No, first the white *altar cloth*, nice and clean."
+        },
+        {
+         "text": "El libro va después, con las velas.",
+         "en": "The book goes after, with the candles."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Luego toco las *campanas*, tres veces.",
+       "en": "Then I ring the *bells*, three times."
+      },
+      {
+       "text": "La gente del barrio las escucha y viene.",
+       "en": "The people of the neighborhood hear them and come."
+      },
+      {
+       "text": "¿Quién viene primero a misa?",
+       "en": "Who comes to Mass first?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿Las señoras?",
+       "en": "The ladies?",
+       "reply": [
+        {
+         "text": "¡Sí! Doña Lupe llega siempre *temprano*.",
+         "en": "Yes! Doña Lupe always arrives *early*."
+        },
+        {
+         "text": "Se sienta en la primera banca.",
+         "en": "She sits in the first pew."
+        }
+       ]
+      },
+      {
+       "text": "No sé. ¿Los niños?",
+       "en": "I don't know. The children?",
+       "reply": [
+        {
+         "text": "Los niños llegan tarde. Primero viene doña *Lupe*.",
+         "en": "The children arrive late. First comes doña *Lupe*."
+        },
+        {
+         "text": "Ella siempre se sienta adelante.",
+         "en": "She always sits up front."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "En la misa canta el *coro*.",
+       "en": "At Mass the *choir* sings."
+      },
+      {
+       "text": "Son quince personas, casi todos vecinos.",
+       "en": "There are fifteen people, almost all neighbors."
+      },
+      {
+       "text": "¿Qué usa el coro para cantar?",
+       "en": "What does the choir use to sing?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿Una guitarra?",
+       "en": "A guitar?",
+       "reply": [
+        {
+         "text": "¡Sí! Tenemos una *guitarra* y un órgano viejo.",
+         "en": "Yes! We have a *guitar* and an old organ."
+        },
+        {
+         "text": "El órgano suena un poco mal, pero lo queremos.",
+         "en": "The organ sounds a little off, but we love it."
+        }
+       ]
+      },
+      {
+       "text": "Un piano, tal vez.",
+       "en": "A piano, maybe.",
+       "reply": [
+        {
+         "text": "No hay piano, pero hay un *órgano* viejo.",
+         "en": "There's no piano, but there's an old *organ*."
+        },
+        {
+         "text": "También una guitarra, y las voces.",
+         "en": "Also a guitar, and the voices."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Aquí también hay *bautizos* los sábados.",
+       "en": "Here there are also *baptisms* on Saturdays."
+      },
+      {
+       "text": "Las familias traen al bebé vestido de blanco.",
+       "en": "The families bring the baby dressed in white."
+      },
+      {
+       "text": "¿Qué lleva el bebé en el bautizo?",
+       "en": "What does the baby wear at the baptism?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Una ropa blanca.",
+       "en": "White clothes.",
+       "reply": [
+        {
+         "text": "¡Eso es! Un *vestido* blanco, muy bonito.",
+         "en": "That's it! A white *gown*, very pretty."
+        },
+        {
+         "text": "Muchas veces es el mismo de la abuela.",
+         "en": "Often it's the same one the grandmother used."
+        }
+       ]
+      },
+      {
+       "text": "Un traje pequeño.",
+       "en": "A small suit.",
+       "reply": [
+        {
+         "text": "Casi. Es un *vestido* blanco, largo.",
+         "en": "Almost. It's a long, white *gown*."
+        },
+        {
+         "text": "Hasta los niños lo usan, no solo las niñas.",
+         "en": "Even the boys wear it, not just the girls."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "El veintinueve de septiembre es la fiesta de *San Miguel*.",
+       "en": "September twenty-ninth is the feast of *San Miguel*."
+      },
+      {
+       "text": "Hay misa grande y una procesión por las calles.",
+       "en": "There's a big Mass and a procession through the streets."
+      },
+      {
+       "text": "¿Quién lleva la imagen del santo?",
+       "en": "Who carries the image of the saint?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Los hombres, ¿no?",
+       "en": "The men, right?",
+       "reply": [
+        {
+         "text": "Sí, ocho *hombres* del barrio la cargan.",
+         "en": "Yes, eight *men* from the neighborhood carry it."
+        },
+        {
+         "text": "Yo camino adelante con la cruz.",
+         "en": "I walk in front with the cross."
+        }
+       ]
+      },
+      {
+       "text": "No sé. ¿El padre?",
+       "en": "I don't know. The priest?",
+       "reply": [
+        {
+         "text": "El padre camina con ellos, pero la cargan ocho *hombres*.",
+         "en": "The priest walks with them, but eight *men* carry it."
+        },
+        {
+         "text": "Es un honor para las familias.",
+         "en": "It's an honor for the families."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Ya es tarde y voy a cerrar la *sacristía*.",
+      "en": "It's getting late and I'm going to close the *sacristy*."
+     },
+     {
+      "text": "Mañana hay misa a las siete otra vez.",
+      "en": "Tomorrow there's Mass at seven again."
+     },
+     {
+      "text": "Venga el domingo, hay *coro* y campanas.",
+      "en": "Come Sunday, there's *choir* and bells."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sí, el domingo. Gracias.",
+      "en": "Yes, Sunday. Thank you.",
+      "reply": [
+       {
+        "text": "¡Qué bueno! Aquí lo espero, con las *campanas*.",
+        "en": "How nice! I'll be here waiting, with the *bells*."
+       },
+       {
+        "text": "Hasta el domingo, que Dios lo bendiga.",
+        "en": "Until Sunday, God bless you."
+       }
+      ]
+     },
+     {
+      "text": "Gracias, don Aurelio. Hasta luego.",
+      "en": "Thank you, don Aurelio. See you later.",
+      "reply": [
+       {
+        "text": "Con gusto. *Hasta luego*, y vuelva pronto.",
+        "en": "My pleasure. *See you later*, and come back soon."
+       },
+       {
+        "text": "Aquí siempre hay una banca para usted.",
+        "en": "There's always a pew for you here."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Don Genaro Pacheco, sacristán",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "Buenos días, soy Genaro, el *sacristán*.",
+       "en": "Good morning, I'm Genaro, the *sacristan*."
+      },
+      {
+       "text": "Abro la iglesia muy temprano.",
+       "en": "I open the church very early."
+      },
+      {
+       "text": "¿A qué hora abro la puerta?",
+       "en": "What time do I open the door?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "¿A las seis?",
+       "en": "At six?",
+       "reply": [
+        {
+         "text": "¡Casi! Abro a las *cinco y media*.",
+         "en": "Almost! I open at *half past five*."
+        },
+        {
+         "text": "Todavía es de noche, pero ya llegan los vecinos.",
+         "en": "It's still dark, but the neighbours are already arriving."
+        }
+       ]
+      },
+      {
+       "text": "A las cinco y media.",
+       "en": "At half past five.",
+       "reply": [
+        {
+         "text": "¡Muy bien! Ya sabe, a las *cinco y media* en punto.",
+         "en": "Very good! You know it, at *half past five* sharp."
+        },
+        {
+         "text": "Todavía es de noche, pero ya llegan los vecinos.",
+         "en": "It's still dark, but the neighbours are already arriving."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Primero abro la puerta grande.",
+       "en": "First I open the big door."
+      },
+      {
+       "text": "Después prendo las luces y toco la *campana*.",
+       "en": "Then I turn on the lights and ring the *bell*."
+      },
+      {
+       "text": "¿Qué toco para llamar a la gente?",
+       "en": "What do I ring to call the people?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "La campana.",
+       "en": "The bell.",
+       "reply": [
+        {
+         "text": "Sí, la *campana* de Santa Isabel.",
+         "en": "Yes, Santa Isabel's *bell*."
+        },
+        {
+         "text": "Es vieja, pero suena muy bonito.",
+         "en": "It's old, but it sounds very nice."
+        }
+       ]
+      },
+      {
+       "text": "Toca la campana.",
+       "en": "You ring the bell.",
+       "reply": [
+        {
+         "text": "Eso es, yo toco la *campana* con la cuerda.",
+         "en": "That's right, I ring the *bell* with the rope."
+        },
+        {
+         "text": "Es vieja, pero suena muy bonito.",
+         "en": "It's old, but it sounds very nice."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "A las seis hay *misa* de la mañana.",
+       "en": "At six there is morning *Mass*."
+      },
+      {
+       "text": "Viene el padre Ernesto, y también doña Lupe, que siempre llega primero.",
+       "en": "Father Ernesto comes, and also doña Lupe, who always arrives first."
+      },
+      {
+       "text": "¿Quién llega primero a misa?",
+       "en": "Who arrives first at Mass?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Doña Lupe.",
+       "en": "Doña Lupe.",
+       "reply": [
+        {
+         "text": "¡Sí! Doña Lupe llega *primero* todos los días.",
+         "en": "Yes! Doña Lupe arrives *first* every day."
+        },
+        {
+         "text": "Dice que su banca es la mejor.",
+         "en": "She says her pew is the best one."
+        }
+       ]
+      },
+      {
+       "text": "Llega doña Lupe primero.",
+       "en": "Doña Lupe arrives first.",
+       "reply": [
+        {
+         "text": "Exacto, doña Lupe, siempre *primero*.",
+         "en": "Exactly, doña Lupe, always *first*."
+        },
+        {
+         "text": "Dice que su banca es la mejor.",
+         "en": "She says her pew is the best one."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Antes de la misa preparo el *altar*.",
+       "en": "Before Mass I prepare the *altar*."
+      },
+      {
+       "text": "Pongo el vino, el pan y el libro.",
+       "en": "I set out the wine, the bread and the book."
+      },
+      {
+       "text": "¿Qué pongo en el altar?",
+       "en": "What do I put on the altar?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "El vino y el pan.",
+       "en": "The wine and the bread.",
+       "reply": [
+        {
+         "text": "Sí, el *vino* y el pan, siempre limpios y listos.",
+         "en": "Yes, the *wine* and the bread, always clean and ready."
+        },
+        {
+         "text": "El padre Ernesto es muy exigente con eso.",
+         "en": "Father Ernesto is very particular about that."
+        }
+       ]
+      },
+      {
+       "text": "Pone el libro.",
+       "en": "You put the book.",
+       "reply": [
+        {
+         "text": "Sí, también el *libro*, con la lectura del día.",
+         "en": "Yes, also the *book*, with the day's reading."
+        },
+        {
+         "text": "El padre Ernesto es muy exigente con eso.",
+         "en": "Father Ernesto is very particular about that."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "El sábado hay una *boda* aquí.",
+       "en": "On Saturday there is a *wedding* here."
+      },
+      {
+       "text": "Hay flores blancas, música y mucha familia.",
+       "en": "There are white flowers, music and lots of family."
+      },
+      {
+       "text": "¿Qué día es la boda?",
+       "en": "What day is the wedding?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Es el sábado.",
+       "en": "It's Saturday.",
+       "reply": [
+        {
+         "text": "¡Correcto! El *sábado* a las cuatro de la tarde.",
+         "en": "Correct! On *Saturday* at four in the afternoon."
+        },
+        {
+         "text": "Yo limpio toda la iglesia el viernes.",
+         "en": "I clean the whole church on Friday."
+        }
+       ]
+      },
+      {
+       "text": "El sábado, ¿no?",
+       "en": "Saturday, right?",
+       "reply": [
+        {
+         "text": "Sí, el *sábado*. Tiene buen oído.",
+         "en": "Yes, *Saturday*. You have a good ear."
+        },
+        {
+         "text": "Yo limpio toda la iglesia el viernes.",
+         "en": "I clean the whole church on Friday."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "En diciembre es la fiesta de la *Virgen*.",
+       "en": "In December is the feast of the *Virgin*."
+      },
+      {
+       "text": "Hay procesión, cohetes y el coro canta mucho.",
+       "en": "There's a procession, fireworks and the choir sings a lot."
+      },
+      {
+       "text": "¿Quién canta en la fiesta?",
+       "en": "Who sings at the feast?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "El coro.",
+       "en": "The choir.",
+       "reply": [
+        {
+         "text": "Sí, el *coro* de la iglesia, con guitarras.",
+         "en": "Yes, the church *choir*, with guitars."
+        },
+        {
+         "text": "Ensayan los jueves por la noche.",
+         "en": "They rehearse on Thursday nights."
+        }
+       ]
+      },
+      {
+       "text": "Canta el coro.",
+       "en": "The choir sings.",
+       "reply": [
+        {
+         "text": "Muy bien, canta el *coro*, y toda la gente.",
+         "en": "Very good, the *choir* sings, and all the people."
+        },
+        {
+         "text": "Ensayan los jueves por la noche.",
+         "en": "They rehearse on Thursday nights."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Bueno, ya es hora de cerrar la sacristía.",
+      "en": "Well, it's time to close the sacristy."
+     },
+     {
+      "text": "Venga otro día y le cuento de los bautizos.",
+      "en": "Come another day and I'll tell you about the baptisms."
+     },
+     {
+      "text": "¿Viene el jueves al ensayo?",
+      "en": "Will you come to rehearsal on Thursday?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sí, hasta el jueves.",
+      "en": "Yes, see you Thursday.",
+      "reply": [
+       {
+        "text": "¡Qué bueno! Hasta el *jueves*, que Dios lo bendiga.",
+        "en": "How nice! Until *Thursday*, God bless you."
+       }
+      ]
+     },
+     {
+      "text": "Gracias, don Genaro. Adiós.",
+      "en": "Thank you, don Genaro. Goodbye.",
+      "reply": [
+       {
+        "text": "Con gusto. *Vuelva pronto*, aquí siempre hay trabajo.",
+        "en": "My pleasure. *Come back soon*, there's always work here."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "Don Tomás Herrera, restaurador",
+   "turns": [
+    {
+     "say": [
+      {
+       "text": "¡Buenos días! Soy *Don Tomás*.",
+       "en": "Good morning! I am *Don Tomás*."
+      },
+      {
+       "text": "Yo restauro este templo.",
+       "en": "I restore this church."
+      },
+      {
+       "text": "Hoy trabajo en un santo de madera.",
+       "en": "Today I work on a wooden saint."
+      },
+      {
+       "text": "¿*Qué* es esto en mi mano?",
+       "en": "*What* is this in my hand?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Es un pincel.",
+       "en": "It is a brush.",
+       "reply": [
+        {
+         "text": "¡Sí, *un pincel*!",
+         "en": "Yes, *a brush*!"
+        },
+        {
+         "text": "Es muy pequeño y suave.",
+         "en": "It is very small and soft."
+        }
+       ]
+      },
+      {
+       "text": "Creo que es una brocha.",
+       "en": "I think it is a paintbrush.",
+       "reply": [
+        {
+         "text": "Casi: es *un pincel* fino.",
+         "en": "Almost: it is a fine *brush*."
+        },
+        {
+         "text": "Con él pinto detalles pequeños.",
+         "en": "With it I paint small details."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Este santo es *muy viejo*.",
+       "en": "This saint is *very old*."
+      },
+      {
+       "text": "Tiene más de trescientos años.",
+       "en": "It is more than three hundred years old."
+      },
+      {
+       "text": "Tiene un manto rojo y una cara triste.",
+       "en": "It has a red cloak and a sad face."
+      },
+      {
+       "text": "¿De qué *color* es el manto?",
+       "en": "What *color* is the cloak?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "El manto es rojo.",
+       "en": "The cloak is red.",
+       "reply": [
+        {
+         "text": "¡Muy bien, *es rojo*!",
+         "en": "Very good, *it is red*!"
+        },
+        {
+         "text": "Pero antes era de otro color.",
+         "en": "But before it was another color."
+        }
+       ]
+      },
+      {
+       "text": "Rojo, con un poco de dorado.",
+       "en": "Red, with a little gold.",
+       "reply": [
+        {
+         "text": "¡Qué buen ojo! *Rojo y dorado*.",
+         "en": "What a good eye! *Red and gold*."
+        },
+        {
+         "text": "El dorado es de hoja de oro.",
+         "en": "The gold is gold leaf."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Cada mañana *limpio* la madera con cuidado.",
+       "en": "Every morning I *clean* the wood with care."
+      },
+      {
+       "text": "Uso un algodón y agua tibia.",
+       "en": "I use cotton and warm water."
+      },
+      {
+       "text": "Es un trabajo lento.",
+       "en": "It is slow work."
+      },
+      {
+       "text": "¿*Cuándo* limpio el santo: por la mañana o por la noche?",
+       "en": "*When* do I clean the saint: in the morning or at night?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Por la mañana.",
+       "en": "In the morning.",
+       "reply": [
+        {
+         "text": "Sí, *por la mañana*.",
+         "en": "Yes, *in the morning*."
+        },
+        {
+         "text": "Hay más luz y no hay misa.",
+         "en": "There is more light and no Mass."
+        }
+       ]
+      },
+      {
+       "text": "Usted limpia por la mañana.",
+       "en": "You clean in the morning.",
+       "reply": [
+        {
+         "text": "¡Exacto! *Limpio* temprano.",
+         "en": "Exactly! I *clean* early."
+        },
+        {
+         "text": "A las siete ya estoy aquí.",
+         "en": "At seven I am already here."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Después de limpiar, *reparo* la madera.",
+       "en": "After cleaning, I *repair* the wood."
+      },
+      {
+       "text": "Aquí hay una grieta pequeña.",
+       "en": "Here there is a small crack."
+      },
+      {
+       "text": "Uso pegamento y mucha paciencia.",
+       "en": "I use glue and a lot of patience."
+      },
+      {
+       "text": "¿*Dónde* está la grieta?",
+       "en": "*Where* is the crack?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Está en el brazo.",
+       "en": "It is on the arm.",
+       "reply": [
+        {
+         "text": "¡Sí, *en el brazo*!",
+         "en": "Yes, *on the arm*!"
+        },
+        {
+         "text": "Es el brazo derecho del santo.",
+         "en": "It is the saint's right arm."
+        }
+       ]
+      },
+      {
+       "text": "Veo la grieta cerca de la mano.",
+       "en": "I see the crack near the hand.",
+       "reply": [
+        {
+         "text": "Muy bien, *cerca de la mano*.",
+         "en": "Very good, *near the hand*."
+        },
+        {
+         "text": "Es pequeña, pero hay que cuidarla.",
+         "en": "It is small, but it must be looked after."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "Cuando termino la madera, *pinto* el color.",
+       "en": "When I finish the wood, I *paint* the color."
+      },
+      {
+       "text": "Mezclo los colores yo mismo.",
+       "en": "I mix the colors myself."
+      },
+      {
+       "text": "Necesito rojo, blanco y un poco de azul.",
+       "en": "I need red, white and a little blue."
+      },
+      {
+       "text": "¿*Cuántos* colores necesito?",
+       "en": "*How many* colors do I need?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Tres colores.",
+       "en": "Three colors.",
+       "reply": [
+        {
+         "text": "¡Correcto, *tres colores*!",
+         "en": "Correct, *three colors*!"
+        },
+        {
+         "text": "Rojo, blanco y azul.",
+         "en": "Red, white and blue."
+        }
+       ]
+      },
+      {
+       "text": "Necesita tres colores.",
+       "en": "You need three colors.",
+       "reply": [
+        {
+         "text": "¡Perfecto! *Necesito tres*.",
+         "en": "Perfect! *I need three*."
+        },
+        {
+         "text": "Con ellos hago el rojo del manto.",
+         "en": "With them I make the red of the cloak."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "say": [
+      {
+       "text": "El domingo hay misa de *fiesta* aquí.",
+       "en": "On Sunday there is a *feast* Mass here."
+      },
+      {
+       "text": "Los vecinos traen flores al santo.",
+       "en": "The neighbors bring flowers to the saint."
+      },
+      {
+       "text": "Yo termino el trabajo antes de la misa.",
+       "en": "I finish the work before Mass."
+      },
+      {
+       "text": "¿*Quién* viene a la misa?",
+       "en": "*Who* comes to Mass?"
+      }
+     ],
+     "answers": [
+      {
+       "text": "Vienen los vecinos.",
+       "en": "The neighbors come.",
+       "reply": [
+        {
+         "text": "Sí, *los vecinos* y sus familias.",
+         "en": "Yes, *the neighbors* and their families."
+        },
+        {
+         "text": "Viene mucha gente del barrio.",
+         "en": "Many people from the neighborhood come."
+        }
+       ]
+      },
+      {
+       "text": "Viene mucha gente.",
+       "en": "Many people come.",
+       "reply": [
+        {
+         "text": "Así es, *mucha gente*.",
+         "en": "That's right, *many people*."
+        },
+        {
+         "text": "Y también viene el coro.",
+         "en": "And the choir comes too."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "windDown": {
+    "say": [
+     {
+      "text": "Ya es tarde y *termino* por hoy.",
+      "en": "It is late and I *finish* for today."
+     },
+     {
+      "text": "Mañana pinto el manto del santo.",
+      "en": "Tomorrow I paint the saint's cloak."
+     },
+     {
+      "text": "¿Vuelve mañana a ver el *manto*?",
+      "en": "Will you come back tomorrow to see the *cloak*?"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sí, vuelvo mañana.",
+      "en": "Yes, I will come back tomorrow.",
+      "reply": [
+       {
+        "text": "¡Qué bueno! *Hasta mañana*.",
+        "en": "How good! *See you tomorrow*."
+       },
+       {
+        "text": "Aquí lo espero con el pincel.",
+        "en": "I will be here waiting with the brush."
+       }
+      ]
+     },
+     {
+      "text": "Gracias, Don Tomás. Hasta pronto.",
+      "en": "Thank you, Don Tomás. See you soon.",
+      "reply": [
+       {
+        "text": "*Hasta pronto*, que le vaya bien.",
+        "en": "*See you soon*, take care."
+       },
+       {
+        "text": "Aquí tiene su casa.",
+        "en": "Here you have your home."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

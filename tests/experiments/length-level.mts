@@ -67,6 +67,19 @@ versions['L1-L5'] = {
 // L3 undone (Josh, 2026-12-01: "1"): the L1-L5 run's replies turned to bare praise without "then add your own"
 versions['L1-L5 no L3'] = { system: versions['L1-L5'].system.replace('Start from what they just said.', 'Start from what they just said, then add your own.'), schema: oneReply };
 // The long source for the editor (Josh, 2026-12-01: "i thought we were editing level 6")
+// A+B (Josh, 2026-12-01: "only the problematic settings - cafes in italy and churches in both"; "just do A+B"): one
+// line by the place's kind, what life there is (A) and talk like a local, not a guidebook (B, Josh's, flowers and
+// candles named: "i might risk it"). Only churches, and bars in Italy; every other place unchanged
+const PLACE_LINES: Record<string, string> = {
+  church: 'This church is a living parish. Talk to them as you would to someone from the parish. They don\'t need what a guidebook tells visitors, and this church isn\'t what an outsider imagines a church to be, flowers or candles: it\'s the faith and life of the people who come here: Mass, weddings, baptisms, first communions and funerals, the patron saint\'s day, processions, the choir, catechism, the neighbourhood\'s news.',
+  bar: 'This is a neighbourhood bar. Talk to them as you would to a regular from the neighbourhood; they don\'t need the rules a guidebook tells tourists about Italian bars. Its life is its regulars and the rhythm of the day: who comes in when, the pastries from the bakery nearby, the newspaper and the football, the aperitivo, the family that runs it, the street outside.',
+};
+function withPlaceLine(system: string, c: { city: string; placeId?: string }): string {
+  const place = cities.flatMap((x) => x.places).find((p) => p.id === c.placeId) as { kind?: string } | undefined;
+  const kind = /church|chiesa/i.test(place?.kind ?? '') ? 'church' : place?.kind === 'bar' && process.env.COUNTRY !== 'es-mx' ? 'bar' : '';
+  return kind ? `${system}\n\n${PLACE_LINES[kind]}` : system;
+}
+if (process.env.AB_ONLY) { for (const k of Object.keys(versions)) delete versions[k]; versions['A+B'] = { system: base }; }
 if (process.env.ONLY_30C) for (const k of Object.keys(versions)) if (k !== '30c') delete versions[k];
 if (process.env.ONLY_NEW) { delete versions['reply-1']; delete versions['L1-L5']; }
 if (false) versions['line+question'] = { system: versions['level-line'].system, schema: withQuestion };
@@ -79,7 +92,8 @@ const rows: string[] = [];
 const out: Record<string, unknown[]> = {};
 for (const [name, { system, schema }] of Object.entries(versions)) {
   const trees = await Promise.all(cast.map(async (c) => {
-    try { return { c, tree: await writeWholeTree(c, LEVEL, undefined, new Date(), system, false, TREE_TURNS - 1, schema) }; }
+    const sys = name === 'A+B' ? withPlaceLine(system, c) : system;
+    try { return { c, tree: await writeWholeTree(c, LEVEL, undefined, new Date(), sys, false, TREE_TURNS - 1, schema) }; }
     catch (e) { console.log(`${name} ${c.name}: ${(e as Error).message}`); return undefined; }
   }));
   out[name] = trees.filter(Boolean).map((t) => ({ who: `${t!.c.name}, ${t!.c.role}`, turns: t!.tree.turns, windDown: t!.tree.windDown }));
