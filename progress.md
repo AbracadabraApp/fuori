@@ -1,5 +1,14 @@
 # Fuori Development Progress
 
+## 2026-12-02 (laptop), night: Trees 4–7, two outside reviews, Tree 6 on main
+
+- **Read first:** `docs/handoff-2026-12-02.md` (state, the trees, what the runs showed, Josh's decisions, next).
+- **Released (0ffbac0, Josh: "Release"):** B76's fix (each turn's question its own field, Trees 1–3), after a check on Tree 1 (20/20 whole, 0 shared questions). Phone install pending: the phone was unavailable to devicectl.
+- **On main, not released:** Tree 6 (Tree 3 + the wind-down's length, asterisks on own sentences, bridge from either reply) with its picker row. Same 20 characters as Tree 3: asterisks in answers 12 → 0, wind-down in band 27/40 → 39/40, 20/20 whole.
+- **Branch `prompt-trials-20261202`:** Trees 4, 4b, 5, 5b, 7 and their runs. Tree 5 (an outside review's wording) asked about the learner's likes in ~1 turn in 5; versions without the live rules in the opening broke 1–2 visits in 20.
+- **Josh, on how I worked:** I ranked prompts on a culture judge whose differences were noise, after cutting culture lines from Tree 4 myself; counted order-taking on a seller-heavy cast as a fault; chain-fixed my own regressions (asterisks from the B71 rule, a Tree 2 format change after "Stop changes to tree 2"). He doesn't trust my prompt editing; outside review is his route (`docs/tree6-improve-request.md`).
+- **B76 closed** for Trees 1, 3, 6. B70, B71 closed earlier.
+
 ## 2026-12-01 (laptop), evening: App Tree candidate built, beside App Tree
 
 - **Built, on main, not released (ad31072c):** the App Tree candidate (`content/<country>/prompts/app-tree-01b.md`, `docs/app-tree-candidate.md`): 30c with the length by Beginner level (reply included, Josh's table), Josh's question line, a church line for the ten clergy and sacristans (`parish: true`) and a bar line for Italian bars, the reply's `more` told to stay empty. App Tree itself is unchanged (Josh: "App tree is already used"). Engine picker rows (Josh: "How about tree 1-3"): Production, Tree 1 (30a), Tree 2 (App Tree, 30c), Tree 3 (the candidate).
