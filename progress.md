@@ -1,5 +1,14 @@
 # Fuori Development Progress
 
+## 2026-12-01 (laptop), evening: App Tree candidate built, beside App Tree
+
+- **Built, on main, not released (ad31072c):** the App Tree candidate (`content/<country>/prompts/app-tree-01b.md`, `docs/app-tree-candidate.md`): 30c with the length by Beginner level (reply included, Josh's table), Josh's question line, a church line for the ten clergy and sacristans (`parish: true`) and a bar line for Italian bars, the reply's `more` told to stay empty. App Tree itself is unchanged (Josh: "App tree is already used"). Engine picker rows renamed (Josh: "The names are not helpful"): Production, App Tree, App Tree candidate, App Tree original.
+- **B71 fixed in code (dff6e054):** the format refuses blank text and empty turns; a tree that breaks after turn 1 is completed at once (Complete block, app-tree.md 2026-12-01a).
+- **Bugs closing at release, on built-engine counts:** B25, B46, B64, B71, B72, B73 (`docs/bugs.md`). B46, B25, B64 close for the candidate's players; production keeps them until the candidate replaces it for Beginners. Mostly: B67. Partly: B65, B69.
+- **Against production, same 20 characters:** questions about the learner 4/108 vs 70/94; yes/no 2 vs 60; culture taught per visit 12–13 vs 11 (judge); about half the tokens; later turns ~0.5 s vs 2.8 s.
+- **Decided today (Josh):** reading many visits decides most dialogue work, his play is the gold standard for production (CLAUDE.md); quiz questions and "almost" replies are fine; Beginner levels 1–6 (glossary); tree edit (the editing prompt) is the best quality but not usable live; level material indexed in `docs/levels.md`.
+- **Open for Josh:** a phone build with the new picker and his yes to install, then `npm run release`. CLAUDE.md lines that cite him without his words (audit started, not changed).
+
 ## 2026-12-01 (laptop), later: Learn review; the Intermediate+ review card designed
 
 - **Learn reviewed** (area, cards, lesson review): the three parts don't feed each other; two Learn surfaces in each visit (the 1.0 sheet mid-visit, the card at the goodbye); a lesson is "done" on reaching the review; the visit's learning notes go only to the study file.
