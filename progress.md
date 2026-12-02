@@ -1,5 +1,12 @@
 # Fuori Development Progress
 
+## 2026-12-02 (laptop): Tree 11 released and on the phone
+
+- **Read as a player, not by scripts** (Josh: retell/wince is the test): Tree 10 beat Tree 6 (no order-taking at level 1); Tree 11 (the outside reviewer's revision after seeing Tree 10's visits, `docs/tree10-reviewer-questions.md`) beat Tree 10 on retelling, 13 of 20; Tree 12 (+ something happens) even on retelling, more winces, dropped. The learner asking doesn't work by prompt: the format's required question field wins (needs a schema change). All in `docs/prompt-trials.md`; visits in `tests/experiments/results/fair-20261202/`.
+- **Released (745bc04, Josh: "wire up 11 for release and deploy")**, smoke Italy and Mexico OK, no errors in the logs. Tree 11 has its Engine picker row; build installed on Josh's iPhone 16 Pro (his "yes").
+- **Corrected:** the "~40 characters" and "outside review is his route" in the handoff were a session's own, not Josh's; fair-cast draws from shown `cities`.
+- **Open:** a today/weather line in App Tree's header (`withToday`; characters assert weekdays). Tree 11's winces: 2 broken of 20, "ustedes", one teacher move.
+
 ## 2026-12-02 (cloud): Trees 8 and 9 saved from the outside reviews of Tree 6
 
 - The review request (`docs/tree6-improve-request.md`) came back twice; both prompts are saved, neither wired or run
