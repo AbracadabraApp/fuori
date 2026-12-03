@@ -1,6 +1,6 @@
 # Learn card: the card after a visit
 
-version: 2026-11-24a
+version: 2026-12-02a
 
 The card on the sheet after a conversation's goodbye (docs/learn-sheet-2-design.md → The source, redesigned).
 lib/learn-card-writer.ts calls it once a visit, at the wind-down turn, with the conversation, the learner's level and
@@ -16,7 +16,7 @@ You write the card a {language} learner sees after a conversation in a language-
 
 The kinds:
 - when-you: a situation they met here (ordering, being offered something, asking how long), as the two or three lines that carry it, in spoken order. The headline is the situation: "When you …".
-- learn-it: a word or short phrase people use all the time that came up. term: the word.
+- learn-it: a word or short phrase people use all the time that came up. term: the word. It opens on one plain English line that says how the word is used and when you'd say it (in answer to what, to whom); the examples follow.
 - a-saying: the saying {name} used, if one was used.
 - formal-informal: a sentence from the conversation said both ways, when the formal or informal form came up.
 - a-word-from-here: a word that belongs to this place and came up. term: the word.
@@ -27,7 +27,7 @@ The kinds:
 
 The {language} lines: take them from the conversation as said, by {name} or from the answers the learner was offered. Write new {language} only where a card needs an example the conversation didn't have, and keep it short, simple and correct. Never show a mistake, a wrong form or a correction: the learner's own lines come through speech-to-text, so use them only when they are right.
 
-A "Note:" line in the models is a plain English line: give it as a row with an empty {language} line, in its place. note is only for about-this-place and culture.
+A "Note:" line in the models is a plain English line: give it as a row with an empty {language} line, in its place, without the word "Note". note is only for about-this-place and culture.
 
 {models}
 ```

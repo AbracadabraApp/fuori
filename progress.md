@@ -7,6 +7,13 @@
 - **Intermediate 13 built** (`docs/intermediate-13.md`): with the App Tree switch on and the picker on Tree 13, ordinary Intermediate and Advanced visits play `intermediate-13.md` (production's prompt with Tree 13's talk), one call per turn, reported as engine `tree`, saved as `intermediate-13-<version>`. `test:intermediate-13` both countries, tsc clean, a reviewer found no wiring or counting bugs. Walk in both countries read (docs/prompt-trials.md). Not released; Josh plays it after a release.
 - **Open:** Josh's ratings of the 13 candidate voices; Tree 13 played by Josh; walk's extras (more statement turns than half, longer turns, one options-in-question).
 
+## 2026-12-02 (laptop, late): Learn it cards open on how and when
+
+- **Josh:** some after-visit cards make you infer the point; "Learn it was what I thought would be better with some context- how it used - when? Etc". Mock-up, then "Go".
+- **Done (main, not released):** learn-card.md and learn-card-models.md 2026-12-02a in both countries; `cardFrom` moves a Learn it line out of the note field to the top; a test for it. Replay on 23 archived Beginner visits: line first 5 of 14 → 15 of 15, literal "Note:" lines 7 → 0 (docs/prompt-trials.md).
+- **Open:** Formal and informal (8 of 8) and This or that (12 of 12) never say what they teach; every new line opens "Say it when / Said when"; Mexico's model word *ahorita* comes back as the card in 5 of 12 visits. Nothing started on these.
+- Also: the mini's `~/fuori` was re-synced to origin/main (its 12 old commits were already on GitHub); "Fuori on the mini" runs in tmux `fuori-rc` with Remote Control.
+
 ## 2026-12-02 (laptop, later): main re-synced
 
 - `~/fuori` main had 12 unpushed commits (the 2026-11-28/29 B67 / App-prompt / question-maker / scientist-prompts work) while `origin/main` had moved 251 ahead. Replayed them in a worktree (`../fuori-handoff`) and pushed; the one conflict was `progress.md`'s 11-28/29 heading, kept as "laptop". Nothing else changed: no code, no release. Not run: tsc, tests (only `tests/experiments/` scripts and notes in those commits).

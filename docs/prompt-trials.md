@@ -40,6 +40,20 @@ Experiment prompts live inside `tests/experiments/*.mts` and are listed below wh
 
 Measures are only comparable within one block (same judge, replay set and history window). The block says what it was measured on.
 
+### Learn card: Learn it opens on how and when (`learn-card.md` 2026-12-02a, both countries; `scripts/learn-card-replay.mts`)
+Product change on Josh's "Go" (2026-12-02; his concern: a card that "makes you infer the point"). Replay of the writer on the same 23 archived Beginner visits (11 Italy, 12 Mexico), before and after:
+
+| Learn it cards | Before | After |
+|---|---|---|
+| Written | 14 | 15 |
+| Line first | 5 | 15 |
+| Line under the examples | 7 | 0 |
+| No line | 2 | 0 |
+| Line says when you'd say it | about half | 15 |
+| Plain lines starting "Note:" (all kinds) | 7 | 0 |
+
+Seen in the after run and left alone: every line opens "Say it when" or "Said when" (the models' wording); Mexico wrote *ahorita* in 5 of 12 visits, 3 with the model's own example (*Ahorita se lo traigo*), since the model word is one nearly every visit hears. Not released.
+
 ### character.md
 
 Measured on the replay, Italy, 28 conversations, whole-conversation history (from 2026-10-18). Goal of these trials: faster, shorter replies without losing the rest.

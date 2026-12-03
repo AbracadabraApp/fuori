@@ -1,6 +1,6 @@
 # Learn card models
 
-version: 2026-11-24a
+version: 2026-12-02a
 
 The ten cards Josh drew for the sheet after a visit (docs/learn-sheet-2-design.md), as models: the
 standard every card is written to, not a list of the only kinds there are, and not cards in the
@@ -77,11 +77,11 @@ Why it works: the question that offers the choice, then the two answers, built a
 10. learn-it
 Headline: Learn it
 Term: ma dai
-Note: One phrase, several feelings: no way, I've had it, I can't believe it. The tone tells you which.
+Note: Say it back when something surprises you or you've had enough: no way, I've had it, I can't believe it. The tone tells you which.
 Ma dai, davvero? | No way, really?
 Ma dai, basta! | Oh come on, I've had it!
 Ma dai, non ci credo! | I can't believe it!
-Why it works: a word or phrase people use all the time: first why it matters, then one example for each meaning people really use. One word per card.
+Why it works: a word or phrase people use all the time: first how it's used and when you'd say it, then one example for each use. One word per card.
 
 A card of a new kind is welcome when the material calls for one: give it a short kind name and a plain headline, and hold it to the same standard.
 ```

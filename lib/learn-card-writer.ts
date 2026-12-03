@@ -139,10 +139,15 @@ export function placePlainLine(kind: string, rows: { text: string; en: string }[
 /** A written card as a LearnCard, or null when it breaks a rule code can see */
 export function cardFrom(w: WrittenCard, conversationId: string, level: Level | null): LearnCard | null {
   const rows = w.rows.map((r) => ({ text: r.text.trim(), en: r.en.trim() })).filter((r) => r.text || r.en);
+  // A Learn it card's how-and-when line written as the note (the 2026-12-02 replay: 7 of 14) would be drawn under the
+  // examples: it becomes the card's plain line, which placePlainLine puts first
+  const asLine = w.kind === 'learn-it' && w.note.trim() && rows.every((r) => r.text);
+  if (asLine) rows.push({ text: '', en: w.note.trim() });
+  const note = asLine ? '' : w.note.trim();
   const card: LearnCard = {
     id: `visit:${conversationId}:${w.kind}`, kind: w.kind, headline: w.headline.trim(),
     ...(w.term.trim() ? { term: w.term.trim() } : {}), rows: placePlainLine(w.kind, rows),
-    ...(w.note.trim() ? { note: w.note.trim() } : {}), level: LEVEL_LABEL[level ?? 'beginner'], keys: [],
+    ...(note ? { note } : {}), level: LEVEL_LABEL[level ?? 'beginner'], keys: [],
     source: { from: 'visit', ref: `conversation:${conversationId}`, redrafted: true, by: `learn-card@${learnCardVersion()}` },
   };
   return cardProblems(card).length ? null : card;

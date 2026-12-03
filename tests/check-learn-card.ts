@@ -22,7 +22,9 @@ check(cardFrom(w('vocabulary', { rows: [] }), id, 'beginner') === null, 'an empt
 // The plain line in its place: first on Learn it, second on a saying
 const L = (t: string) => ({ text: t, en: t }), Pl = { text: '', en: 'why' };
 check(placePlainLine('learn-it', [L('a'), L('b'), Pl])[0] === Pl, 'a Learn it card opens on its why');
-check(placePlainLine('a-saying', [L('saying'), L('sentence'), Pl])[1] === Pl, 'a saying gives its meaning second');
+const noted = cardFrom(w('learn-it', { headline: 'Learn it', term: 'ahorita', rows: [{ text: 'Ahorita no, gracias.', en: 'Not just now, thanks.' }], note: 'Said to put something off politely.' }), id, 'beginner');
+check(noted?.rows[0].text === '' && noted.rows[0].en === 'Said to put something off politely.' && !noted.note, "a Learn it card's line written as the note opens the card");
+check(placePlainLine('a-saying',[L('saying'), L('sentence'), Pl])[1] === Pl, 'a saying gives its meaning second');
 check(placePlainLine('vocabulary', [L('a'), Pl])[1] === Pl, 'other kinds are left as written');
 
 // The kind: situations first, never a recent kind while another is there, else the first written
