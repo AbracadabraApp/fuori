@@ -32,7 +32,7 @@ import type { Laps } from '@/lib/timing';
 import { languageShare } from '@/lib/dialogue/share';
 import { CLOSE_AT, CLUSTERS } from '@/lib/beginner-2';
 import { learnerStep, countedConversations, countFrom, LEVEL_UP_AFTER } from '@/lib/level-up';
-import { treeTurn, appTreeVersion } from '@/lib/app-tree';
+import { treeTurn, appTreeVersion, upperPromptFile } from '@/lib/app-tree';
 
 export interface TakeTurnParams {
   /** null when there's no database (local runs): no memory, nothing recorded */
@@ -233,6 +233,10 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
   if (setup) p.onAssemble?.(assemble);
   // Set when App Tree plays this turn: the switch reports what really played (Josh, 2026-11-30: "The switch should be accurate or give an error")
   let treePlayed = false;
+  // The picker's Intermediate: an ordinary Intermediate or Advanced visit on a tree prompt that has an intermediate-<name>.md
+  // plays it, the production turn with that file (lib/app-tree.ts upperPromptFile); the switch reports 'tree' as it does for a Beginner's
+  const upperFile = p.engine === 'tree' && shaped && setup === null && !beginner ? upperPromptFile(p.treePrompt) : undefined;
+  if (upperFile) treePlayed = true;
 
   // A lesson (lib/lesson.ts): every part in the Beginner format with its brief, Magda included;
   // the Intermediate lessons in the speaking mode, the character prompt with its brief
@@ -292,6 +296,7 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     addressedAs,
     system: tutorPrompt?.system,
     firstTurn: tutorPrompt?.firstTurn,
+    ...(upperFile ? { promptFile: upperFile } : {}),
     level,
     // Intermediate: this turn's shape, when a signal fired (lib/shapes.ts); nothing otherwise
     // The visit's wind-down and close (lib/dialogue/ending.ts; the same words as Beginner's, Josh 2026-11-17)
@@ -319,6 +324,8 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     ? `magda-${tutorPrompt.version}`
     : welcome
     ? welcomeVersion()
+    : upperFile
+    ? `${upperFile.replace(/\.md$/, '')}-${promptVersion(level, upperFile)}`
     : treePlayed
     ? appTreeVersion(Math.max(0, CLUSTERS.indexOf(cluster)) + 1, p.treePrompt)
     : setup

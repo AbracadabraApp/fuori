@@ -66,6 +66,8 @@ interface BuildTurnPromptParams {
   levelAt?: 'system' | 'last';
   /** A lesson's brief (lib/lesson.ts, the speaking mode), at the end of the system prompt */
   brief?: string;
+  /** A prompt file with character.md's blocks to play instead of it (Intermediate 13: lib/app-tree.ts upperPromptFile) */
+  promptFile?: string;
   /** A note about this turn, in brackets at the end of the newest message, where the model weighs it most
    *  (Beginner 2's setup line on the one-line reply, 2026-11-11; as lib/beginner.ts → turnNote) */
   note?: string;
@@ -87,9 +89,10 @@ export interface Template {
   earlier: string;
 }
 
-export function loadTemplate(): Template {
-  // CHARACTER_PROMPT names a trial file next to character.md (tests only; production doesn't set it)
-  const f = readPromptFile(process.env.CHARACTER_PROMPT || 'character.md');
+export function loadTemplate(file?: string): Template {
+  // `file` is a prompt with character.md's blocks (Intermediate 13, lib/app-tree.ts upperPromptFile); CHARACTER_PROMPT names a
+  // trial file next to character.md (tests only; production doesn't set it)
+  const f = readPromptFile(file || process.env.CHARACTER_PROMPT || 'character.md');
   return {
     version: f.version,
     system: f.block('System prompt'),
@@ -101,8 +104,8 @@ export function loadTemplate(): Template {
 }
 
 /** Version of the character prompt in use (from character.md), with the level block if one is added */
-export function promptVersion(level?: string): string {
-  const v = loadTemplate().version;
+export function promptVersion(level?: string, file?: string): string {
+  const v = loadTemplate(file).version;
   return level ? `${v}+${level}` : v;
 }
 
@@ -138,7 +141,7 @@ export function personLine(addressedAs: Gender | undefined): string {
 
 export function buildTurnPrompt(params: BuildTurnPromptParams): TurnPrompt {
   const { character, transcript, learnerSaid, memory, now = new Date() } = params;
-  const base = loadTemplate();
+  const base = loadTemplate(params.promptFile);
   const t = params.firstTurn ? { ...base, firstTurn: params.firstTurn } : base;
 
   const english =

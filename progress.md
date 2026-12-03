@@ -1,5 +1,12 @@
 # Fuori Development Progress
 
+## 2026-12-03 (laptop): level-up count (B81), voices (B80), Intermediate 13
+
+- **B81, level up didn't count App Tree visits.** Fixed on main (`TREE_VISIT` in lib/level-up.ts, `test:level-count`); open until the panel reads higher after a Tree 13 visit in play. Not released.
+- **B80 again, voices.** Josh rated 22 pool voices by ear on a rating page (artifact 3cGnXCyWKYiddQPdT7qNjz): Alejandro (the buttons) Weak/OK; Beto, Azu, Rayito Weak; Samuel and Jorge rattle. The Mexico answer buttons now read in Tony (`learnerVoice`, committed, not released, not heard on the phone). 13 replacement candidates are up to rate (artifact FtnbxuRqnY5JfJgwsbieWq); nothing added to the pool yet. B79 seen again (Josué turn 4, logged).
+- **Intermediate 13 built** (`docs/intermediate-13.md`): with the App Tree switch on and the picker on Tree 13, ordinary Intermediate and Advanced visits play `intermediate-13.md` (production's prompt with Tree 13's talk), one call per turn, reported as engine `tree`, saved as `intermediate-13-<version>`. `test:intermediate-13` both countries, tsc clean, a reviewer found no wiring or counting bugs. Walk in both countries read (docs/prompt-trials.md). Not released; Josh plays it after a release.
+- **Open:** Josh's ratings of the 13 candidate voices; Tree 13 played by Josh; walk's extras (more statement turns than half, longer turns, one options-in-question).
+
 ## 2026-12-02 (laptop, later): main re-synced
 
 - `~/fuori` main had 12 unpushed commits (the 2026-11-28/29 B67 / App-prompt / question-maker / scientist-prompts work) while `origin/main` had moved 251 ahead. Replayed them in a worktree (`../fuori-handoff`) and pushed; the one conflict was `progress.md`'s 11-28/29 heading, kept as "laptop". Nothing else changed: no code, no release. Not run: tsc, tests (only `tests/experiments/` scripts and notes in those commits).

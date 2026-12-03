@@ -40,6 +40,8 @@ export async function runTurn(params: {
   levelAt?: 'system' | 'last';
   /** A lesson's brief (lib/lesson.ts, the speaking mode), added after the character prompt */
   brief?: string;
+  /** A prompt file with character.md's blocks to play instead of it (Intermediate 13; see buildTurnPrompt) */
+  promptFile?: string;
   /** Records Claude's first token and token counts (the speed work) */
   laps?: Laps;
   /** Called with the reply written so far, on every streamed chunk (/v1/turn's LineWatcher) */

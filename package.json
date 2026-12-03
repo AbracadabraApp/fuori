@@ -24,6 +24,7 @@
     "test:shapes": "tsx tests/check-shapes.ts && COUNTRY=es-mx tsx tests/check-shapes.ts",
     "test:share": "tsx tests/check-share.ts",
     "test:level-up": "tsx tests/check-level-up.ts && COUNTRY=es-mx tsx tests/check-level-up.ts",
+    "test:intermediate-13": "tsx tests/check-intermediate-13.ts && COUNTRY=es-mx tsx tests/check-intermediate-13.ts",
     "test:level-count": "tsx --env-file-if-exists=.env.local tests/check-level-count.ts",
     "test:level-move": "tsx tests/check-level-move.ts && COUNTRY=es-mx tsx tests/check-level-move.ts",
     "test:learn-route": "tsx tests/check-learn-route.ts",

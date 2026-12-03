@@ -286,6 +286,17 @@ export function treePromptFile(name?: string): string | undefined {
   return existsSync(join(process.cwd(), 'content', pack.id, 'prompts', file)) ? file : undefined;
 }
 
+/** The prompt file an ordinary Intermediate or Advanced visit plays when the picker is on a tree prompt: intermediate-<name>.md
+ *  (Josh, 2026-12-03: "an intermediate level that works and sounds like 13"), the production prompt with that tree's way of
+ *  talking, one call per turn, no tree. Undefined when the picked prompt has none, so those visits still stop with the
+ *  App Tree error rather than playing production unannounced */
+export function upperPromptFile(treeFile?: string): string | undefined {
+  const name = /^app-tree-([a-z0-9-]+)\.md$/.exec(treeFile ?? '')?.[1];
+  if (!name) return undefined;
+  const file = `intermediate-${name}.md`;
+  return existsSync(join(process.cwd(), 'content', pack.id, 'prompts', file)) ? file : undefined;
+}
+
 /** Prompts played with the header's traits: 30a was (30b dropped them, B72), so the picker plays it as it was */
 const WITH_TRAITS = new Set(['app-tree-30a.md']);
 export const playsTraits = (file: string) => WITH_TRAITS.has(file);
