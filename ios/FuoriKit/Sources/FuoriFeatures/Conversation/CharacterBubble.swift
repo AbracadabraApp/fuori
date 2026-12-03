@@ -26,6 +26,8 @@ struct CharacterBubble: Equatable {
         /// The learner's reply has gone and the character's next line hasn't started: the bubble goes with the
         /// answers to say back (B12; Josh, 2026-11-14: "they should both go afteer reply")
         var replied = false
+        /// The glosses of `line` (Intermediate 13)
+        var glosses: [APIClient.Gloss] = []
     }
 
     /// The words in the bubble; nil: no bubble
@@ -34,6 +36,8 @@ struct CharacterBubble: Equatable {
     var shown: Int?
     /// The English under the words (before the level's English setting is applied)
     var english: String?
+    /// Glosses of the words, drawn after them as they're spoken: only on a whole line (Intermediate 13)
+    var glosses: [APIClient.Gloss] = []
 
     /// Where the question starts in the line
     static func questionStart(_ t: Turn) -> Int? {
@@ -62,6 +66,6 @@ struct CharacterBubble: Equatable {
             return CharacterBubble(line: question.text, shown: t.shown.map { s in start.map { max(0, s - $0) } ?? s }, english: english)
         }
         if frameTurn(t) { return CharacterBubble(line: nil, shown: nil, english: nil) }
-        return CharacterBubble(line: t.line, shown: t.shown, english: t.english)
+        return CharacterBubble(line: t.line, shown: t.shown, english: t.english, glosses: t.glosses)
     }
 }

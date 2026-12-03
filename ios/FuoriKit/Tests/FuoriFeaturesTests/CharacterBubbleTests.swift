@@ -77,6 +77,23 @@ import FuoriNetworking
         #expect(bubble.shown == 12)
     }
 
+    // MARK: Glosses (Intermediate 13)
+
+    @Test func intermediateKeepsItsGlossesAndTheyGoWithTheBubbleWhenTheReplyIsSent() {
+        let line = "La funicolare parte: sale da Porta Maggiore."
+        var t = turn(line: line, english: "…", shown: nil, speaking: false, beginner: false)
+        t.glosses = [.init(text: "sale", en: "goes up")]
+        #expect(CharacterBubble.of(t).glosses == [.init(text: "sale", en: "goes up")])
+        t.replied = true
+        #expect(CharacterBubble.of(t).glosses.isEmpty)
+    }
+
+    @Test func aBeginnersQuestionBubbleCarriesNoGlosses() {
+        var t = turn(line: tunnels, english: "…", parts: parts(twoAnswers), question: .init(text: "¿Le gustan los túneles?", en: "Do you like the tunnels?"), shown: nil, speaking: false)
+        t.glosses = [.init(text: "túneles", en: "tunnels")]
+        #expect(CharacterBubble.of(t).glosses.isEmpty)
+    }
+
     // MARK: The learner's reply sent (B12)
 
     /// Josh, 2026-11-14: "when the reply is given, the reply bubbles disaappear. The revious character bubble hanges

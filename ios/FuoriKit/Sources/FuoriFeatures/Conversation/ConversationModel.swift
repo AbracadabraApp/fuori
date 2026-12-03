@@ -53,6 +53,8 @@ public final class ConversationModel {
     /// The character's current line and its English
     public private(set) var line: String?
     public private(set) var english: String?
+    /// The glosses of `line` (Intermediate 13): drawn after their words as the voice reaches them
+    public private(set) var glosses: [APIClient.Gloss] = []
     /// Beginner level dialogue: her turn in parts (APIClient.TurnPart), or nil
     public private(set) var parts: [APIClient.TurnPart]?
     /// A one-line Beginner 2 reply: the question that ends it, with its English, the only thing printed of the turn
@@ -277,7 +279,7 @@ public final class ConversationModel {
     private var bubbleTurn: CharacterBubble.Turn {
         CharacterBubble.Turn(line: line, english: english, parts: parts, question: question,
                              shown: shown, speaking: phase == .speaking, awaitingQuestion: awaitingQuestion,
-                             beginner: beginner, replied: replied)
+                             beginner: beginner, replied: replied, glosses: glosses)
     }
 
     /// The learner's reply has gone (silence, a tap, a tapped answer) and the character's next line hasn't started:
@@ -290,6 +292,7 @@ public final class ConversationModel {
     public var chatLine: String? { CharacterBubble.of(bubbleTurn).line }
     public var chatShown: Int? { CharacterBubble.of(bubbleTurn).shown }
     public var chatEnglish: String? { CharacterBubble.of(bubbleTurn).english }
+    public var chatGlosses: [APIClient.Gloss] { CharacterBubble.of(bubbleTurn).glosses }
 
     /// Beginner dialogue: the answers to say back, on the learner's turn
     public var answersToSay: [APIClient.TurnPart] {
@@ -382,6 +385,7 @@ public final class ConversationModel {
             interrupted = false
             line = reply.line
             english = reply.en
+            glosses = reply.glosses ?? []
             parts = reply.parts
             question = reply.question
             awaitingQuestion = false
@@ -402,6 +406,7 @@ public final class ConversationModel {
         }
         line = reply.line
         english = reply.en
+        glosses = reply.glosses ?? []
         parts = reply.parts
         question = reply.question
         awaitingQuestion = false
@@ -488,6 +493,7 @@ public final class ConversationModel {
                 // The Beginner's one-line reply: nothing printed until the question comes with the reply
                 self.awaitingQuestion = self.beginner && headParts == nil
                 self.english = nil
+                self.glosses = []
                 self.shown = 0
                 self.replies = nil
                 self.chosen = nil
@@ -526,6 +532,7 @@ public final class ConversationModel {
         // The whole line now; what's been said of it stays shown
         line = reply.line
         english = reply.en
+        glosses = reply.glosses ?? []
         parts = reply.parts
         question = reply.question
         awaitingQuestion = false

@@ -161,7 +161,7 @@ struct PersonView: View {
                 BeginnerBubbles(parts: model.shownParts, speechLanguage: model.speechLanguage)
                 if let note { Subtitles(line: nil, shown: nil, english: nil, note: note) }
             } else {
-                Subtitles(line: showLine ? model.chatLine : nil, shown: model.chatShown, english: showEnglish ? model.chatEnglish : nil, note: note, hint: model.openerHint, speechLanguage: model.speechLanguage)
+                Subtitles(line: showLine ? model.chatLine : nil, shown: model.chatShown, english: showEnglish ? model.chatEnglish : nil, glosses: showLine ? model.chatGlosses : [], note: note, hint: model.openerHint, speechLanguage: model.speechLanguage)
             }
             // At the station: your ticket, just above the talking controls (as on the web)
             if let trip = model.trip, let content = appModel.content {

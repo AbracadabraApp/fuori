@@ -1,5 +1,7 @@
 import SwiftUI
+import FuoriCore
 import FuoriDesign
+import FuoriNetworking
 
 /// What the character just said, in her bubble on the left just above the
 /// controls (SpeechBubble: the same at every level; docs/dialogue-model.md →
@@ -11,6 +13,8 @@ struct Subtitles: View {
     /// Typewriter: characters of `line` spoken so far; nil when it's all out
     let shown: Int?
     let english: String?
+    /// Intermediate 13: short English glosses, drawn after their words as the voice reaches them (docs/ideas.md → Glossing new words in her bubble)
+    var glosses: [APIClient.Gloss] = []
     let note: String?
     /// The Beginner hint under the character's first line ("Answer in Italian or English")
     var hint: String? = nil
@@ -90,12 +94,34 @@ struct Subtitles: View {
         return s
     }
 
+    /// The line with its glosses in, each after its word in a smaller, coloured run. What isn't spoken yet is laid out but
+    /// invisible (the card takes its full size at once); a gloss shows once its word has been spoken, so the meaning
+    /// arrives with the sound (Josh, 2026-12-03: "A"). VoiceOver's label stays the spoken line (`text`), without the glosses.
     private func typed(_ line: String) -> AttributedString {
-        var text = tagged(line)
-        guard let shown, shown < line.count else { return text }
-        let start = text.index(text.startIndex, offsetByCharacters: shown)
-        text[start...].foregroundColor = .clear
-        return text
+        let chars = Array(line)
+        let spoken = shown ?? chars.count
+        var out = AttributedString()
+        func append(_ from: Int, _ to: Int) {
+            guard from < to else { return }
+            let heard = max(from, min(to, spoken))
+            if heard > from { out += tagged(String(chars[from..<heard])) }
+            if heard < to {
+                var rest = tagged(String(chars[heard..<to]))
+                rest.foregroundColor = .clear
+                out += rest
+            }
+        }
+        var cursor = 0
+        for ins in GlossRuns.insertions(in: line, glosses: glosses.map { ($0.text, $0.en) }) {
+            append(cursor, ins.after)
+            cursor = ins.after
+            var gloss = AttributedString(" " + ins.en)
+            gloss.font = .system(size: lineSize * 0.8, weight: .semibold)
+            gloss.foregroundColor = spoken >= ins.after ? Tokens.Colors.gloss : .clear
+            out += gloss
+        }
+        append(cursor, chars.count)
+        return out
     }
 }
 

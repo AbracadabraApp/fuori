@@ -162,7 +162,7 @@ Sorted by subject 2026-11-12 (the entries unedited; a line in italics says where
   | Beginner, a turn ending on a question | Only the question in the language, from when the voice reaches it; its English under it at steps 1–3 (the ladder) | Two answers with their English |
   | Beginner, questions to ask, or the goodbye | Nothing | The two questions, or two goodbyes, with their English |
   | Beginner steps 4–6 (the parts reply), the old Beginner, the welcome, Magda's Beginner lessons | One bubble of the phrases in the language as they're said, the question in bold; no English | The answers, with their English |
-  | Intermediate | The whole line | Nothing, unless the reply panel's two answers (a new learner's first turns) |
+  | Intermediate | The whole line; on Intermediate 13 (App Tree switch) each new word has a short English gloss after it, typed with the word (2026-12-03; the voice says only the language) | Nothing, unless the reply panel's two answers (a new learner's first turns) |
   | Advanced | No line (the level's own setting, 2026-10-23) | Nothing |
   | A note (an error, "Didn't catch that.") | A small grey card above the controls | — |
 

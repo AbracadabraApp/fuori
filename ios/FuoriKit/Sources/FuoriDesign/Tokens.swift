@@ -78,6 +78,7 @@ public enum Tokens {
         public static let reviewBlue = Color(red: 0.1843, green: 0.3529, blue: 0.5412) // #2f5a8a
         public static let reviewQuestion = Color(red: 0.3647, green: 0.3922, blue: 0.4392) // #5d6470
         public static let reviewLabel = Color(red: 0.2902, green: 0.3725, blue: 0.4784) // #4a5f7a
+        public static let gloss = Color(red: 0.0588, green: 0.3412, blue: 0.4000) // #0f5766
     }
 
     public enum FontFamily {

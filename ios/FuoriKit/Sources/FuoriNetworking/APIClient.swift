@@ -153,6 +153,16 @@ public actor APIClient {
         /// What played the turn, when the hidden App Tree switch asked for it: "tree" or "production".
         /// Nil when the switch is off, and from a server that doesn't know the switch
         public var engine: String? = nil
+        /// Intermediate 13 (server 2026-12-03c): words of the line the learner couldn't get from English or from earlier in the
+        /// visit, each with a short English; the bubble draws each after its word as the word is spoken. Nil otherwise, and from older servers
+        public var glosses: [Gloss]? = nil
+    }
+
+    /// A word or phrase of the line as written in it, with its English (docs/ideas.md → Glossing new words in her bubble)
+    public struct Gloss: Codable, Sendable, Equatable, Hashable {
+        public let text: String
+        public let en: String
+        public init(text: String, en: String) { self.text = text; self.en = en }
     }
 
     /// The App Tree switch is accurate or it's an error (Josh, 2026-11-30): with the switch on, an ordinary visit's
