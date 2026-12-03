@@ -9,6 +9,10 @@
  * no card"), for the welcome, a lesson or Magda, or a visit that ends before the wind-down. Beginners only since
  * 2026-12-01: Intermediate and Advanced get the review card (lib/learn-review.ts).
  *
+ * Since 2026-12-03 the card opens on a line the learner said (writeSaid, learn-said.md; docs/learn-sheet-2-design.md →
+ * The line you said): a second call at the same moment, beside the card writer's. The card is shown without it when
+ * that call fails or its item breaks a rule, and an app that doesn't know the field draws the card as before.
+ *
  * The result is kept in memory by conversation id until the app asks for it (GET /v1/learn/card) at the goodbye; a
  * card not ready then isn't shown. What was shown is logged in learn_cards_shown, and every outcome in a learn-card
  * log line, so a visit with no card can be explained.
@@ -25,10 +29,10 @@ import { ENDING_AT } from '@/lib/dialogue/ending';
 import { countFrom, countedConversations, learnerStep, offerDue } from '@/lib/level-up';
 import type { Level } from '@/lib/onboarding';
 import type { CharacterSheet, Turn } from '@/lib/types';
-import { cardProblems, type CardLevel, type LearnCard } from '@/lib/learn-card';
+import { cardProblems, saidProblems, type CardLevel, type LearnCard, type LearnCardSaid } from '@/lib/learn-card';
 
 /** The kinds the writer may write, in the order code prefers them (docs/learn-sheet-2-design.md → The source, redesigned) */
-export const KIND_ORDER = ['when-you', 'learn-it', 'a-saying', 'formal-informal', 'this-or-that', 'a-word-from-here', 'about-this-place', 'culture', 'vocabulary'] as const;
+export const KIND_ORDER = ['when-you', 'learn-it', 'a-saying', 'a-word-from-here', 'about-this-place', 'culture', 'vocabulary'] as const;
 export type CardKind = (typeof KIND_ORDER)[number];
 /** A kind shown in this many of the learner's last cards isn't picked again while another is there */
 export const NOT_AGAIN_FOR = 2;
@@ -39,7 +43,7 @@ export const SAME_CARD_FOR = 20;
 const LEVEL_LABEL: Record<Level, CardLevel> = { beginner: 'A1', intermediate: 'B1', advanced: 'B2' };
 
 /** What the app is sent: the card without its source or keys */
-export type ShownCard = Pick<LearnCard, 'id' | 'kind' | 'headline' | 'term' | 'rows' | 'note'>;
+export type ShownCard = Pick<LearnCard, 'id' | 'kind' | 'headline' | 'term' | 'rows' | 'note' | 'said'>;
 type Outcome = { card: LearnCard; how: 'make' } | null;
 
 let tableReady: Promise<void> | undefined;
@@ -121,6 +125,37 @@ export async function writeCards(p: { character: CharacterSheet; cityName: strin
   } as Parameters<typeof anthropic.messages.create>[0]);
   logUsage('learn-card', response as Parameters<typeof logUsage>[1]);
   return (JSON.parse(replyText(response as Parameters<typeof replyText>[0])) as Out).cards;
+}
+
+const saidSchema = {
+  type: 'object', additionalProperties: false, required: ['need', 'line', 'phrase', 'en', 'use'],
+  properties: { need: str, line: { type: 'integer' }, phrase: str, en: str, use: str },
+};
+export type WrittenSaid = { need: string; line: number; phrase: string; en: string; use: string };
+
+/** The line the learner said (learn-said.md): one of their lines, the need it met and the words that do it */
+export async function writeSaid(p: { character: CharacterSheet; cityName: string; transcript: Turn[] }): Promise<WrittenSaid | null> {
+  if (!p.transcript.some((t) => t.who === 'learner' && t.transcript.trim())) return null;
+  const f = readPromptFile('learn-said.md');
+  let n = 0;
+  const lines = p.transcript.map((t) => `${t.who === 'learner' ? `L${++n}` : p.character.name}: ${t.transcript.trim()}`).join('\n');
+  const response = await anthropic.messages.create({
+    model: CLAUDE_MODEL,
+    max_tokens: 600,
+    ...noThinkingFor(CLAUDE_MODEL),
+    system: fill(f.block('System prompt'), { language: language.name, name: p.character.name, role: p.character.role, city: p.cityName }),
+    messages: [{ role: 'user', content: lines }],
+    output_config: { format: { type: 'json_schema', schema: saidSchema } },
+  } as Parameters<typeof anthropic.messages.create>[0]);
+  logUsage('learn-said', response as Parameters<typeof logUsage>[1]);
+  return JSON.parse(replyText(response as Parameters<typeof replyText>[0])) as WrittenSaid;
+}
+
+/** A written line as the card's top, or null when it breaks a rule code can see */
+export function saidFrom(w: WrittenSaid | null, name: string): LearnCardSaid | null {
+  if (!w) return null;
+  const said = { need: w.need.trim(), rule: w.use.trim(), text: w.phrase.trim(), en: w.en.trim() };
+  return saidProblems(said).length ? null : { talk: `Your talk with ${name}`, ...said };
 }
 
 /**
@@ -220,11 +255,19 @@ export function startLearnCard(p: {
       return null;
     }
     const cityName = cities.find((c) => c.id === p.cityId)?.name ?? p.cityId;
+    // The line the learner said, beside the card: its failure is reported and the card is shown without it
+    const saying = writeSaid({ character: p.character, cityName, transcript: p.transcript }).catch((err) => {
+      p.onError(err);
+      return null;
+    });
     const written = await writeCards({ character: p.character, cityName, level, transcript: p.transcript });
     const cards = written.map((w) => cardFrom(w, p.conversationId, level)).filter((c): c is LearnCard => c !== null);
     const recent = await recentCards(p.learnerId, p.conversationId);
-    const card = pickKind(cards, recent.kinds, recent.seen);
-    logOutcome(p.conversationId, card ? 'card' : 'none', { written: written.map((w) => w.kind), refused: written.length - cards.length, recent: recent.kinds, picked: card?.kind ?? null, about: card ? aboutOf(card) : null });
+    const picked = pickKind(cards, recent.kinds, recent.seen);
+    const wroteSaid = await saying;
+    const said = picked ? saidFrom(wroteSaid, p.character.name) : null;
+    const card = picked && said ? { ...picked, said } : picked;
+    logOutcome(p.conversationId, card ? 'card' : 'none', { said: said ? said.need : wroteSaid ? 'refused' : null, written: written.map((w) => w.kind), refused: written.length - cards.length, recent: recent.kinds, picked: card?.kind ?? null, about: card ? aboutOf(card) : null });
     return card ? { card, how: 'make' } : null;
   })().catch((err) => {
     p.onError(err);
@@ -246,8 +289,8 @@ export async function readyCard(conversationId: string, learnerId: string): Prom
      ON CONFLICT (conversation_id) DO NOTHING`,
     [conversationId, learnerId, outcome.card.id, outcome.card.kind, JSON.stringify(outcome.card), outcome.how]
   );
-  const { id, kind, headline, term, rows, note } = outcome.card;
-  return { id, kind, headline, ...(term ? { term } : {}), rows, ...(note ? { note } : {}) };
+  const { id, kind, headline, term, rows, note, said } = outcome.card;
+  return { id, kind, headline, ...(term ? { term } : {}), rows, ...(note ? { note } : {}), ...(said ? { said } : {}) };
 }
 
 /** The learner closed the sheet */

@@ -433,10 +433,23 @@ public actor APIClient {
         }
         public let worked: [Worked]?
         public let work: [Work]?
+        /// Beginners: one line the learner said, drawn over the card's block (the server's learn-said.md): the
+        /// sheet's headline, the need the line met, one sentence on the words that do it, the line and its English
+        public struct Said: Codable, Sendable, Equatable {
+            public let talk: String
+            public let need: String
+            public let rule: String
+            public let text: String
+            public let en: String
+            public init(talk: String, need: String, rule: String, text: String, en: String) {
+                self.talk = talk; self.need = need; self.rule = rule; self.text = text; self.en = en
+            }
+        }
+        public let said: Said?
         public var isReview: Bool { kind == "review" }
-        public init(id: String, kind: String, headline: String, term: String? = nil, rows: [Row], note: String? = nil, worked: [Worked]? = nil, work: [Work]? = nil) {
+        public init(id: String, kind: String, headline: String, term: String? = nil, rows: [Row], note: String? = nil, worked: [Worked]? = nil, work: [Work]? = nil, said: Said? = nil) {
             self.id = id; self.kind = kind; self.headline = headline; self.term = term; self.rows = rows; self.note = note
-            self.worked = worked; self.work = work
+            self.worked = worked; self.work = work; self.said = said
         }
     }
 

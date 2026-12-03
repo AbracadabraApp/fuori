@@ -1,6 +1,7 @@
 /**
  * GET /v1/learn/card?conversation=<id>[&review=1]
- *   → 200 { id, kind, headline, term?, rows: [{ text, en }], note? }                  the learn card (Beginners)
+ *   → 200 { id, kind, headline, term?, rows: [{ text, en }], note?, said?: { talk, need, rule, text, en } }
+ *                                                                                      the learn card (Beginners); said is the line the learner said, drawn over it
  *   → 200 { id, kind: "review", headline, rows: [], worked: [{ text, quote? }], work: [{ problem, example }] }
  *                                                                                      the review card (Intermediate, Advanced)
  *   | 204 (no card, or not ready)

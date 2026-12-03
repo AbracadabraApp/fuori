@@ -7,7 +7,7 @@
 import { readFileSync } from 'node:fs';
 import { pack, allCities as cities } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
-import { aboutOf, cardFrom, NOT_AGAIN_FOR, pickKind, startAt, writeCards } from '@/lib/learn-card-writer';
+import { aboutOf, cardFrom, NOT_AGAIN_FOR, pickKind, saidFrom, startAt, writeCards, writeSaid } from '@/lib/learn-card-writer';
 import type { LearnCard } from '@/lib/learn-card';
 import type { Turn } from '@/lib/types';
 
@@ -45,7 +45,8 @@ for (const c of visits) {
   const transcript: Turn[] = cut.map((t) => ({ who: t.who, transcript: t.text, ...(t.idiom ? { idiom: t.idiom } : {}) }));
   const character = characterForVisit(c.city_id!, c.place_id!)!;
   const cityName = cities.find((x) => x.id === c.city_id)?.name ?? c.city_id!;
-  const written = await writeCards({ character, cityName, level: 'beginner', transcript });
+  const [written, wroteSaid] = await Promise.all([writeCards({ character, cityName, level: 'beginner', transcript }), writeSaid({ character, cityName, transcript })]);
+  const said = saidFrom(wroteSaid, character.name);
   const cards = written.map((w) => cardFrom(w, c.id, 'beginner')).filter((x): x is LearnCard => x !== null);
   const recent = recentByLearner.get(c.learner_id) ?? [];
   const seen = seenByLearner.get(c.learner_id) ?? [];
@@ -57,6 +58,8 @@ for (const c of visits) {
   tally[picked?.kind ?? 'none'] = (tally[picked?.kind ?? 'none'] ?? 0) + 1;
   out.push(`\n## ${character.name}, ${character.role} (${c.city_id}/${c.place_id}) · ${c.id.slice(0, 8)}`);
   out.push(`written: ${written.map((w) => w.kind).join(', ') || 'none'}${written.length > cards.length ? ` (${written.length - cards.length} refused by the rules)` : ''} · recent: ${recent.join(', ') || 'none'} · **picked: ${picked?.kind ?? 'none'}**`);
+  // The line the learner said, the card's top (learn-said.md)
+  out.push(said ? `said: ${said.need.toUpperCase()} · ${said.rule} · ✓ ${said.text} · ${said.en}` : `said: ${wroteSaid ? `refused (${JSON.stringify(wroteSaid)})` : 'none'}`);
   for (const k of cards) {
     out.push(`\n${k === picked ? '**▶ ' : ''}${k.headline}${k.term ? `: ${k.term}` : ''}${k === picked ? '**' : ''}`, ...k.rows.map((r) => (r.text ? `> ${r.text} | ${r.en}` : `> _${r.en}_`)), ...(k.note ? [`> _${k.note}_`] : []));
   }

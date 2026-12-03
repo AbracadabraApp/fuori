@@ -1,0 +1,9 @@
+# learn-said.md changelog
+
+Newest first. One entry per version: what changed, why, what prompted it. The prompt is `../learn-said.md`.
+
+### 2026-12-03a: first version
+- **What:** from a Beginner visit, one line the learner said: the need it met as a title (two to four words), the line in correct form with its English, and one sentence of at most ten words that turns the title into which words you do it with ("You ask where a place or thing is with Dove si trova"). Drawn at the top of the card after the visit, over the Learn card's block.
+- **Why:** Josh, 2026-12-03, of the Intermediate review card: "may be a better card than the one we have for beginners"; the Beginner's question after a visit, in his words: "i just had that conversation reading lines - did I learn anything?" No To work on at Beginner ("the whole \"To worrk on\""), one item ("for beginners I'd just do 1 item for steps 1-3 at least"), the need as the header, the English under the line in italics, the explanation above the line ("that explanation may be better before the example sentence").
+- **How the sentence got here:** four wordings on the 23 archived Beginner visits (11 Italy, 12 Mexico), read by Josh. How to reuse the line, free: median 18 words ("long ass"). The same in eight words: taught the visit's topic ("Swap in any dish or custom to ask why"; Josh: "Perche is how you ask why - its not for talking about food exclusively"). The key word and its meaning: repeated the English above it. The title as a sentence (this one; Josh: "The title is your item to generalize from, not the sentence"): median 11 words, none of 23 about the visit's topic. Cards: https://claude.ai/artifact/R5nDSSFpiBCHVgDKByKsTj (Josh: "i think we build it").
+- **Not done:** four of the 23 sentences open "Say it with…"; the line picked is a question on most cards (asking what a word means on 5 of 23).

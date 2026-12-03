@@ -35,6 +35,19 @@ export interface LearnCardSource {
   by: string;
 }
 
+/** The top of the Beginner card (lib/learn-card-writer.ts → writeSaid): one line the learner said */
+export interface LearnCardSaid {
+  /** The sheet's headline, English: "Your talk with Carmela" */
+  talk: string;
+  /** What the line is for, English, as a title: "Asking where something is" */
+  need: string;
+  /** The title as one sentence naming the words that do it, English */
+  rule: string;
+  /** The line, in the learned language, in correct form */
+  text: string;
+  en: string;
+}
+
 export interface LearnCard {
   /** Stable: the same source gives the same id on every run */
   id: string;
@@ -47,6 +60,8 @@ export interface LearnCard {
   rows: LearnCardRow[];
   /** One plain English line or two: a fact, a saying's meaning */
   note?: string;
+  /** Beginners: the line the learner said, drawn over the card's block; a card without one is drawn as before */
+  said?: LearnCardSaid;
   level: CardLevel;
   /** What it's about: "lesson:a1-03-2", "unit:a1-03", "city:palermo", "place:palermo/ballaro", "idiom:<text>" */
   keys: string[];
@@ -68,6 +83,21 @@ export const MAX_NOTE = 360;
 export const MAX_NOTE_WORDS = 40;
 export const MAX_LINE_WORDS = 12;
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+/** The line the learner said: a title of a few words, one sentence, a line and its English that fit the card */
+export const MAX_NEED_WORDS = 6;
+export const MAX_RULE_WORDS = 20;
+export const MAX_SAID_WORDS = 16;
+
+/** What's wrong with a line-you-said item by the rules code can see, or [] */
+export function saidProblems(said: Omit<LearnCardSaid, 'talk'>): string[] {
+  const problems: string[] = [];
+  for (const k of ['need', 'rule', 'text', 'en'] as const) if (!said[k].trim()) problems.push(`no ${k}`);
+  if (words(said.need) > MAX_NEED_WORDS) problems.push(`need is ${words(said.need)} words`);
+  if (words(said.rule) > MAX_RULE_WORDS) problems.push(`rule is ${words(said.rule)} words`);
+  if (words(said.text) > MAX_SAID_WORDS) problems.push(`line is ${words(said.text)} words`);
+  if (words(said.en) > MAX_SAID_WORDS) problems.push(`English is ${words(said.en)} words`);
+  return problems;
+}
 
 /**
  * What's wrong with a card by the rules code can see (the design's Rules), or [] when nothing is.

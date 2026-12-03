@@ -2,7 +2,7 @@
 // only when it keeps the rules, the kind is picked by code (not a recent kind, situations first), the writer starts the
 // turn before each level's wind-down and not before, and the prompt and models it reads are there and filled.
 import { pack, language } from '@/content';
-import { cardFrom, KIND_ORDER, pickKind, placePlainLine, startAt, startLearnCard, type WrittenCard } from '@/lib/learn-card-writer';
+import { cardFrom, KIND_ORDER, pickKind, placePlainLine, saidFrom, startAt, startLearnCard, type WrittenCard } from '@/lib/learn-card-writer';
 import { ENDING_AT } from '@/lib/dialogue/ending';
 import { fill, readPromptFile } from '@/lib/prompts/template';
 
@@ -42,6 +42,17 @@ check(startAt('intermediate') === ENDING_AT.intermediate.windDown - 1 && startAt
 const turns = (npc: number) => Array.from({ length: npc }, (_, i) => [{ who: 'npc' as const, transcript: `n${i}` }, { who: 'learner' as const, transcript: `l${i}` }]).flat().slice(0, -1);
 // `before` is the character's lines before this reply; a transcript ending on the reply has before + 1
 check(!startLearnCard({ conversationId: '00000000-0000-0000-0000-000000000001', learnerId: 'x', character: {} as never, cityId: 'x', placeId: 'y', transcript: turns(startAt('beginner')), onError: () => {} }), 'nothing starts before the earliest moment');
+
+// The line the learner said: the card's top when it keeps the rules, nothing when it doesn't (the card is then drawn as before)
+const ws = { need: 'Asking why', line: 2, phrase: 'Perché?', en: 'Why?', use: 'You ask why with perché.' };
+const top = saidFrom(ws, 'Carmela');
+check(top?.talk === 'Your talk with Carmela' && top.need === 'Asking why' && top.rule === 'You ask why with perché.' && top.text === 'Perché?' && top.en === 'Why?', 'a written line becomes the top of the card');
+check(saidFrom({ ...ws, use: ' ' }, 'C') === null && saidFrom({ ...ws, phrase: '' }, 'C') === null, 'a line with a part missing is refused');
+check(saidFrom({ ...ws, use: Array(30).fill('word').join(' ') }, 'C') === null && saidFrom({ ...ws, need: 'a b c d e f g h' }, 'C') === null, 'a long sentence or title is refused');
+check(saidFrom(null, 'C') === null, 'no line written, no top');
+check(!(KIND_ORDER as readonly string[]).includes('formal-informal') && !(KIND_ORDER as readonly string[]).includes('this-or-that'), 'Formal and informal and This or that are retired');
+const sf = readPromptFile('learn-said.md');
+check(!/\{[a-z]+\}/.test(fill(sf.block('System prompt'), { language: language.name, name: 'N', role: 'r', city: 'c' })), 'the line prompt fills');
 
 // The prompt and models are there, and fill
 const f = readPromptFile('learn-card.md');

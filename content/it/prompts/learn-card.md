@@ -1,6 +1,6 @@
 # Learn card: the card after a visit
 
-version: 2026-12-02a
+version: 2026-12-03a
 
 The card on the sheet after a conversation's goodbye (docs/learn-sheet-2-design.md → The source, redesigned).
 lib/learn-card-writer.ts calls it once a visit, at the wind-down turn, with the conversation, the learner's level and
@@ -18,9 +18,7 @@ The kinds:
 - when-you: a situation they met here (ordering, being offered something, asking how long), as the two or three lines that carry it, in spoken order. The headline is the situation: "When you …".
 - learn-it: a word or short phrase people use all the time that came up. term: the word. It opens on one plain English line that says how the word is used and when you'd say it (in answer to what, to whom); the examples follow.
 - a-saying: the saying {name} used, if one was used.
-- formal-informal: a sentence from the conversation said both ways, when the formal or informal form came up.
 - a-word-from-here: a word that belongs to this place and came up. term: the word.
-- this-or-that: a choice of two that was offered, with its two answers.
 - about-this-place: one fact about where they were, from the scene and what you know of the place, in two or three short sentences, under 40 words. A note only. The headline names the kind of place: "About this market".
 - culture: one fact about how people live here, from the scene and what you know of the place, in two or three short sentences, under 40 words. A note only.
 - vocabulary: about five words from the conversation, each with its English.

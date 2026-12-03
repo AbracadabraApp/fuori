@@ -2,6 +2,11 @@
 
 Newest first. One entry per version: what changed, why, what prompted it. The prompt is `../learn-card.md`; its models are `../learn-card-models.md`.
 
+### 2026-12-03a: Formal and informal and This or that retired
+- **Changed:** the writer no longer writes formal-informal or this-or-that, and their models are gone (learn-card-models.md 2026-12-03a); KIND_ORDER in lib/learn-card-writer.ts drops them.
+- **Why:** the Beginner card now opens on a line the learner said, with its need and one sentence on the words that do it (learn-said.md), and this card's block sits under it. Josh, 2026-12-03: "we may be able to make it better by retiring some green card types"; "this or that, and formal andd informal - i agree could retire - When You and Learn it are complimentary I think"; the kinds left are for "variety and fallbacks". Of the 23 archived Beginner visits, 4 had one of the two picked; each had another kind written (a When you, all four).
+- **Not done:** the block isn't matched to the line above it; the picker is as it was.
+
 ### 2026-12-02a: Learn it opens on how the word is used and when
 - **Changed:** the learn-it kind asks for a first plain English line saying how the word is used and when you'd say it (in answer to what, to whom), then the examples. The models' Learn it (learn-card-models.md 2026-12-02a) shows it: its note says when the word is said, and its "Why it works" reads "first how it's used and when you'd say it" where it read "first why it matters". A plain line is asked for without the word "Note". In code (lib/learn-card-writer.ts), a Learn it card whose line arrives in the note field becomes its first line; the app draws a note under the rows.
 - **Why:** Josh, 2026-12-02: "Learn it was what I thought would be better with some context- how it used - when? Etc"; his concern with a card: "makes you infer the point". A replay of the writer on 23 archived Beginner visits (11 Italy, 12 Mexico) gave 14 Learn it cards: the line first on 5, under the examples on 7, missing on 2; about half said only the meaning and "people use it all the time", the old model's wording; 7 plain lines across kinds began with the word "Note:". Mock-up of four of them both ways: https://claude.ai/artifact/F6w8gMvuYZGs9QCk19mWsw (Josh: "Go").

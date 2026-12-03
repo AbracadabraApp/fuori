@@ -1,12 +1,12 @@
 # Learn card models
 
-version: 2026-12-02a
+version: 2026-12-03a
 
 The ten cards Josh drew for the sheet after a visit (docs/learn-sheet-2-design.md), as models: the
 standard every card is written to, not a list of the only kinds there are, and not cards in the
 bank (Josh, 2026-11-23: "the 10 examples do not need to be complete example even for the 10 cards -
 the writer could redraft them - but the 10 are models"). Read by scripts/learn-cards.mts, and later
-by the visit writer. Filled out on 2026-11-23 after Josh: "the bottom row of 10 is sparse" (docs/learn-sheet-2-design.md, rule 8). The small word became Learn it, why first ("use \"Learn it:\" as the header followed by the word"). One Vocabulary card in place of things and actions (Josh, 2026-11-23: "we can skip the adornment - for vocabulary - lose things/verbs/actions -- just translate Vocabulary"). Mexico's file holds the same ten in Spanish.
+by the visit writer. Filled out on 2026-11-23 after Josh: "the bottom row of 10 is sparse" (docs/learn-sheet-2-design.md, rule 8). The small word became Learn it, why first ("use \"Learn it:\" as the header followed by the word"). One Vocabulary card in place of things and actions (Josh, 2026-11-23: "we can skip the adornment - for vocabulary - lose things/verbs/actions -- just translate Vocabulary"). Mexico's file holds the same ten in Spanish. Formal and informal and This or that left the models on 2026-12-03 (Josh: "this or that, and formal andd informal - i agree could retire").
 
 ## Models
 
@@ -27,12 +27,6 @@ Mi chiamo Joshua. | My name is Joshua.
 Come si chiama? | What's your name?
 Piacere. | Nice to meet you.
 Why it works: a situation the learner meets, as the two or three lines that carry it, in spoken order.
-
-2. formal-informal
-Headline: Formal and informal
-Come si chiama? | What's your name? · formal
-Come ti chiami? | What's your name? · informal
-Why it works: the same sentence twice, one above the other, each marked.
 
 3. about-this-place
 Headline: About this garden
@@ -66,13 +60,6 @@ Term: amuninni
 Note: Let's go, in Sicilian. You hear it all over Palermo, even from people speaking {language}.
 Amuninni, è tardi! | Let's go, it's late!
 Why it works: the word in the headline; what it means, the language it comes from when that isn't {language}, and where you hear it; then the word in use.
-
-9. this-or-that
-Headline: This or that
-Al banco o al tavolo? | At the counter or at a table?
-Al banco, grazie. | At the counter, thanks.
-Al tavolo, per favore. | At a table, please.
-Why it works: the question that offers the choice, then the two answers, built alike so they read as a pair. A choice of two that isn't formal and informal.
 
 10. learn-it
 Headline: Learn it

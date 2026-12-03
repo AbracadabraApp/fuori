@@ -208,6 +208,22 @@ One little word that does a lot of work. The headline names it: "A small word: a
 
 ![A small word](../design/learn-sheet-2/cards/10-a-small-word.jpg)
 
+## The line you said (Beginners, built 2026-12-03)
+
+Josh, of the Intermediate review card: "may be a better card than the one we have for beginners"; the Beginner's question after a visit: "i just had that conversation reading lines - did I learn anything?" Built on his "i think we build it", from the mock-up https://claude.ai/artifact/R5nDSSFpiBCHVgDKByKsTj.
+
+What the learner sees: the review card's notebook paper, headed "Your talk with <name>". Then one item, from a line they said (a line read off an answer button counts):
+
+1. the need the line met, as a small blue label ("ASKING WHERE SOMETHING IS");
+2. one sentence that turns that title into the words that do it ("You ask where a place or thing is with Dove si trova"). It generalises from the title, not from the sentence (Josh: "The title is your item to generalize from, not the sentence"), and sits above the line ("that explanation may be better before the example sentence");
+3. a check, the line in bold, its English under it in italics.
+
+Under it, the Learn card as before, its headline as a green label over the sage block. The card is picked as before, not matched to the line: the green cards are for "variety and fallbacks" (Josh). No To work on and no corrections at Beginner. One item ("for beginners I'd just do 1 item for steps 1-3 at least"); steps 4–6 get one too until Josh says otherwise.
+
+Formal and informal and This or that are retired (Josh: "this or that, and formal andd informal - i agree could retire - When You and Learn it are complimentary I think. The top part is always a line - differennt than learn it - and When you ccan reinforce the above").
+
+How: `writeSaid` in lib/learn-card-writer.ts, prompt learn-said.md, a second call beside the card writer's; the item goes to the app as the card's `said`. When it fails or breaks a rule the card is drawn as it was, and so it is on an app build from before this. `scripts/learn-card-replay.mts` prints the item with each visit's cards.
+
 ## Not decided in the design
 
 - **A footer.** Two candidates so far, neither on the sheet: Try it (something to say to the next person you meet) and Open the lesson. Open the lesson waits for an overhaul of the lessons (Josh, 2026-11-23: "the lesson link is part of why i added the footnote. I think lessons needs an overhaul before we link to them"); each card's source footnote names its lesson, ready for it (Josh, then: "i don't think the lessons change - I think the presenttion of the lesson material doees"; so lesson-cut cards stay valid and lessons stay a first-pass source).
