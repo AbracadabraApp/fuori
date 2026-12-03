@@ -26,7 +26,9 @@ async function learner(name: string, role: string, transcript: Turn[]): Promise<
   return ask(`You are playing a learner of ${language.name} at an intermediate level: you follow most of it and answer in plain ${language.name}, one or two short sentences, sometimes with a small mistake. You are talking with ${name}, a ${role}. In about one turn in three, ask them one short question of your own about what they said. Never say you are an AI or a learner. Reply with only your line.\n\n${said}\n\nYour line:`, { max: 1500 });
 }
 
-async function visit(at: { city: string; place: string }, arm: 'production' | 'intermediate-13') {
+// ARMS="production,intermediate-13-half.md,intermediate-13.md": production's prompt, or prompt files to play
+const ARMS = (process.env.ARMS ?? 'production,intermediate-13').split(',').map((a) => (a === 'intermediate-13' ? file : a)) as string[];
+async function visit(at: { city: string; place: string }, arm: string) {
   const character = characterForVisit(at.city, at.place)!;
   const transcript: Turn[] = [];
   let learnerSaid = '';
@@ -34,7 +36,7 @@ async function visit(at: { city: string; place: string }, arm: 'production' | 'i
   for (let t = 0; t < nTurns; t++) {
     const shapes = pickShapes({ learnerSaid });
     const endNote = t === 8 ? windDownNote() : t === 9 ? closeNote() : undefined;
-    const r = await runTurn({ character, transcript, learnerSaid, learnerLevel: 'intermediate', note: noteOf(shapes.length ? shapes : null, endNote), withDone: true, ...(arm === 'intermediate-13' ? { promptFile: file } : {}) });
+    const r = await runTurn({ character, transcript, learnerSaid, learnerLevel: 'intermediate', note: noteOf(shapes.length ? shapes : null, endNote), withDone: true, ...(arm !== 'production' ? { promptFile: arm } : {}) });
     const line = assemblePieces(r.line).replace(/\s+/g, ' ').trim();
     lines.push(line);
     transcript.push({ who: 'npc', transcript: line } as Turn);
@@ -45,19 +47,19 @@ async function visit(at: { city: string; place: string }, arm: 'production' | 'i
   return { character, lines, transcript };
 }
 
-const jobs = picks.flatMap((at) => (['production', 'intermediate-13'] as const).map((arm) => async () => ({ at, arm, ...(await visit(at, arm)) })));
+const jobs = picks.flatMap((at) => ARMS.map((arm) => async () => ({ at, arm, ...(await visit(at, arm)) })));
 const results = await pool(jobs, 4);
 const endsQ = (l: string) => /[?¿]\s*["”»]?\s*$/.test(l);
 const guess = (l: string) => /\b(adivin|indovin|guess)/i.test(l);
 let md = `# Intermediate 13 walk (${language.name}, ${picks.length} places, up to ${nTurns} turns)\n\n`;
-for (const arm of ['production', 'intermediate-13'] as const) {
+for (const arm of ARMS) {
   const rs = results.filter((r) => r.arm === arm), ls = rs.flatMap((r) => r.lines);
   const q = ls.filter(endsQ).length;
   const lens = ls.map((l) => l.split(/\s+/).length);
   console.log(`${arm.padEnd(16)} turns ${ls.length} | end on a question ${q} (${Math.round(100 * q / ls.length)}%) | mean words ${Math.round(lens.reduce((a, b) => a + b, 0) / ls.length)} | "guess" words ${ls.filter(guess).length}`);
 }
 for (const at of picks) {
-  for (const arm of ['production', 'intermediate-13'] as const) {
+  for (const arm of ARMS) {
     const r = results.find((x) => x.at === at && x.arm === arm)!;
     md += `## ${r.character.name}, ${r.character.role} · ${arm}\n\n`;
     r.transcript.forEach((t, i) => { md += `${t.who === 'npc' ? '**' + r.character.name.split(' ')[0] + '**' : '*you*'}: ${t.transcript}\n\n`; });
