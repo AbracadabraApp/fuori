@@ -67,8 +67,10 @@ function ageGroup(age?: number): AgeGroup {
  *  buttons sound like they are spoken into a tin can"; "can you swap to a known character voice"; "1"): Rayito
  *  (y49lIAGrsmQl8dzq2W93), which no character used, measured thin and bright; now Alejandro, a character voice that
  *  measures like the others. The five characters who have it read their own answer bubbles until the app tells the
- *  server who is being visited */
-export const learnerVoice = 'SR7nDRaowD2i3v2ycaDS'; // Alejandro - casual, conversational (-21.1)
+ *  server who is being visited. B80 again (Josh, 2026-12-02, rated 22 voices by ear on the voice rating page): Alejandro
+ *  rated Weak (voice) and only OK (audio); of the voices he rated Strong and Clean, Tony is used by the fewest characters
+ *  (5, with Alejandro's 5 the least of the pool), so Tony reads the answers now */
+export const learnerVoice = 'lRf3yb6jZby4fn3q3Q7M'; // Tony - confident (-17.4)
 
 export const voices = {
   elevenlabs: {
