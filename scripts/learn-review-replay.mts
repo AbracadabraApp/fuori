@@ -1,7 +1,7 @@
 // The review card (lib/learn-review.ts) on real Intermediate and Advanced visits, as the game would write it at the
 // goodbye: the summary from the visit's first REVIEW_LINES learner lines, then the corrections the tap would ask for. Writes JSON for a look,
 // nothing to the database.
-//   npx tsx --env-file=.env.local scripts/learn-review-replay.mts --archive=<file.json> [--ids=9bb475b3,a36c2a36] [--out=file.json] [visits, default 6]
+//   npx tsx --env-file=.env.local scripts/learn-review-replay.mts --archive=<file.json> [--ids=9bb475b3,a36c2a36] [--out=file.json] [--level=beginner] [visits, default 6]
 //   (COUNTRY=es-mx for Mexico; the archive is scripts/archive-conversations.mjs's, in ~/fuori-archive)
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pack, allCities as cities } from '@/content';
@@ -16,6 +16,8 @@ const archive = arg('archive');
 if (!archive) throw new Error('pass --archive=<file.json> (scripts/archive-conversations.mjs)');
 const all = JSON.parse(readFileSync(archive, 'utf8')) as Conv[];
 const ids = arg('ids')?.split(',');
+// --level=beginner tries the card on Beginner visits (pass their --ids): the level the writer is told
+const level = (arg('level') ?? 'intermediate') as 'beginner' | 'intermediate' | 'advanced';
 // Intermediate and Advanced visits carry the character prompt's version alone (Beginner's are "beginner-…")
 const notBeginner = /^\d{4}-\d{2}-\d{2}[a-z]?$/;
 const visits = all
@@ -33,7 +35,7 @@ for (const c of visits) {
   const transcript: Turn[] = cut.map((t) => ({ who: t.who, transcript: t.text }));
   // The person the visit was with, even if the place has someone else now
   const character = cities.flatMap((x) => x.characters ?? []).find((x) => x.id === c.character_id) as CharacterSheet | undefined ?? characterForVisit(c.city_id!, c.place_id!)!;
-  const scene = { character, cityName: cities.find((x) => x.id === c.city_id)?.name ?? c.city_id!, level: 'intermediate' as const, transcript };
+  const scene = { character, cityName: cities.find((x) => x.id === c.city_id)?.name ?? c.city_id!, level, transcript };
   let t0 = Date.now();
   const summary = await writeSummary(scene);
   const summaryMs = Date.now() - t0;
