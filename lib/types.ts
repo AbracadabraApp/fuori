@@ -204,6 +204,8 @@ export interface Turn {
   hard?: boolean;
   /** A character's turn that used an idiom from the store (D13): the next turn says what it means */
   idiom?: string;
+  /** A character's turn: the words it glossed (Intermediate 13), so a later turn doesn't gloss them again */
+  glosses?: { text: string; en: string }[];
 }
 
 export interface SceneRun {

@@ -67,3 +67,27 @@ export const turnOutputWithAnswersJsonSchema = {
   properties: { ...turnOutputJsonSchema.properties, answers: answersField, done: doneField, hard: hardField },
   required: ['line', 'en', 'answers', 'done', 'hard'],
 };
+
+/** The words and phrases a printed line brings that the learner couldn't get from English or from earlier in the visit,
+ *  each as written in the line with a short English that follows its form (docs/ideas.md → Glossing new words in her bubble;
+ *  Josh, 2026-12-03: inline, meaning only). Empty is fine. Used for Intermediate 13's reply, behind the App Tree switch. */
+export const glossesField = {
+  type: 'array',
+  description: 'Words or phrases in the line they could not understand from English or from earlier in the conversation, as written in the line, with a short English',
+  items: {
+    additionalProperties: false,
+    type: 'object',
+    properties: {
+      text: { type: 'string', description: 'The word or phrase exactly as written in the line' },
+      en: { type: 'string', description: 'Its English, in the same person and tense as it is used in the line' },
+    },
+    required: ['text', 'en'],
+  },
+};
+
+/** An ordinary conversation's reply with glosses (Intermediate 13): the line, its English, its glosses, and the usual done and hard */
+export const turnOutputWithGlossesJsonSchema = {
+  ...turnOutputJsonSchema,
+  properties: { ...turnOutputJsonSchema.properties, glosses: glossesField, done: doneField, hard: hardField },
+  required: ['line', 'en', 'glosses', 'done', 'hard'],
+};

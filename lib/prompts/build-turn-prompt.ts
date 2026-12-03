@@ -209,7 +209,7 @@ export function recentMessages(t: Template, transcript: Turn[], learnerSaid: str
     { role: 'user', content: t.firstTurn.trim() },
     ...transcript.map((turn): PromptMessage =>
       turn.who === 'npc'
-        ? { role: 'assistant', content: JSON.stringify({ line: turn.transcript, en: turn.translation ?? '' }) }
+        ? { role: 'assistant', content: JSON.stringify({ line: turn.transcript, en: turn.translation ?? '', ...(turn.glosses ? { glosses: turn.glosses } : {}) }) }
         : { role: 'user', content: turn.transcript }
     ),
     { role: 'user', content: learnerSaid },
