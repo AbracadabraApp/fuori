@@ -3,10 +3,11 @@
 ## 2026-12-03 (laptop): the Beginner card opens on a line you said
 
 - **Josh:** the Intermediate review card "may be a better card than the one we have for beginners". Mock-ups and four wordings on 23 archived visits (artifact R5nDSSFpiBCHVgDKByKsTj), then "i think we build it".
-- **Built (main, not released, not on the phone):** the card after a Beginner visit is the review card's paper, "Your talk with <name>": the need a line of theirs met as a blue label, one sentence on the words that do it, the line with a check and its English in italics, then the Learn card's block under its headline as a green label (docs/learn-sheet-2-design.md → The line you said). Server: `writeSaid`, learn-said.md in both countries, the card's `said`. App: LearnCardSheet draws it when `said` is there. Formal and informal and This or that retired (learn-card.md 2026-12-03a).
+- **Built:** the card after a Beginner visit is the review card's paper, "Your talk with <name>": the need a line of theirs met as a blue label, one sentence on the words that do it, the line with a check and its English in italics, then the Learn card's block under its headline as a green label (docs/learn-sheet-2-design.md → The line you said). Server: `writeSaid`, learn-said.md in both countries, the card's `said`. App: LearnCardSheet draws it when `said` is there. Formal and informal and This or that retired (learn-card.md 2026-12-03a).
 - **Checked:** `test:learn-card` both countries, `test:prompt`, `test:claude-usage-log`, `make build`; the built writer replayed on 12 archived visits, an item on 12 of 12. Not seen on a screen: the look was approved as the mock-up, the Swift only builds.
 - **My choices, Josh's to change:** one item at every Beginner step (he decided steps 1–3); the card is drawn as before when the item fails.
-- **Open:** needs a release and a new build on the phone, on Josh's word. In the replay: "No, non grazie." kept as the correct line (1 of 12); *me gusta* the item on 3 of 6 Mexico visits.
+- **Released and installed (Josh: "Release and install"):** de83b9a live on both, smoke Italy and Mexico OK, logs clean; Debug build on his iPhone 16 Pro by devicectl. The smoke doesn't reach the card, so the new card hasn't been seen live yet: Josh's next Beginner visit is the first.
+- **Open:** In the replay: "No, non grazie." kept as the correct line (1 of 12); *me gusta* the item on 3 of 6 Mexico visits.
 
 ## 2026-12-03 (laptop): level-up count (B81), voices (B80), Intermediate 13
 
