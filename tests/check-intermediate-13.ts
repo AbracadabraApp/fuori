@@ -28,7 +28,7 @@ check(/^\d{4}-\d{2}-\d{2}[a-z]?$/.test(f.version), 'the file has a version');
 // Its talk is Tree 13's and carries nothing of the Beginner levels, the answers or the tree
 const sys = loadTemplate('intermediate-13.md').system;
 check(/never a test: don't ask anything with a right answer they would have to guess/.test(sys), 'the talk has no guess-a-fact questions');
-check(/In about half the turns you ask nothing/.test(sys), 'about half the turns end on a statement');
+check(/Most turns end on one open question/.test(sys) && /Now and then you ask nothing/.test(sys), 'most turns end on one open question, now and then a statement');
 check(/Ask one question at most, and end your turn on it/.test(sys), "production's one-question rule is kept");
 check(/Never ask about the learner's own life/.test(sys), 'nothing about the learner\'s own life');
 check(!/Beginners climb|level 1|trunk|fork|\{after\}|\{first\}|their turn to ask|two answers/i.test(sys), 'none of the Beginner or tree wording is in it');
