@@ -197,7 +197,7 @@ export const oaxaca: CityPantry = {
       name: 'Doña Chela Martínez',
       gender: 'f',
       age: 63,
-      voice: 'D3ws14YxTqcjPaXEOehR', // Azu
+      voice: '22dcXdsgE2CBQsk9cnTY', // Ximena
       role: 'vendedora del mercado',
       placeId: 'puesto-chapulines-mercado-benito-juarez',
       personality: ['teasing', 'sharp with prices', 'motherly'],
@@ -258,7 +258,7 @@ export const oaxaca: CityPantry = {
       name: 'Luis Aquino',
       gender: 'm',
       age: 34,
-      voice: 'T0etfMyJ0xd14aP2WsOi', // Beto Viral
+      voice: 'MWqKtvxRYrsfKFZfU1He', // Lalo
       role: 'guía del jardín',
       placeId: 'jardin-etnobotanico-oaxaca',
       personality: ['enthusiastic', 'loves explaining plants'],
@@ -282,7 +282,7 @@ export const oaxaca: CityPantry = {
       name: 'Ricardo Morales',
       gender: 'm',
       age: 45,
-      voice: 'nmvA11Y688M5reLqDsVm', // Samuel Rosales
+      voice: '2Vpgw9VLLMQfZcOYVGxD', // Carlos Mestre
       role: 'taquillero',
       placeId: 'terminal-ado-oaxaca',
       personality: ['efficient', 'friendly', 'knows all the routes'],

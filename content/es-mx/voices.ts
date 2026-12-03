@@ -11,6 +11,12 @@
  * so Camila (-27) and Eduardo (-27) went. The library has only one older
  * Mexican woman (Azu); Gabiyoya, calm, joins her. Characters: women 11 young,
  * 16 middle-aged, 9 older; men 7, 19, 13.
+ *
+ * 2026-12-03 (B80): Josh rated the pool by ear, then 13 candidates on the same two lines through the app's model
+ * and settings. Alejandro, Beto Viral, Azu (Weak) and Samuel Rosales (rattles) went; the seven he rated Strong and
+ * Clean came in: Diego and Lalo (young men), Carlos Mestre, Chris and Nacho (middle-aged men), Ximena and Paloma
+ * (older women). The 26 characters on the four removed voices were reassigned (scripts/assign-voices.mts). The
+ * numbers in brackets are preview loudness (LUFS); the new seven weren't measured that way.
  */
 import type { Gender } from '@/lib/types';
 
@@ -29,22 +35,25 @@ const byAge: Record<Gender, Record<AgeGroup, string[]>> = {
       '1VQaMRazTeAqnqdb5C33', // Monica Mendez - conversational (-20.4)
     ],
     old: [
-      'D3ws14YxTqcjPaXEOehR', // Azu - mature, calm (-25.5)
+      '22dcXdsgE2CBQsk9cnTY', // Ximena - resonant, spirited
+      'j3pzCmrdzkT5DUtyT61a', // Paloma - resonant, earthy
       'iBGVhgcEZS6A5gTOjqSJ', // Gabiyoya - calm, conversational (-20.3)
     ],
   },
   m: {
     young: [
       'lLu7VwiNjffLb7HZ3LFW', // Silverio - gentle (-19.2)
-      'SR7nDRaowD2i3v2ycaDS', // Alejandro - casual, conversational (-21.1)
-      'T0etfMyJ0xd14aP2WsOi', // Beto Viral - casual, conversational (-22.2)
+      '4rOzDieCbHQQyo9tzqZv', // Diego - warm, conversational
+      'MWqKtvxRYrsfKFZfU1He', // Lalo - friendly, conversational
     ],
     middle: [
       'gbTn1bmCvNgk0QEAVyfM', // Enrique M. Nieto - warm, clear, gentle (-15.5)
       'ojGau167OE7nUATM1xDa', // Marto - warm, natural; replaced Hugo M (2026-11-04, too quiet) (-21.8)
       'JgmJ33RuT4tPQOENamHR', // Julián A - calm, conversational (-18.1)
       'lRf3yb6jZby4fn3q3Q7M', // Tony - confident (-17.4)
-      'nmvA11Y688M5reLqDsVm', // Samuel Rosales - casual, conversational (-15.4)
+      '2Vpgw9VLLMQfZcOYVGxD', // Carlos Mestre - middle-aged
+      'ayN2ap4mwqC0aY14NsUt', // Chris - approachable, conversational
+      'yfzNQS2e99Cx6312hlQF', // Nacho - clear, engaging
     ],
     old: [
       'Rt1JHkPO27QCUX6Nd5bV', // Jorge - raspy, conversational (-24.7)

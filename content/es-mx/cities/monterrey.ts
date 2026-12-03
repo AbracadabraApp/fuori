@@ -130,7 +130,7 @@ export const monterrey: CityPantry = {
       name: 'Fabián Elizondo',
       gender: 'm',
       age: 29,
-      voice: 'SR7nDRaowD2i3v2ycaDS', // Alejandro
+      voice: 'MWqKtvxRYrsfKFZfU1He', // Lalo
       role: 'lanchero',
       placeId: 'paseo-santa-lucia',
       personality: ['easygoing', 'jokey', 'knows the city’s dates by heart'],
@@ -178,7 +178,7 @@ export const monterrey: CityPantry = {
       name: 'Doña Hortensia Guajardo',
       gender: 'f',
       age: 67,
-      voice: 'D3ws14YxTqcjPaXEOehR', // Azu
+      voice: 'j3pzCmrdzkT5DUtyT61a', // Paloma
       role: 'voluntaria de la basílica',
       placeId: 'basilica-del-roble',
       personality: ['gentle', 'devout', 'firm about how things are done'],

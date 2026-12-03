@@ -222,7 +222,7 @@ export const puebla: CityPantry = {
       name: 'Chuy Haddad',
       gender: 'm',
       age: 38,
-      voice: 'nmvA11Y688M5reLqDsVm', // Samuel Rosales
+      voice: 'yfzNQS2e99Cx6312hlQF', // Nacho
       role: 'taquero',
       placeId: 'tacos-arabes-el-puente',
       personality: ['fast', 'joking', 'tireless on busy nights'],
@@ -270,7 +270,7 @@ export const puebla: CityPantry = {
       name: 'Doña Beatriz Ávila',
       gender: 'f',
       age: 79,
-      voice: 'D3ws14YxTqcjPaXEOehR', // Azu
+      voice: '22dcXdsgE2CBQsk9cnTY', // Ximena
       role: 'abuela del barrio',
       placeId: 'jardin-del-carmen',
       personality: ['affectionate', 'loves teaching kids Spanish', 'always knitting'],
@@ -318,7 +318,7 @@ export const puebla: CityPantry = {
       name: "Hugo Sosa",
       gender: 'm',
       age: 31,
-      voice: 'T0etfMyJ0xd14aP2WsOi', // Beto Viral
+      voice: '4rOzDieCbHQQyo9tzqZv', // Diego
       role: "muralista",
       placeId: 'barrio-xanenetla',
       personality: ["easygoing", "proud of his barrio", "paints every day"],

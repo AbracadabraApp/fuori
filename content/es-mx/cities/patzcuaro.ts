@@ -117,7 +117,7 @@ export const patzcuaro: CityPantry = {
       name: 'Doña Elvira Campos',
       gender: 'f',
       age: 67,
-      voice: 'D3ws14YxTqcjPaXEOehR', // Azu
+      voice: 'j3pzCmrdzkT5DUtyT61a', // Paloma
       role: 'vecina de Janitzio',
       placeId: 'panteon-de-janitzio',
       personality: ['serene', 'reserved', 'speaks of the dead as if present'],
@@ -189,7 +189,7 @@ export const patzcuaro: CityPantry = {
       name: 'Martín Alcaraz',
       gender: 'm',
       age: 44,
-      voice: 'nmvA11Y688M5reLqDsVm', // Samuel Rosales
+      voice: 'ayN2ap4mwqC0aY14NsUt', // Chris
       role: "cocinero",
       placeId: 'nieves-de-pasta',
       personality: ["cheerful", "proud of the lake food", "gives tastes"],

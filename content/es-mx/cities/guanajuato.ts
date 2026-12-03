@@ -117,7 +117,7 @@ export const guanajuato: CityPantry = {
       name: 'Rubén Olmos',
       gender: 'm',
       age: 26,
-      voice: 'SR7nDRaowD2i3v2ycaDS', // Alejandro
+      voice: '4rOzDieCbHQQyo9tzqZv', // Diego
       role: 'estudiantino',
       placeId: 'jardin-de-la-union',
       personality: ["charming", "loud", "takes the music seriously"],

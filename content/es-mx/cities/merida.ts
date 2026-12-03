@@ -129,7 +129,7 @@ export const merida: CityPantry = {
       name: 'Josué May Tun',
       gender: 'm',
       age: 34,
-      voice: 'SR7nDRaowD2i3v2ycaDS', // Alejandro
+      voice: '4rOzDieCbHQQyo9tzqZv', // Diego
       role: "arquitecto restaurador",
       placeId: 'paseo-de-montejo',
       personality: ["energetic", "ironic about the rich", "loves old buildings"],
@@ -141,7 +141,7 @@ export const merida: CityPantry = {
       name: "Doña Hilaria Poot Cen",
       gender: 'f',
       age: 70,
-      voice: 'D3ws14YxTqcjPaXEOehR', // Azu
+      voice: '22dcXdsgE2CBQsk9cnTY', // Ximena
       role: "abuela",
       placeId: 'gran-museo-mundo-maya',
       personality: ["sharp", "proud", "teases her grandson"],

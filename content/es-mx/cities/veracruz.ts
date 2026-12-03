@@ -119,7 +119,7 @@ export const veracruz: CityPantry = {
       name: 'Doña Mercedes Ochoa',
       gender: 'f',
       age: 68,
-      voice: 'D3ws14YxTqcjPaXEOehR', // Azu
+      voice: '22dcXdsgE2CBQsk9cnTY', // Ximena
       role: 'bailadora de danzón',
       placeId: 'zocalo-de-veracruz',
       personality: ["elegant", "witty", "strict about the steps"],
@@ -131,7 +131,7 @@ export const veracruz: CityPantry = {
       name: "Rodrigo Cházaro Pavón",
       gender: 'm',
       age: 21,
-      voice: 'SR7nDRaowD2i3v2ycaDS', // Alejandro
+      voice: '4rOzDieCbHQQyo9tzqZv', // Diego
       role: "cadete naval",
       placeId: 'san-juan-de-ulua',
       personality: ["earnest", "proud of his family", "a little stiff until he relaxes"],
@@ -191,7 +191,7 @@ export const veracruz: CityPantry = {
       name: 'Lalo Hernández Vela',
       gender: 'm',
       age: 47,
-      voice: 'nmvA11Y688M5reLqDsVm', // Samuel Rosales
+      voice: 'ayN2ap4mwqC0aY14NsUt', // Chris
       role: 'pescador',
       placeId: 'lanchas-boca-del-rio',
       personality: ['early riser', 'blunt', 'generous with advice'],

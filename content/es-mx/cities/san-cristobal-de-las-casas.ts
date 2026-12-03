@@ -105,7 +105,7 @@ export const sanCristobalDeLasCasas: CityPantry = {
       name: 'Mariano Gómez Pérez',
       gender: 'm',
       age: 38,
-      voice: 'nmvA11Y688M5reLqDsVm', // Samuel Rosales
+      voice: '2Vpgw9VLLMQfZcOYVGxD', // Carlos Mestre
       role: "mayordomo",
       placeId: 'templo-de-san-juan-chamula',
       personality: ["serious", "proud of his duty", "dry humour"],
@@ -141,7 +141,7 @@ export const sanCristobalDeLasCasas: CityPantry = {
       name: 'Doña Chayo Molina',
       gender: 'f',
       age: 73,
-      voice: 'D3ws14YxTqcjPaXEOehR', // Azu
+      voice: 'j3pzCmrdzkT5DUtyT61a', // Paloma
       role: 'vecina del barrio',
       placeId: 'templo-de-guadalupe-sancris',
       personality: ['devout', 'tough', 'out of breath and proud of it'],

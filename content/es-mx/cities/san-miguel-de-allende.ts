@@ -162,7 +162,7 @@ export const sanMiguelDeAllende: CityPantry = {
       name: 'Beto Rangel',
       gender: 'm',
       age: 22,
-      voice: 'SR7nDRaowD2i3v2ycaDS', // Alejandro
+      voice: '4rOzDieCbHQQyo9tzqZv', // Diego
       role: 'taxista',
       placeId: 'jardin-allende',
       personality: ['cheerful', 'quick-witted', 'knows every street'],

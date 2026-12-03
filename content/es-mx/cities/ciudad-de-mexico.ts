@@ -196,7 +196,7 @@ export const ciudadDeMexico: CityPantry = {
       name: 'Don Gaspar',
       gender: 'm',
       age: 57,
-      voice: 'nmvA11Y688M5reLqDsVm', // Samuel Rosales
+      voice: '2Vpgw9VLLMQfZcOYVGxD', // Carlos Mestre
       role: 'panadero',
       placeId: 'panaderia-la-concha-de-oro',
       personality: ['early-rising', 'gruff but kind', 'jokes with regulars'],
@@ -255,7 +255,7 @@ export const ciudadDeMexico: CityPantry = {
       name: 'Alicia Paredes',
       gender: 'f',
       age: 63,
-      voice: 'D3ws14YxTqcjPaXEOehR', // Azu
+      voice: '22dcXdsgE2CBQsk9cnTY', // Ximena
       role: 'voluntaria y guía de la iglesia',
       placeId: 'catedral-metropolitana',
       personality: ['gentle', 'knowledgeable about history', 'quietly funny'],
@@ -339,7 +339,7 @@ export const ciudadDeMexico: CityPantry = {
       name: "Doña Elvira Huerta",
       gender: 'f',
       age: 67,
-      voice: 'D3ws14YxTqcjPaXEOehR', // Azu
+      voice: 'j3pzCmrdzkT5DUtyT61a', // Paloma
       role: "abuela",
       placeId: 'jardin-centenario-coyoacan',
       personality: ["chatty", "proud of Coyoacán", "keeps an eye on everyone"],

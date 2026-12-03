@@ -168,7 +168,7 @@ export const mazatlan: CityPantry = {
       name: 'Joel Camacho',
       gender: 'm',
       age: 34,
-      voice: 'T0etfMyJ0xd14aP2WsOi', // Beto Viral
+      voice: 'MWqKtvxRYrsfKFZfU1He', // Lalo
       role: 'carretero de mariscos',
       placeId: 'mariscos-el-patasalada',
       personality: ['quick-witted', 'generous with the lime', 'teases newcomers gently'],
@@ -180,7 +180,7 @@ export const mazatlan: CityPantry = {
       name: 'Heriberto Lizárraga',
       gender: 'm',
       age: 52,
-      voice: 'nmvA11Y688M5reLqDsVm', // Samuel Rosales
+      voice: 'yfzNQS2e99Cx6312hlQF', // Nacho
       role: 'tamborero de banda',
       placeId: 'playa-los-pinos',
       personality: ['jovial with customers', 'tired by evening', 'devoted to the old songs'],

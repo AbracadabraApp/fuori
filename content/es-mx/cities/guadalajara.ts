@@ -211,7 +211,7 @@ export const guadalajara: CityPantry = {
       name: 'Nacho Robles',
       gender: 'm',
       age: 35,
-      voice: 'nmvA11Y688M5reLqDsVm', // Samuel Rosales
+      voice: 'ayN2ap4mwqC0aY14NsUt', // Chris
       role: 'taquero',
       placeId: 'tacos-el-compa-nacho',
       personality: ['quick', 'joking', 'a perfectionist about his salsa'],

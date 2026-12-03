@@ -157,7 +157,7 @@ export const tijuana: CityPantry = {
       name: 'Iván Leyva',
       gender: 'm',
       age: 27,
-      voice: 'T0etfMyJ0xd14aP2WsOi', // Beto Viral
+      voice: 'MWqKtvxRYrsfKFZfU1He', // Lalo
       role: 'taquero',
       placeId: 'taqueria-el-mezquite',
       personality: ['fast', 'cocky about his tacos', 'friendly'],
