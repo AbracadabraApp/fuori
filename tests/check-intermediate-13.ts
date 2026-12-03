@@ -54,5 +54,17 @@ const tt = readFileSync('lib/conversation/take-turn.ts', 'utf8');
 check(/upperPromptFile\(p\.treePrompt\)/.test(tt) && /p\.engine === 'tree' && shaped && setup === null && !beginner/.test(tt), 'take-turn plays it only for an ordinary Intermediate or Advanced turn on the tree picker');
 check(/\.\.\.\(upperFile \? \{ promptFile: upperFile \} : \{\}\)/.test(tt) && /if \(upperFile\) treePlayed = true/.test(tt), 'the file goes to the turn and the switch reports tree');
 
+// Glosses (docs/ideas.md → Glossing new words in her bubble): the prompt asks for them, the reply format lists them, the turn asks for
+// them only on an upper visit, and the saved turn keeps them
+check(/In "glosses", list each word or phrase/.test(sys) && /Your line has no English in it and no brackets/.test(sys), 'the Glosses block is in the file');
+check(/"glosses": \[/.test(sys), 'the reply format lists glosses');
+check(!/glosses/.test(prod.system), 'production character.md says nothing of glosses');
+check(/\.\.\.\(upperFile \? \{ glosses: true \} : \{\}\)/.test(tt), 'take-turn asks for glosses only for an upper visit');
+const rec = readFileSync('lib/recording.ts', 'utf8');
+check(/p\.reply\.glosses\?\.length \? \{ glosses: p\.reply\.glosses \}/.test(rec) && /t\.glosses\?\.length \? \{ glosses: t\.glosses \}/.test(rec), 'a turn saves its glosses and the history loads them');
+check(/glosses: z\.array/.test(readFileSync('lib/turn-request.ts', 'utf8')), 'the request schema accepts them on the history');
+const hist = buildTurnPrompt({ character: ch, transcript: [{ who: 'npc', transcript: 'Una frase.', translation: 'A sentence.', glosses: [{ text: 'frase', en: 'sentence' }] } as never, { who: 'learner', transcript: 'Sì.' }], learnerSaid: 'Ok', promptFile: 'intermediate-13.md', learnerLevel: 'intermediate' });
+check(hist.messages.some((m) => m.role === 'assistant' && m.content.includes('"glosses"')), 'a later turn sees what was glossed');
+
 if (problems.length) { console.error('check-intermediate-13: FAILED\n- ' + problems.join('\n- ')); process.exit(1); }
 console.log('check-intermediate-13: ok');

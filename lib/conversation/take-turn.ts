@@ -309,6 +309,8 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     canRetry: p.canRetry,
     // Their goodbye, said back, ends it (docs/beginner-scaffolding.md 11b)
     withDone: true,
+    // Intermediate 13: the reply also lists the glosses for its line (docs/ideas.md → Glossing new words in her bubble)
+    ...(upperFile ? { glosses: true } : {}),
   });
   if (closing) reply.done = true;
   // The idiom, saved on the turn only when it was said (the character may leave it out when it doesn't fit)

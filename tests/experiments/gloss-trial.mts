@@ -1,6 +1,6 @@
 // The gloss trial (docs/ideas.md → Glossing new words in her bubble): Intermediate 13 with a gloss list, played on the walk's places by a
 // simulated learner, counted by code, lines printed with their glosses for reading. Product development, not a card: a direction.
-// Nothing here is played by the app; the trial files are intermediate-13-gloss.md.
+// Plays intermediate-13.md (the Glosses block is in it) straight through runTurn, as take-turn does for an upper visit.
 //   npx tsx --env-file=.env.local tests/experiments/gloss-trial.mts [places=8] [turns=8]
 //   COUNTRY=es-mx npx tsx --env-file=.env.local tests/experiments/gloss-trial.mts
 import { writeFileSync } from 'node:fs';
@@ -8,13 +8,14 @@ import { join } from 'node:path';
 import { cities, language } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
 import { runTurn } from '@/lib/turn';
+import { upperPromptFile } from '@/lib/app-tree';
 import { noteOf, pickShapes } from '@/lib/shapes';
 import { windDownNote, closeNote } from '@/lib/dialogue/rules';
 import type { Turn } from '@/lib/types';
 import { ask, OUT, pool } from './common.mjs';
 
 const nPlaces = Number(process.argv[2] ?? 8), nTurns = Number(process.argv[3] ?? 8);
-const FILE = 'intermediate-13-gloss.md';
+const FILE = upperPromptFile('app-tree-13.md')!; // intermediate-13.md, which carries the Glosses block since 2026-12-03c
 const all = cities.flatMap((c) => c.places.filter((p) => characterForVisit(c.id, p.id)).map((p) => ({ city: c.id, place: p.id })));
 const picks = Array.from({ length: nPlaces }, (_, i) => all[Math.floor((i + 0.5) * all.length / nPlaces)]);
 

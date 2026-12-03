@@ -315,6 +315,8 @@ export interface TurnOutput {
   hard?: boolean;
   /** The idiom this reply used (D13; lib/idioms.ts): saved on the character's turn */
   idiom?: string;
+  /** Intermediate 13: the words of the line the learner couldn't get from English or earlier in the visit, with a short English; the app draws each after its word */
+  glosses?: { text: string; en: string }[];
   /** The welcome's opening: the answers are buttons to tap, and the mic stays closed */
   tapAnswers?: boolean;
   /** The welcome after the tap: the end button shows beside the mic, so they can go any time */

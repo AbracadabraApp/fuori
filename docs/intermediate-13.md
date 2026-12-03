@@ -25,3 +25,8 @@ An ordinary Intermediate (or Advanced) visit that talks like Tree 13: particular
 ## Checks
 
 `npm run test:intermediate-13` (both countries; no Claude call): the file maps, has every block, carries Tree 13's talk and none of its Beginner or tree wording, never names the hand-over, is used only when asked for, saves a version that counts, and take-turn wires it for ordinary upper visits only. The walk (`tests/experiments/intermediate-13-walk.mts`, both countries): the same places on production's prompt and on this one with a simulated Intermediate learner, counted by code, transcripts read. Then Josh plays it.
+
+## Glosses (2026-12-03c)
+
+Josh, 2026-12-03 (B82, the visit was "almost all vocab and verbs and some speed"): new words are glossed inline in her bubble, in small type after the word, typed with the word, the voice saying only the language (docs/ideas.md → Glossing new words in her bubble). Server side, done: the reply's `glosses` list (`turnOutputWithGlossesJsonSchema`, asked for on every upper visit by take-turn), the prompt block, saving and history. App side, not built: it draws nothing until it does, so the lines print with no English as before. First run (docs/prompt-trials.md): 5.0 (Mexico) to 5.6 (Italy) glosses a turn; Josh read a turn: "The quality of the gloss is good". Not done: the new-things-a-turn cap and the simple-verbs line from B82.
+

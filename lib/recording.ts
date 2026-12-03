@@ -60,7 +60,7 @@ interface RecordTurnParams {
   promptVersion: string;
   /** What Whisper heard; absent on the opening line */
   learnerSaid?: string;
-  reply: { line: string; en: string; parts?: { kind: string; text: string; en?: string; gloss?: string }[]; done?: boolean; hard?: boolean; idiom?: string };
+  reply: { line: string; en: string; parts?: { kind: string; text: string; en?: string; gloss?: string }[]; done?: boolean; hard?: boolean; idiom?: string; glosses?: { text: string; en: string }[] };
   /** The server's time to the whole reply, in ms; saved with a reply (not an opening) for the scorecard */
   replyMs?: number;
   /** What the character remembered at the start, kept with a new conversation */
@@ -88,6 +88,8 @@ export function exchangeTurns(p: Pick<RecordTurnParams, 'learnerSaid' | 'reply' 
       ...(p.reply.hard ? { hard: true } : {}),
       // The idiom it used (D13): the next turn says what it means, and the learner's later visits leave it out a while
       ...(p.reply.idiom ? { idiom: p.reply.idiom } : {}),
+      // The words it glossed (Intermediate 13): a later turn doesn't gloss them again, and a transcript shows what was on screen
+      ...(p.reply.glosses?.length ? { glosses: p.reply.glosses } : {}),
     },
   ];
 }
@@ -129,7 +131,7 @@ export async function recordTurn(p: RecordTurnParams): Promise<string | null> {
  */
 export async function loadConversationTurns(conversationId: string, learnerId: string): Promise<Turn[] | null> {
   await savesDone(conversationId);
-  const result = await query<{ turns: { who: 'npc' | 'learner'; text: string; en?: string; parts?: { kind: string; text: string }[]; hard?: boolean; idiom?: string }[] }>(
+  const result = await query<{ turns: { who: 'npc' | 'learner'; text: string; en?: string; parts?: { kind: string; text: string }[]; hard?: boolean; idiom?: string; glosses?: { text: string; en: string }[] }[] }>(
     'SELECT turns FROM conversations WHERE id = $1 AND learner_id = $2',
     [conversationId, learnerId]
   );
@@ -138,7 +140,7 @@ export async function loadConversationTurns(conversationId: string, learnerId: s
   return row.turns.map((t) => {
     // The answers she offered, so the next turn can tell whether they were said back (lib/dialogue/heard.ts)
     const offered = (t.parts ?? []).filter((x) => x.kind === 'answer').map((x) => x.text);
-    return { who: t.who, transcript: t.text, ...(t.en ? { translation: t.en } : {}), ...(offered.length ? { offered } : {}), ...(t.hard ? { hard: true } : {}), ...(t.idiom ? { idiom: t.idiom } : {}) };
+    return { who: t.who, transcript: t.text, ...(t.en ? { translation: t.en } : {}), ...(offered.length ? { offered } : {}), ...(t.hard ? { hard: true } : {}), ...(t.idiom ? { idiom: t.idiom } : {}), ...(t.glosses?.length ? { glosses: t.glosses } : {}) };
   });
 }
 

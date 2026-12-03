@@ -39,6 +39,8 @@ const TurnRequestSchema = z.object({
         hard: z.boolean().optional(),
         // The idiom a character turn used (D13; lib/recording.ts)
         idiom: z.string().max(200).optional(),
+        // The words a character turn glossed (Intermediate 13; lib/recording.ts)
+        glosses: z.array(z.object({ text: z.string().max(120), en: z.string().max(160) })).max(20).optional(),
       })
     )
     .max(MAX_TURNS)

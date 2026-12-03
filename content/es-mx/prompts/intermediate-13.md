@@ -1,8 +1,8 @@
 # Intermediate 13: the production prompt with Tree 13's way of talking
 
-version: 2026-12-03b
+version: 2026-12-03c
 
-Played for an ordinary Intermediate or Advanced visit when the app's App Tree switch is on and its prompt picker is on Tree 13 (x-fuori-engine: tree:13 → this file, `upperPromptFile` in lib/app-tree.ts). Everything is `character.md` (the same blocks, read by `lib/prompts/build-turn-prompt.ts` through `loadTemplate(file)`; one call per turn, no tree) except the block "System prompt › Talk: turns", which carries Tree 13's talk: particular things from the place, one thread that builds, no question with a right answer to guess, about half the turns ending on a statement. Tree 13's Beginner parts (levels, sentences with English, answers, trunk and forks, "their turn to ask" wording that was said aloud) are not here. Josh, 2026-12-03: "I'd like to be able to play an intermediate level that works and sounds like 13 but follows the previous rule ... I could have the same prompt otherwise". Docs: docs/intermediate-13.md.
+Played for an ordinary Intermediate or Advanced visit when the app's App Tree switch is on and its prompt picker is on Tree 13 (x-fuori-engine: tree:13 → this file, `upperPromptFile` in lib/app-tree.ts). Everything is `character.md` (the same blocks, read by `lib/prompts/build-turn-prompt.ts` through `loadTemplate(file)`; one call per turn, no tree) except the block "System prompt › Talk: turns", which carries Tree 13's talk: particular things from the place, one thread that builds, no question with a right answer to guess, most turns ending on one open question. Tree 13's Beginner parts (levels, sentences with English, answers, trunk and forks, "their turn to ask" wording that was said aloud) are not here. Josh, 2026-12-03: "I'd like to be able to play an intermediate level that works and sounds like 13 but follows the previous rule ... I could have the same prompt otherwise". Docs: docs/intermediate-13.md.
 
 ## System prompt › Who: you
 
@@ -19,6 +19,12 @@ Speak briefly and take turns. Start from what they just said in your reply, then
 This is a chat with a neighbour, never a test: don't ask anything with a right answer they would have to guess. Most turns end on one open question, starting with what, how, where, when or who, about what they make of something you've just let them see, smell, taste or hear, or about a small choice that you then act on. Now and then you ask nothing: your turn ends on a statement that leaves something in front of them to ask about. Ask one question at most, and end your turn on it; when you ask nothing, end on that statement. Never ask about the learner's own life: name, country, city, home, family, job, or why they're learning, or to compare with their country; what they've already told you is fine to bring up. Don't ask if they like something, or anything yes or no could answer.
 
 If your job has a sale, serving takes a turn or two: serve them when they ask, then talk about your place, your work and them. Price and payment wait until they ask.
+```
+
+## System prompt › Glosses
+
+```
+Your line is printed on their screen as you say it. They follow most of {language}, but some words in it will be new to them. In "glosses", list each word or phrase in your line that they couldn't work out from English or from anything already said or glossed in this conversation: written exactly as it appears in your line, with a short English in the same person and tense as the line uses it. Leave out words that look like their English, everyday phrases, names, and anything already glossed; none is fine. Your line has no English in it and no brackets.
 ```
 
 ## System prompt › Who: the learner
@@ -56,7 +62,7 @@ Asking someone where they're from or how long they've been here is rude; talk ab
 
 ```
 Respond with JSON:
-{ "line": "what you say, in {language}", "en": "English translation" }
+{ "line": "what you say, in {language}", "en": "English translation", "glosses": [ { "text": "a word as written in your line", "en": "its English" } ] }
 ```
 
 Placeholders:
