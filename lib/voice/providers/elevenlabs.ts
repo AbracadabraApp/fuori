@@ -1,4 +1,5 @@
 import { elevenLabsVoiceFor } from '@/content';
+import { spend } from '@/lib/budget';
 /**
  * ElevenLabs TTS provider implementation
  */
@@ -101,6 +102,9 @@ export class ElevenLabsProvider implements VoiceProvider {
     if (!response.ok) {
       throw elevenLabsError(response.status, await response.text());
     }
+
+    // Counted against the learner's day (lib/budget.ts)
+    spend({ voiceChars: text.length });
 
     // Get audio data as buffer
     const arrayBuffer = await response.arrayBuffer();

@@ -7,7 +7,7 @@
  * quota resets), rate_limited, upstream_unavailable.
  */
 import { language } from '@/content';
-import { apiError, withLearner } from '@/lib/api';
+import { apiError, overBudget, withLearner } from '@/lib/api';
 import { takeEarlyVoice, voiceForCharacter, deliveryForCharacter } from '@/lib/voice/early-voice';
 import { getVoiceProvider } from '@/lib/voice/providers';
 import { VoiceError } from '@/lib/voice/providers/elevenlabs';
@@ -33,6 +33,12 @@ export async function POST(request: Request) {
     if (!allow(`speak:${learnerId}`, PER_10_MIN, 10 * 60 * 1000)) {
       logVoiceOutcome('rate-limit', characterId, text.length, 0, request.headers.get('x-fuori-id'));
       return apiError('rate_limited', 'Too many lines spoken; try again shortly', 60_000);
+    }
+    // Past the day's voice budget the phone's own voice takes over (lib/budget.ts)
+    const over = await overBudget(learnerId, 'voice');
+    if (over) {
+      logVoiceOutcome('budget', characterId, text.length, 0, request.headers.get('x-fuori-id'));
+      return over;
     }
 
     const started = Date.now();

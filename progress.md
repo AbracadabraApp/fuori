@@ -1,5 +1,13 @@
 # Fuori Development Progress
 
+## 2026-12-03 (laptop): Mexico voices released, build 20, the daily budget
+
+- **Mexico voices (B80):** the seven candidates Josh rated Strong and Clean replace Alejandro, Beto, Azu and Samuel (66beefc5); released (live 8d4220c, smoke OK in both countries). Jorge (rattles) and Rayito (weak) are still in the pool. ElevenLabs' metadata doesn't separate good voices from bad: all are community professional clones.
+- **Build 20** uploaded to App Store Connect and installed on Josh's phone (his yes).
+- **App Store (Josh):** "i plan to have a lain listing that I wwould expect little usage - free to play - with limits on our server side"; "go" to the budgets and the ceiling first.
+- **Built, on main, not released:** `lib/budget.ts` and the `usage_daily` table. Every Claude call, voice line and recording in a learner's request is counted on the learner's row for the day (the learner comes from `withLearner`; counting sits in `logUsage`, the ElevenLabs provider and `/v1/transcribe`). Four limits by environment variable (voice, visits, stop per learner; the game's day), each answering `402 quota`; none set, so nothing is limited yet. Run: `npm run test:budget` with the local database in both countries; the smoke walk against a local server (47 Claude calls, 3,528 voice characters, about $0.94 estimated for the walk's learner); with a one-cent game ceiling a new visit and a voice line answered 402 and `/v1/me` 200.
+- **Open, Josh's:** the per-learner limit and the whole game's daily ceiling (after a few days of real rows in `usage_daily`); the "come back tomorrow" message in the app (mock-up first; today a refused turn shows the ordinary error). Then: family ids in `BUDGET_EXEMPT`, App Attest, privacy policy, App Privacy label, store page.
+
 ## 2026-12-03 (mini): Intermediate 13 too hard (B82), inline glosses built and released
 
 - **Josh:** his Italy Intermediate 13 visit (Irene, Orvieto, cc1beff7): "This was very difficult Italian"; "it's almost all vocab and verbs and some speed. The words in a theater are new and introduced at once." Logged under B82 (another session had opened it): 7.3 new words of six letters or more a turn against 4.9 in production with the same character; her replies 26–44 words, so length isn't the cause.

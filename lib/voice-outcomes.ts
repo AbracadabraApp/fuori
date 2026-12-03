@@ -7,7 +7,7 @@
  * the character.
  */
 
-export type VoiceOutcome = 'ok' | 'quota' | 'rate-limit' | 'busy' | 'unavailable' | 'no-audio' | 'not-configured';
+export type VoiceOutcome = 'ok' | 'quota' | 'rate-limit' | 'budget' | 'busy' | 'unavailable' | 'no-audio' | 'not-configured';
 
 export function logVoiceOutcome(outcome: VoiceOutcome, characterId: string, chars: number, ms: number, requestId?: string | null): void {
   console.log(JSON.stringify({ level: outcome === 'ok' ? 'info' : 'warn', event: 'voice', outcome, characterId, chars, ms, id: requestId ?? undefined }));

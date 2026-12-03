@@ -15,7 +15,8 @@
  */
 import { after } from 'next/server';
 import { country } from '@/content';
-import { apiError, apiJson, withLearner } from '@/lib/api';
+import { apiError, apiJson, overBudget, withLearner } from '@/lib/api';
+import { spend } from '@/lib/budget';
 import { allow } from '@/lib/rate-limit';
 import { logServerError } from '@/lib/server-log';
 import { Laps } from '@/lib/timing';
@@ -32,6 +33,8 @@ export async function POST(request: Request) {
     if (!allow(`transcribe:${learnerId}`, 240, 10 * 60 * 1000) || !allow(`transcribe-day:${learnerId}`, 4000, 24 * 60 * 60 * 1000)) {
       return apiError('rate_limited', 'Too many recordings; wait a minute', 60_000);
     }
+    const over = await overBudget(learnerId, 'stop');
+    if (over) return over;
     const form = await request.formData().catch(() => null);
     const audio = form?.get('audio');
     if (!(audio instanceof File) || audio.size === 0) return apiError('bad_audio', 'Send the recording as multipart field "audio"');
@@ -40,6 +43,7 @@ export async function POST(request: Request) {
     try {
       laps.lap('upload');
       const { text, language, learned, heard } = await hearRecording({ audio, mode: typeof mode === 'string' ? mode : undefined, laps });
+      spend({ recordings: 1 });
       if (heard) laps.facts.heard = heard;
       laps.facts.bytes = audio.size;
       laps.log('transcribe-timing', request.headers.get('x-fuori-id'));

@@ -9,6 +9,7 @@
 import { learnerFromRequest } from './auth';
 import { logServerError } from './server-log';
 import { upgradeRequired } from './app-version';
+import { asLearner, atLeast, budgetLevel, type BudgetLevel } from './budget';
 
 export type ApiErrorCode =
   | 'bad_request'
@@ -62,10 +63,22 @@ export async function withLearner(
   try {
     const learnerId = await learnerFromRequest(request);
     if (!learnerId) return apiError('unauthorized', 'Sign in with POST /v1/auth/device and send Authorization: Bearer <token>');
-    return await handler(learnerId);
+    // What the handler spends is counted against this learner's day (lib/budget.ts)
+    return await asLearner(learnerId, () => handler(learnerId));
   } catch (err) {
     return serverError(request, where, err);
   }
+}
+
+/**
+ * The daily budget (lib/budget.ts): the quota answer when this learner's day, or the game's, has reached `floor`,
+ * otherwise nothing. Not retryable: the day starts again at midnight UTC.
+ */
+export async function overBudget(learnerId: string, floor: BudgetLevel): Promise<Response | null> {
+  const level = await budgetLevel(learnerId);
+  if (!atLeast(level, floor)) return null;
+  console.log(JSON.stringify({ level: 'info', event: 'budget-reached', learnerId, budget: level, floor }));
+  return apiError('quota', "That's all for today; come back tomorrow");
 }
 
 /**

@@ -27,7 +27,7 @@
 import { treePromptFile } from '@/lib/app-tree';
 import Anthropic from '@anthropic-ai/sdk';
 import { z } from 'zod';
-import { apiError, apiJson, withLearner } from '@/lib/api';
+import { apiError, apiJson, overBudget, withLearner } from '@/lib/api';
 import { sharedWhileRunning } from '@/lib/in-flight';
 import { ReplyStalled } from '@/lib/claude';
 import { allow } from '@/lib/rate-limit';
@@ -128,6 +128,9 @@ export async function POST(request: Request) {
       return apiError('rate_limited', 'Too many turns; wait a minute', 60_000);
     }
     const { conversationId, learnerSaid } = body.data;
+    // The daily budget (lib/budget.ts): a visit under way goes on until the hard stop; a new one doesn't start past "visits"
+    const over = await overBudget(learnerId, conversationId ? 'stop' : 'visits');
+    if (over) return over;
     // The hidden switch: x-fuori-engine is tree (the current App Tree prompt) or tree:<name> (the prompt picker); a name with
     // no prompt file is refused, so the switch is accurate or an error
     const engineHeader = request.headers.get('x-fuori-engine') ?? '';

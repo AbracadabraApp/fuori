@@ -159,6 +159,21 @@ CREATE TABLE IF NOT EXISTS learn_cards_shown (
   closed_at       timestamptz
 );
 CREATE INDEX IF NOT EXISTS idx_learn_cards_shown_learner ON learn_cards_shown(learner_id, shown_at DESC);
+-- The daily budget: what each learner spent each day (lib/budget.ts)
+CREATE TABLE IF NOT EXISTS usage_daily (
+  day                 date NOT NULL,
+  country             text NOT NULL,
+  learner_id          uuid NOT NULL,
+  claude_calls        int NOT NULL DEFAULT 0,
+  input_tokens        bigint NOT NULL DEFAULT 0,
+  output_tokens       bigint NOT NULL DEFAULT 0,
+  cache_read_tokens   bigint NOT NULL DEFAULT 0,
+  cache_write_tokens  bigint NOT NULL DEFAULT 0,
+  voice_chars         bigint NOT NULL DEFAULT 0,
+  recordings          int NOT NULL DEFAULT 0,
+  usd                 double precision NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, country, learner_id)
+);
 
 -- Nothing is deleted with a learner (Josh, 2026-11-10: "we shouldn't delete"): a learner who has conversations
 -- or character memories can't be deleted until those are removed on purpose. Sign-in tokens still go with the learner.

@@ -1,5 +1,6 @@
 import Anthropic from '@anthropic-ai/sdk';
 import { fixMojibake } from '@/lib/mojibake';
+import { spend } from '@/lib/budget';
 
 /**
  * Single entry point for Claude calls (see CLAUDE.md).
@@ -61,6 +62,15 @@ export function logUsage(
       stop: response.stop_reason ?? null,
     })
   );
+  spend({
+    claude: {
+      model: response.model,
+      inputTokens: response.usage.input_tokens,
+      outputTokens: response.usage.output_tokens,
+      cacheReadTokens: response.usage.cache_read_input_tokens ?? 0,
+      cacheWriteTokens: response.usage.cache_creation_input_tokens ?? 0,
+    },
+  });
 }
 
 /** A character's reply takes 2–5 s; past this it has stalled */

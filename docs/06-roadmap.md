@@ -313,7 +313,7 @@ Two stages. A TestFlight for Josh alone needs no Apple review and none of the co
 
 **Stage 2: before anyone else gets it** — N5 (external testers; Apple's beta review, usually about a day)
 - [ ] **Claude** App Attest when a device registers
-- [ ] **Claude** Usage tracking and a per-learner daily budget (`usage_daily`: turns, speech-to-text seconds, voice characters → `402 quota`; the app already falls back to the phone's voice on `quota`)
+- [ ] **Claude** Usage tracking and a per-learner daily budget, plus a daily ceiling for the whole game. Server built 2026-12-03 (`lib/budget.ts`; docs/12-native-app.md → Cost protection), on main, not released. Left: Josh's numbers (per learner, whole game), the family's ids in `BUDGET_EXEMPT`, and the app's "come back tomorrow" message (mock-up first)
 - [ ] **Claude** R2 custom domain for images (r2.dev is rate-limited, for development only); **Josh** picks the domain
 - [ ] **Claude** Privacy policy page at a public URL; **Josh** approves the text
 - [ ] **Claude** One line on the microphone step of onboarding saying what is sent to outside AI services
