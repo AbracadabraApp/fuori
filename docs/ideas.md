@@ -6,6 +6,12 @@ Ideas about how conversations go (when the learner speaks, characters stepping a
 
 **Adopted on 2026-10-09** and moved into the numbered docs: the open-ended world, Magda the tutor, dialect that grows with level, generated characters, and the Instagram-style interface (see [Game design](02-game-design.md)). Real photos for places and food are in [Visuals](07-visuals.md).
 
+## Glossing new words in her bubble, Intermediate and Advanced (Josh, 2026-12-03: "The direction should be B inline gloss")
+
+From B82 (Intermediate 13 too hard: new words introduced at once, verbs, some speed). Josh, 2026-12-03, on his Irene visit: "it's almost all vocab and verbs and some speed. The words in a theater are new and introduced at once"; then "A different idea could be to modify her box. Gloss / define text - not her speech". He first proposed a sheet open at the bottom with vocab, verbs or tips; mock-ups of both (https://claude.ai/artifact/EKcrjvzz1t1do35gCg37TF) and he chose the bubble: **B, inline gloss.**
+What it is: the reply carries a list of the words it brings (the word as written in her line, its English, the basic form of a verb); her voice says only the language; in her bubble the new words are marked (dotted underline), and when she has finished the meanings show inside the bubble under her line, then the line's English; a tap on a marked word shows a card with its basic form and a note. Today the glosses sit inside her line in brackets ("un soffitto dipinto (painted ceiling)") and nothing strips them for the voice, so the Italian voice probably reads the English aloud (not listened to).
+Not yet decided: whether the meanings show on their own once she finishes or only on a tap; whether Beginner keeps its inline glosses (by design) so this is Intermediate and Advanced only. Nothing built. The Learn book, already a button that opens the Learn sheet, was drawn as the alternative (A) and not chosen.
+
 ## Getting easier when it's hard (set aside 2026-11-24)
 
 Josh, 2026-11-24, after the hard switch was counted (docs/bugs.md B13): "set it aside in a away we come back to the idea - but lets not fix anything for now". Nothing changed in the code: the switch is still live.
