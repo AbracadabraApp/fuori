@@ -20,6 +20,12 @@ check(at(0, 20) === 'visits' && at(1.5, 20) === 'visits' && at(5, 20) === 'stop'
 check(at(100, 100, true) === 'ok', 'an exempt learner is never limited');
 check(exempt(' a, b ,,').size === 2 && exempt(undefined).size === 0, 'BUDGET_EXEMPT is a comma-separated list');
 
+// Josh's limits are in minutes played (2026-12-03: "30 min per person / 5 hrs day total")
+const m = limits({ BUDGET_MINUTES: '30', BUDGET_GAME_MINUTES: '300' });
+const mins = (learnerMinutes: number, gameMinutes = 0) => levelFor({ learnerUsd: 0, gameUsd: 0, learnerMinutes, gameMinutes, limits: m, exempt: false });
+check(mins(29) === 'ok' && mins(30) === 'visits' && mins(500) === 'visits', 'at 30 minutes played no new visit starts, and the visit under way is never cut off by time');
+check(mins(0, 299) === 'ok' && mins(0, 300) === 'visits', 'at 5 hours played across the game no new visit starts for anyone');
+
 // A character turn's size on the turn model: a few cents at most, and cache reads cost a tenth of input
 const turn = costUsd({ claude: { model: 'claude-sonnet-5-5', inputTokens: 1000, outputTokens: 200, cacheReadTokens: 10000, cacheWriteTokens: 0 } });
 check(Math.abs(turn - (1000 * 3 + 10000 * 0.3 + 200 * 15) / 1e6) < 1e-9, `a Claude call's cost is wrong: ${turn}`);
@@ -30,7 +36,7 @@ async function withDatabase() {
   const { query, getPool } = await import('@/lib/db');
   const learner = randomUUID();
   const other = randomUUID();
-  const mine = async () => (await query<{ claude_calls: number; voice_chars: string; recordings: number; usd: number }>('SELECT * FROM usage_daily WHERE learner_id = $1', [learner])).rows;
+  const mine = async () => (await query<{ claude_calls: number; voice_chars: string; recordings: number; usd: number; minutes: number }>('SELECT * FROM usage_daily WHERE learner_id = $1', [learner])).rows;
   const env = { ...process.env };
   try {
     // Outside a learner's request nothing is counted
@@ -44,10 +50,14 @@ async function withDatabase() {
       console.log = quiet;
       spend({ voiceChars: 500 });
     });
-    await record(learner, { recordings: 2 });
+    // Minutes played: spending in the same minute counts once, a later minute once more
+    const t0 = new Date();
+    await record(learner, { recordings: 1 }, new Date(t0.getTime() + 5 * 60_000));
+    await record(learner, { recordings: 1 }, new Date(t0.getTime() + 5 * 60_000 + 1));
     const rows = await mine();
     check(rows.length === 1, `one row per learner and day, got ${rows.length}`);
     const row = rows[0];
+    check(row?.minutes === 2, `two different minutes had spending, the row says ${row?.minutes}`);
     check(row?.claude_calls === 1 && Number(row.voice_chars) === 500 && row.recordings === 2, `the row's counts are wrong: ${JSON.stringify(row)}`);
     const expected = 0.018 + 0.05 + 0.0004;
     check(Math.abs(Number(row?.usd) - expected) < 1e-6, `the row's dollars should be ${expected}, got ${row?.usd}`);
@@ -68,6 +78,11 @@ async function withDatabase() {
     process.env.BUDGET_GAME_USD = '0.01';
     forgetBudget();
     check((await budgetLevel(other)) === 'visits', 'the game past its ceiling puts every learner at "visits"');
+    delete process.env.BUDGET_GAME_USD;
+    delete process.env.BUDGET_VOICE_USD;
+    process.env.BUDGET_MINUTES = '2';
+    forgetBudget();
+    check((await budgetLevel(learner)) === 'visits' && (await budgetLevel(other)) === 'ok', 'a learner at their minutes gets no new visit; another learner does');
   } finally {
     process.env = env;
     await query('DELETE FROM usage_daily WHERE learner_id = ANY($1)', [[learner, other]]);

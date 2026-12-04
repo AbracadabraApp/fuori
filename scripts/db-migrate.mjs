@@ -174,6 +174,7 @@ CREATE TABLE IF NOT EXISTS usage_daily (
   usd                 double precision NOT NULL DEFAULT 0,
   PRIMARY KEY (day, country, learner_id)
 );
+ALTER TABLE usage_daily ADD COLUMN IF NOT EXISTS minutes int NOT NULL DEFAULT 0;
 
 -- Nothing is deleted with a learner (Josh, 2026-11-10: "we shouldn't delete"): a learner who has conversations
 -- or character memories can't be deleted until those are removed on purpose. Sign-in tokens still go with the learner.

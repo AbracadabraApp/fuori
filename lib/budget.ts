@@ -20,6 +20,10 @@
  * BUDGET_EXEMPT (comma-separated ids, the family) are always "ok", but their
  * spending still counts toward the game's day.
  *
+ * Josh's limits are in time (2026-12-03: "30 min per person / 5 hrs day total"), so the row also counts minutes
+ * played: a minute counts when something was spent in it. BUDGET_MINUTES is a learner's day (reaching it is
+ * "visits": the visit under way goes on, no new one starts) and BUDGET_GAME_MINUTES the whole game's.
+ *
  * Dollars are estimates from the prices below, enough to hold a ceiling; the
  * invoices are the truth. The row keeps the raw counts beside them.
  */
@@ -40,6 +44,10 @@ export interface Limits {
   stop: number;
   /** The whole game's day, both countries */
   game: number;
+  /** A learner's day in minutes played: past this no new visit starts */
+  minutes: number;
+  /** The whole game's day in minutes played */
+  gameMinutes: number;
 }
 
 const dollars = (name: string, env: Record<string, string | undefined>): number => {
@@ -54,6 +62,8 @@ export function limits(env: Record<string, string | undefined> = process.env): L
     visits: dollars('BUDGET_VISITS_USD', env),
     stop: dollars('BUDGET_STOP_USD', env),
     game: dollars('BUDGET_GAME_USD', env),
+    minutes: dollars('BUDGET_MINUTES', env),
+    gameMinutes: dollars('BUDGET_GAME_MINUTES', env),
   };
 }
 
@@ -62,10 +72,11 @@ export function exempt(env: string | undefined = process.env.BUDGET_EXEMPT): Set
 }
 
 /** Where a day's spending puts a learner (pure: tests/check-budget.ts) */
-export function levelFor(p: { learnerUsd: number; gameUsd: number; limits: Limits; exempt: boolean }): BudgetLevel {
+export function levelFor(p: { learnerUsd: number; gameUsd: number; learnerMinutes?: number; gameMinutes?: number; limits: Limits; exempt: boolean }): BudgetLevel {
   if (p.exempt) return 'ok';
   if (p.learnerUsd >= p.limits.stop) return 'stop';
   if (p.learnerUsd >= p.limits.visits || p.gameUsd >= p.limits.game) return 'visits';
+  if ((p.learnerMinutes ?? 0) >= p.limits.minutes || (p.gameMinutes ?? 0) >= p.limits.gameMinutes) return 'visits';
   if (p.learnerUsd >= p.limits.voice) return 'voice';
   return 'ok';
 }
@@ -121,7 +132,9 @@ function ensureTable(): Promise<void> {
     recordings          int NOT NULL DEFAULT 0,
     usd                 double precision NOT NULL DEFAULT 0,
     PRIMARY KEY (day, country, learner_id)
-  )`).then(
+  )`)
+    .then(() => query('ALTER TABLE usage_daily ADD COLUMN IF NOT EXISTS minutes int NOT NULL DEFAULT 0'))
+    .then(
     () => undefined,
     (err) => {
       tableReady = undefined;
@@ -133,10 +146,12 @@ function ensureTable(): Promise<void> {
 
 // This server's copy of each learner's day (one instance per country, so it is the whole of it), read from the table
 // the first time a learner is seen that day and kept in step by spend()
-const mine = new Map<string, Promise<{ usd: number }>>();
+/** `minute` is the last minute something was spent in (not kept across a restart, so one minute may count twice) */
+type Held = { usd: number; minutes: number; minute?: number };
+const mine = new Map<string, Promise<Held>>();
 let mineDay = '';
 
-function dayOf(learnerId: string): Promise<{ usd: number }> {
+function dayOf(learnerId: string): Promise<Held> {
   const day = today();
   if (day !== mineDay) {
     mine.clear();
@@ -146,8 +161,8 @@ function dayOf(learnerId: string): Promise<{ usd: number }> {
   let held = mine.get(learnerId);
   if (!held) {
     held = ensureTable()
-      .then(() => query<{ usd: number }>('SELECT usd FROM usage_daily WHERE day = $1 AND country = $2 AND learner_id = $3', [day, country, learnerId]))
-      .then((r) => ({ usd: Number(r.rows[0]?.usd ?? 0) }));
+      .then(() => query<{ usd: number; minutes: number }>('SELECT usd, minutes FROM usage_daily WHERE day = $1 AND country = $2 AND learner_id = $3', [day, country, learnerId]))
+      .then((r) => ({ usd: Number(r.rows[0]?.usd ?? 0), minutes: Number(r.rows[0]?.minutes ?? 0) }));
     held.catch(() => mine.delete(learnerId));
     mine.set(learnerId, held);
   }
@@ -156,13 +171,13 @@ function dayOf(learnerId: string): Promise<{ usd: number }> {
 
 // The game's day is both countries' rows, so it is read from the table, at most every half minute
 const GAME_FRESH_MS = 30_000;
-let game: { at: number; usd: Promise<number> } | undefined;
+let game: { at: number; usd: Promise<{ usd: number; minutes: number }> } | undefined;
 
-function gameDay(): Promise<number> {
+function gameDay(): Promise<{ usd: number; minutes: number }> {
   if (!game || Date.now() - game.at > GAME_FRESH_MS) {
     const usd = ensureTable()
-      .then(() => query<{ usd: number | null }>('SELECT sum(usd) AS usd FROM usage_daily WHERE day = $1', [today()]))
-      .then((r) => Number(r.rows[0]?.usd ?? 0));
+      .then(() => query<{ usd: number | null; minutes: number | null }>('SELECT sum(usd) AS usd, sum(minutes) AS minutes FROM usage_daily WHERE day = $1', [today()]))
+      .then((r) => ({ usd: Number(r.rows[0]?.usd ?? 0), minutes: Number(r.rows[0]?.minutes ?? 0) }));
     usd.catch(() => { game = undefined; });
     game = { at: Date.now(), usd };
   }
@@ -172,8 +187,8 @@ function gameDay(): Promise<number> {
 /** Where this learner stands today */
 export async function budgetLevel(learnerId: string): Promise<BudgetLevel> {
   if (exempt().has(learnerId)) return 'ok';
-  const [learner, gameUsd] = await Promise.all([dayOf(learnerId), gameDay()]);
-  return levelFor({ learnerUsd: learner.usd, gameUsd, limits: limits(), exempt: false });
+  const [learner, all] = await Promise.all([dayOf(learnerId), gameDay()]);
+  return levelFor({ learnerUsd: learner.usd, gameUsd: all.usd, learnerMinutes: learner.minutes, gameMinutes: all.minutes, limits: limits(), exempt: false });
 }
 
 /**
@@ -186,16 +201,20 @@ export function spend(s: Spend): void {
 }
 
 /** spend(), awaitable (tests); never rejects */
-export function record(learnerId: string, s: Spend): Promise<void> {
+export function record(learnerId: string, s: Spend, now = new Date()): Promise<void> {
   const usd = costUsd(s);
   const day = today();
   const c = s.claude;
   return dayOf(learnerId)
     .then((held) => {
       held.usd += usd;
+      const minute = Math.floor(now.getTime() / 60_000);
+      const played = held.minute === minute ? 0 : 1;
+      held.minute = minute;
+      held.minutes += played;
       return query(
-        `INSERT INTO usage_daily (day, country, learner_id, claude_calls, input_tokens, output_tokens, cache_read_tokens, cache_write_tokens, voice_chars, recordings, usd)
-         VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11)
+        `INSERT INTO usage_daily (day, country, learner_id, claude_calls, input_tokens, output_tokens, cache_read_tokens, cache_write_tokens, voice_chars, recordings, usd, minutes)
+         VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)
          ON CONFLICT (day, country, learner_id) DO UPDATE SET
            claude_calls = usage_daily.claude_calls + EXCLUDED.claude_calls,
            input_tokens = usage_daily.input_tokens + EXCLUDED.input_tokens,
@@ -204,8 +223,9 @@ export function record(learnerId: string, s: Spend): Promise<void> {
            cache_write_tokens = usage_daily.cache_write_tokens + EXCLUDED.cache_write_tokens,
            voice_chars = usage_daily.voice_chars + EXCLUDED.voice_chars,
            recordings = usage_daily.recordings + EXCLUDED.recordings,
-           usd = usage_daily.usd + EXCLUDED.usd`,
-        [day, country, learnerId, c ? 1 : 0, c?.inputTokens ?? 0, c?.outputTokens ?? 0, c?.cacheReadTokens ?? 0, c?.cacheWriteTokens ?? 0, s.voiceChars ?? 0, s.recordings ?? 0, usd]
+           usd = usage_daily.usd + EXCLUDED.usd,
+           minutes = usage_daily.minutes + EXCLUDED.minutes`,
+        [day, country, learnerId, c ? 1 : 0, c?.inputTokens ?? 0, c?.outputTokens ?? 0, c?.cacheReadTokens ?? 0, c?.cacheWriteTokens ?? 0, s.voiceChars ?? 0, s.recordings ?? 0, usd, played]
       );
     })
     .then(
