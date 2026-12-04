@@ -4,7 +4,7 @@ Drafted 2026-12-03 for build 0.1.0 (20), bundle `com.joshp100.fuori`, display na
 
 ## Not ready yet (found in the repo)
 
-1. **Privacy policy URL and Support URL: no public page exists.** The website is switched off (`proxy.ts` answers 404 to everything but `/v1`, `/api/admin`, `/healthz`). Both pages need an address. Options: (a) serve `/privacy` and `/support` from the server (one allowlist change in `proxy.ts`, two static pages, and a release), (b) a GitHub Pages page, (c) a page on a site Josh already owns. The policy text is below.
+1. **Done 2026-12-03: privacy and support pages are live (below).** Was: no public page existed. The website is switched off (`proxy.ts` answers 404 to everything but `/v1`, `/api/admin`, `/healthz`). Both pages need an address. Options: (a) serve `/privacy` and `/support` from the server (one allowlist change in `proxy.ts`, two static pages, and a release), (b) a GitHub Pages page, (c) a page on a site Josh already owns. The policy text is below.
 2. **"Report this line" button: not built.** `docs/12-native-app.md` lists it as insurance for App Review, because the characters' lines are AI-generated. No code for it exists in `ios/`.
 3. **Screenshots: none made.** 6.9" iPhone (1320 × 2868) is required. They come from Josh's phone, or one simulator when he asks.
 4. **In-app privacy text vs. the plan.** Settings → Privacy says "Recordings are not kept." The roadmap says approved recordings (the family's) are kept. The policy below follows the app's text; if recordings are kept, the app text and the policy both change before submission.
@@ -46,9 +46,9 @@ Fuori uses AI to write what the characters say and to speak it. The characters a
 
 **What's new:** First release.
 
-**Support URL:** needs the page (item 1 above)
+**Support URL:** https://fuori-production.up.railway.app/support (live 2026-12-03, e697f885)
 **Marketing URL:** leave empty.
-**Privacy Policy URL:** needs the page (item 1 above)
+**Privacy Policy URL:** https://fuori-production.up.railway.app/privacy
 
 ## 3. Age rating questionnaire
 
