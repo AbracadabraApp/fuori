@@ -7,7 +7,7 @@ Drafted 2026-12-03 for build 0.1.0 (20), bundle `com.joshp100.fuori`, display na
 1. **Done 2026-12-03: privacy and support pages are live (below).** Was: no public page existed. The website is switched off (`proxy.ts` answers 404 to everything but `/v1`, `/api/admin`, `/healthz`). Both pages need an address. Options: (a) serve `/privacy` and `/support` from the server (one allowlist change in `proxy.ts`, two static pages, and a release), (b) a GitHub Pages page, (c) a page on a site Josh already owns. The policy text is below.
 2. **"Report this line" button: not built.** `docs/12-native-app.md` lists it as insurance for App Review, because the characters' lines are AI-generated. No code for it exists in `ios/`.
 3. **Screenshots: none made.** 6.9" iPhone (1320 × 2868) is required. They come from Josh's phone, or one simulator when he asks.
-4. **In-app privacy text vs. the plan.** Settings → Privacy says "Recordings are not kept." The roadmap says approved recordings (the family's) are kept. The policy below follows the app's text; if recordings are kept, the app text and the policy both change before submission.
+4. **Settled 2026-12-04: recordings are not kept from users, only from testers (Josh).** Policy and label say so. Was: in-app privacy text vs. the plan. Settings → Privacy says "Recordings are not kept." The roadmap says approved recordings (the family's) are kept. The policy below follows the app's text; if recordings are kept, the app text and the policy both change before submission.
 5. **Version number is 0.1.0.** Fine for App Store; Josh may want 1.0 (`MARKETING_VERSION` in `ios/project.yml`; needs a new build).
 6. **Two countries in one app.** The reviewer needs to know the country is chosen on first launch (in the review notes below).
 
@@ -64,7 +64,7 @@ App Store Connect → App Information → Age Rating. Answers from how the app p
 Tracking: **No.** No ads, no analytics SDKs.
 
 Collected data, all **linked to the learner's device ID** (no name or email), **not used for tracking**, purpose **App Functionality**:
-- **Audio Data → Other audio data:** what the learner says. Sent to Groq to transcribe. Not kept, per the app's Privacy screen (see "Not ready" item 4).
+- **Audio Data → Other audio data:** what the learner says. Sent to Groq to transcribe. Not kept for the public; kept only for testers who agreed (Josh, 2026-12-04). Still declare Audio Data as collected.
 - **User Content → Other user content:** the text of conversations, saved so characters remember the learner.
 - **Identifiers → Device ID:** the app's silent per-install token.
 - **Usage Data → Product Interaction:** progress (levels, steps, visits).
@@ -78,7 +78,7 @@ Not collected: contact info, name, email, location, health, financial, contacts,
 
 Fuori is a language-learning app. This is what it does with your information.
 
-*What we collect.* When it's your turn in a conversation, the microphone is on and what you say is sent to our server. The server turns it into text and writes the reply of the person you're talking with. We keep the text of your conversations, your progress, and a random identifier for your phone, so the people you meet remember you. We don't ask for your name, email or any account, and we don't collect your location, contacts or photos. We don't keep recordings of your voice.
+*What we collect.* When it's your turn in a conversation, the microphone is on and what you say is sent to our server. The server turns it into text and writes the reply of the person you're talking with. We keep the text of your conversations, your progress, and a random identifier for your phone, so the people you meet remember you. We don't ask for your name, email or any account, and we don't collect your location, contacts or photos. We don't keep recordings of your voice, except from testers who have agreed to help us improve the app.
 
 *Who processes it.* The server uses three outside services: Groq (speech to text), Anthropic (writing the characters' replies) and ElevenLabs (the characters' voices). Your speech or text goes to them only to produce the result. We don't sell your data, share it for advertising, or track you across other apps or websites.
 

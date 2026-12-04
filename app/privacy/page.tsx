@@ -15,7 +15,7 @@ export default function Privacy() {
       <p>
         When it is your turn in a conversation, the microphone is on and what you say is sent to our server. The server turns it into text and writes the reply of the person you are talking with. We keep the text of your
         conversations, your progress, and a random identifier for your phone, so the people you meet remember you. We do not ask for your name, email or any account, and we do not collect your location, contacts or photos.
-        We do not keep recordings of your voice.
+        We do not keep recordings of your voice, except from testers who have agreed to help us improve the app.
       </p>
       <h2>Who processes it</h2>
       <p>
