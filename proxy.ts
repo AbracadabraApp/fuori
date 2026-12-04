@@ -7,13 +7,14 @@
  * this file brings the website back.
  *
  * Served: /v1/… (the app), /api/admin/… (admin key; the replay and the
- * experiments read it), /healthz (Railway's check).
+ * experiments read it), /healthz (Railway's check), and /privacy and /support
+ * (the pages the App Store asks for, 2026-12-03).
  */
 import { NextResponse, type NextRequest } from 'next/server';
 import { levelUpIdInPath, LEVEL_UP_ID_HEADER } from '@/lib/level-up-address';
 
 export function served(pathname: string): boolean {
-  return /^\/v1(\/|$)/.test(pathname) || /^\/api\/admin(\/|$)/.test(pathname) || pathname === '/healthz';
+  return /^\/v1(\/|$)/.test(pathname) || /^\/api\/admin(\/|$)/.test(pathname) || pathname === '/healthz' || pathname === '/privacy' || pathname === '/support';
 }
 
 export { levelUpIdInPath };

@@ -5,10 +5,10 @@ import { served, levelUpIdInPath, proxy } from '../proxy';
 import { levelUpConversationId, LEVEL_UP_ID_HEADER } from '../lib/level-up-address';
 
 const failures: string[] = [];
-for (const p of ['/v1/turn', '/v1/content', '/v1/conversations/abc/end', '/v1', '/api/admin/conversations', '/healthz']) {
+for (const p of ['/v1/turn', '/v1/content', '/v1/conversations/abc/end', '/v1', '/api/admin/conversations', '/healthz', '/privacy', '/support']) {
   if (!served(p)) failures.push(`${p} should be served`);
 }
-for (const p of ['/', '/api/speak', '/api/turn', '/api/transcribe', '/api/visits', '/api/conversation/end', '/api/log', '/v1x', '/v10/turn', '/api/adminx', '/healthz/x', '/favicon.ico', '/_next/static/x.js']) {
+for (const p of ['/', '/api/speak', '/api/turn', '/api/transcribe', '/api/visits', '/api/conversation/end', '/api/log', '/v1x', '/v10/turn', '/api/adminx', '/healthz/x', '/privacy/x', '/support/x', '/favicon.ico', '/_next/static/x.js']) {
   if (served(p)) failures.push(`${p} should be not found`);
 }
 
@@ -33,4 +33,4 @@ if (!proxy(new NextRequest(`https://example.test/v1/level-up%3FconversationId=${
 
 
 if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
-console.log('OK: only /v1, /api/admin and /healthz are served; the website is not found');
+console.log('OK: only /v1, /api/admin, /healthz, /privacy and /support are served; the website is not found');
