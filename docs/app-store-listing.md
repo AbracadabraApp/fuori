@@ -33,7 +33,7 @@ No lessons to sit through and no scripts to memorize. Every place and person is 
 
 HOW IT WORKS
 - Speak, don't type. The mic opens when it's your turn and sends when you stop talking.
-- Start where you are. Beginners hear mostly English with the language slotted in as whole phrases, and the English fades step by step as you grow. Intermediate and Advanced speak the language, with new words glossed right in the line.
+- Start where you are. Beginners hear mostly English with the language slotted in as whole phrases, and the English fades step by step as you grow. Intermediate and Advanced speak the language.
 - Learn the country, not just the words: food, traditions, history, geography, the things real people talk about.
 - Two countries in one app. Switch any time; your progress is kept separately for each.
 - Learn: short lessons with Magda for when you want to practice a specific thing.
@@ -98,7 +98,7 @@ Specific enough for App Review; no change needed.
 
 ## 7. Build
 
-Version page → Build → (+) → pick **0.1.0 (20)** once it shows without a warning (Apple finishes processing first). Export compliance: the app uses HTTPS only, so answer "standard encryption, exempt". (Check `ITSAppUsesNonExemptEncryption` in `ios/Fuori/Info.plist`; setting it to `false` in a later build skips the question.)
+Version page → Build → (+) → pick **0.1.0 (20)** once it shows without a warning (Apple finishes processing first). Export compliance: `ITSAppUsesNonExemptEncryption` is already `false` in the app, so Apple doesn't ask.
 
 ## 8. App Review information
 
