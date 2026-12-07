@@ -109,6 +109,7 @@ struct SettingsSheet: View {
     @AppStorage(SettingsKey.dialect) private var dialect = false
     @AppStorage(SettingsKey.debug) private var debug = false
     @AppStorage(APIClient.beginnerStepKey) private var beginnerStep = 1
+    @AppStorage(APIClient.wordChipsKey) private var wordChips = false
     @AppStorage(APIClient.engineKey) private var engine = UserDefaults.standard.bool(forKey: APIClient.engineTreeKey) ? "tree" : ""
     @Environment(\.dismiss) private var dismiss
     @State private var confirmingRestart = false
@@ -253,6 +254,8 @@ struct SettingsSheet: View {
                             // unplayable with question types"; "wire up 13; remove 11")
                             Text("Tree 13").tag("tree:13")
                         }
+                        // Word chips: a Beginner's level words pop over the portrait as they're said (test switch, Josh, 2026-12-07)
+                        Toggle("Word chips (Beginner)", isOn: $wordChips)
                         // A phone left on Tree 11 goes to Tree 13, so the picker never shows a choice it doesn't list
                         .onAppear { if engine == "tree:11" { engine = "tree:13" } }
                         // Back to the country choice, as on first launch (applied once the sheet has closed)

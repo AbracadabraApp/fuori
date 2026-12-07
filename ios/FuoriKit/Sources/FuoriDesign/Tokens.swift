@@ -104,6 +104,8 @@ public enum Tokens {
         public static let stampInk: CGFloat = 60
         public static let bubbleText: CGFloat = 18
         public static let bubbleEnglish: CGFloat = 15
+        public static let chipWord: CGFloat = 28
+        public static let chipEnglish: CGFloat = 18
         public static let note: CGFloat = 15
         public static let hint: CGFloat = 14
         public static let subtitle: CGFloat = 21

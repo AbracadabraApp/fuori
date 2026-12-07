@@ -46,7 +46,11 @@ public final class ConversationModel {
     }
 
     public private(set) var phase: Phase = .starting {
-        didSet { if phase != oldValue { phaseLog.note(phase) } }
+        didSet {
+            if phase != oldValue { phaseLog.note(phase) }
+            // A chip is only for her voice: nothing on the learner's turn (or after an interruption or a cancelled turn)
+            if phase != .speaking { clearChips() }
+        }
     }
     /// The last few phases with their times, for error reports
     @ObservationIgnored private var phaseLog = PhaseLog()
@@ -55,6 +59,19 @@ public final class ConversationModel {
     public private(set) var english: String?
     /// The glosses of `line` (Intermediate 13): drawn after their words as the voice reaches them
     public private(set) var glosses: [APIClient.Gloss] = []
+    /// Word chips (Beginner, the hidden switch): the chip on the portrait now, nil between chips and on the learner's turn.
+    /// `chipPlacements` are the reply's chips found in `line`; `chipsFired` the places already shown or passed
+    public private(set) var chip: ShownChip?
+    @ObservationIgnored private var chipPlacements: [WordChips.Placement] = []
+    @ObservationIgnored private var chipsFired: Set<Int> = []
+    @ObservationIgnored private var chipCount = 0
+    /// A chip on the portrait; a new `id` makes the view pop it again
+    public struct ShownChip: Equatable, Identifiable, Sendable {
+        public let id: Int
+        public let word: String
+        public let detail: String
+        public let hold: Double
+    }
     /// Beginner level dialogue: her turn in parts (APIClient.TurnPart), or nil
     public private(set) var parts: [APIClient.TurnPart]?
     /// A one-line Beginner 2 reply: the question that ends it, with its English, the only thing printed of the turn
@@ -386,6 +403,7 @@ public final class ConversationModel {
             line = reply.line
             english = reply.en
             glosses = reply.glosses ?? []
+            clearChips()
             parts = reply.parts
             question = reply.question
             awaitingQuestion = false
@@ -411,6 +429,7 @@ public final class ConversationModel {
         question = reply.question
         awaitingQuestion = false
         shown = 0
+        setChips(reply.chips, in: reply.line)
         replies = nil
         chosen = nil
         writeReplies()
@@ -494,6 +513,7 @@ public final class ConversationModel {
                 self.awaitingQuestion = self.beginner && headParts == nil
                 self.english = nil
                 self.glosses = []
+                self.clearChips()
                 self.shown = 0
                 self.replies = nil
                 self.chosen = nil
@@ -533,6 +553,8 @@ public final class ConversationModel {
         line = reply.line
         english = reply.en
         glosses = reply.glosses ?? []
+        // The first sentence is out already: a chip for one of its words is not shown late
+        setChips(reply.chips, in: reply.line)
         parts = reply.parts
         question = reply.question
         awaitingQuestion = false
@@ -576,10 +598,31 @@ public final class ConversationModel {
             while !Task.isCancelled {
                 guard let self else { return }
                 let n = offset + Reveal.count(text, fraction: self.voice.progress)
-                if n > (self.shown ?? 0) { self.shown = n }
+                if n > (self.shown ?? 0) { self.shown = n; self.fireChip() }
                 try? await Task.sleep(for: .milliseconds(33))
             }
         }
+    }
+
+    /// The reply's chips, found in its line; those the voice has already passed count as shown
+    private func setChips(_ chips: [APIClient.Chip]?, in line: String) {
+        chip = nil
+        chipPlacements = WordChips.placements(in: line, chips: (chips ?? []).map { ($0.text, $0.word, $0.en) })
+        chipsFired = WordChips.reached(chipPlacements, shown: shown)
+    }
+
+    /// The voice has moved on: pop the chip whose word it has reached, if any (Beginner word chips)
+    private func fireChip() {
+        guard phase == .speaking, let due = WordChips.due(chipPlacements, shown: shown, fired: chipsFired) else { return }
+        chipsFired.formUnion(WordChips.reached(chipPlacements, shown: shown))
+        chipCount += 1
+        chip = ShownChip(id: chipCount, word: due.word, detail: due.detail, hold: due.hold)
+    }
+
+    private func clearChips() {
+        chip = nil
+        chipPlacements = []
+        chipsFired = []
     }
 
     /// The whole line: speech ended, was interrupted, or failed
@@ -1186,6 +1229,7 @@ public final class ConversationModel {
     private var left = false
 
     public func leave() {
+        clearChips()
         guard !left else { return }
         left = true
         generation += 1

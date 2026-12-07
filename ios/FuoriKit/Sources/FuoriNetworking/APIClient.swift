@@ -156,6 +156,18 @@ public actor APIClient {
         /// Intermediate 13 (server 2026-12-03c): words of the line the learner couldn't get from English or from earlier in the
         /// visit, each with a short English; the bubble draws each after its word as the word is spoken. Nil otherwise, and from older servers
         public var glosses: [Gloss]? = nil
+        /// Beginner word chips (the hidden "Word chips" switch sends `x-fuori-chips: 1`): the words of the line to pop over the
+        /// portrait as the voice reaches them. Nil otherwise, and from older servers
+        public var chips: [Chip]? = nil
+    }
+
+    /// A word of the line to pop over the portrait: `text` as written in the line, `word` its dictionary form (a noun with its
+    /// article, a verb in the infinitive), `en` a short English that follows the form used in the line ("I prepare")
+    public struct Chip: Codable, Sendable, Equatable, Hashable {
+        public let text: String
+        public let word: String
+        public let en: String
+        public init(text: String, word: String, en: String) { self.text = text; self.word = word; self.en = en }
     }
 
     /// A word or phrase of the line as written in it, with its English (docs/ideas.md → Glossing new words in her bubble)
@@ -822,6 +834,8 @@ public actor APIClient {
         if let step = Self.stepHeader(UserDefaults.standard) { req.setValue(step, forHTTPHeaderField: "x-fuori-cluster") }
         // App Tree, the trial engine for Beginner visits, set on the hidden panel (lib/app-tree.ts; docs/app-tree-plan.md)
         if let engine = Self.engineHeader(UserDefaults.standard) { req.setValue(engine, forHTTPHeaderField: "x-fuori-engine") }
+        // Word chips, the hidden test switch for Beginner (Josh, 2026-12-07)
+        if UserDefaults.standard.bool(forKey: Self.wordChipsKey) { req.setValue("1", forHTTPHeaderField: Self.chipsHeader) }
         return req
     }
 
@@ -845,6 +859,11 @@ public actor APIClient {
     /// name ("tree:30a"; lib/app-tree.ts treePromptFile), to play them side by side (Josh, 2026-11-30: "I will test
     /// production, 30a and 30c")
     public static let engineKey = "settings.engine"
+
+    /// Settings → touch and hold Version → Word chips (Beginner): words pop over the portrait as they're spoken
+    public static let wordChipsKey = "settings.wordChips"
+    /// The header that asks the server for the reply's `chips`
+    public static let chipsHeader = "x-fuori-chips"
 
     /// The x-fuori-engine header the picker sends, or nil for production
     public static func engineHeader(_ defaults: UserDefaults) -> String? {

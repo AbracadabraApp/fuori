@@ -41,6 +41,12 @@ struct PersonView: View {
             ZStack(alignment: .bottom) {
                 Portrait(url: model.character.portrait, name: model.character.name)
                     .ignoresSafeArea(edges: .bottom)
+                // Beginner word chips (hidden switch): over the portrait's middle, above the bubbles
+                GeometryReader { geo in
+                    WordChipView(chip: model.chip, speechLanguage: model.speechLanguage)
+                        .frame(maxWidth: geo.size.width - 2 * Tokens.Space.gutter)
+                        .position(x: geo.size.width / 2, y: geo.size.height * 0.42)
+                }
                 if debug {
                     DebugPanel(info: model.debug, conversationId: model.conversationId) { rating, note in model.rate(rating, note: note) }
                         .frame(maxHeight: .infinity, alignment: .top)
