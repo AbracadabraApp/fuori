@@ -85,6 +85,29 @@ export const glossesField = {
   },
 };
 
+/** Beginner word chips (hidden switch; docs/ideas.md → Word chips): up to two words of the line worth catching, each as
+ *  written in the line, in its dictionary form, with a short English following the line's person and tense. Empty is fine. */
+export const chipsField = {
+  type: 'array',
+  // No maxItems: structured output refuses it. Two is asked for in the description and kept by chipsIn
+  description: 'Up to two words of your line worth catching at their level: a noun, verb, adjective or adverb they likely do not know yet. Empty if none',
+  items: {
+    additionalProperties: false,
+    type: 'object',
+    properties: {
+      text: { type: 'string', description: 'The word exactly as written in your line, in the language they are learning' },
+      word: { type: 'string', description: 'Its dictionary form: a noun with its article, a verb in the infinitive' },
+      en: { type: 'string', description: 'Its English, in the same person and tense as it is used in the line' },
+    },
+    required: ['text', 'word', 'en'],
+  },
+};
+
+/** A reply schema with the chips added (and required) */
+export function withChips<S extends { properties: Record<string, unknown>; required: string[] }>(schema: S): S {
+  return { ...schema, properties: { ...schema.properties, chips: chipsField }, required: [...schema.required, 'chips'] };
+}
+
 /** An ordinary conversation's reply with glosses (Intermediate 13): the line, its English, its glosses, and the usual done and hard */
 export const turnOutputWithGlossesJsonSchema = {
   ...turnOutputJsonSchema,

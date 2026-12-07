@@ -6,7 +6,7 @@
 import { fixMojibake } from '@/lib/mojibake';
 import { z } from 'zod';
 import { anthropic, TURN_MODEL, logUsage, replyText, finalWithDeadline } from '@/lib/claude';
-import { turnOutputJsonSchema, turnOutputWithAnswersJsonSchema, turnOutputWithDoneJsonSchema, turnOutputWithGlossesJsonSchema } from '@/lib/prompts/turn-output-schema';
+import { turnOutputJsonSchema, turnOutputWithAnswersJsonSchema, turnOutputWithDoneJsonSchema, turnOutputWithGlossesJsonSchema, withChips } from '@/lib/prompts/turn-output-schema';
 import { buildTurnPrompt, type RememberedLearner } from '@/lib/prompts/build-turn-prompt';
 import type { CharacterSheet, Gender, Turn } from '@/lib/types';
 import type { Laps } from '@/lib/timing';
@@ -22,6 +22,8 @@ export const TurnOutputSchema = z.object({
   answers: z.array(z.object({ text: z.string(), en: z.string() })).optional(),
   /** Words in the line they couldn't get from English or earlier in the visit, with a short English (Intermediate 13): only when asked for with `glosses` */
   glosses: z.array(z.object({ text: z.string(), en: z.string() })).optional(),
+  /** Beginner word chips (hidden switch): only when asked for with `chips` */
+  chips: z.array(z.object({ text: z.string(), word: z.string(), en: z.string() })).optional(),
 });
 
 export type TurnReply = z.infer<typeof TurnOutputSchema>;
@@ -56,6 +58,8 @@ export async function runTurn(params: {
   answers?: boolean;
   /** Intermediate 13: the reply also lists the glosses for its line (with done and hard) */
   glosses?: boolean;
+  /** Beginner word chips (hidden switch): the reply also lists up to two words of the line, with their dictionary form and English */
+  chips?: boolean;
   /** The learner's level, for character.md's {learning} line (build-turn-prompt) */
   learnerLevel?: string;
   /** A note about this turn, in brackets at the end of the newest message (Beginner 2's setup line; see buildTurnPrompt) */
@@ -84,7 +88,7 @@ export async function runTurn(params: {
     system: prompt.system,
     messages: prompt.messages,
     output_config: {
-      format: { type: 'json_schema', schema: params.answers ? turnOutputWithAnswersJsonSchema : params.glosses ? turnOutputWithGlossesJsonSchema : params.withDone ? turnOutputWithDoneJsonSchema : turnOutputJsonSchema },
+      format: { type: 'json_schema', schema: params.chips ? withChips(params.answers ? turnOutputWithAnswersJsonSchema : turnOutputWithDoneJsonSchema) : params.answers ? turnOutputWithAnswersJsonSchema : params.glosses ? turnOutputWithGlossesJsonSchema : params.withDone ? turnOutputWithDoneJsonSchema : turnOutputJsonSchema },
     },
   });
   if (laps) stream.once('text', () => laps.mark('claudeFirstToken', performance.now() - started));

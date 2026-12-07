@@ -40,6 +40,11 @@ Experiment prompts live inside `tests/experiments/*.mts` and are listed below wh
 
 Measures are only comparable within one block (same judge, replay set and history window). The block says what it was measured on.
 
+### Beginner word chips (`scaffolding.md` → Reply: chips, 2026-12-07a, both countries; behind the hidden switch)
+- **Tried:** the Beginner reply also lists up to two words of the line (as written, dictionary form, English in the line's person and tense), picked by the model with no word list, for the app to pop as the voice reaches them (docs/ideas.md → Word chips for Beginner).
+- **What a run showed:** one opener per character, no thresholds: four Italian (Del Cambio, Piazza Maggiore, Pantheon, Castel dell'Ovo) and two Mexican (Parque México, La Espiga de Oro) all returned two chips from the phrases the character had marked, as nouns with articles or infinitives (*sistemando* → *sistemare*), a few plain adjectives (*caldo*, *calientito*). Read, not judged. Whether they land at the learner's level is for Josh's play.
+- **Decides whether it stays:** Josh's play and the debug panel's ratings. Not run: `smoke:live`, the walk.
+
 ### Learn card: Learn it opens on how and when (`learn-card.md` 2026-12-02a, both countries; `scripts/learn-card-replay.mts`)
 Product change on Josh's "Go" (2026-12-02; his concern: a card that "makes you infer the point"). Replay of the writer on the same 23 archived Beginner visits (11 Italy, 12 Mexico), before and after:
 

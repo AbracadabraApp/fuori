@@ -1,5 +1,11 @@
 # Fuori Development Progress
 
+## 2026-12-07 (laptop): Beginner word chips, built behind a hidden switch
+
+- **Josh's ask:** make Beginner dialogue more educational by helping the learner catch keywords: "highlight words as spoken ... or feature glossed words". Mock-up on the real conversation screen with Benedetta's real voice (https://claude.ai/artifact/Lod9wJSurXQsPn2RNP1f7P); settled: pop and fade; nouns, infinitive verbs, adjectives, adverbs; a verb's chip shows the infinitive and the form said; the model picks, no word list; "It's good".
+- **Built (branch `word-chips`, not merged or released):** server (`chips` on the reply, `chipsIn`, scaffolding.md → Reply: chips, `test:chips`) and the iPhone side (a fork: chip view, hidden switch "Word chips (Beginner)", tokens). Live check: an opener per character in both countries returned sensible chips.
+- **Open:** the timing (the app's typewriter is overall progress, not per-word; ElevenLabs with-timestamps is the exact upgrade), whether chips land at the right level, and Josh's play on his phone after an install he says yes to. Chips aren't saved on the turn yet. Not run: `smoke:live`.
+
 ## 2026-12-03 (laptop): Mexico voices released, build 20, the daily budget
 
 - **Mexico voices (B80):** the seven candidates Josh rated Strong and Clean replace Alejandro, Beto, Azu and Samuel (66beefc5); released (live 8d4220c, smoke OK in both countries). Jorge (rattles) and Rayito (weak) are still in the pool. ElevenLabs' metadata doesn't separate good voices from bad: all are community professional clones.

@@ -2,6 +2,11 @@
 
 Newest first. One entry per version: what changed, why, what prompted it. The prompt is `../scaffolding.md` (called beginner-2.md until 2026-11-10b).
 
+### 2026-12-07a: Reply: chips (hidden switch)
+- **Added, Reply: chips:** when the app's hidden Word chips switch is on, the reply also lists up to two words of the line (text as written, dictionary form, English following the line's person and tense). The app pops each over the portrait as the voice reaches it, then fades it. Not sent otherwise; nothing else in the file changed.
+- **Why:** help a Beginner catch the keywords of what they hear. The model picks the words and no word list is used (Josh, 2026-12-07: "the model might be faster to mark words than code but wouldn't use word lists"); nouns, verbs (infinitive), adjectives and adverbs.
+- **Prompted by:** Josh, 2026-12-07, after the mockup (pop and fade, the form as used shown with the infinitive). Behind the switch; not released.
+
 ### 2026-11-17g: the ending's words moved to dialogue.md
 - **Changed, Setup: goodbye:** now only "Their two answers are goodbyes.", added after dialogue.md's Wind down; the Beginner line 8 the character gets is word for word 17e's.
 - **Removed, Setup: close:** line 9 is dialogue.md's Close, word for word 17f's.

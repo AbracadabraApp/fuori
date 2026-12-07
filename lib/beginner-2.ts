@@ -231,10 +231,20 @@ export function cluster1Brief(): string {
   return frameBrief(CLUSTER_1);
 }
 
+/** The chips whose word is in the line as it's said (the app finds each there), at most two, each word once */
+export function chipsIn(line: string, chips: { text: string; word: string; en: string }[]): { text: string; word: string; en: string }[] {
+  const fold = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const seen = new Set<string>();
+  return chips
+    .map((c) => ({ text: c.text.trim(), word: c.word.trim(), en: c.en.trim() }))
+    .filter((c) => c.text && c.word && c.en && fold(line).includes(fold(c.text)) && !seen.has(fold(c.text)) && seen.add(fold(c.text)))
+    .slice(0, 2);
+}
+
 /** The brief for a step on the one-line reply (every step since 2026-11-14) */
-export function frameBrief(cluster: Setup[]): string {
+export function frameBrief(cluster: Setup[], chips = false): string {
   const f = readPromptFile(SCAFFOLDING_FILE);
-  return [levelText(cluster), f.block('System prompt › Answers'), f.block('Reply: line and answers')]
+  return [levelText(cluster), f.block('System prompt › Answers'), f.block('Reply: line and answers'), ...(chips ? [f.block('Reply: chips')] : [])]
     .map((b) => fill(b, { language: language.name }).trim())
     .join('\n\n');
 }
@@ -244,7 +254,7 @@ export function frameBrief(cluster: Setup[]): string {
  * (withQuestionEnglish), and each answer as an answer part, at most the setup's count, blank ones dropped. The parts
  * carry only answers, so the app shows her line as the subtitle and the answers as bubbles on the learner's turn
  */
-export function lineWithAnswers(r: { line: string; en: string; done?: boolean; hard?: boolean; answers?: { text: string; en: string }[] }, setup: Setup, cluster: Setup[] = CLUSTER_1): { line: string; en: string; done?: boolean; hard?: boolean; parts: Part[]; question?: { text: string; en: string } } {
+export function lineWithAnswers(r: { line: string; en: string; done?: boolean; hard?: boolean; answers?: { text: string; en: string }[]; chips?: { text: string; word: string; en: string }[] }, setup: Setup, cluster: Setup[] = CLUSTER_1): { line: string; en: string; done?: boolean; hard?: boolean; parts: Part[]; question?: { text: string; en: string }; chips?: { text: string; word: string; en: string }[] } {
   const answers = (r.answers ?? [])
     .map((a) => ({ kind: 'answer' as const, text: a.text.trim(), en: a.en.trim(), gloss: '' }))
     .filter((a) => a.text)
@@ -256,7 +266,7 @@ export function lineWithAnswers(r: { line: string; en: string; done?: boolean; h
   const question = printed && setup.id === IDIOM.id ? withIdiomFirst(printed, setup.vars?.idiom) : printed;
   const echo = QUESTION_ECHO_FRAME[at] ?? false;
   const said = echo ? (setup.id === 'comment' ? withLastEnglish(r.line, found) : withQuestionEnglish(r.line, r.en)) : r.line;
-  return { line: said, en: r.en, ...(r.done !== undefined ? { done: r.done } : {}), ...(r.hard ? { hard: true } : {}), parts: answers, ...(question ? { question } : {}) };
+  return { line: said, en: r.en, ...(r.done !== undefined ? { done: r.done } : {}), ...(r.hard ? { hard: true } : {}), parts: answers, ...(question ? { question } : {}), ...(r.chips ? { chips: chipsIn(said, r.chips) } : {}) };
 }
 
 /**

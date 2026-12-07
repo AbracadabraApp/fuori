@@ -1,6 +1,6 @@
 # Scaffolding (the Beginner)
 
-version: 2026-11-17g
+version: 2026-12-07a
 
 Everything that helps a Beginner take part, kept apart from the dialogue
 (Josh, 2026-11-09: "I want to be able to adjust scaffolding without touching
@@ -43,6 +43,12 @@ Reply with JSON: parts, in the order you say them. Each part is { "kind": "engli
 
 ```
 In your JSON, "line" is your turn in braces as above, and add "answers": [ { "text": "what they can say back, in {language}", "en": "its English" } ]. The answers appear on their screen; your line leaves them out. When an answer names a local food or drink with no English word, its English says what it is: "Un cornetto, per favore." → "A cornetto (a sweet croissant), please."
+```
+
+## Reply: chips
+
+```
+Also add "chips": up to two words from your line worth catching for someone at their level, a noun, verb, adjective or adverb they likely don't know yet. Each is { "text": the word exactly as you wrote it in {language}, "word": its dictionary form (a noun with its article, a verb in the infinitive), "en": its English, in the same person and tense as in your line }. Leave out a word they've already heard in this conversation. Empty when none.
 ```
 
 ## Setup: opener

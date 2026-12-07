@@ -224,6 +224,7 @@ export async function POST(request: Request) {
           // App Tree (lib/app-tree.ts): the app's hidden switch, Beginner ordinary visits only
           // tree, or tree:<name> from the prompt picker (lib/app-tree.ts treePromptFile)
           ...(treeAsked ? { engine: 'tree' as const, treePrompt } : {}),
+          ...(request.headers.get('x-fuori-chips') === '1' ? { chips: true } : {}),
           welcome: body.data.welcome,
           lesson: body.data.lesson,
         });

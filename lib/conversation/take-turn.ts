@@ -80,6 +80,8 @@ export interface TakeTurnParams {
   beginnerCluster?: Setup[];
   /** The app's hidden switch (x-fuori-engine): 'tree' plays a Beginner's ordinary visit from App Tree (lib/app-tree.ts; docs/app-tree-plan.md) */
   engine?: 'tree';
+  /** The app's hidden Word chips switch (x-fuori-chips): a Beginner's ordinary reply also lists up to two words for the app to pop as they're spoken */
+  chips?: boolean;
   /** The App Tree prompt file from the app's prompt picker (treePromptFile); the current one when not given */
   treePrompt?: string;
 }
@@ -278,7 +280,7 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
       // parts format: there the character pulls the language out of the sentence into its own box (10q–10r). The two
       // answers to say back come with the line (2026-11-11a: the setup line on the newest message, the answers in the
       // reply) and go to the app as answer parts; her line stays the subtitle. The voice starts early, as at Intermediate
-      await runTurn({ character, transcript, learnerSaid, memory, addressedAs, brief: frameBrief(cluster), note: noteOf(shape, setupLine(setup)), answers: setup.maxAnswers > 0, help: helped, laps: p.laps, onText: p.onText, canRetry: p.canRetry, withDone: true }).then((r) => {
+      await runTurn({ character, transcript, learnerSaid, memory, addressedAs, brief: frameBrief(cluster, p.chips), note: noteOf(shape, setupLine(setup)), answers: setup.maxAnswers > 0, chips: p.chips, help: helped, laps: p.laps, onText: p.onText, canRetry: p.canRetry, withDone: true }).then((r) => {
         // Step 1 writes the language as {piece | English} (docs/mix.md): the line as it's said, as the voice had it
         // Steps 1 to 3 write every sentence as {language | English} and the step's setting says how each is said
         // (docs/mix.md); the English is each sentence's own. The other steps: {piece | English} as written

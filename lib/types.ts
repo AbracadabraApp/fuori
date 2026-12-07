@@ -317,6 +317,8 @@ export interface TurnOutput {
   idiom?: string;
   /** Intermediate 13: the words of the line the learner couldn't get from English or earlier in the visit, with a short English; the app draws each after its word */
   glosses?: { text: string; en: string }[];
+  /** Beginner word chips (hidden switch): up to two words of the line, each as written in it, with its dictionary form and English; the app pops each as the voice reaches it */
+  chips?: { text: string; word: string; en: string }[];
   /** The welcome's opening: the answers are buttons to tap, and the mic stays closed */
   tapAnswers?: boolean;
   /** The welcome after the tap: the end button shows beside the mic, so they can go any time */
