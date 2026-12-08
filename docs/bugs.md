@@ -10,6 +10,15 @@ Everything that plays wrong: what Josh (or anyone) reports from play, and what a
 
 ## Open
 
+### B83. The Learn card's fact printed twice
+Josh, 2026-12-08, with a screenshot (Don Víctor Arteaga, Parque Juárez, San Miguel de Allende, Beginner step 1; a671340c): "Duplicate notes". Under "About this park" the same two sentences show twice, the first starting "Note: ".
+
+**What was stored:** the card (kind `about-this-place`) has the fact as its `note` and again as a row with an empty language line, its English starting "Note: ". The app draws both. The writer's prompt says a "Note:" line in the models is "a row with an empty {language} line ... without the word 'Note'" and that `note` is for about-this-place and culture (learn-card.md); here the writer did both and kept the word.
+
+**Count:** of the 23 cards shown to learners since 2026-11-24 (Mexico's `learn_cards_shown`), this is the only one with a note and an English-only row; of the 3 about-this-place and culture cards, 1. Too few to say how often. Italy's table not read separately.
+
+**Status:** open. Not fixed.
+
 ### B13. Getting easier when it's hard (B7 and B28 folded in)
 Josh, 2026-11-13, after play: "Intermediate didn't back off." In play: to Elena, "Excuse me, Elena. I don't speak Italian perfectly. It's a bit difficult for me." She reassured him in Italian and went on at the same length (252960a4; see B11). To Nunzio, "Mi piace parlare con lei… ma io non posso capire tutto. Forse un più facile parole"; Nunzio said "Va bene, Joshua, parlo più semplice" and kept it simple for two turns, then went back to new words ("corteccia", "scendono") until Josh ended with "questa conversazione è un po difficile… posso parlare con una topica più facile che i giardini" (67edfe03). The Beginner side of the same thing works: see "kept" below. Carried with dialogue-ideas.md's "Long replies in open-ended talk (Intermediate)". **Status: fix live** (32c601f, D12: the reply's `hard` flag is saved and every later turn of the visit gets dialogue.md's Help asked note; Nunzio replayed: "quercia (oak)" 6 of 6, median 29 words against 39; live, checked 2026-11-14). Closes when a visit where Josh says it's hard stays easy to the end.
 Played 2026-11-14 night: Nunzio (bbb5a0f5), asked on the second reply to speak more simply, kept to short sentences with a word of English where needed ("le foglie, le leaves", "spazio, space") through all 16 turns and closed with "La prossima volta ti faccio vedere le radici più vecchie"; Elena (5279b94e), asked to slow down, did ("Parlo piano. Domani mangiamo cose semplici. Il pane, le panelle (chickpea fritters)."). The Mac mini session read that as fixed from the text. **Josh, the same night, by ear: "I didn't feel like Elenas speech got any easier - Nunzio only a little -- the intermediate is Hard." So not fixed: open.** The note shortens the sentences on the page; it doesn't make them easy to follow at speed.
