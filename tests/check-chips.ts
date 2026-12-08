@@ -2,6 +2,7 @@
 // No API calls: the chips the server keeps, the brief that asks for them, and the reply schema that carries them.
 //   npm run test:chips            COUNTRY=es-mx npm run test:chips
 import { chipsIn, frameBrief, lineWithAnswers, RUNGS, CLUSTER_1 } from '@/lib/beginner-2';
+import { starredChips } from '@/lib/app-tree';
 import { turnOutputWithAnswersJsonSchema, turnOutputWithDoneJsonSchema, withChips } from '@/lib/prompts/turn-output-schema';
 
 const problems: string[] = [];
@@ -30,6 +31,21 @@ for (const s of [turnOutputWithAnswersJsonSchema, turnOutputWithDoneJsonSchema])
   const w = withChips(s);
   check('chips' in w.properties && w.required.includes('chips') && !('chips' in s.properties), 'withChips adds and requires chips without touching the original');
 }
+
+// A tree's chips (Josh, 2026-12-07): every starred phrase, whole, with the English starred beside it; none for a
+// sentence without a star or a phrase that is its own English; all of them kept, not two
+const stars = starredChips([
+  { text: 'Ecco *il pane caldo*.', en: 'Here is *the warm bread*.' },
+  { text: 'Le piace *la pizza*?', en: 'Do you like *pizza*?' },
+  { text: 'Questa è *Bologna*.', en: 'This is *Bologna*.' },
+  { text: 'Va bene.', en: 'All right.' },
+  { text: 'Costa *due euro*.', en: 'It costs *two euros*.' },
+  { text: 'Apro *ogni mattina*.', en: 'I open *every morning*.' },
+]);
+check(stars.map((c) => c.text).join('|') === 'il pane caldo|la pizza|due euro|ogni mattina', `starred phrases become chips, got ${stars.map((c) => c.text).join('|')}`);
+check(stars[0].word === 'il pane caldo' && stars[0].en === 'the warm bread', 'a tree chip prints the phrase as said, with its English');
+check(chipsIn('Ecco il pane caldo. Le piace la pizza? Costa due euro.', stars, stars.length).length === 3, 'a tree keeps every chip the line says');
+check(chipsIn('Ecco il pane caldo. Le piace la pizza? Costa due euro.', stars).length === 2, 'two at most stays the default');
 
 if (problems.length) { console.error('FAIL:\n' + problems.map((p) => ' - ' + p).join('\n')); process.exit(1); }
 console.log('OK: chips are kept only when the line says them, once each, two at most; the brief and schema carry them only when asked');

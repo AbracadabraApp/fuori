@@ -473,11 +473,22 @@ export async function writeWholeTree(character: CharacterSheet, step: number, me
   return { header: user.split('\n\n')[0], turns: toTurns(raw.turns), windDown: raw.windDown };
 }
 
-export interface TreeReply { line: string; en: string; answers: { text: string; en: string }[]; done: boolean; hard?: boolean }
+export interface TreeReply { line: string; en: string; answers: { text: string; en: string }[]; done: boolean; hard?: boolean; chips: { text: string; word: string; en: string }[] }
+
+/** Word chips for a tree's turn (Josh, 2026-12-07: "I'd start with all starred phases. Let's just experiment"): the phrase each
+ *  sentence stars, whole, with the words starred in its English. No dictionary form, so the chip prints the phrase as
+ *  said. A phrase that is its own English (a name, "pizza") makes no chip */
+export function starredChips(ss: Sentence[]): { text: string; word: string; en: string }[] {
+  const star = (s: string) => /\*([^*]+)\*/.exec(s)?.[1].trim() ?? '';
+  return ss
+    .map((s) => ({ text: star(s.text), en: star(s.en) }))
+    .filter((c) => c.text && c.en && c.text.toLowerCase() !== c.en.toLowerCase())
+    .map((c) => ({ text: c.text, word: c.text, en: c.en }));
+}
 
 const reply = (ss: Sentence[], next: TreeTurn | undefined, hard?: boolean): TreeReply => {
   const all = [...ss, ...(next?.say ?? [])];
-  return { line: braced(all), en: all.map((s) => s.en.replace(/\*/g, '').trim()).join(' '), answers: (next?.answers ?? []).map((a) => ({ text: a.text, en: a.en })), done: !next || !next.answers.length, ...(hard ? { hard } : {}) };
+  return { line: braced(all), en: all.map((s) => s.en.replace(/\*/g, '').trim()).join(' '), answers: (next?.answers ?? []).map((a) => ({ text: a.text, en: a.en })), done: !next || !next.answers.length, ...(hard ? { hard } : {}), chips: starredChips(all) };
 };
 
 /**

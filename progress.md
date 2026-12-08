@@ -1,5 +1,13 @@
 # Fuori Development Progress
 
+## 2026-12-07 (laptop, later): build 21, Tree 13 graded for level, word chips on trees
+
+- **Build 21** uploaded to TestFlight (Josh's yes; b11b3695): the word chips switch. The mini session said it released the server side; `live` holds the chips commit and a live Beginner turn sent with `x-fuori-chips: 1` came back with chips (2 of 4 turns).
+- **Tree 13 Beginner graded for level** (docs/levels.md → Measured 2026-12-07): its level 1 is harder than production step 1 by the level judge and the CEFR judge; vocabulary is the gap. Ideas, none decided: docs/ideas.md → A scripted level 0.
+- **Word chips on trees (Josh: "I'd start with all starred phases. Let's just experiment. Multiword is good to try let's get in running and then refine"):** a tree's turn now carries a chip for every starred phrase the line says in the language, whole, with the English starred beside it (`starredChips` in lib/app-tree.ts; no cap; none when the phrase is its own English). Server only, on `main`, **not released**. Run locally (Italy, forno-brisa, step 1, four turns): default tree 4 chips, Tree 13 1 chip, since at step 1 most starred phrases are said in English.
+- **Seen in the run, not fixed:** a chip whose English doesn't match its phrase ("con il pane" / "with": the writer starred different words in the two); a chip in the turn's first sentence never shows (the app doesn't show a chip late, and the first sentence is out before the reply lands); production's substring match and repeats, as before.
+- **Open:** Josh's "No chips. Production or tree" (2026-12-07) from build 21: why production showed none on his phone isn't found; the server sends them.
+
 ## 2026-12-07 (laptop): Beginner word chips, built behind a hidden switch
 
 - **Josh's ask:** make Beginner dialogue more educational by helping the learner catch keywords: "highlight words as spoken ... or feature glossed words". Mock-up on the real conversation screen with Benedetta's real voice (https://claude.ai/artifact/Lod9wJSurXQsPn2RNP1f7P); settled: pop and fade; nouns, infinitive verbs, adjectives, adverbs; a verb's chip shows the infinitive and the form said; the model picks, no word list; "It's good".

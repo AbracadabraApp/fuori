@@ -231,14 +231,15 @@ export function cluster1Brief(): string {
   return frameBrief(CLUSTER_1);
 }
 
-/** The chips whose word is in the line as it's said (the app finds each there), at most two, each word once */
-export function chipsIn(line: string, chips: { text: string; word: string; en: string }[]): { text: string; word: string; en: string }[] {
+/** The chips whose word is in the line as it's said (the app finds each there), at most `max` (two; a tree's starred
+ *  phrases, all of them), each word once */
+export function chipsIn(line: string, chips: { text: string; word: string; en: string }[], max = 2): { text: string; word: string; en: string }[] {
   const fold = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const seen = new Set<string>();
   return chips
     .map((c) => ({ text: c.text.trim(), word: c.word.trim(), en: c.en.trim() }))
     .filter((c) => c.text && c.word && c.en && fold(line).includes(fold(c.text)) && !seen.has(fold(c.text)) && seen.add(fold(c.text)))
-    .slice(0, 2);
+    .slice(0, max);
 }
 
 /** The brief for a step on the one-line reply (every step since 2026-11-14) */

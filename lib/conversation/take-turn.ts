@@ -30,7 +30,7 @@ import type { Gender } from '@/lib/types';
 import type { CharacterSheet, Turn, TurnOutput } from '@/lib/types';
 import type { Laps } from '@/lib/timing';
 import { languageShare } from '@/lib/dialogue/share';
-import { CLOSE_AT, CLUSTERS } from '@/lib/beginner-2';
+import { CLOSE_AT, CLUSTERS, chipsIn } from '@/lib/beginner-2';
 import { learnerStep, countedConversations, countFrom, LEVEL_UP_AFTER } from '@/lib/level-up';
 import { treeTurn, appTreeVersion, upperPromptFile } from '@/lib/app-tree';
 
@@ -269,8 +269,11 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
         treePlayed = true;
         p.onText?.(JSON.stringify({ line: r.line, en: r.en }));
         const treeSetup: Setup = { ...setup, id: r.done ? CLOSE.id : 'two-en', maxAnswers: r.answers.length, vars: undefined };
-        const out = lineWithAnswers({ ...r, line: assemble(r.line, false), ...(setting ? { en: englishOf(r.line) } : {}) }, treeSetup, cluster);
+        const { chips: starred, ...raw } = r;
+        const out = lineWithAnswers({ ...raw, line: assemble(r.line, false), ...(setting ? { en: englishOf(r.line) } : {}) }, treeSetup, cluster);
         if (r.done) out.done = true;
+        // Word chips (the hidden switch): every starred phrase the line says in the language, not production's two
+        if (p.chips) out.chips = chipsIn(out.line, starred, starred.length);
         steps = { ...turnSteps(out.parts, treeSetup, cluster, []) };
         return out;
       })
