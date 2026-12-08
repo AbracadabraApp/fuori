@@ -522,3 +522,14 @@ more scripted". Prompted by the Tree 13 level grades (`docs/levels.md` → Measu
   already give.
 - **Open if it goes further:** who instructs (a character in role, or Magda in Learn); formal or informal, since
   "Excuse me" and "Say it in English" change with it.
+
+## Characters give the lesson before a place (Josh, 2026-12-07; just an idea)
+
+Josh: "I think one area we may need. To change is characters don't teach." Then: "I'm still unsure of the character in the place explaining - but characters in the game could do quick intros"; "I was more thinking the shoeshine guy tells you how to order tequila or a waiter explains asking about a church."
+
+Two versions, his names:
+
+- **The short integrated version.** Someone else in town gives a quick tip about the place you tapped, before it opens: a local's advice, in role. The character in the place stays as now.
+- **The simpler clumsy one.** Josh: "you click on the cafe and the pensioner delivers Magda's lesson on ordering." The existing lesson, a city character in Magda's seat.
+
+Claude's notes, not decisions: in the integrated version the visit's writer would need to know the tip so the visit uses it; the tipster should rotate across the city's cast.
