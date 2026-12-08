@@ -473,7 +473,9 @@ export async function writeWholeTree(character: CharacterSheet, step: number, me
   return { header: user.split('\n\n')[0], turns: toTurns(raw.turns), windDown: raw.windDown };
 }
 
-export interface TreeReply { line: string; en: string; answers: { text: string; en: string }[]; done: boolean; hard?: boolean; chips: { text: string; word: string; en: string }[] }
+export interface TreeReply { line: string; en: string; answers: { text: string; en: string }[]; done: boolean; hard?: boolean; chips: { text: string; word: string; en: string }[];
+  /** For the turn's log line only (docs/benchmarks.md → Reading the logs): how the reply came about, and how many answers the last turn offered */
+  how?: 'opening' | 'said-back' | 'rewrite:visit-lost' | 'rewrite:no-match' | 'rewrite:short' | 'rewrite:empty-reply'; offered?: number }
 
 /** Word chips for a tree's turn (Josh, 2026-12-07: "I'd start with all starred phases. Let's just experiment"): the phrase each
  *  sentence stars, whole, with the words starred in its English. No dictionary form, so the chip prints the phrase as
@@ -522,7 +524,7 @@ export async function treeTurn(p: {
     writing.catch(() => undefined);
     const t0 = await visit.wait(0);
     if (!t0) { await writing; throw new Error('The tree ended before its first turn'); }
-    return reply([], t0);
+    return { ...reply([], t0), how: 'opening', offered: 0 };
   }
   const k = p.transcript.filter((t) => t.who === 'npc').length; // the character's turn being written now
   const said = p.learnerSaid ?? '';
@@ -534,7 +536,7 @@ export async function treeTurn(p: {
     const answer = offered[picked];
     // The tree's own end is its wind-down (a field of its own): the reply to one of its answers is the close
     const next = await visit.wait(k);
-    return reply(answer.reply, next);
+    return { ...reply(answer.reply, next), how: 'said-back', offered: offered.length };
   }
   // Off the tree (or the tree was lost): rewrite the rest of the visit from here
   const left = Math.max(0, TREE_TURNS - 1 - k); // turns before the wind-down
@@ -546,5 +548,7 @@ export async function treeTurn(p: {
   writing.catch(() => undefined);
   const t = await next.wait(k);
   if (!t) { await writing; throw new Error('The rewrite ended before its first turn'); }
-  return { ...reply([], t, next.hard), done: !t.answers.length };
+  // Why the rewrite, for the log: the learner's words matched no offered answer, the visit was gone from memory (a restart, another instance), it was a short one, or the matched answer had no reply
+  const why = !visit ? 'visit-lost' : picked < 0 ? 'no-match' : visit.short ? 'short' : 'empty-reply';
+  return { ...reply([], t, next.hard), done: !t.answers.length, how: `rewrite:${why}` as const, offered: offered.length };
 }

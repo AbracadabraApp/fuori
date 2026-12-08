@@ -44,6 +44,14 @@ const turnSpeed = process.argv.includes('--no-early') ? 0.7 : SPEED;
 const stream = process.argv.includes('--stream');
 // --log: add the medians as a row to docs/benchmarks.md (streamed runs; Josh, 2026-11-08: track per-service times when time seems off)
 const logRow = process.argv.includes('--log');
+// The hidden panel's switches, sent on every turn as the app sends them (docs/benchmarks.md → Beginner engines):
+// --engine=tree:13 (x-fuori-engine), --step=1 (x-fuori-cluster), --chips (x-fuori-chips). A run with none is production.
+const switches: Record<string, string> = {
+  ...(arg('engine') ? { 'x-fuori-engine': arg('engine')! } : {}),
+  ...(arg('step') ? { 'x-fuori-cluster': arg('step')! } : {}),
+  ...(process.argv.includes('--chips') ? { 'x-fuori-chips': '1' } : {}),
+};
+const setupLabel = [arg('engine') ?? 'production', arg('step') ? `step ${arg('step')}` : '', switches['x-fuori-chips'] ? 'chips' : ''].filter(Boolean).join(', ');
 
 /** A streamed /v1/turn: ms to the first sentence (if any), ms to the reply, the reply */
 async function streamedTurn(base: string, headers: Record<string, string>, body: unknown) {
@@ -123,10 +131,10 @@ async function main() {
   const reg = (await (await fetch(`${base}/v1/auth/device`, { method: 'POST' })).json()) as { learnerId: string; token: string };
   const auth = { Authorization: `Bearer ${reg.token}` };
   const json = (path: string, body: unknown) => () =>
-    fetch(base + path, { method: 'POST', headers: { ...auth, 'Content-Type': 'application/json', 'x-fuori-id': `measure-${Date.now()}` }, body: JSON.stringify(body) });
+    fetch(base + path, { method: 'POST', headers: { ...auth, 'Content-Type': 'application/json', 'x-fuori-id': `measure-${Date.now()}`, ...switches }, body: JSON.stringify(body) });
 
   try {
-    console.log(`${base} · ${country} · ${person.name} (${place.name}), ${city.name} · ${turns} turns\n`);
+    console.log(`${setupLabel} · ${base} · ${country} · ${person.name} (${place.name}), ${city.name} · ${turns} turns\n`);
 
     // The learner's recordings, made once (not timed)
     const dir = mkdtempSync(join(tmpdir(), 'measure-turn-'));
@@ -151,7 +159,7 @@ async function main() {
         form.append('audio', new Blob([new Uint8Array(recordings[i % recordings.length])], { type: 'audio/m4a' }), 'speech.m4a');
         const tr = await timed(() => fetch(`${base}/v1/transcribe`, { method: 'POST', headers: auth, body: form }));
         const said = (JSON.parse(new TextDecoder().decode(tr.body)) as { text: string }).text;
-        const tu = await streamedTurn(base, { ...auth, 'x-fuori-id': `measure-${Date.now()}` }, { cityId: city.id, placeId: place.id, conversationId, learnerSaid: said, speed: turnSpeed });
+        const tu = await streamedTurn(base, { ...auth, 'x-fuori-id': `measure-${Date.now()}`, ...switches }, { cityId: city.id, placeId: place.id, conversationId, learnerSaid: said, speed: turnSpeed });
         const firstText = (tu.first?.text ?? tu.reply.line).trim();
         const sp = await timed(json('/v1/speak', { text: firstText, characterId: person.id, speed: SPEED }));
         // The rest, as the app asks for it after the first sentence (not timed: it plays after)
@@ -159,7 +167,7 @@ async function main() {
         const toVoice = tu.first ? tu.first.ms : tu.ms;
         const wait = tr.step.client + toVoice + sp.step.client;
         rows.push({ wait, split: !!tu.first, trMs: tr.step.client, firstMs: toVoice, replyMs: tu.ms, voiceMs: sp.step.client, words: tu.reply.line.split(/\s+/).length });
-        console.log(`turn ${i + 1}: ${wait} ms = transcribe ${tr.step.client} + ${tu.first ? `first sentence ${tu.first.ms} (whole reply ${tu.ms})` : `reply ${tu.ms} (one sentence)`} + voice ${sp.step.client}   → "${tu.reply.line}"`);
+        console.log(`turn ${i + 1}: ${wait} ms = transcribe ${tr.step.client} + ${tu.first ? `first sentence ${tu.first.ms} (whole reply ${tu.ms})` : `reply ${tu.ms} (one sentence)`} + voice ${sp.step.client}   → "${tu.reply.line}"${switches['x-fuori-chips'] ? `\n        chips: ${JSON.stringify((tu.reply as { chips?: unknown }).chips ?? 'none')}` : ''}`);
       }
       const m = (f: (r: (typeof rows)[number]) => number) => median(rows.map(f));
       console.log(`\nMedian over ${rows.length} turns (ms), streamed, from tapping done to the voice starting:`);
@@ -167,12 +175,25 @@ async function main() {
       console.log(`  to the first words  ${m((r) => r.firstMs)}   (whole reply ${m((r) => r.replyMs)}; split ${rows.filter((r) => r.split).length} of ${rows.length})`);
       console.log(`  voice               ${m((r) => r.voiceMs)}`);
       console.log(`  reply length        ${m((r) => r.words)} words`);
+      // The medians hide the stalls that make a visit feel slow, so the slowest turns are printed too
+      const waits = rows.map((r) => r.wait).sort((a, b) => a - b);
+      const slowest = waits[waits.length - 1];
+      const p90 = waits[Math.min(waits.length - 1, Math.floor(waits.length * 0.9))];
+      console.log(`  slowest             ${slowest}   (p90 ${p90}; over 4 s: ${waits.filter((w) => w > 4000).length} of ${waits.length})`);
       if (logRow) {
         const live = (() => { try { return execFileSync('git', ['rev-parse', '--short', 'origin/live'], { encoding: 'utf8' }).trim(); } catch { return '?'; } })();
         const ms = (n: number) => `${n.toLocaleString('en-US')} ms`;
         const row = `| ${new Date().toISOString().slice(0, 10)} | ${live} | ${country === 'es-mx' ? 'Mexico' : 'Italy'} | ${ms(m((r) => r.trMs))} | ${ms(m((r) => r.firstMs))} | ${ms(m((r) => r.replyMs))} | ${ms(m((r) => r.voiceMs))} | **${ms(m((r) => r.wait))}** |`;
         const file = 'docs/benchmarks.md';
         const doc = readFileSync(file, 'utf8');
+        // A run with switches goes in its own table: production's rows stay comparable with each other
+        const engineRow = `| ${new Date().toISOString().slice(0, 10)} | ${live} | ${country === 'es-mx' ? 'Mexico' : 'Italy'} | ${setupLabel} | ${turns} | ${ms(m((r) => r.firstMs))} | ${ms(m((r) => r.replyMs))} | **${ms(m((r) => r.wait))}** | ${ms(p90)} | ${ms(slowest)} |`;
+        if (Object.keys(switches).length) {
+          const em = '<!-- engine rows above -->';
+          writeFileSync(file, doc.includes(em) ? doc.replace(em, `${engineRow}\n${em}`) : `${doc.trimEnd()}\n${engineRow}\n`);
+          console.log(`Logged to ${file} (engine table)`);
+          return;
+        }
         const marker = '<!-- rows above -->';
         writeFileSync(file, doc.includes(marker) ? doc.replace(marker, `${row}\n${marker}`) : `${doc.trimEnd()}\n${row}\n`);
         console.log(`Logged to ${file}`);

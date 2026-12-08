@@ -121,6 +121,8 @@ export interface TakeTurnResult {
   commit?: (learnerSaid?: string, replyMs?: number) => void;
   /** Only when the app's switch asked for App Tree (engine 'tree'): what played this turn, so the app can tell when it didn't */
   engine?: 'tree' | 'production';
+  /** Facts for the turn's log line (App Tree: how the reply came about; chips sent), read by `npm run profile:turns` */
+  trace?: Record<string, string | number>;
 }
 
 export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
@@ -235,6 +237,7 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
   if (setup) p.onAssemble?.(assemble);
   // Set when App Tree plays this turn: the switch reports what really played (Josh, 2026-11-30: "The switch should be accurate or give an error")
   let treePlayed = false;
+  const trace: Record<string, string | number> = {};
   // The picker's Intermediate: an ordinary Intermediate or Advanced visit on a tree prompt that has an intermediate-<name>.md
   // plays it, the production turn with that file (lib/app-tree.ts upperPromptFile); the switch reports 'tree' as it does for a Beginner's
   const upperFile = p.engine === 'tree' && shaped && setup === null && !beginner ? upperPromptFile(p.treePrompt) : undefined;
@@ -269,11 +272,14 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
         treePlayed = true;
         p.onText?.(JSON.stringify({ line: r.line, en: r.en }));
         const treeSetup: Setup = { ...setup, id: r.done ? CLOSE.id : 'two-en', maxAnswers: r.answers.length, vars: undefined };
-        const { chips: starred, ...raw } = r;
+        const { chips: starred, how, offered, ...raw } = r;
+        if (how) trace.treeHow = how;
+        if (offered !== undefined) trace.treeOffered = offered;
         const out = lineWithAnswers({ ...raw, line: assemble(r.line, false), ...(setting ? { en: englishOf(r.line) } : {}) }, treeSetup, cluster);
         if (r.done) out.done = true;
         // Word chips (the hidden switch): every starred phrase the line says in the language, not production's two
         if (p.chips) out.chips = chipsIn(out.line, starred, starred.length);
+        trace.chipsStarred = starred.length;
         steps = { ...turnSteps(out.parts, treeSetup, cluster, []) };
         return out;
       })
@@ -412,6 +418,7 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     }
   }
 
-  return { reply, promptVersion: version, conversationId: savedId, memory, isTutor, debug, ...(commit ? { commit } : {}), ...(p.engine ? { engine: treePlayed ? 'tree' as const : 'production' as const } : {}) };
+  if (p.chips) trace.chipsSent = reply.chips?.length ?? 0;
+  return { reply, promptVersion: version, conversationId: savedId, memory, isTutor, debug, trace, ...(commit ? { commit } : {}), ...(p.engine ? { engine: treePlayed ? 'tree' as const : 'production' as const } : {}) };
 }
 
