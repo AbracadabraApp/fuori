@@ -533,3 +533,7 @@ Two versions, his names:
 - **The simpler clumsy one.** Josh: "you click on the cafe and the pensioner delivers Magda's lesson on ordering." The existing lesson, a city character in Magda's seat.
 
 Claude's notes, not decisions: in the integrated version the visit's writer would need to know the tip so the visit uses it; the tipster should rotate across the city's cast.
+
+**Where the lesson comes from (Josh, same day):** "The best would be something like the tree is written and the model writes the lesson. 2nd might be the lessons are pre written and general/mapped to the place. 3rd idea could be that places with lessons get pre written lessons/trees - only available in first visits." And of Magda's lessons as the source: "The lessons would definitely need a rewrite."
+
+Claude's notes, not decisions: for the first, the tip could be the first field of the tree's own call, so the visit uses what the tip taught and the tip plays while the rest is written; trees run above Beginner level today (docs/levels.md → Measured 2026-12-07), which a tip would inherit. The third is close to the scripted level 0 above.
