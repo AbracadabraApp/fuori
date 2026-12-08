@@ -45,6 +45,7 @@ import { startEarlyVoice, DEFAULT_APP_SPEED, LineWatcher } from '@/lib/voice/ear
 import { PartsWatcher, type Part } from '@/lib/beginner';
 import { DraftStore } from '@/lib/draft-turns';
 import { clusterHeaderFrom } from '@/lib/beginner-2';
+import { phoneFacts, turnIdFact } from '@/lib/phone-facts';
 import { isSaidBack } from '@/lib/conversation-record';
 
 /** Asked for in Accept, the reply streams: { first }, then { reply } or { error } */
@@ -147,6 +148,7 @@ export async function POST(request: Request) {
       stepHdr: request.headers.get('x-fuori-cluster') ?? '',
       chipsHdr: request.headers.get('x-fuori-chips') === '1' ? 1 : 0,
       saidWords: learnerSaid ? learnerSaid.trim().split(/\s+/).length : 0,
+      ...phoneFacts(request),
     };
     Object.assign(laps.facts, requestFacts);
 

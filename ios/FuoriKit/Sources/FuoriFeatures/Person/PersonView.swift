@@ -283,6 +283,7 @@ private struct DebugPanel: View {
             .padding(.vertical, 2)
             row("Heard", info.heard)
             row("Voice", info.voice)
+            row("Chips", info.chips)
             row("Timings", info.timings.isEmpty ? nil : info.timings.sorted { $0.key < $1.key }.map { "\($0.key) \($0.value) ms" }.joined(separator: " · "))
             row("Prompt", info.promptVersion)
             row("Saved", conversationId.map { "yes (\(String($0.prefix(8))))" } ?? "no")

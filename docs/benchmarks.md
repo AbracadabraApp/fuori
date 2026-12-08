@@ -29,3 +29,11 @@ Added 2026-12-08 after Josh's Tree 13 visit had no-draft turns of 6.3 s and 7.2 
 | 2026-12-08 | add1a93c | Mexico | tree:13, step 1, chips | 8 | 5,895 ms | 7,838 ms | **7,070 ms** | 15,681 ms | 15,681 ms |
 | 2026-12-08 | add1a93c | Italy | tree:13, step 1, chips | 8 | 4,464 ms | 5,551 ms | **6,777 ms** | 8,846 ms | 8,846 ms |
 <!-- engine rows above -->
+
+## Reading the logs
+
+`npm run profile:turns` (from `~/fuori`, which is linked to Railway) reads what each request logs. The fields, and where they come from:
+
+- **Every turn line (`turn-timing`, `draft-timing`):** `app` (build), `engineHdr`, `stepHdr`, `chipsHdr`, `saidWords` (a count, never the words), `learner` and `conv` (first 8 characters), `draftOffered` and `draftWhy` (claimed, no-match, none-offered, no-draft), App Tree's `treeHow` (opening, said-back, rewrite:visit-lost, rewrite:no-match, rewrite:short, rewrite:empty-reply), `treeOffered`, `chipsStarred`, `chipsSent`.
+- **From the phone (build after 21):** the app sends `x-fuori-turn` (the conversation's first 8 characters or `new`, then the turn's number: `6530afa9-3`; 0 is the opening) on the transcribe, turn and voice requests of one turn, logged as `turnId` on `transcribe-timing`, `turn-timing`, `draft-timing` and `speak-timing`. On the next turn request it sends what it measured for the turn before, `x-fuori-last-wait` (ms from the mic closing to the first sound of the character's voice) and `x-fuori-last-voice` (`hosted`, or `fallback` when the phone's own voice stepped in), logged as `lastWaitMs` and `lastVoice` on that `turn-timing`.
+- **Debug panel:** with the Word chips switch on, a "Chips" row: what the reply carried, where each chip landed in the line, how far the voice had got when the reply arrived, and which chips were passed, due or fired.

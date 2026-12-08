@@ -110,6 +110,8 @@ public final class ConversationModel {
         public var levelUp: APIClient.TurnDebug.LevelUpCount?
         /// The rating sent for the turn showing ("good", "bad", "bug"), or that it couldn't be sent
         public var rated: String?
+        /// Word chips, when the switch is on: what the reply carried, where each landed in the line, what the voice had reached when they arrived, and which fired
+        public var chips: String?
     }
     public private(set) var debug = DebugInfo()
 
@@ -144,6 +146,22 @@ public final class ConversationModel {
     }
 
     private static func now() -> TimeInterval { ProcessInfo.processInfo.systemUptime }
+
+    /// The learner's wait for this turn, mic closed to the first sound of the voice, sent to the server with the next turn's
+    /// request (lib/timing.ts logs it as lastWaitMs and lastVoice; TurnContext.swift)
+    @ObservationIgnored private var waitMeter = TurnTrace.Meter()
+
+    /// A turn begins: its transcribe, turn and voice requests carry one id (`x-fuori-turn`); 0 is the character's opening
+    private func beginTurnTrace(_ turn: Int) {
+        api.turnContext.begin(TurnTrace.id(conversationId: conversationId, turn: turn))
+    }
+
+    /// A sound of the character's voice begins: the first one after the mic closed is the turn's wait
+    private func firstSound(hosted: Bool) {
+        guard let wait = waitMeter.firstSound(at: Self.now(), voice: hosted ? .hosted : .fallback) else { return }
+        api.turnContext.measured(wait)
+        debug.timings["wait"] = wait.ms
+    }
     private func time(_ step: String, since start: TimeInterval) {
         debug.timings[step] = Int((Self.now() - start) * 1000)
     }
@@ -363,6 +381,7 @@ public final class ConversationModel {
     public func start() async {
         guard phase == .starting, line == nil else { return }
         observeInterruptions()
+        beginTurnTrace(0)
         do {
             try AudioSession.activate()
             let started = Self.now()
@@ -440,6 +459,7 @@ public final class ConversationModel {
             time("voice", since: started)
             debug.voice = "hosted (\(audio.count / 1024) KB)"
             guard generation == self.generation else { return }
+            firstSound(hosted: true)
             startReveal(reply.line)
             try await voice.play(audio)
         } catch {
@@ -447,6 +467,7 @@ public final class ConversationModel {
             guard generation == self.generation else { return }
             let code = report(error, step: "speak")
             debug.voice = "phone (hosted failed, \(code))"
+            firstSound(hosted: false)
             startReveal(reply.line)
             await voice.speak(reply.line, language: language.speechLang, rate: Float(speed), gender: character.gender)
         }
@@ -518,6 +539,7 @@ public final class ConversationModel {
                 self.replies = nil
                 self.chosen = nil
                 self.phase = .speaking
+                self.firstSound(hosted: true)
                 self.startReveal(first)
                 try await self.voice.play(audio)
                 return generation == self.generation
@@ -609,6 +631,21 @@ public final class ConversationModel {
         chip = nil
         chipPlacements = WordChips.placements(in: line, chips: (chips ?? []).map { ($0.text, $0.word, $0.en) })
         chipsFired = WordChips.reached(chipPlacements, shown: shown)
+        debug.chips = chipsDebug(chips ?? [], in: line)
+    }
+
+    /// The Debug panel's chips line (Josh, 2026-12-08: he has never seen a chip): what arrived, where each landed in the line,
+    /// what the voice had reached when it arrived (`shown`; "whole line" when nil, which counts every chip as passed), which
+    /// were passed and which are still due. Only while the Word chips switch is on. Measuring, not fixing.
+    private func chipsDebug(_ chips: [APIClient.Chip], in line: String) -> String? {
+        guard UserDefaults.standard.bool(forKey: APIClient.wordChipsKey) else { return nil }
+        let reached = shown.map { "\($0) of \(line.count) chars" } ?? "whole line (nil)"
+        guard !chips.isEmpty else { return "none in the reply · voice at \(reached)" }
+        let lost = chips.filter { WordChips.placements(in: line, chips: [($0.text, $0.word, $0.en)]).isEmpty }.map(\.text)
+        let placed = chipPlacements.map { "\($0.word)@\($0.after) \(chipsFired.contains($0.after) ? "passed" : "due")" }
+        return "\(chips.count) in the reply, \(chipPlacements.count) found in the line · voice at \(reached) · "
+            + (placed.isEmpty ? "none placed" : placed.joined(separator: "; "))
+            + (lost.isEmpty ? "" : " · not in line: \(lost.joined(separator: ", "))")
     }
 
     /// The voice has moved on: pop the chip whose word it has reached, if any (Beginner word chips)
@@ -617,6 +654,7 @@ public final class ConversationModel {
         chipsFired.formUnion(WordChips.reached(chipPlacements, shown: shown))
         chipCount += 1
         chip = ShownChip(id: chipCount, word: due.word, detail: due.detail, hold: due.hold)
+        debug.chips = (debug.chips ?? "") + " · fired \(due.word)"
     }
 
     private func clearChips() {
@@ -669,6 +707,7 @@ public final class ConversationModel {
         // the turn again with the first file already deleted (TestFlight
         // 0.1.0 (1), "no such file" at step transcribe, 2026-10-19)
         guard openingMic != generation, listenTask == nil else { return }
+        beginTurnTrace(learnerLines + 1)
         let opening = generation
         openingMic = opening
         defer { if openingMic == opening { openingMic = nil } }
@@ -813,6 +852,7 @@ public final class ConversationModel {
         // Terracotta at the tap, before stopping the mic and reading the file
         // (Josh, 2026-10-18: the sent state shows on the send tap, not on the reply)
         phase = .thinking
+        waitMeter.closed(at: Self.now())
         ring = 0
         level = 0
         listenTask?.cancel()
@@ -913,6 +953,8 @@ public final class ConversationModel {
     /// goes to her instead when it was really the language (Whisper sometimes
     /// translates a learner's speech into English)
     private func sayItInEnglish(_ english: String, asLearned: String? = nil, generation: Int) async {
+        // The "Say this" line isn't the character's reply: no wait for this turn
+        waitMeter.cancel()
         do {
             let started = Self.now()
             let line = try await api.sayIt(cityId: city.id, placeId: place.id, tripTo: trip?.to.id, conversationId: conversationId, heard: english, heardAsLearned: asLearned)
@@ -1232,6 +1274,8 @@ public final class ConversationModel {
         clearChips()
         guard !left else { return }
         left = true
+        waitMeter.cancel()
+        api.turnContext.end()
         generation += 1
         listenTask?.cancel()
         repliesTask?.cancel()

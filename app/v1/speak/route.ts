@@ -15,6 +15,7 @@ import { allow } from '@/lib/rate-limit';
 import { logServerError } from '@/lib/server-log';
 import { logVoiceOutcome } from '@/lib/voice-outcomes';
 import { Laps } from '@/lib/timing';
+import { turnIdFact } from '@/lib/phone-facts';
 
 const MAX_TEXT = 1000; // a reply is ~20 words; Magda's longest are a few hundred characters
 const PER_10_MIN = 150;
@@ -25,6 +26,7 @@ export async function POST(request: Request) {
     laps.lap('auth');
     laps.facts.learner = learnerId.slice(0, 8);
     laps.facts.app = request.headers.get('x-app-version') ?? '';
+    Object.assign(laps.facts, turnIdFact(request));
     const body = await request.json().catch(() => null);
     const text = body?.text;
     const characterId = body?.characterId;

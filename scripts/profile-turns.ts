@@ -31,7 +31,7 @@ interface Line { event?: string; id?: string; timestamp?: string; ms?: Record<st
   // Added 2026-12-08 (lib/conversation/take-turn.ts trace, app/v1/turn/route.ts facts); absent from older lines
   app?: string; engineHdr?: string; stepHdr?: string; chipsHdr?: number; chipsSent?: number; chipsStarred?: number; saidWords?: number; treeHow?: string; treeOffered?: number; draftOffered?: number; draftWhy?: string;
   // Added 2026-12-08 on the transcribe, turn and speak lines, to join a learner's three requests in time order
-  learner?: string; conv?: string; character?: string; level?: string; outcome?: string }
+  turnId?: string; lastWaitMs?: number; lastVoice?: string; learner?: string; conv?: string; character?: string; level?: string; outcome?: string }
 interface Row { why: string; app: string; chipsHdr: number | undefined; chipsSent: number | undefined; service: string; id: string; at: string; engine: string; kind: string; setup: string; step: number | undefined; total: number; laps: Record<string, number> }
 
 const engineOf = (promptVersion?: string) => (!promptVersion ? 'unlabelled' : promptVersion.startsWith('app-tree') ? 'tree' : promptVersion.startsWith('intermediate-13') ? 'intermediate-13' : 'production');
@@ -41,6 +41,7 @@ const sec = (ms: number) => (Number.isNaN(ms) ? '-' : (ms / 1000).toFixed(1) + '
 const rows: Row[] = [];
 interface Ev { at: number; kind: 'transcribe' | 'turn' | 'speak'; ms: number; learner: string; service: string; engine?: string; draft?: boolean; app?: string }
 const events: Ev[] = [];
+const phone: { wait: number; voice: string; app: string }[] = [];
 const counts: Record<string, number> = { 'errors logged': 0, 'voice fell back (not ok)': 0, 'drafts wasted': 0 };
 let deploymentsRead = 0;
 for (const { name, country } of SERVICES) {
@@ -62,6 +63,7 @@ for (const { name, country } of SERVICES) {
       if (l.event === 'draft-wasted') counts['drafts wasted']++;
       if (!l.id || l.id.startsWith('measure-') || (since && (l.timestamp ?? '') < since)) continue;
       if (l.learner && l.ms && l.timestamp && (l.event === 'transcribe-timing' || l.event === 'turn-timing' || l.event === 'speak-timing')) events.push({ at: Date.parse(l.timestamp), kind: l.event === 'transcribe-timing' ? 'transcribe' : l.event === 'speak-timing' ? 'speak' : 'turn', ms: l.ms.total ?? 0, learner: l.learner, service: country, draft: l.draft === 'used', app: l.app });
+      if (l.event === 'turn-timing' && typeof l.lastWaitMs === 'number') phone.push({ wait: l.lastWaitMs, voice: l.lastVoice ?? '?', app: l.app ?? '' });
       if (l.event === 'turn-timing' && l.ms) timing.set(l.id, l);
       else if (l.event === 'turn') turn.set(l.id, l);
     }
@@ -147,3 +149,12 @@ console.log(`\nWhat went wrong, over the same logs: ${Object.entries(counts).map
 const byApp = new Map<string, number[]>();
 for (const r of rows.filter((x) => x.app)) byApp.set(r.app, [...(byApp.get(r.app) ?? []), r.total]);
 if (byApp.size) { console.log('\nTurn time by app build:'); for (const [a, t] of [...byApp].sort()) console.log(`  ${a.padEnd(10)} n ${String(t.length).padStart(3)}  median ${sec(q(t, 0.5))}  p90 ${sec(q(t, 0.9))}`); }
+
+// What the phone measured itself (a build from 2026-12-08 on): mic closed to the first sound of the voice, for the turn before
+// each turn request; hosted voice or the phone's own stepping in
+console.log(`\nThe phone's own wait (${phone.length} turns carry it; needs the build with the turn id):`);
+if (!phone.length) console.log('  none yet');
+for (const voice of [...new Set(phone.map((x) => x.voice))].sort()) {
+  const t = phone.filter((x) => x.voice === voice).map((x) => x.wait);
+  console.log(`  ${voice.padEnd(10)} n ${String(t.length).padStart(3)}  median ${sec(q(t, 0.5))}  p90 ${sec(q(t, 0.9))}  slowest ${sec(Math.max(...t))}`);
+}

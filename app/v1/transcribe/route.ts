@@ -20,6 +20,7 @@ import { spend } from '@/lib/budget';
 import { allow } from '@/lib/rate-limit';
 import { logServerError } from '@/lib/server-log';
 import { Laps } from '@/lib/timing';
+import { turnIdFact } from '@/lib/phone-facts';
 import { hearRecording } from '@/lib/speech/hear-recording';
 import { keepRecording, shouldKeep } from '@/lib/speech/keep-recording';
 
@@ -32,6 +33,7 @@ export async function POST(request: Request) {
     // Who, so the profile can line a learner's transcribe, turn and speak up in time order (npm run profile:turns)
     laps.facts.learner = learnerId.slice(0, 8);
     laps.facts.app = request.headers.get('x-app-version') ?? '';
+    Object.assign(laps.facts, turnIdFact(request));
     // A ceiling per device (whole-app scan, 2026-10-29): flashcards send one per card, turns one each
     if (!allow(`transcribe:${learnerId}`, 240, 10 * 60 * 1000) || !allow(`transcribe-day:${learnerId}`, 4000, 24 * 60 * 60 * 1000)) {
       return apiError('rate_limited', 'Too many recordings; wait a minute', 60_000);

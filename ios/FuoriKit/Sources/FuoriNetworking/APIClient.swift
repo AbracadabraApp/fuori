@@ -18,6 +18,8 @@ public actor APIClient {
     private let tokens: TokenStore
     private let session: URLSession
     private var token: String?
+    /// The learner's current turn, as headers on every request (TurnContext.swift)
+    public nonisolated let turnContext = TurnContext()
 
     public init(baseURL: URL, tokens: TokenStore, session: URLSession = .shared) {
         self.baseURL = baseURL
@@ -834,6 +836,8 @@ public actor APIClient {
         if let step = Self.stepHeader(UserDefaults.standard) { req.setValue(step, forHTTPHeaderField: "x-fuori-cluster") }
         // App Tree, the trial engine for Beginner visits, set on the hidden panel (lib/app-tree.ts; docs/app-tree-plan.md)
         if let engine = Self.engineHeader(UserDefaults.standard) { req.setValue(engine, forHTTPHeaderField: "x-fuori-engine") }
+        // The turn's id on all its requests, and the last turn's measured wait on the next turn's (TurnContext.swift)
+        for (name, value) in turnContext.headers(forPath: path) { req.setValue(value, forHTTPHeaderField: name) }
         // Word chips, the hidden test switch for Beginner (Josh, 2026-12-07)
         if UserDefaults.standard.bool(forKey: Self.wordChipsKey) { req.setValue("1", forHTTPHeaderField: Self.chipsHeader) }
         return req

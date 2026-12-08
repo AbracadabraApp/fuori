@@ -15,6 +15,7 @@
     "test:replay": "tsx --env-file-if-exists=.env.local tests/conversations/replay.ts",
     "test:prompt": "tsx tests/check-prompt.ts",
     "test:chips": "tsx tests/check-chips.ts",
+    "test:phone-facts": "tsx tests/check-phone-facts.ts",
     "test:app-tree": "tsx --env-file-if-exists=.env.local tests/check-app-tree.ts",
     "test:level-prompt": "tsx tests/check-level-prompt.ts",
     "test:replies-prompt": "tsx tests/check-replies-prompt.ts",
