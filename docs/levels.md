@@ -59,6 +59,31 @@ what's open. Read it before any work on levels, steps, length or how hard the la
   77% 0/30. Background, not a criterion.
 - Production by step from real visits: above (What the game uses today).
 
+## Measured 2026-12-07 (Tree 13 Beginner, Josh: "grade tree 13 beginner dialog for language level")
+
+One run, 30 lines a set (what's heard after an answer), written trees from `results/fair-20261202/check13r`
+(Tree 13, 2026-12-02r) against real production step-1 turns since 11-16. Level judge (`lib/level.ts`) and the
+October CEFR-named judge, plus one call a line for tense and address. Scratch scripts, nothing kept in the repo.
+
+| Set | Words a beginner knows | Lines followable (90%+) | CEFR A1/A2/B1/B2 | Verbs in the present | Address |
+|---|---|---|---|---|---|
+| Italy, production step 1 | 87% | 15/30 | 5/17/8/0 | 47/51 | formal 19, informal 1 |
+| Italy, Tree 13 level 1 | 80% | 1/30 | 0/11/19/0 | 129/137 | informal 18 |
+| Italy, Tree 13 level 4 | 83% | 6/24 | 0/0/17/1 (18 judged) | 88/125 | informal 13 |
+| Mexico, production step 1 | 86% | 12/30 | 8/16/6/0 | 36/45 | formal 20, informal 2 |
+| Mexico, Tree 13 level 1 | 81% | 4/30 | 0/15/15/0 | 149/156 | informal 13, formal 1 |
+| Mexico, Tree 13 level 4 | 76% | 1/30 | 0/0/28/2 | 194/221 | informal 15, formal 5 |
+
+- Names are not the gap: of the hard words in Tree 13 level 1, 9 of 179 (Italy) and 3 of 196 (Mexico) are names.
+- Vocabulary is (Josh: "vocab is what defines hard I think"): in Tree 13 level 1 the shorter half of the lines is no
+  easier than the longer half (78% / 82% Italy, 81% / 82% Mexico), so cutting length wouldn't move it.
+- Tense is on level at level 1 and steps up at level 4 unasked. Production addresses the learner formally, the
+  trees informally; nobody decided either.
+- Production's figure is helped by the English mixed into its step-1 lines, which the judges count as known.
+- Josh, 2026-12-07: "As the app has developed it's become clear it is tough for beginners and may have too little
+  teaching for new Learners." Ideas raised, none decided: describe the listener to the writer instead of a level
+  number; grade a written tree and send it back once with its hard words; a scripted level 0 (`docs/ideas.md`).
+
 ## Open
 
 - Whether how hard the language is should become a criterion at all (Josh: it hasn't been).

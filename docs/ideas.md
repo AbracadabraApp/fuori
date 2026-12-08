@@ -510,3 +510,15 @@ Josh asked whether Amazon's Ergo could be tested for the tree writer. Ergo (Amaz
 - **Why parked (Claude's read, Josh agreed):** what the learner would hear differently is nothing at best and thinner culture at worst. Speed isn't what they feel: the first trunk line is written in about 1.8 s and the first fork in 2.7 s because the visit streams; the whole tree takes 10 s behind them. Culture and natural Italian and Spanish are what the prompt work is after, and a coding model is likeliest weak there. Risks: no schema-enforced JSON known on Bedrock (B71 shows how a broken visit sounds); every rule in the trees was tuned on Claude's habits; a second provider and key, and a break in "all model calls go through `lib/claude.ts`".
 - **When to revisit:** if Claude's cost or latency becomes a problem. Then one experiment: a Bedrock variant of `tests/experiments/fair-cast.mts`, the same seeded cast, about 20 visits read side by side, the JSON failure rate counted first; an hour on the laptop.
 - **Blocked today:** the AWS keys in the cloud container are rejected (invalid token); a test needs real Bedrock access with Ergo enabled.
+
+## A scripted level 0: key phrases by example, not question and answer (Josh, 2026-12-07; just an idea)
+Josh: "One thought is to script 0 levels with pure examples/instruction- not Q/A"; "I'd focus learning on key phrases.
+My name is. Nice to meet you. Good morning. How much. What is that. How do you say. Say it in English. Excuse me.";
+"Let's just keep in mind 0 level iss just an idea." Earlier the same day: "some simpler 0-1, 0-5 levels that could be
+more scripted". Prompted by the Tree 13 level grades (`docs/levels.md` → Measured 2026-12-07).
+- **Claude's sketch, not agreed:** the character shows and names, the learner says the phrase back and is answered as
+  a person would; two or three phrases a visit; one hand-written phrase list per language and one frame, nothing per
+  place. The help phrases ("How do you say", "Say it in English") are the learner's handles on the help characters
+  already give.
+- **Open if it goes further:** who instructs (a character in role, or Magda in Learn); formal or informal, since
+  "Excuse me" and "Say it in English" change with it.
