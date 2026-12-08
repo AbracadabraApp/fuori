@@ -1,5 +1,13 @@
 # Fuori Development Progress
 
+## 2026-12-07 (laptop, evening): chips on trees released; level zero and lessons brainstorm
+
+- **Released (Josh: "Release"):** add1a93 live on both, smoke Italy and Mexico OK, Italy logs clean. A live Tree 13 visit (Italy, step 1) with the chips header sent one chip on each of four turns.
+- **Open, B-less:** Josh's "No chips. Production or tree" from build 21. The live server sends chips for production; whether trees now show them on his phone is not yet heard. If neither shows, the fault is in the app.
+- **Brainstorm, nothing built, no go given** (all in docs/ideas.md → A scripted level 0, and → Characters give the lesson before a place, with his words): three ideas as he named them: Level 0 (about three quick cards, tell / repeat / in a phrase / produce, no dialogue role, then the step up), interstitial local lessons (someone else in town gives the lesson before a place; best if the tree's writer writes it, his worry is performance), city lesson cards ("how to"). A possible first task: "rewriting lessons into a size smaller than production beginner. Also a chance to try and define a level."
+- **Corrections to Claude, saved to memory:** don't claim a lesson is lost unless the next visit reinforces it; cognates are caught by ear at least as well as by eye.
+- **Next, on his go:** a phrase list for level zero and two sample cards as a document to read.
+
 ## 2026-12-07 (laptop, later): build 21, Tree 13 graded for level, word chips on trees
 
 - **Build 21** uploaded to TestFlight (Josh's yes; b11b3695): the word chips switch. The mini session said it released the server side; `live` holds the chips commit and a live Beginner turn sent with `x-fuori-chips: 1` came back with chips (2 of 4 turns).
