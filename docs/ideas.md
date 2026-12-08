@@ -551,3 +551,5 @@ The threads of the day's brainstorm, Claude's summaries (not decisions):
 - Praktika (from its listing and reviews, not used): avatar tutors, a lesson track beside free talk, the learner's language fading out; reviewers miss vocabulary taught before it's needed, and say it teaches once and moves on.
 - Performance of "the model writes the lesson" (Josh: "I'd worry about performance for 1"): unmeasured; the tip as the first field of the tree's call should start the voice as early as today.
 - How-to as the unit: a chip is a word, a tip a phrase, a how-to card the phrases for one situation; city cards for what is particular to the city (vaporetto, cantina).
+
+**What "0 QA" means (Josh, same day, correcting Claude's "Nobody asks them a question"):** "questions seem fine but not in a dialogue role". So level zero has no conversation in which a character asks and the learner must answer; a question as part of the teaching ("You want a bus ticket. What do you ask?") is fine.
