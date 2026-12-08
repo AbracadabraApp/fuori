@@ -537,3 +537,7 @@ Claude's notes, not decisions: in the integrated version the visit's writer woul
 **Where the lesson comes from (Josh, same day):** "The best would be something like the tree is written and the model writes the lesson. 2nd might be the lessons are pre written and general/mapped to the place. 3rd idea could be that places with lessons get pre written lessons/trees - only available in first visits." And of Magda's lessons as the source: "The lessons would definitely need a rewrite."
 
 Claude's notes, not decisions: for the first, the tip could be the first field of the tree's own call, so the visit uses what the tip taught and the tip plays while the rest is written; trees run above Beginner level today (docs/levels.md → Measured 2026-12-07), which a tip would inherit. The third is close to the scripted level 0 above.
+
+**No Q&A at level zero, and "how to" cards (Josh, same day, brainstorming):** "One thing I'd think about is making level zero 0 QA." "Just brainstorming - lesson chips could become 'how to' cards. Level 0 could have you pick the card. Not a great idea but you could give every city a 'how to' card or two."
+
+Claude's note: Magda's lesson steps already carry a `how_to` line each ("How to order one or two of a drink or a snack."; content/<country>/lessons.json), 14 in Italy.
