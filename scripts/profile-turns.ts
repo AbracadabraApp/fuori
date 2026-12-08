@@ -29,7 +29,9 @@ function railway(args: string[]): string {
 
 interface Line { event?: string; id?: string; timestamp?: string; ms?: Record<string, number>; turn?: string; draft?: string; promptVersion?: string; setup?: string; cluster?: number; streamed?: string;
   // Added 2026-12-08 (lib/conversation/take-turn.ts trace, app/v1/turn/route.ts facts); absent from older lines
-  app?: string; engineHdr?: string; stepHdr?: string; chipsHdr?: number; chipsSent?: number; chipsStarred?: number; saidWords?: number; treeHow?: string; treeOffered?: number; draftOffered?: number; draftWhy?: string }
+  app?: string; engineHdr?: string; stepHdr?: string; chipsHdr?: number; chipsSent?: number; chipsStarred?: number; saidWords?: number; treeHow?: string; treeOffered?: number; draftOffered?: number; draftWhy?: string;
+  // Added 2026-12-08 on the transcribe, turn and speak lines, to join a learner's three requests in time order
+  learner?: string; conv?: string; character?: string; level?: string; outcome?: string }
 interface Row { why: string; app: string; chipsHdr: number | undefined; chipsSent: number | undefined; service: string; id: string; at: string; engine: string; kind: string; setup: string; step: number | undefined; total: number; laps: Record<string, number> }
 
 const engineOf = (promptVersion?: string) => (!promptVersion ? 'unlabelled' : promptVersion.startsWith('app-tree') ? 'tree' : promptVersion.startsWith('intermediate-13') ? 'intermediate-13' : 'production');
@@ -37,6 +39,9 @@ const q = (v: number[], p: number) => { const s = [...v].sort((a, b) => a - b); 
 const sec = (ms: number) => (Number.isNaN(ms) ? '-' : (ms / 1000).toFixed(1) + 's');
 
 const rows: Row[] = [];
+interface Ev { at: number; kind: 'transcribe' | 'turn' | 'speak'; ms: number; learner: string; service: string; engine?: string; draft?: boolean; app?: string }
+const events: Ev[] = [];
+const counts: Record<string, number> = { 'errors logged': 0, 'voice fell back (not ok)': 0, 'drafts wasted': 0 };
 let deploymentsRead = 0;
 for (const { name, country } of SERVICES) {
   const deployments = JSON.parse(railway(['deployment', 'list', '--service', name, '--json'])) as { id: string; status: string }[];
@@ -52,7 +57,11 @@ for (const { name, country } of SERVICES) {
       seen.add(raw);
       let l: Line;
       try { l = JSON.parse(raw) as Line; } catch { continue; }
+      if (l.level === 'error') counts['errors logged']++;
+      if (l.event === 'voice' && l.outcome && l.outcome !== 'ok') counts['voice fell back (not ok)']++;
+      if (l.event === 'draft-wasted') counts['drafts wasted']++;
       if (!l.id || l.id.startsWith('measure-') || (since && (l.timestamp ?? '') < since)) continue;
+      if (l.learner && l.ms && l.timestamp && (l.event === 'transcribe-timing' || l.event === 'turn-timing' || l.event === 'speak-timing')) events.push({ at: Date.parse(l.timestamp), kind: l.event === 'transcribe-timing' ? 'transcribe' : l.event === 'speak-timing' ? 'speak' : 'turn', ms: l.ms.total ?? 0, learner: l.learner, service: country, draft: l.draft === 'used', app: l.app });
       if (l.event === 'turn-timing' && l.ms) timing.set(l.id, l);
       else if (l.event === 'turn') turn.set(l.id, l);
     }
@@ -108,3 +117,33 @@ console.log(`\nWord chips: ${chipAsked.length} turns arrived with x-fuori-chips:
 if (chipAsked.length) {
   console.log(`  chips sent on ${chipAsked.filter((r) => (r.chipsSent ?? 0) > 0).length} of them; by build: ${[...new Set(chipAsked.map((r) => r.app || 'no build'))].map((a) => `${a} ${chipAsked.filter((r) => (r.app || 'no build') === a).length}`).join(', ')}`);
 }
+
+// The wait, per turn, from the server's side: a learner's recording arriving to the first line of the character's voice
+// ready, joined by learner in time order (lines from before 2026-12-08 carry no learner and aren't joined). It leaves out
+// the phone's own time (the mic closing, the network, the audio starting), which a build of the app would add
+const waits: { wait: number; service: string; draft: boolean; app: string }[] = [];
+let unmatched = 0;
+for (const learner of new Set(events.map((e) => e.learner))) {
+  const mine = events.filter((e) => e.learner === learner).sort((a, b) => a.at - b.at);
+  for (const [i, t] of mine.entries()) {
+    if (t.kind !== 'transcribe') continue;
+    const u = mine.slice(i + 1).find((e) => e.kind === 'turn');
+    if (!u || u.at - t.at > 90_000) { unmatched++; continue; }
+    const sp = mine.slice(i + 1).find((e) => e.kind === 'speak' && e.at <= u.at + 8000);
+    if (!sp) { unmatched++; continue; }
+    waits.push({ wait: sp.at - (t.at - t.ms), service: t.service, draft: !!u.draft, app: u.app ?? '' });
+  }
+}
+console.log(`\nWait per turn, recording received to first voice ready (server side only; ${waits.length} joined, ${unmatched} transcribes with no turn after them):`);
+if (!waits.length) console.log('  none yet: the learner id is in the logs only after the release');
+for (const key of ['service', 'draft', 'app'] as const) {
+  const g = new Map<string, number[]>();
+  for (const w of waits) g.set(`${key} ${String(w[key]) || '(none)'}`, [...(g.get(`${key} ${String(w[key]) || '(none)'}`) ?? []), w.wait]);
+  for (const [k, t] of [...g].sort()) console.log(`  ${k.padEnd(28)} n ${String(t.length).padStart(3)}  median ${sec(q(t, 0.5))}  p90 ${sec(q(t, 0.9))}  slowest ${sec(Math.max(...t))}`);
+}
+console.log(`\nWhat went wrong, over the same logs: ${Object.entries(counts).map(([k, v]) => `${k} ${v}`).join(', ')}`);
+
+// By build, from the turn lines that carry one
+const byApp = new Map<string, number[]>();
+for (const r of rows.filter((x) => x.app)) byApp.set(r.app, [...(byApp.get(r.app) ?? []), r.total]);
+if (byApp.size) { console.log('\nTurn time by app build:'); for (const [a, t] of [...byApp].sort()) console.log(`  ${a.padEnd(10)} n ${String(t.length).padStart(3)}  median ${sec(q(t, 0.5))}  p90 ${sec(q(t, 0.9))}`); }

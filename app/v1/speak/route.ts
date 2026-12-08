@@ -23,6 +23,8 @@ export async function POST(request: Request) {
   const laps = new Laps();
   return withLearner(request, 'v1 speak', async (learnerId) => {
     laps.lap('auth');
+    laps.facts.learner = learnerId.slice(0, 8);
+    laps.facts.app = request.headers.get('x-app-version') ?? '';
     const body = await request.json().catch(() => null);
     const text = body?.text;
     const characterId = body?.characterId;
@@ -70,6 +72,7 @@ export async function POST(request: Request) {
       }
       outcome('ok');
       laps.lap('elevenlabs');
+      laps.facts.character = characterId;
       laps.facts.chars = text.length;
       laps.facts.bytes = result.audio.length;
       laps.log('speak-timing', id);

@@ -138,6 +138,18 @@ export async function POST(request: Request) {
     const treePrompt = treeAsked ? treePromptFile(engineHeader.slice(5) || undefined) : undefined;
     if (treeAsked && !treePrompt) return apiError('bad_request', `No App Tree prompt called ${engineHeader.slice(5)}`);
 
+    // What the app asked for, so a slow or odd turn can be told from the log alone (npm run profile:turns): who, the build, the hidden
+    // switches as received, the learner's words as a count (not the words). On the request's own Laps, and on a draft's
+    const requestFacts: Record<string, string | number> = {
+      learner: learnerId.slice(0, 8),
+      app: request.headers.get('x-app-version') ?? '',
+      engineHdr: engineHeader,
+      stepHdr: request.headers.get('x-fuori-cluster') ?? '',
+      chipsHdr: request.headers.get('x-fuori-chips') === '1' ? 1 : 0,
+      saidWords: learnerSaid ? learnerSaid.trim().split(/\s+/).length : 0,
+    };
+    Object.assign(laps.facts, requestFacts);
+
     let transcript: Awaited<ReturnType<typeof loadConversationTurns>> = [];
     if (conversationId) {
       if (!learnerSaid) return apiError('bad_request', 'learnerSaid is required after the opening line');
@@ -172,14 +184,10 @@ export async function POST(request: Request) {
       // A reply written ahead is timed on its own: it runs after this request's turn, sometimes two at once
       const l = draft ? new Laps() : laps;
       const said = ahead ? ahead.said : parsed.learnerSaid;
-      // What the app asked for, so a slow or odd turn can be told from the log alone (docs/benchmarks.md → Reading the logs): the build, the hidden switches as received, the learner's words as a count (not the words)
-      l.facts.app = request.headers.get('x-app-version') ?? '';
-      l.facts.engineHdr = engineHeader;
-      l.facts.stepHdr = request.headers.get('x-fuori-cluster') ?? '';
-      l.facts.chipsHdr = request.headers.get('x-fuori-chips') === '1' ? 1 : 0;
-      l.facts.saidWords = said ? said.trim().split(/\s+/).length : 0;
       const transcriptNow = ahead ? ahead.transcript : parsed.transcript;
       const conversationNow = ahead ? ahead.conversationId : conversationId;
+      Object.assign(l.facts, requestFacts);
+      if (conversationNow) l.facts.conv = conversationNow.slice(0, 8);
       const voice = (text: string, previousText?: string) => { if (!draft) startVoice(text, previousText); };
       // Once the first sentence has gone to the app, a retried reply couldn't follow it
       let firstSent = false;
@@ -360,6 +368,7 @@ export async function POST(request: Request) {
       const hit = answers?.find((a) => isSaidBack(learnerSaid, [a]));
       // Why a reply was or wasn't written ahead for this turn, for the log: none offered, offered but no match, matched but no draft to claim
       laps.facts.draftOffered = answers?.length ?? 0;
+      laps.facts.conv = conversationId.slice(0, 8);
       laps.facts.draftWhy = hit ? 'claimed' : answers?.length ? 'no-match' : 'none-offered';
       const draft = hit ? drafts.claim(`${learnerId}|${conversationId}|${hit}`, onFirst ? (e) => { const { first, parts } = e as { first: string; parts?: Part[] }; startVoice(first); onFirst(first, parts); } : undefined) : undefined;
       if (!draft) { if (hit) laps.facts.draftWhy = 'no-draft'; return undefined; }
