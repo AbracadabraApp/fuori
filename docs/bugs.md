@@ -17,7 +17,9 @@ Josh, 2026-12-08, with a screenshot (Don Víctor Arteaga, Parque Juárez, San Mi
 
 **Count:** of the 23 cards shown to learners since 2026-11-24 (Mexico's `learn_cards_shown`), this is the only one with a note and an English-only row; of the 3 about-this-place and culture cards, 1. Too few to say how often. Italy's table not read separately.
 
-**Status:** open. Not fixed.
+**Replay, 2026-12-08:** the writer on 37 archived Beginner visits (17 Italy, 20 Mexico) put the fact in both places on 2 of 50 place and culture cards.
+
+**Status:** fix on main (learn-card 2026-12-08a, both countries): the models used "Note:" for a plain English row and for the note field; the row is now labelled "English:". The same replay after: 0 of 52. Closes at the release.
 
 ### B13. Getting easier when it's hard (B7 and B28 folded in)
 Josh, 2026-11-13, after play: "Intermediate didn't back off." In play: to Elena, "Excuse me, Elena. I don't speak Italian perfectly. It's a bit difficult for me." She reassured him in Italian and went on at the same length (252960a4; see B11). To Nunzio, "Mi piace parlare con lei… ma io non posso capire tutto. Forse un più facile parole"; Nunzio said "Va bene, Joshua, parlo più semplice" and kept it simple for two turns, then went back to new words ("corteccia", "scendono") until Josh ended with "questa conversazione è un po difficile… posso parlare con una topica più facile che i giardini" (67edfe03). The Beginner side of the same thing works: see "kept" below. Carried with dialogue-ideas.md's "Long replies in open-ended talk (Intermediate)". **Status: fix live** (32c601f, D12: the reply's `hard` flag is saved and every later turn of the visit gets dialogue.md's Help asked note; Nunzio replayed: "quercia (oak)" 6 of 6, median 29 words against 39; live, checked 2026-11-14). Closes when a visit where Josh says it's hard stays easy to the end.

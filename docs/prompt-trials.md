@@ -45,6 +45,9 @@ Measures are only comparable within one block (same judge, replay set and histor
 - **What a run showed:** one opener per character, no thresholds: four Italian (Del Cambio, Piazza Maggiore, Pantheon, Castel dell'Ovo) and two Mexican (Parque México, La Espiga de Oro) all returned two chips from the phrases the character had marked, as nouns with articles or infinitives (*sistemando* → *sistemare*), a few plain adjectives (*caldo*, *calientito*). Read, not judged. Whether they land at the learner's level is for Josh's play.
 - **Decides whether it stays:** Josh's play and the debug panel's ratings. Not run: `smoke:live`, the walk.
 
+### Learn card: "Note:" means one thing in the models (`learn-card.md` 2026-12-08a, both countries; `scripts/learn-card-replay.mts --json`)
+Product development, a bug fix (B83; Josh: "Duplicate notes", then "Why not scrub the source"). The models labelled a card's plain English row and a place card's note field both "Note:"; the row is now "English:". The writer replayed on the same 37 archived Beginner visits (17 Italy, 20 Mexico) before and after: place and culture cards with the fact in both the note and a row 2 of 50 → 0 of 52; Learn it cards with their line in the note 3 of 30 → 0 of 33. Kept.
+
 ### Learn card: Learn it opens on how and when (`learn-card.md` 2026-12-02a, both countries; `scripts/learn-card-replay.mts`)
 Product change on Josh's "Go" (2026-12-02; his concern: a card that "makes you infer the point"). Replay of the writer on the same 23 archived Beginner visits (11 Italy, 12 Mexico), before and after:
 

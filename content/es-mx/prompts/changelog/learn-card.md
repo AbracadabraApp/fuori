@@ -2,6 +2,12 @@
 
 Newest first. One entry per version: what changed, why, what prompted it. The prompt is `../learn-card.md`; its models are `../learn-card-models.md`.
 
+### 2026-12-08a: "Note:" means one thing in the models
+- **Changed:** in the models (learn-card-models.md 2026-12-08a) the plain English line of a saying, a word from here and Learn it is labelled "English:", not "Note:"; "Note:" stays only on About this place and Culture, where it is the card's note. The legend and the prompt's one line about it say the same: an "English:" line is a row with an empty language line, a "Note:" is the note, which only those two kinds have, and they have no rows. No new rule.
+- **Why:** B83. Josh, 2026-12-08, with a screenshot of Don Víctor Arteaga's card at Parque Juárez (a671340c): "Duplicate notes". The card held its fact as the note and again as an English-only row starting "Note: ", and the app drew both. The models used "Note:" for two things, so for a place card the prompt pointed the same sentence at a row and at the note field. I proposed dropping the repeat in code; Josh: "Why not scrub the source".
+- **Run:** the writer replayed on the same archived Beginner visits before and after (scripts/learn-card-replay.mts --json, 17 Italy and 20 Mexico). Place and culture cards with the fact in both the note and a row: 2 of 50 before (one Mexico visit, dbcd73fe), 0 of 52 after. Learn it cards with their line in the note instead of a row: 3 of 30 before, 0 of 33 after. The other kinds kept their English line as a row, in place.
+- **Not done:** no check in code for a repeated fact; cardFrom's move of a Learn it note into a row is left as it is.
+
 ### 2026-12-03a: Formal and informal and This or that retired
 - **Changed:** the writer no longer writes formal-informal or this-or-that, and their models are gone (learn-card-models.md 2026-12-03a); KIND_ORDER in lib/learn-card-writer.ts drops them.
 - **Why:** the Beginner card now opens on a line the learner said, with its need and one sentence on the words that do it (learn-said.md), and this card's block sits under it. Josh, 2026-12-03: "we may be able to make it better by retiring some green card types"; "this or that, and formal andd informal - i agree could retire - When You and Learn it are complimentary I think"; the kinds left are for "variety and fallbacks". Of the 23 archived Beginner visits, 4 had one of the two picked; each had another kind written (a When you, all four).

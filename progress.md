@@ -1,5 +1,14 @@
 # Fuori Development Progress
 
+
+## 2026-12-08: B83, the Learn card's fact printed twice
+
+- **Josh's report:** a screenshot of Don Víctor Arteaga's card (Parque Juárez, a671340c), "Duplicate notes". The about-this-place card held its fact as the note and again as an English-only row starting "Note: "; the app drew both.
+- **Cause and fix (Josh: "Why not scrub the source", then "Go"):** the writer's models used "Note:" both for a plain English row and for the note field. The row is now labelled "English:" in both countries' models, and the prompt's one line says the same (learn-card 2026-12-08a, changelogs in both countries). No code check added.
+- **Run:** the writer replayed on 37 archived Beginner visits (17 Italy, 20 Mexico), before and after: the fact in both places 2 of 50 place and culture cards → 0 of 52; Learn it's line in the note 3 of 30 → 0 of 33. `scripts/learn-card-replay.mts` gained `--json=<file>` (the cards as the writer gave them).
+- **Checks:** tsc, test:prompt, test:learn-card (both countries) pass. test:language fails on ios/FuoriKit/Tests/FuoriCoreTests/ContentTests.swift:120, as before this change.
+- **Open:** on `main`, not released; B83 closes at the release. Not verified live.
+
 ## 2026-12-07 (laptop, evening): chips on trees released; level zero and lessons brainstorm
 
 - **Released (Josh: "Release"):** add1a93 live on both, smoke Italy and Mexico OK, Italy logs clean. A live Tree 13 visit (Italy, step 1) with the chips header sent one chip on each of four turns.

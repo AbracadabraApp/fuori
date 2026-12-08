@@ -1,6 +1,6 @@
 # Learn card models
 
-version: 2026-12-03a
+version: 2026-12-08a
 
 The ten cards Josh drew for the sheet after a visit (docs/learn-sheet-2-design.md), as models: the
 standard every card is written to, not a list of the only kinds there are, and not cards in the
@@ -19,7 +19,7 @@ What every card is:
 - Plain: what's right and useful to know. Never a mistake, a wrong form, or a correction.
 - Nothing about the next visit, no city name, no day of the week.
 
-The models (kind; headline; lines as "language | English"; a "Note:" line is a plain English line and stays in its place among the lines):
+The models (kind; headline; lines as "language | English"; an "English:" line is a plain English line and stays in its place among the lines; a "Note:" is the card's note, which a place or culture card has in place of lines):
 
 1. when-you
 Headline: When you order
@@ -49,21 +49,21 @@ Why it works: one fact about how people live there, not about a building, in two
 7. a-saying
 Headline: A saying
 A falta de pan, tortillas. | No bread, then tortillas.
-Note: You make do with what you have.
+English: You make do with what you have.
 No hay atole. A falta de pan, tortillas: un café. | There's no atole. No bread, then tortillas: a coffee.
 Why it works: the saying, its words in English, what it means, then the saying used in a sentence.
 
 8. a-word-from-here
 Headline: A word from here
 Term: kolaval
-Note: Thank you, in Tsotsil. You hear it in the markets of San Cristóbal, from people who speak Tsotsil at home.
+English: Thank you, in Tsotsil. You hear it in the markets of San Cristóbal, from people who speak Tsotsil at home.
 Kolaval, doña. | Thank you, ma'am.
 Why it works: the word in the headline; what it means, the language it comes from when that isn't {language}, and where you hear it; then the word in use.
 
 10. learn-it
 Headline: Learn it
 Term: ahorita
-Note: Said when you're about to do something for someone, or to put something off politely. It can mean right now or in a little while.
+English: Said when you're about to do something for someone, or to put something off politely. It can mean right now or in a little while.
 Ahorita se lo traigo. | I'll bring it right away.
 Ahorita no, gracias. | Not just now, thanks.
 Why it works: a word or phrase people use all the time: first how it's used and when you'd say it, then one example for each use. One word per card.

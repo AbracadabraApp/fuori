@@ -2,9 +2,9 @@
 // game starts the writer (the turn before the wind-down), each sent to it as the game would. Prints every card written
 // for a visit and the one code picks, with the kinds picked for the visits before (in order, per learner) counted as
 // recent, so the variety can be read across a run, not judged.
-//   COUNTRY=es-mx npx tsx --env-file=.env.local scripts/learn-card-replay.mts --archive=<file.json> [--ids=4335c671,78e59d51] [visits, default 10]
+//   COUNTRY=es-mx npx tsx --env-file=.env.local scripts/learn-card-replay.mts --archive=<file.json> [--ids=4335c671,78e59d51] [--json=<file>, the cards as the writer gave them] [visits, default 10]
 //   (or with no --archive, the live server's admin route; ADMIN_KEY in .env.local)
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { pack, allCities as cities } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
 import { aboutOf, cardFrom, NOT_AGAIN_FOR, pickKind, saidFrom, startAt, writeCards, writeSaid } from '@/lib/learn-card-writer';
@@ -38,6 +38,7 @@ const out: string[] = [`# Learn card replay, ${pack.id}, ${visits.length} visits
 const recentByLearner = new Map<string, string[]>();
 const seenByLearner = new Map<string, string[]>();
 const tally: Record<string, number> = {};
+const raw: { id: string; written: unknown }[] = [];
 for (const c of visits) {
   // Cut where the game starts the writer: the transcript ends on the character's reply with `start` lines before it
   let npc = 0;
@@ -46,6 +47,7 @@ for (const c of visits) {
   const character = characterForVisit(c.city_id!, c.place_id!)!;
   const cityName = cities.find((x) => x.id === c.city_id)?.name ?? c.city_id!;
   const [written, wroteSaid] = await Promise.all([writeCards({ character, cityName, level: 'beginner', transcript }), writeSaid({ character, cityName, transcript })]);
+  raw.push({ id: c.id, written });
   const said = saidFrom(wroteSaid, character.name);
   const cards = written.map((w) => cardFrom(w, c.id, 'beginner')).filter((x): x is LearnCard => x !== null);
   const recent = recentByLearner.get(c.learner_id) ?? [];
@@ -65,4 +67,5 @@ for (const c of visits) {
   }
 }
 out.splice(1, 0, Object.entries(tally).map(([k, v]) => `${k} ${v}`).join(' · '));
+if (arg('json')) writeFileSync(arg('json')!, JSON.stringify(raw, null, 1));
 console.log(out.join('\n'));

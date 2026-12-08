@@ -1,6 +1,6 @@
 # Learn card models
 
-version: 2026-12-03a
+version: 2026-12-08a
 
 The ten cards Josh drew for the sheet after a visit (docs/learn-sheet-2-design.md), as models: the
 standard every card is written to, not a list of the only kinds there are, and not cards in the
@@ -19,7 +19,7 @@ What every card is:
 - Plain: what's right and useful to know. Never a mistake, a wrong form, or a correction.
 - Nothing about the next visit, no city name, no day of the week.
 
-The models (kind; headline; lines as "language | English"; a "Note:" line is a plain English line and stays in its place among the lines):
+The models (kind; headline; lines as "language | English"; an "English:" line is a plain English line and stays in its place among the lines; a "Note:" is the card's note, which a place or culture card has in place of lines):
 
 1. when-you
 Headline: When you introduce yourself
@@ -50,21 +50,21 @@ Why it works: one fact about how people live there, not about a building, in two
 7. a-saying
 Headline: A saying
 Chi va piano va sano e va lontano. | Who goes slowly goes safely and goes far.
-Note: Slow and steady gets you there.
+English: Slow and steady gets you there.
 Con calma: chi va piano va sano e va lontano. | Take it easy: slow and steady gets you there.
 Why it works: the saying, its words in English, what it means, then the saying used in a sentence.
 
 8. a-word-from-here
 Headline: A word from here
 Term: amuninni
-Note: Let's go, in Sicilian. You hear it all over Palermo, even from people speaking {language}.
+English: Let's go, in Sicilian. You hear it all over Palermo, even from people speaking {language}.
 Amuninni, è tardi! | Let's go, it's late!
 Why it works: the word in the headline; what it means, the language it comes from when that isn't {language}, and where you hear it; then the word in use.
 
 10. learn-it
 Headline: Learn it
 Term: ma dai
-Note: Say it back when something surprises you or you've had enough: no way, I've had it, I can't believe it. The tone tells you which.
+English: Say it back when something surprises you or you've had enough: no way, I've had it, I can't believe it. The tone tells you which.
 Ma dai, davvero? | No way, really?
 Ma dai, basta! | Oh come on, I've had it!
 Ma dai, non ci credo! | I can't believe it!
