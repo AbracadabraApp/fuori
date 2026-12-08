@@ -541,3 +541,13 @@ Claude's notes, not decisions: for the first, the tip could be the first field o
 **No Q&A at level zero, and "how to" cards (Josh, same day, brainstorming):** "One thing I'd think about is making level zero 0 QA." "Just brainstorming - lesson chips could become 'how to' cards. Level 0 could have you pick the card. Not a great idea but you could give every city a 'how to' card or two."
 
 Claude's note: Magda's lesson steps already carry a `how_to` line each ("How to order one or two of a drink or a snack."; content/<country>/lessons.json), 14 in Italy.
+
+**A possible first task (Josh, same day):** "Maybe a first task is rewriting lessons into a size smaller than production beginner. Also a chance to try and define a level." Not started; no go given.
+
+The threads of the day's brainstorm, Claude's summaries (not decisions):
+- Topic areas for level zero, by what a person needs to do: hello and goodbye, me, rescue (how do you say, say it in English, slower, again), pointing (what is that, this one), wanting, how much, polite glue, liking.
+- Interstitial pieces around ordinary visits: before a place, after a visit, the country in small bites, sounds, chunks that grow.
+- The scene format: overhear the exchange in two or three places, say it after them, use it once. Not optional at level zero (Claude first proposed optional; withdrawn: the people who need it would skip it).
+- Praktika (from its listing and reviews, not used): avatar tutors, a lesson track beside free talk, the learner's language fading out; reviewers miss vocabulary taught before it's needed, and say it teaches once and moves on.
+- Performance of "the model writes the lesson" (Josh: "I'd worry about performance for 1"): unmeasured; the tip as the first field of the tree's call should start the voice as early as today.
+- How-to as the unit: a chip is a word, a tip a phrase, a how-to card the phrases for one situation; city cards for what is particular to the city (vaporetto, cantina).
