@@ -553,3 +553,5 @@ The threads of the day's brainstorm, Claude's summaries (not decisions):
 - How-to as the unit: a chip is a word, a tip a phrase, a how-to card the phrases for one situation; city cards for what is particular to the city (vaporetto, cantina).
 
 **What "0 QA" means (Josh, same day, correcting Claude's "Nobody asks them a question"):** "questions seem fine but not in a dialogue role". So level zero has no conversation in which a character asks and the learner must answer; a question as part of the teaching ("You want a bus ticket. What do you ask?") is fine.
+
+**A shape for a level-zero card (Josh, same day):** "I'm not sure what the dialogue shap would be but it doesn't have to be roleplay. When you want something you say Vorrrei. Can you repeat it. If you wanted gelato, you'd say vorrie un gelato. Ask for gelato." Claude's reading: say what it's for and the word; repeat it; the word in a phrase; produce the phrase.
