@@ -557,3 +557,8 @@ The threads of the day's brainstorm, Claude's summaries (not decisions):
 **A shape for a level-zero card (Josh, same day):** "I'm not sure what the dialogue shap would be but it doesn't have to be roleplay. When you want something you say Vorrrei. Can you repeat it. If you wanted gelato, you'd say vorrie un gelato. Ask for gelato." Claude's reading: say what it's for and the word; repeat it; the word in a phrase; produce the phrase.
 
 **Level zero kept very short (Josh, same day):** "One thing could be to have level 0 very short. 3 quick cards gets you the step up person."
+
+**The three ideas, as Josh named them at the end of the day:** "We have 3 ideas here. Level 0. Interstial local lessons. And city lesson cards."
+1. **Level 0:** a very short on-ramp for a new learner, about three quick cards in his tell / repeat / phrase / produce shape, no dialogue role, then the step up to Beginner.
+2. **Interstitial local lessons:** before a place opens, someone else in town gives a quick lesson for it (the short integrated version, or the simpler clumsy one with rewritten lessons; three sources for the lesson, above).
+3. **City lesson cards:** a "how to" card or two per city, for what is particular to it.
