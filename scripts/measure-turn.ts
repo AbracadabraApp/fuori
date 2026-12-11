@@ -47,7 +47,7 @@ const logRow = process.argv.includes('--log');
 // The hidden panel's switches, sent on every turn as the app sends them (docs/benchmarks.md → Beginner engines):
 // --engine=tree:13 (x-fuori-engine), --step=1 (x-fuori-cluster), --chips (x-fuori-chips). A run with none is production.
 const switches: Record<string, string> = {
-  ...(arg('engine') ? { 'x-fuori-engine': arg('engine')! } : {}),
+  'x-fuori-engine': arg('engine') ?? 'production', // no header now plays Tree 13 (2026-12-10)
   ...(arg('step') ? { 'x-fuori-cluster': arg('step')! } : {}),
   ...(process.argv.includes('--chips') ? { 'x-fuori-chips': '1' } : {}),
 };

@@ -242,7 +242,9 @@ struct SettingsSheet: View {
                         // App Tree (docs/app-tree-plan.md): a Beginner's visits from production or the trial engine's
                         // current prompt or a kept one, to play side by side
                         Picker("Engine", selection: $engine) {
-                            Text("Production").tag("")
+                            // Nothing chosen plays Tree 13, everyone's default (Josh, 2026-12-10); production stays a choice
+                            Text("Tree 13 (default)").tag("")
+                            Text("Production").tag(APIClient.productionEngine)
                             // Numbered in the order made (Josh, 2026-12-01: "How about tree 1-3"): 1 is 30a, 2 is App Tree (30c),
                             // 3 the candidate (docs/app-tree-candidate.md; app-tree-01b.md)
                             Text("Tree 1").tag("tree:30a")
@@ -252,12 +254,11 @@ struct SettingsSheet: View {
                             Text("Tree 6").tag("tree:6")
                             // Tree 13: Tree 11 with no quiz (app-tree-13.md). Tree 11's row is gone (Josh, 2026-12-02: "11 is
                             // unplayable with question types"; "wire up 13; remove 11")
-                            Text("Tree 13").tag("tree:13")
                         }
                         // Word chips: a Beginner's level words pop over the portrait as they're said (test switch, Josh, 2026-12-07)
                         Toggle("Word chips (Beginner)", isOn: $wordChips)
                         // A phone left on Tree 11 goes to Tree 13, so the picker never shows a choice it doesn't list
-                        .onAppear { if engine == "tree:11" { engine = "tree:13" } }
+                        .onAppear { if engine == "tree:11" || engine == "tree:13" { engine = "" } }
                         // Back to the country choice, as on first launch (applied once the sheet has closed)
                         Button("Restart onboarding") {
                             model.pendingRestart = true

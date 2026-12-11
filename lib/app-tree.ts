@@ -290,6 +290,9 @@ export function treePromptFile(name?: string): string | undefined {
  *  (Josh, 2026-12-03: "an intermediate level that works and sounds like 13"), the production prompt with that tree's way of
  *  talking, one call per turn, no tree. Undefined when the picked prompt has none, so those visits still stop with the
  *  App Tree error rather than playing production unannounced */
+/** What plays when the app sends no x-fuori-engine (Josh, 2026-12-10); the header `production` plays production */
+export const DEFAULT_ENGINE = 'tree:13';
+
 export function upperPromptFile(treeFile?: string): string | undefined {
   const name = /^app-tree-([a-z0-9-]+)\.md$/.exec(treeFile ?? '')?.[1];
   if (!name) return undefined;

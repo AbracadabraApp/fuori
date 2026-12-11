@@ -65,6 +65,11 @@ import Testing
     @Test func enginePickerSendsItsPrompt() {
         let defaults = UserDefaults(suiteName: "engine-\(UUID())")!
         #expect(APIClient.engineHeader(defaults) == nil)
+        #expect(!APIClient.treeAsked(defaults))
+        defaults.set(APIClient.productionEngine, forKey: APIClient.engineKey)
+        #expect(APIClient.engineHeader(defaults) == "production")
+        #expect(!APIClient.treeAsked(defaults))
+        defaults.removeObject(forKey: APIClient.engineKey)
         defaults.set(true, forKey: APIClient.engineTreeKey)
         #expect(APIClient.engineHeader(defaults) == "tree")
         defaults.set("tree:30a", forKey: APIClient.engineKey)

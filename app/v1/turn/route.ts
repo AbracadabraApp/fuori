@@ -24,7 +24,7 @@
  * answers to read one out loud) or choose (only one fits), or null. New learners, the first turns of their first conversations
  * (lib/scaffold.ts). `replies` stays for apps that don't read `stage`.
  */
-import { treePromptFile } from '@/lib/app-tree';
+import { treePromptFile, DEFAULT_ENGINE } from '@/lib/app-tree';
 import Anthropic from '@anthropic-ai/sdk';
 import { z } from 'zod';
 import { apiError, apiJson, overBudget, withLearner } from '@/lib/api';
@@ -134,7 +134,10 @@ export async function POST(request: Request) {
     if (over) return over;
     // The hidden switch: x-fuori-engine is tree (the current App Tree prompt) or tree:<name> (the prompt picker); a name with
     // no prompt file is refused, so the switch is accurate or an error
-    const engineHeader = request.headers.get('x-fuori-engine') ?? '';
+    // No header plays Tree 13 (Josh, 2026-12-10: switch everyone to Tree 13, without losing production); `production` asks for the
+    // old production engine, which the picker keeps
+    const engineAsked = request.headers.get('x-fuori-engine') ?? '';
+    const engineHeader = engineAsked === 'production' ? '' : engineAsked || DEFAULT_ENGINE;
     const treeAsked = engineHeader === 'tree' || engineHeader.startsWith('tree:');
     const treePrompt = treeAsked ? treePromptFile(engineHeader.slice(5) || undefined) : undefined;
     if (treeAsked && !treePrompt) return apiError('bad_request', `No App Tree prompt called ${engineHeader.slice(5)}`);

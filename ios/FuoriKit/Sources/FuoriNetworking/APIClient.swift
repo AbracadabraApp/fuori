@@ -271,7 +271,7 @@ public actor APIClient {
             switch try TurnStreamEvent.parse(line) {
             case .first(let first, let parts): onFirst(first, parts)
             case .reply(let reply):
-                if var error = Self.engineMismatch(reply, treeOn: Self.engineHeader(UserDefaults.standard) != nil, ordinaryVisit: welcome != true && lesson == nil) {
+                if var error = Self.engineMismatch(reply, treeOn: Self.treeAsked(UserDefaults.standard), ordinaryVisit: welcome != true && lesson == nil) {
                     error.requestId = requestId
                     throw error
                 }
@@ -874,6 +874,14 @@ public actor APIClient {
         let engine = defaults.string(forKey: engineKey) ?? (defaults.bool(forKey: engineTreeKey) ? "tree" : "")
         return engine.isEmpty ? nil : engine
     }
+
+    /// Whether the picker asked for a tree. Nothing chosen plays the server's default, Tree 13 (Josh, 2026-12-10), and
+    /// "production" asks for the old production engine; neither is a tree the app should check came back
+    public static func treeAsked(_ defaults: UserDefaults) -> Bool {
+        guard let engine = engineHeader(defaults) else { return false }
+        return engine != productionEngine
+    }
+    public static let productionEngine = "production"
 
     /// The app's version (CFBundleShortVersionString); nil when not running in the app (tests)
     static let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String
