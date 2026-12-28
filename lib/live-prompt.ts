@@ -7,6 +7,7 @@ import { readPromptFile } from '@/lib/prompts/template';
 import { openLevelText } from '@/lib/app-tree';
 
 const SWAPS: { block: string; find: RegExp }[] = [
+  { block: 'Length', find: /Speak briefly and take turns\./ },
   { block: 'Heard', find: /They reach you through speech-to-text[^\n]*/ },
   { block: 'Wind-down', find: /The wind-down invites them back[^\n]*/ },
   { block: 'Goodbye', find: /When they say goodbye[^\n]*/ },

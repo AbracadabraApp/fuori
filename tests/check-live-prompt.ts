@@ -17,7 +17,7 @@ for (const city of cities) {
     if (/two answers/i.test(s)) failures.push(`${c.name}: still mentions its two answers`);
     if (/Respond with JSON|"line"/.test(s)) failures.push(`${c.name}: the reply format is in it`);
     if ((s.match(/call end_visit/g) ?? []).length !== 2) failures.push(`${c.name}: end_visit should be named in the wind-down and the goodbye`);
-    if (!s.includes('no more than three short sentences')) failures.push(`${c.name}: the length line is missing`);
+    if (!s.includes('only two short sentences')) failures.push(`${c.name}: the length line is missing`);
     if (/\{\w+\}/.test(s)) failures.push(`${c.name}: unfilled placeholder ${s.match(/\{\w+\}/)?.[0]}`);
   }
 }

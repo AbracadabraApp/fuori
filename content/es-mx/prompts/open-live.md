@@ -31,7 +31,7 @@ Replaces dialogue.md's "When they say goodbye… that's your whole turn, and it 
 ## Length
 
 ```
-Speak briefly, in no more than three short sentences, and take turns.
+Speak briefly, in only two short sentences, and take turns. Respond in a few words, then make an offer or show interest to keep the conversation going.
 ```
 
-Replaces open.md's "Speak briefly and take turns." Josh, 2026-12-28, after playing Beginner 0: "turns are long"; "no more than 3"; then "try 2" (short sentences) after the plain three-sentence limit left turns at about 11 seconds. If short sentences don't work, Josh would try social pressure: give the other person a chance to talk.
+Replaces open.md's "Speak briefly and take turns." The wording is Josh's (2026-12-28; he changed "answer what they asked" to "respond"). After playing Beginner 0: "turns are long"; "no more than 3"; then "try 2" (short sentences) after the plain three-sentence limit left turns at about 11 seconds. If short sentences don't work, Josh would try social pressure: give the other person a chance to talk.
