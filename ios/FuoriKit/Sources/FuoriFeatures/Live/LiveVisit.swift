@@ -44,6 +44,9 @@ public final class LiveVisit {
     private var interruptions = 0
     private var messages = 0
     private var lastKeys = ""
+    private var configChanges = 0
+    private var audioInfo = ""
+    private var configObserver: NSObjectProtocol?
 
     public init(city: City, place: Place, character: Character, api: APIClient) {
         self.city = city
@@ -79,7 +82,7 @@ public final class LiveVisit {
     public func backgrounded() { leave() }
 
     private func note(_ text: String) {
-        status = "\(text) · engine \(engine.isRunning ? "on" : "off") player \(player.isPlaying ? "on" : "off") · msgs \(messages) [\(lastKeys)] · in \(chunksIn) · played \(chunksPlayed) · cut \(interruptions)"
+        status = "\(text) · \(audioInfo) engine \(engine.isRunning ? "on" : "off") player \(player.isPlaying ? "on" : "off") cfg \(configChanges) · msgs \(messages) [\(lastKeys)] · in \(chunksIn) · played \(chunksPlayed) · cut \(interruptions)"
         print("Live: \(status)")
     }
 
@@ -91,6 +94,8 @@ public final class LiveVisit {
 
     private func stop() {
         closing = true
+        if let configObserver { NotificationCenter.default.removeObserver(configObserver) }
+        configObserver = nil
         receiver?.cancel()
         socket?.cancel(with: .normalClosure, reason: nil)
         engine.inputNode.removeTap(onBus: 0)
@@ -103,16 +108,44 @@ public final class LiveVisit {
     // MARK: Audio
 
     private func configureAudio() throws {
-        // The app's own audio session, as every conversation uses. Voice processing (echo cancelling) is not switched on: with it the engine
-        // started and took her audio, and played none of it (the first Live visit, 55 chunks received, 0 played, 2026-12-28), and the
-        // same code plays on the Mac without it. So she may hear herself on the speaker; noted, not fixed first (the build plan)
+        #if os(iOS)
+        // Voice chat mode and the voice processor: it takes her voice out of the microphone, so the speaker doesn't make her cut herself off (the
+        // 'cut' count in the Debug line was 5 to 7 a visit on the loud speaker without it). The first try with it played none of her audio, so the
+        // engine's state and output format are shown in the Debug line, and the engine is restarted if iOS reconfigures its audio
+        let session = AVAudioSession.sharedInstance()
+        try session.setCategory(.playAndRecord, mode: .voiceChat, options: [.defaultToSpeaker, .allowBluetoothHFP])
+        try session.setActive(true)
+        do {
+            try engine.inputNode.setVoiceProcessingEnabled(true)
+            audioInfo = "vp on"
+        } catch {
+            audioInfo = "vp failed"
+        }
+        #else
         try AudioSession.activate()
-        // The microphone input is part of the engine's graph only if it's asked for before the engine starts; asked for later its format reads empty
         _ = engine.inputNode
+        #endif
         engine.attach(player)
         engine.connect(player, to: engine.mainMixerNode, format: playFormat)
         engine.prepare()
         try engine.start()
+        let out = engine.outputNode.outputFormat(forBus: 0)
+        audioInfo += " out \(Int(out.sampleRate))Hz \(out.channelCount)ch"
+        configObserver = NotificationCenter.default.addObserver(forName: .AVAudioEngineConfigurationChange, object: engine, queue: .main) { [weak self] _ in
+            Task { @MainActor in self?.audioConfigurationChanged() }
+        }
+    }
+
+    /// iOS reconfigured the engine's audio (a route change, or the voice processor starting): the engine stops, so it is started again and her audio carries on
+    private func audioConfigurationChanged() {
+        guard !closing else { return }
+        configChanges += 1
+        if !engine.isRunning {
+            engine.prepare()
+            try? engine.start()
+        }
+        if !player.isPlaying, scheduled > 0 { player.play() }
+        note("audio reconfigured")
     }
 
     private func startMic(task: URLSessionWebSocketTask) {
@@ -150,6 +183,7 @@ public final class LiveVisit {
         player.scheduleBuffer(buffer, completionCallbackType: .dataPlayedBack) { [weak self] _ in
             Task { @MainActor in self?.played(generation: gen) }
         }
+        if !engine.isRunning { engine.prepare(); try? engine.start() }
         if !player.isPlaying { player.play() }
     }
 
