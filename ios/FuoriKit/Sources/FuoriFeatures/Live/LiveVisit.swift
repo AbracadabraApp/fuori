@@ -44,6 +44,8 @@ public final class LiveVisit {
     private var chunksIn = 0
     private var chunksPlayed = 0
     private var interruptions = 0
+    private var messages = 0
+    private var lastKeys = ""
 
     public init(city: City, place: Place, character: Character, api: APIClient) {
         self.city = city
@@ -79,7 +81,7 @@ public final class LiveVisit {
     public func backgrounded() { leave() }
 
     private func note(_ text: String) {
-        status = "\(text) · in \(chunksIn) · played \(chunksPlayed) · cut \(interruptions)"
+        status = "\(text) · msgs \(messages) [\(lastKeys)] · in \(chunksIn) · played \(chunksPlayed) · cut \(interruptions)"
         print("Live: \(status)")
     }
 
@@ -225,6 +227,11 @@ public final class LiveVisit {
     }
 
     private func handle(_ json: [String: Any], task: URLSessionWebSocketTask, firstTurn: String) {
+        messages += 1
+        var keys = json.keys.sorted()
+        if let content = json["serverContent"] as? [String: Any] { keys += content.keys.sorted().map { "sc." + $0 } }
+        lastKeys = keys.joined(separator: ",")
+        if json["setupComplete"] == nil { note("message") }
         if json["setupComplete"] != nil {
             phase = .talking
             self.task = task
