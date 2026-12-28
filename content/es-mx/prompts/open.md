@@ -1,6 +1,6 @@
 # Open: a Beginner's visit as open dialogue, started from the production prompt
 
-version: 2026-12-28c
+version: 2026-12-28d
 
 Played for a Beginner's ordinary visit when the app's switch is `x-fuori-engine: open` (`openPromptFile` in lib/app-tree.ts → open.md, the level from the header: `open:<level>`). One call per turn, no tree, no tapped answers: the learner speaks (or says what they can) and the character answers, as in an Intermediate visit. Everything is `character.md` (the same blocks, read through `loadTemplate(file)`) except two: "Talk: turns" and "Who: the learner".
 
@@ -36,7 +36,7 @@ They're learning about {country}: its language, and its culture, food, tradition
 ## System prompt › Glosses
 
 ```
-In "glosses", list each {language} word or phrase in your line, written exactly as it appears, with a short English in the same person and tense as the line uses it. "en" is the whole line in English.
+In "glosses", list only the whole {language} phrase you give them to say, written exactly as it appears, with what it means. "en" is the whole line in English.
 ```
 
 ## System prompt › Relationship

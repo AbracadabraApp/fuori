@@ -1,6 +1,6 @@
 # Open levels: what the learner can follow, and how the character helps
 
-version: 2026-12-28c
+version: 2026-12-28d
 
 Five levels, each in two lines, both picked by the one level number (the app's switch `x-fuori-engine: open:<level>`; lib/app-tree.ts → openLevelText). `{level}` goes into open.md's learner paragraph and says what the learner follows in the language and what is new to them about the place, as a fact about them. `{scaffolding}` follows it and says how the character helps. Each level stands alone: no line refers to another level (Josh, 2026-12-28: yes). The screen (subtitles, chips, answers, help) is not in either line; code decides it per level (Josh: content and display are separate, 2026-11-07).
 
