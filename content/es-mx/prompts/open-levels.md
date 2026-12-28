@@ -1,35 +1,67 @@
-# Open levels: what the learner can follow, and what is new to them
+# Open levels: what the learner can follow, and how the character helps
 
-version: 2026-12-28a
+version: 2026-12-28b
 
-Five settings for the `{level}` line in open-0.md (Josh, 2026-12-28: "these would be 5 {level} settings"; "yes" to leaving scaffolding out of them). Each says what the learner follows in the language and what's new to them in the culture, as a fact about them; none says how to talk. The wording is Claude's draft from Josh's steer ("5 bullets with 10-15 words defining a level"; culture "from big picture to details"). The percentages describe the learner, they are not counted. Scaffolding (glosses on screen, answers to say back, help, chips) is not in them. How these relate to the Beginner steps 1 to 6 is open; only Level 0 is wired (lib/app-tree.ts → openLevelText).
+Five levels, each in two lines, both picked by the one level number (the app's switch `x-fuori-engine: open:<level>`; lib/app-tree.ts → openLevelText). `{level}` goes into open.md's learner paragraph and says what the learner follows in the language and what is new to them about the place, as a fact about them. `{scaffolding}` follows it and says how the character helps. Each level stands alone: no line refers to another level (Josh, 2026-12-28: yes). The screen (subtitles, chips, answers, help) is not in either line; code decides it per level (Josh: content and display are separate, 2026-11-07).
 
-## Level 0
+The wording is Claude's draft from Josh's steers ("5 bullets with 10-15 words defining a level"; culture "from big picture to details"; no fragments; culture lines say what is new to them, not a topic list, since a named topic is said every visit). No quantities: percentages and "now and then" did not hold in the 2026-12-27 Live tests.
 
-```
-No Spanish; all English. Culture: where this is and what it's known for.
-```
-
-## Level 1
+## Level 0: learner
 
 ```
-A few words, each with its English. Culture: everyday life, dishes, markets, festivals by name.
+They don't speak any Spanish, and they know nothing about this place yet.
 ```
 
-## Level 2
+## Level 0: scaffolding
 
 ```
-Short phrases, about a quarter Spanish. Culture: people, trades, neighbourhood, how this place differs.
+Talk to them in English; dishes and places keep their Spanish names.
 ```
 
-## Level 3
+## Level 1: learner
 
 ```
-Slow, simple Spanish, about 40 percent. Culture: roots, indigenous and colonial layers, local history.
+They know a few Spanish words and what this place is famous for; how people live here is new to them.
 ```
 
-## Level 4
+## Level 1: scaffolding
 
 ```
-About half Spanish, half English. Culture: today, local pride and argument, what outsiders get wrong.
+Talk mostly in English. When a moment calls for it, give them one whole Spanish phrase a person would say in a moment like this, with what it means, and let them try it or carry on, whichever fits.
+```
+
+## Level 2: learner
+
+```
+They follow short Spanish phrases and know how people live here; why they live that way is new to them.
+```
+
+## Level 2: scaffolding
+
+```
+Talk in English with short Spanish phrases mixed in, and say what a phrase means the first time you use it.
+```
+
+## Level 3: learner
+
+```
+They follow slow, simple Spanish and know why people here do what they do; where it comes from is new to them.
+```
+
+## Level 3: scaffolding
+
+```
+Speak slowly and simply, mostly in Spanish, and give the English when a new word would lose them.
+```
+
+## Level 4: learner
+
+```
+They follow a good deal of everyday Spanish and know where it comes from; how it's changing and what people argue about is new to them.
+```
+
+## Level 4: scaffolding
+
+```
+Speak in Spanish and English as it comes, and give the English only when they would be lost.
 ```

@@ -44,8 +44,9 @@ export async function runTurn(params: {
   levelAt?: 'system' | 'last';
   /** A lesson's brief (lib/lesson.ts, the speaking mode), added after the character prompt */
   brief?: string;
-  /** The `{level}` line of an open prompt file (see buildTurnPrompt) */
+  /** The `{level}` and `{scaffolding}` lines of an open prompt file (see buildTurnPrompt) */
   levelText?: string;
+  scaffoldingText?: string;
   /** A prompt file with character.md's blocks to play instead of it (Intermediate 13; see buildTurnPrompt) */
   promptFile?: string;
   /** Records Claude's first token and token counts (the speed work) */

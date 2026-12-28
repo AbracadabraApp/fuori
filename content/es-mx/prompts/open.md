@@ -1,8 +1,8 @@
-# Open 0: a Beginner's visit as open dialogue, started from the production prompt
+# Open: a Beginner's visit as open dialogue, started from the production prompt
 
-version: 2026-12-28a
+version: 2026-12-28b
 
-Played for a Beginner's ordinary visit when the app's switch is `x-fuori-engine: open` (`openPromptFile` in lib/app-tree.ts → open-0.md). One call per turn, no tree, no tapped answers: the learner speaks (or says what they can) and the character answers, as in an Intermediate visit. Everything is `character.md` (the same blocks, read through `loadTemplate(file)`) except two: "Talk: turns" and "Who: the learner".
+Played for a Beginner's ordinary visit when the app's switch is `x-fuori-engine: open` (`openPromptFile` in lib/app-tree.ts → open.md, the level from the header: `open:<level>`). One call per turn, no tree, no tapped answers: the learner speaks (or says what they can) and the character answers, as in an Intermediate visit. Everything is `character.md` (the same blocks, read through `loadTemplate(file)`) except two: "Talk: turns" and "Who: the learner".
 
 Started from production's prompt (Josh, 2026-12-28: "lets start from production prompt"), with three pieces of Tree 13 borrowed: the particular-things sentence, "a chat with a neighbour, never a test", and the invitation back for a specific reason. Nothing counts how often anything happens: the model decides what to say, what to give in Spanish and when. Where the old problems come back (where-are-you-from, samey shop talk, quiz questions, scatter) they are read as information about the prompt or the header, not as the model failing (Josh, 2026-12-28).
 
@@ -30,6 +30,7 @@ The wind-down invites them back for a specific reason — a day, an event, somet
 {person}
 They're learning about {country}: its language, and its culture, food, traditions, history and the way people really live. They aren't a tourist or a visitor; for all you know they live down the street. You know about them only what they tell you. You know enough English to help them follow. If they ask for help in English, help as you would anyway.
 {level}
+{scaffolding}
 ```
 
 ## System prompt › Glosses

@@ -22,7 +22,7 @@ for (const [family, kinds] of Object.entries(FAMILIES)) {
   for (let i = 0; i < per && i * step < pool_.length; i++) {
     const v = pool_[i * step];
     const character = characterForVisit(v.city.id, v.place.id)!;
-    const b = buildTurnPrompt({ character, transcript: [], promptFile: 'open-0.md', levelText: openLevelText(0) });
+    const b = buildTurnPrompt({ character, transcript: [], promptFile: 'open.md', levelText: openLevelText(0).level, scaffoldingText: openLevelText(0).scaffolding });
     const system = b.system
       .replace(/Your line is printed on their screen[^\n]*\n/, '')
       .replace(/Respond with JSON:\n\{[^\n]*\}\n\n?/, '');

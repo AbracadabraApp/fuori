@@ -27,7 +27,7 @@ async function visit(p: { family: string; v: any }) {
   const transcript: any[] = [];
   let said: string | undefined;
   for (let i = 0; i < turns; i++) {
-    const r: any = await runTurn({ character, transcript, learnerSaid: said, promptFile: 'open-0.md', glosses: true, withDone: true });
+    const r: any = await runTurn({ character, transcript, learnerSaid: said, promptFile: 'open.md', glosses: true, withDone: true });
     if (said !== undefined) transcript.push({ who: 'learner', transcript: said });
     transcript.push({ who: 'npc', transcript: r.line, translation: r.en, glosses: r.glosses });
     if (r.done) break;
