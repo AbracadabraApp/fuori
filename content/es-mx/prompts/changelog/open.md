@@ -1,5 +1,8 @@
 # open.md and open-levels.md changelog
 
+### 2026-12-28f (open-levels.md)
+Changed: the level lines say {language} where they said Spanish, filled from the language pack when the level is read (`openLevelText`). Why: `npm run test:language` (nothing language-specific outside content/; CLAUDE.md) flagged the word in a prompt block. The words the character reads are the same.
+
 ### 2026-12-28e (open.md)
 Changed: the Glosses paragraph and the glosses key of the reply format are out; the reply is the line and its English only, as in production. The open engine no longer asks for glosses or maps them to chips. Why: Josh, 2026-12-28: "i expected just a conversation", "you can't work from every idea like a dev plan"; chips, a help tap and a display table were ideas under discussion, not decisions. The level lines (open-levels.md) are unchanged.
 

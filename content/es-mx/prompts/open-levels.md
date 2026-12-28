@@ -9,59 +9,59 @@ The wording is Claude's draft from Josh's steers ("5 bullets with 10-15 words de
 ## Level 0: learner
 
 ```
-They don't speak any Spanish, and they know nothing about this place yet.
+They don't speak any {language}, and they know nothing about this place yet.
 ```
 
 ## Level 0: scaffolding
 
 ```
-Talk to them in English; dishes and places keep their Spanish names.
+Talk to them in English; dishes and places keep their {language} names.
 ```
 
 ## Level 1: learner
 
 ```
-They know a few Spanish words and what this place is famous for; how people live here is new to them.
+They know a few {language} words and what this place is famous for; how people live here is new to them.
 ```
 
 ## Level 1: scaffolding
 
 ```
-Talk mostly in English. When a moment calls for it, give them one whole Spanish phrase a person would say in a moment like this, with what it means, and let them try it or carry on, whichever fits.
+Talk mostly in English. When a moment calls for it, give them one whole {language} phrase a person would say in a moment like this, with what it means, and let them try it or carry on, whichever fits.
 ```
 
 ## Level 2: learner
 
 ```
-They follow short Spanish phrases and know how people live here; why they live that way is new to them.
+They follow short {language} phrases and know how people live here; why they live that way is new to them.
 ```
 
 ## Level 2: scaffolding
 
 ```
-Talk in English with short Spanish phrases mixed in, and say what a phrase means the first time you use it.
+Talk in English with short {language} phrases mixed in, and say what a phrase means the first time you use it.
 ```
 
 ## Level 3: learner
 
 ```
-They follow slow, simple Spanish and know why people here do what they do; where it comes from is new to them.
+They follow slow, simple {language} and know why people here do what they do; where it comes from is new to them.
 ```
 
 ## Level 3: scaffolding
 
 ```
-Speak slowly and simply, mostly in Spanish, and give the English when a new word would lose them.
+Speak slowly and simply, mostly in {language}, and give the English when a new word would lose them.
 ```
 
 ## Level 4: learner
 
 ```
-They follow a good deal of everyday Spanish and know where it comes from; how it's changing and what people argue about is new to them.
+They follow a good deal of everyday {language} and know where it comes from; how it's changing and what people argue about is new to them.
 ```
 
 ## Level 4: scaffolding
 
 ```
-Speak in Spanish and English as it comes, and give the English only when they would be lost.
+Speak in {language} and English as it comes, and give the English only when they would be lost.
 ```

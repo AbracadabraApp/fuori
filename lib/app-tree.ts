@@ -310,7 +310,8 @@ export function openLevelFrom(header: string): number | undefined {
  *  helps) for a level: the blocks "Level <n>: learner" and "Level <n>: scaffolding" of open-levels.md */
 export function openLevelText(level = 0): { level: string; scaffolding: string } {
   const f = readPromptFile('open-levels.md');
-  return { level: f.block(`Level ${level}: learner`), scaffolding: f.block(`Level ${level}: scaffolding`) };
+  const say = (text: string) => fill(text, { language: language.name });
+  return { level: say(f.block(`Level ${level}: learner`)), scaffolding: say(f.block(`Level ${level}: scaffolding`)) };
 }
 
 /** What plays when the app sends no x-fuori-engine (Josh, 2026-12-10); the header `production` plays production */
