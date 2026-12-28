@@ -252,8 +252,10 @@ struct SettingsSheet: View {
                             Text("Tree 3").tag("tree:01b")
                             // Tree 6: Tree 3 with three lines added (content/<country>/prompts/app-tree-6.md)
                             Text("Tree 6").tag("tree:6")
-                            // The open Beginner: one call a turn, no tree, no tapped answers; Level 1 is mostly English with the odd whole phrase
+                            // The open Beginner: one call a turn, no tree, no tapped answers; Level 0 is English with Spanish names for
+                            // dishes and places, Level 1 mostly English with the odd whole phrase
                             // (content/<country>/prompts/open.md, open-levels.md)
+                            Text("Open, Level 0").tag("open:0")
                             Text("Open, Level 1").tag("open:1")
                             // Tree 13: Tree 11 with no quiz (app-tree-13.md). Tree 11's row is gone (Josh, 2026-12-02: "11 is
                             // unplayable with question types"; "wire up 13; remove 11")
