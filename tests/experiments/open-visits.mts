@@ -1,13 +1,15 @@
 // Open Beginner dialogue (x-fuori-engine: open, content/es-mx/prompts/open-0.md): plays visits on it with a model as a learner who
 // knows no Spanish, to read what the prompt does across the place families (selling, social, looking, getting around). A first look for
-// reading, not a test with a verdict (Josh, 2026-12-28). Run: npx tsx --env-file=.env.local tests/experiments/open-visits.mts [perFamily] [turns]
+// reading, not a test with a verdict (Josh, 2026-12-28). Run: npx tsx --env-file=.env.local tests/experiments/open-visits.mts [perFamily] [turns] [level]
 process.env.COUNTRY = 'es-mx';
 import fs from 'node:fs';
 const { visits } = await import('../../content/index');
 const { characterForVisit } = await import('../../lib/characters/for-visit');
 const { runTurn } = await import('../../lib/turn');
 const { ask, pool } = await import('./common.mjs');
-const per = Number(process.argv[2] || 2), turns = Number(process.argv[3] || 8);
+const per = Number(process.argv[2] || 2), turns = Number(process.argv[3] || 8), level = Number(process.argv[4] || 0);
+const { openLevelText } = await import('../../lib/app-tree');
+const levelLines = openLevelText(level);
 const FAMILIES: Record<string, string[]> = {
   selling: ['market stall', 'bakery', 'street-food', 'taquería', 'fonda'],
   social: ['plaza', 'café', 'cantina', 'street'],
@@ -27,7 +29,7 @@ async function visit(p: { family: string; v: any }) {
   const transcript: any[] = [];
   let said: string | undefined;
   for (let i = 0; i < turns; i++) {
-    const r: any = await runTurn({ character, transcript, learnerSaid: said, promptFile: 'open.md', glosses: true, withDone: true });
+    const r: any = await runTurn({ character, transcript, learnerSaid: said, promptFile: 'open.md', levelText: levelLines.level, scaffoldingText: levelLines.scaffolding, glosses: true, withDone: true });
     if (said !== undefined) transcript.push({ who: 'learner', transcript: said });
     transcript.push({ who: 'npc', transcript: r.line, translation: r.en, glosses: r.glosses });
     if (r.done) break;
@@ -38,7 +40,7 @@ async function visit(p: { family: string; v: any }) {
 const out = await pool(picks.map((p) => () => visit(p)), 4);
 const stamp = new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-');
 const dir = new URL('./results/', import.meta.url).pathname;
-fs.writeFileSync(`${dir}open-visits-${stamp}.json`, JSON.stringify(out, null, 2));
+fs.writeFileSync(`${dir}open-visits-L${level}-${stamp}.json`, JSON.stringify(out, null, 2));
 const md = out.map((o: any) => `## ${o.family}: ${o.who}\n\n${o.transcript.map((t: any) => `**${t.who === 'npc' ? 'Character' : 'Learner'}:** ${t.transcript}${t.translation ? `\n*${t.translation}*` : ''}${t.glosses?.length ? `\n_glosses: ${t.glosses.map((g: any) => `${g.text} = ${g.en}`).join('; ')}_` : ''}`).join('\n\n')}`).join('\n\n---\n\n');
-fs.writeFileSync(`${dir}open-visits-${stamp}.md`, md);
-console.log(`${out.length} visits → results/open-visits-${stamp}.md`);
+fs.writeFileSync(`${dir}open-visits-L${level}-${stamp}.md`, md);
+console.log(`${out.length} visits → results/open-visits-L${level}-${stamp}.md`);
