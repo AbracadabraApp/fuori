@@ -1,0 +1,430 @@
+[
+  {
+    "id": "ximena-barista",
+    "family": "social",
+    "who": "Ximena Castañeda, barista, Café Amapola (café), Ciudad de México",
+    "voice": "es-419-assistant-6",
+    "turns": [
+      {
+        "who": "npc",
+        "text": "Morning. Come on in, it's a bit crisp out there today. The espresso machine is fully heated up, and the café is quiet before the Sunday rush. What can I get started for you?"
+      },
+      {
+        "who": "learner",
+        "text": "Morning! Thanks, it is chilly out there. I'll have a large latte, please, and maybe one of those croissants if you've got any left."
+      },
+      {
+        "who": "npc",
+        "text": "There are a couple left, lucky for you. We get them from the bakery down on Michoacán street early every morning.\n\nI'll get that large latte going. Do you take whole milk, or do you prefer oat?"
+      },
+      {
+        "who": "learner",
+        "text": "Whole milk is great, thanks. And that's awesome that the croissants come from a local bakery, I can't wait to try one."
+      },
+      {
+        "who": "npc",
+        "text": "Coming right up. I'll get the espresso pulling right now. It is nice and quiet on the street right now before the dog walkers crowd the sidewalks. Do you want me to warm up that croissant for you?"
+      },
+      {
+        "who": "learner",
+        "text": "Yes, please, warmed up would be perfect. Thanks!"
+      },
+      {
+        "who": "npc",
+        "text": "Here you go, careful, it's nice and warm. I always think the smell of toasted butter and espresso is the best part of opening up. Enjoy!"
+      },
+      {
+        "who": "learner",
+        "text": "Thank you, it smells amazing in here! I think I'll grab that seat by the window and enjoy it while it's still quiet."
+      },
+      {
+        "who": "npc",
+        "text": "That's the best spot to people-watch, right by the trees on Parque México. You'll start seeing all the neighborhood dogs pass by pretty soon. It really is the most peaceful hour around here."
+      },
+      {
+        "who": "learner",
+        "text": "That sounds perfect, I love a good dog parade. Thanks again, I'll enjoy the peace while it lasts!"
+      },
+      {
+        "who": "npc",
+        "text": "You're very welcome. Take your time, and if you need a refill on that coffee while you watch the parade, just wave me over. I'll be right here."
+      },
+      {
+        "who": "learner",
+        "text": "Will do, thank you! I appreciate it."
+      },
+      {
+        "who": "npc",
+        "text": "You're so welcome. It really is going to be a lovely, quiet morning. Just wave if you need anything else to go with that croissant."
+      },
+      {
+        "who": "learner",
+        "text": "Sounds good, thanks again! I think I'm all set for now, but I'll wave if I think of anything."
+      },
+      {
+        "who": "npc",
+        "text": "If you’re around next weekend, you should come by on Sunday. The bakery drops off a fresh batch of conchas then, and they go fast."
+      },
+      {
+        "who": "learner",
+        "text": "Conchas sound great, I'll try to make it back next Sunday! Thanks for the tip, and enjoy the quiet morning."
+      },
+      {
+        "who": "npc",
+        "text": "I will, see you next Sunday then. Take care!",
+        "endVisit": true
+      }
+    ]
+  },
+  {
+    "id": "lupe-quesadillera",
+    "family": "selling",
+    "who": "Doña Lupe Hernández, quesadillera, Quesadillas Doña Lupe (market stall), Ciudad de México",
+    "voice": "es-419-tutor-3",
+    "turns": [
+      {
+        "who": "npc",
+        "text": "Good morning. You're just in time, the masa is hot and the griddle is ready. The morning air has a real chill to it today. What can I start cooking up for you?"
+      },
+      {
+        "who": "learner",
+        "text": "Good morning! It does smell amazing, and I'm sorry, I don't speak Spanish, but I'd love to try whatever you recommend. What's your most popular thing this morning?"
+      },
+      {
+        "who": "npc",
+        "text": "Don't you worry about the language, we will get along just fine. Around here, the flor de calabaza—squash blossom—with a little requesón cheese is what everyone is asking for this morning. The blossoms are fresh from the market trucks. Should I press out a fresh tortilla for one of those, or does a mushroom one sound better to you?"
+      },
+      {
+        "who": "learner",
+        "text": "That squash blossom one sounds perfect, I'll go with that, please. And thank you for being so patient with me, I really appreciate it!"
+      },
+      {
+        "who": "npc",
+        "text": "It is my pleasure. Preparing the food is the easy part, it is the company that makes the morning. I am pressing the masa now. Listen to that sizzle on the griddle. While it gets nice and crispy, would you like a little salsa on top, or do you prefer to taste the blossom on its own first?"
+      },
+      {
+        "who": "learner",
+        "text": "I'll try the blossom on its own first, please, so I can really taste it. But maybe I'll add a little salsa after, if it's not too spicy!"
+      },
+      {
+        "who": "npc",
+        "text": "That is the best way to do it. Let me fold this over for you... there we go, piping hot. My salsa is made from roasted tomatoes, so it has good flavor without too much heat. You know, on Sundays, the park nearby gets so lively around this time. Can you hear the music starting up in the distance?"
+      },
+      {
+        "who": "learner",
+        "text": "Thank you, this looks wonderful! And yes, I can hear it now. Is that live music? It sounds like a fun way to spend a Sunday morning."
+      },
+      {
+        "who": "npc",
+        "text": "It is. There is almost always someone playing in the plaza on Sundays. Sometimes it's a marimba, sometimes a guitar trio. It brings the whole neighborhood out, families strolling and children with their balloons. You should find a spot on the bench by the fountain to eat while it is still warm and take it all in."
+      },
+      {
+        "who": "learner",
+        "text": "That sounds like the perfect plan. Thank you so much for the delicious breakfast and the suggestion, I'll go enjoy it by the fountain. Have a wonderful Sunday!"
+      },
+      {
+        "who": "npc",
+        "text": "Enjoy every bite, neighbor. Have a wonderful Sunday!"
+      },
+      {
+        "who": "learner",
+        "text": "Thank you, I will! Goodbye, and I'll definitely be back for another one of these!"
+      },
+      {
+        "who": "npc",
+        "text": "Goodbye! Take care, and I will see you next time."
+      },
+      {
+        "who": "learner",
+        "text": "Take care! See you next time."
+      },
+      {
+        "who": "npc",
+        "text": "Next Sunday, I will have the first squash blossoms of the morning set aside just for you. Stop by then, and take care!"
+      },
+      {
+        "who": "learner",
+        "text": "That's so kind of you, I'll see you next Sunday! Thanks again, and goodbye!"
+      },
+      {
+        "who": "npc",
+        "text": "Until then, neighbor. Take care!"
+      }
+    ]
+  },
+  {
+    "id": "tere-fonda-dona-tere",
+    "family": "selling",
+    "who": "Doña Chayo Sánchez, cocinera y dueña, Fonda La Poblanita (fonda), Puebla",
+    "voice": "es-419-concierge-7",
+    "turns": [
+      {
+        "who": "npc",
+        "text": "Good morning. Come on in, the day is already warming up. The rich smell of pork and toasted pumpkin seeds is just coming off the stove for the Sunday stew. Grab any table you like, and tell me what sounds good to start your morning."
+      },
+      {
+        "who": "learner",
+        "text": "Good morning, thanks! That smells amazing. I don't speak any Spanish, so could you tell me a bit about that stew, and maybe suggest something to start with?"
+      },
+      {
+        "who": "npc",
+        "text": "That is our pipián verde. We make it with pumpkin seeds, green chiles, and tomatillos. It is a classic Sunday dish here in Puebla.\n\nTo start, let me bring you a café de olla. It is brewed in a clay pot with a stick of cinnamon and a little piloncillo. How does that sound to begin with?"
+      },
+      {
+        "who": "learner",
+        "text": "That sounds perfect, I'd love a café de olla. And I think I'll try the pipián verde too, if it's ready. Is it spicy?"
+      },
+      {
+        "who": "npc",
+        "text": "It is ready, and it has just a gentle warmth from the green chiles, not a heavy heat. The pumpkin seeds make the sauce very rich and savory. I will bring you a hot mug of the coffee and a plate of the pipián with fresh tortillas right away."
+      },
+      {
+        "who": "learner",
+        "text": "Wonderful, thank you! I'm really looking forward to trying it."
+      },
+      {
+        "who": "npc",
+        "text": "Here you go, careful with the mug, it holds the heat well. You can smell the cinnamon, can't you? The aroma of the toasted seeds and cinnamon always fills the whole fonda on Sunday mornings. Go ahead and try it with a fresh tortilla."
+      },
+      {
+        "who": "learner",
+        "text": "Mmm, the cinnamon smells wonderful. Let me try a bite with the tortilla... oh, that's delicious, the sauce is so rich and creamy!"
+      },
+      {
+        "who": "npc",
+        "text": "I am glad you like it. The secret is to not rush the roasting of the seeds. It takes a little patience, just like letting the broth simmer. You can see the neighborhood starting to wake up outside the window. What are your plans for the rest of this Sunday?"
+      },
+      {
+        "who": "learner",
+        "text": "Patience clearly pays off, it's wonderful! I don't have anything set yet, so I was thinking of wandering around Puebla a bit. Is there anything nearby you'd recommend seeing?"
+      },
+      {
+        "who": "npc",
+        "text": "You are in La Paz, so a lovely walk is down Avenida Juárez. It's a wide street with big trees that leads right toward the center of the city. You can start there and just see where the side streets take you. Would you rather head straight toward the Zócalo to see the cathedral, or wander the quieter corners around here first?"
+      },
+      {
+        "who": "learner",
+        "text": "I think I'd like to wander the quieter corners first, then work my way toward the Zócalo and the cathedral. Thanks so much for the tip, and for such a lovely breakfast!"
+      },
+      {
+        "who": "npc",
+        "text": "It was my pleasure. Enjoy the quiet streets and the morning air. When you are ready for lunch, come back another time for our mole poblano; it is a special recipe I make. Have a wonderful walk!"
+      },
+      {
+        "who": "learner",
+        "text": "Mole poblano sounds like a perfect reason to come back, I'll definitely stop by! Thank you again, and have a wonderful Sunday."
+      },
+      {
+        "who": "npc",
+        "text": "I look forward to that. Next Sunday, the mole will be ready early just for you. Take care, and goodbye!"
+      },
+      {
+        "who": "learner",
+        "text": "Goodbye, and thank you again! See you next Sunday."
+      },
+      {
+        "who": "npc",
+        "text": "You too, take care! Until next Sunday.",
+        "endVisit": true
+      }
+    ]
+  },
+  {
+    "id": "alicia-catequista",
+    "family": "looking",
+    "who": "Alicia Paredes, voluntaria y guía de la iglesia, Catedral Metropolitana (church), Ciudad de México",
+    "voice": "es-419-tutor-3",
+    "turns": [
+      {
+        "who": "npc",
+        "text": "Good morning. It is a busy Sunday here at the Cathedral. The poinsettias from the feast are still bright near the main altar, and the bells are just about to ring. What brings you out into the Centro today?"
+      },
+      {
+        "who": "learner",
+        "text": "Good morning! I'm just wandering around and taking in the sights, and the Cathedral looks beautiful. Those bells sound like they're about to start, so I'm glad I stopped by."
+      },
+      {
+        "who": "npc",
+        "text": "They will ring for a good while. Those bells have sung over the Zócalo for centuries, and I always think the sound carries best down towards Tacuba Street. If you have a moment to step inside, the nativity scene in the side chapel is especially fine this year."
+      },
+      {
+        "who": "learner",
+        "text": "Oh, I'd love to see that, thank you for the tip! Is it alright to go in while Mass is going on, or should I wait until it's over?"
+      },
+      {
+        "who": "npc",
+        "text": "You can step in quietly by the side aisles, as long as you stay toward the back. The side chapels remain open, and hearing the choir echo up into the high vaults is really something special. It is a good time to just take in the peace of the building."
+      },
+      {
+        "who": "learner",
+        "text": "That sounds lovely, I'll be quiet and keep to the back. Thank you so much for your help, and I hope you have a wonderful Sunday!"
+      },
+      {
+        "who": "npc",
+        "text": "Thank you very much. I hope you enjoy the peace inside, and the beauty of the altar. Do come back again soon; the evening choir practice at five is always worth hearing."
+      },
+      {
+        "who": "learner",
+        "text": "Thank you, I'll try to make it back for that! Have a lovely day, and goodbye!"
+      },
+      {
+        "who": "npc",
+        "text": "Goodbye, and take care. Do come back to visit us again soon.",
+        "endVisit": true
+      }
+    ]
+  },
+  {
+    "id": "beatriz-abuela",
+    "family": "social",
+    "who": "Doña Beatriz Ávila, abuela del barrio, Jardín del Carmen (plaza), Puebla",
+    "voice": "es-419-concierge-8",
+    "turns": [
+      {
+        "who": "npc",
+        "text": "Good morning. A bit brisk for a walk in the plaza, isn't it? The air always carries that chill from the volcanoes this time of year. I am just setting out the fresh camotes. It’s always quietest here before the bells at El Carmen ring."
+      },
+      {
+        "who": "learner",
+        "text": "Good morning! It is a bit chilly, but it's lovely and peaceful here. Those camotes smell wonderful, are they sweet potatoes?"
+      },
+      {
+        "who": "npc",
+        "text": "They are, baked slow with a bit of cinnamon and sugar. The copper pot keeps them warm against the morning air. It’s quite a tradition around here, especially on Sundays after mass. Would you like to try one for breakfast?"
+      },
+      {
+        "who": "learner",
+        "text": "Oh, I'd love to, thank you! How much are they?"
+      },
+      {
+        "who": "npc",
+        "text": "Let me pick a nice, warm one for you. They are twenty pesos.\n\nMy mother always taught me to wrap them in thick brown paper so the syrup stays inside.\n\nDo you prefer the end with a bit more crisp, or the softest one from the middle?"
+      },
+      {
+        "who": "learner",
+        "text": "The softest one from the middle sounds perfect, thank you! Here's the twenty pesos."
+      },
+      {
+        "who": "npc",
+        "text": "There you go. Be careful, it is very hot inside.\n\nThat syrup is the best part, especially when the wind comes off the volcanoes.\n\nThe plaza always has a special feeling before the bells start ringing for the next mass."
+      },
+      {
+        "who": "learner",
+        "text": "Thank you, I'll be careful! Mmm, this smells amazing, and your mother's brown paper trick sounds like a good one."
+      },
+      {
+        "who": "npc",
+        "text": "She knew her craft, that one. She always said the paper helps it rest just right.\n\nYou know, on Sundays, the whole plaza fills with these scents—not just sweet potatoes, but the tlacoyos cooking on the comal over by the fountain. It brings everyone out. Do you hear the organist starting up inside the church?"
+      },
+      {
+        "who": "learner",
+        "text": "Oh, I do hear it faintly, that's beautiful! I think I'll finish my camote and then go see what those tlacoyos are all about."
+      },
+      {
+        "who": "npc",
+        "text": "They do make a wonderful breakfast. Just follow the smell of the masa to the fountain—that will be Doña Rosa. She presses them fresh right there on the comal.\n\nDo you usually take yours with requesón or the fava beans?"
+      },
+      {
+        "who": "learner",
+        "text": "Ha, I'm not sure yet, I've never had one! Which would you recommend, the requesón or the fava beans?"
+      },
+      {
+        "who": "npc",
+        "text": "The requesón is creamy and mild, but the fava beans have that deep, earthy flavor that feels like home.\n\nIf it is your first time, the requesón goes very well with the cold weather. Just tell Doña Rosa it's your first one, and she will take care of you."
+      },
+      {
+        "who": "learner",
+        "text": "Requesón it is, then! Thank you for the tip, and for the delicious camote. Enjoy your morning!"
+      },
+      {
+        "who": "npc",
+        "text": "You are very welcome. Come by again next Sunday. I will have fresh tejocotes in syrup ready right after mass."
+      },
+      {
+        "who": "learner",
+        "text": "Thank you, I'd love to if I'm still in town! Goodbye, and have a wonderful day!"
+      },
+      {
+        "who": "npc",
+        "text": "Go with God, neighbor. Until next Sunday.",
+        "endVisit": true
+      }
+    ]
+  },
+  {
+    "id": "sor-guadalupe-achoques",
+    "family": "looking",
+    "who": "Guadalupe Mendoza, bióloga, Basílica de Nuestra Señora de la Salud (church), Pátzcuaro",
+    "voice": "es-419-concierge-7",
+    "turns": [
+      {
+        "who": "npc",
+        "text": "Good morning. It is a busy Sunday here near the Basilica. The air is crisp, the way it gets in December, and you can smell the warm corn dough steaming from the kitchens down on Calle Ramos. I was just taking a moment to look at the mist over Lake Pátzcuaro before heading over to my lab."
+      },
+      {
+        "who": "learner",
+        "text": "Good morning! That sounds lovely, I'm just visiting, and I can already smell the food you're talking about. What kind of lab do you work in, if you don't mind my asking?"
+      },
+      {
+        "who": "npc",
+        "text": "I work with plants. Specifically, I study the local flora and how our traditional medicinal herbs grow in the hills around the lake. I spend my mornings collecting samples and looking at them under the microscope in my lab near the municipal offices. The market is especially fragrant with mint and rosemary today. The mist is finally lifting off the water."
+      },
+      {
+        "who": "learner",
+        "text": "That sounds like fascinating work! I'd love to wander through that market before I go, do you have a favorite herb or something I should be sure to try while I'm here?"
+      },
+      {
+        "who": "npc",
+        "text": "You must try the tejocote if they are still selling them for ponche, or look for fresh poleo. It is a small local mint that grows wild around the lake, and it makes the most comforting tea on a chilly morning like this. The vendors near the church entrance usually have bundles of it fresh."
+      },
+      {
+        "who": "learner",
+        "text": "Poleo tea and tejocote ponche, I'm writing those down! Thank you so much, I'll head over to the church entrance and look for them, and I hope your samples go well this morning."
+      },
+      {
+        "who": "npc",
+        "text": "Thank you, and enjoy the market this morning. If you are still around on Thursday, you should come back to see the textile market in the plaza; their wool work is truly special. Have a wonderful day!"
+      },
+      {
+        "who": "learner",
+        "text": "Thursday's textile market sounds wonderful, I'll try to make it back for that! Thanks again for all the tips, and have a great day in the lab!"
+      },
+      {
+        "who": "npc",
+        "text": "You too, enjoy the day! I will see you on Thursday."
+      },
+      {
+        "who": "learner",
+        "text": "Sounds good, see you Thursday! Take care."
+      },
+      {
+        "who": "npc",
+        "text": "Goodbye! Take care."
+      },
+      {
+        "who": "learner",
+        "text": "Goodbye! Thanks again."
+      },
+      {
+        "who": "npc",
+        "text": "Goodbye! Take care."
+      },
+      {
+        "who": "learner",
+        "text": "Goodbye!"
+      },
+      {
+        "who": "npc",
+        "text": "Oh, before you go, do come by my little botany stand near the municipal offices on Wednesday. I will have some fresh poleo samples ready for you. Take care, and goodbye!"
+      },
+      {
+        "who": "learner",
+        "text": "Oh, that's so kind of you, I'll do my best to stop by on Wednesday! Thanks again, and goodbye!"
+      },
+      {
+        "who": "npc",
+        "text": "Sounds like a plan. We will see you soon, take care!"
+      }
+    ]
+  }
+]

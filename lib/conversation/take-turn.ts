@@ -32,7 +32,7 @@ import type { Laps } from '@/lib/timing';
 import { languageShare } from '@/lib/dialogue/share';
 import { CLOSE_AT, CLUSTERS, chipsIn } from '@/lib/beginner-2';
 import { learnerStep, countedConversations, countFrom, LEVEL_UP_AFTER } from '@/lib/level-up';
-import { treeTurn, appTreeVersion, upperPromptFile } from '@/lib/app-tree';
+import { treeTurn, appTreeVersion, upperPromptFile, openLevelText } from '@/lib/app-tree';
 
 export interface TakeTurnParams {
   /** null when there's no database (local runs): no memory, nothing recorded */
@@ -79,11 +79,13 @@ export interface TakeTurnParams {
   /** The Beginner's cluster of the reply ladder from the app's header (lib/beginner-2.ts → clusterHeaderFrom); the learner's stored step otherwise (lib/level-up.ts) */
   beginnerCluster?: Setup[];
   /** The app's hidden switch (x-fuori-engine): 'tree' plays a Beginner's ordinary visit from App Tree (lib/app-tree.ts; docs/app-tree-plan.md) */
-  engine?: 'tree';
+  engine?: 'tree' | 'open';
   /** The app's hidden Word chips switch (x-fuori-chips): a Beginner's ordinary reply also lists up to two words for the app to pop as they're spoken */
   chips?: boolean;
   /** The App Tree prompt file from the app's prompt picker (treePromptFile); the current one when not given */
   treePrompt?: string;
+  /** The open Beginner dialogue's prompt file (openPromptFile), when engine is 'open' */
+  openPrompt?: string;
 }
 
 /** This turn as the game played it, for the app's debug panel: nothing here changes play */
@@ -120,7 +122,7 @@ export interface TakeTurnResult {
   /** Only for a deferred save: saves the exchange (once), with the learner's own words when given, and what they waited for the reply (replyMs) when given */
   commit?: (learnerSaid?: string, replyMs?: number) => void;
   /** Only when the app's switch asked for App Tree (engine 'tree'): what played this turn, so the app can tell when it didn't */
-  engine?: 'tree' | 'production';
+  engine?: 'tree' | 'open' | 'production';
   /** Facts for the turn's log line (App Tree: how the reply came about; chips sent), read by `npm run profile:turns` */
   trace?: Record<string, string | number>;
 }
@@ -195,8 +197,11 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     }
   }
   const npcTurns = transcript.filter((t) => t.who === 'npc').length;
+  // The open Beginner dialogue (x-fuori-engine: open; lib/app-tree.ts openPromptFile): an ordinary Beginner visit played as one call
+  // per turn on open-<name>.md, no setups, no tapped answers (Josh, 2026-12-28)
+  const openFile = beginner && !p.lesson && p.engine === 'open' ? p.openPrompt : undefined;
   // A Beginner's reply setup this turn (docs/beginner-2.md)
-  const drawn = beginner && !p.lesson
+  const drawn = beginner && !p.lesson && !openFile
     ? pickSetup({ conversationId, turn: npcTurns, learnerId, characterId: character.id, learnerSaid }, cluster)
     : null;
   // An idiom, about one visit in three, in place of a turn that gives answers (D13; lib/idioms.ts): the character says it,
@@ -224,7 +229,7 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
   // They asked for help or said it's hard earlier in this visit (a character turn saved with hard; D12): keep it easy from here on
   const helped = [transcript.some((t) => t.who === 'npc' && t.hard) ? helpNote() : undefined, idiomSaid].filter(Boolean).join(' ') || undefined;
   // An ordinary Intermediate or Advanced visit that has run long: the character closes it (Beginner: pickSetup → CLOSE)
-  const ending = shaped && setup === null ? endingTurn(npcTurns, false) : null;
+  const ending = openFile ? endingTurn(npcTurns, true) : shaped && setup === null ? endingTurn(npcTurns, false) : null;
   const closing = ending === 'close';
   const endingNote = closing ? closeNote() : ending === 'wind-down' ? windDownNote() : undefined;
   const shape = shapes.length ? shapes : null;
@@ -264,6 +269,9 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
         const parts = step === 'opening' ? [...r.parts, ...addressAnswers()] : r.parts;
         return { ...r, parts, done: step === 'answers' && r.done === true, ...welcomeTurnFlags(step) };
       })()
+    : openFile
+    ? // The open Beginner dialogue: production's turn with open-<name>.md, the line in English and the language together with its glosses
+      await runTurn({ character, transcript, learnerSaid, memory, addressedAs, promptFile: openFile, levelText: openLevelText(0), note: noteOf(null, endingNote), help: helped, glosses: true, withDone: true, laps: p.laps, onText: p.onText, canRetry: p.canRetry })
     : beginner && setup && p.engine === 'tree'
     ? // App Tree, behind the hidden switch (lib/app-tree.ts): the visit written ahead as a trunk with forks. Its turn comes
       // back as production's raw reply, said at the step and saved like every other turn
@@ -337,6 +345,8 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
     ? `magda-${tutorPrompt.version}`
     : welcome
     ? welcomeVersion()
+    : openFile
+    ? `${openFile.replace(/\.md$/, '')}-${promptVersion(undefined, openFile)}`
     : upperFile
     ? `${upperFile.replace(/\.md$/, '')}-${promptVersion(level, upperFile)}`
     : treePlayed
@@ -419,6 +429,6 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
   }
 
   if (p.chips) trace.chipsSent = reply.chips?.length ?? 0;
-  return { reply, promptVersion: version, conversationId: savedId, memory, isTutor, debug, trace, ...(commit ? { commit } : {}), ...(p.engine ? { engine: treePlayed ? 'tree' as const : 'production' as const } : {}) };
+  return { reply, promptVersion: version, conversationId: savedId, memory, isTutor, debug, trace, ...(commit ? { commit } : {}), ...(p.engine ? { engine: openFile ? 'open' as const : treePlayed ? 'tree' as const : 'production' as const } : {}) };
 }
 

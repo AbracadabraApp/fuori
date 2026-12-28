@@ -66,6 +66,8 @@ interface BuildTurnPromptParams {
   levelAt?: 'system' | 'last';
   /** A lesson's brief (lib/lesson.ts, the speaking mode), at the end of the system prompt */
   brief?: string;
+  /** The `{level}` line of an open prompt file (open-levels.md; lib/app-tree.ts openLevelText) */
+  levelText?: string;
   /** A prompt file with character.md's blocks to play instead of it (Intermediate 13: lib/app-tree.ts upperPromptFile) */
   promptFile?: string;
   /** A note about this turn, in brackets at the end of the newest message, where the model weighs it most
@@ -168,6 +170,7 @@ export function buildTurnPrompt(params: BuildTurnPromptParams): TurnPrompt {
       ? fill(readPromptFile('character.md').block(params.learnerLevel === 'intermediate' ? 'Learner: Intermediate' : 'Learner: Advanced'), { language: language.name })
       : '',
     relationship: relationshipLine(t, memory, now),
+    level: params.levelText ?? '',
   });
   const levelBlock = params.level && !params.system
     ? fill(readPromptFile('levels.md').block(params.level), {

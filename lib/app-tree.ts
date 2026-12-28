@@ -290,6 +290,19 @@ export function treePromptFile(name?: string): string | undefined {
  *  (Josh, 2026-12-03: "an intermediate level that works and sounds like 13"), the production prompt with that tree's way of
  *  talking, one call per turn, no tree. Undefined when the picked prompt has none, so those visits still stop with the
  *  App Tree error rather than playing production unannounced */
+/** The prompt file for the open Beginner dialogue (x-fuori-engine: open, or open:<name>): open-<name>.md, open-0.md for no name.
+ *  Undefined for a name with no file, so the route can refuse it */
+export function openPromptFile(name = '0'): string | undefined {
+  if (!/^[a-z0-9-]+$/.test(name)) return undefined;
+  const file = `open-${name}.md`;
+  return existsSync(join(process.cwd(), 'content', pack.id, 'prompts', file)) ? file : undefined;
+}
+
+/** The `{level}` line for the open Beginner dialogue: a block of open-levels.md, "Level <n>" (what the learner follows and what is new to them) */
+export function openLevelText(level = 0): string {
+  return readPromptFile('open-levels.md').block(`Level ${level}`);
+}
+
 /** What plays when the app sends no x-fuori-engine (Josh, 2026-12-10); the header `production` plays production */
 export const DEFAULT_ENGINE = 'tree:13';
 
