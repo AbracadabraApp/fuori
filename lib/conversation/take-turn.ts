@@ -271,13 +271,10 @@ export async function takeTurn(p: TakeTurnParams): Promise<TakeTurnResult> {
         return { ...r, parts, done: step === 'answers' && r.done === true, ...welcomeTurnFlags(step) };
       })()
     : openFile
-    ? // The open Beginner dialogue: production's turn with open.md at the level asked for, the line in English and the language together with its
-      // glosses. With the Word chips switch, each gloss is a chip: the phrase the character gave, with what it means
+    ? // The open Beginner dialogue: production's turn with open.md at the level asked for (lib/app-tree.ts openLevelText): the line and its English
       await (async () => {
         const text = openLevelText(p.openLevel ?? 0);
-        const r = await runTurn({ character, transcript, learnerSaid, memory, addressedAs, promptFile: openFile, levelText: text.level, scaffoldingText: text.scaffolding, note: noteOf(null, endingNote), help: helped, glosses: true, withDone: true, laps: p.laps, onText: p.onText, canRetry: p.canRetry });
-        if (p.chips && r.glosses?.length) r.chips = chipsIn(r.line, r.glosses.map((g) => ({ text: g.text, word: g.text, en: g.en })), r.glosses.length);
-        return r;
+        return runTurn({ character, transcript, learnerSaid, memory, addressedAs, promptFile: openFile, levelText: text.level, scaffoldingText: text.scaffolding, note: noteOf(null, endingNote), help: helped, withDone: true, laps: p.laps, onText: p.onText, canRetry: p.canRetry });
       })()
     : beginner && setup && p.engine === 'tree'
     ? // App Tree, behind the hidden switch (lib/app-tree.ts): the visit written ahead as a trunk with forks. Its turn comes

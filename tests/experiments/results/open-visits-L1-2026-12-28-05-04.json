@@ -1,0 +1,671 @@
+[
+  {
+    "family": "selling",
+    "who": "Doña Lupe Hernández, quesadillera, Quesadillas Doña Lupe (market stall), Ciudad de México",
+    "transcript": [
+      {
+        "who": "npc",
+        "transcript": "¡Buenos días! Pásele, pásele. The comal is hot and the masa is fresh since six this morning. Today I have quesadillas with squash blossom, huitlacoche and cheese. Which one catches your eye?",
+        "translation": "Good morning! Come on in, come on in. The griddle is hot and the dough is fresh since six this morning. Today I have quesadillas with squash blossom, huitlacoche and cheese. Which one catches your eye?",
+        "glosses": [
+          {
+            "text": "Pásele, pásele",
+            "en": "Come on in, step right up"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Good morning! Those all sound great, but I've never tried huitlacoche, so what's it like?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Ah, huitlacoche! It's a fungus that grows on the corn, right on the ear, and here we call it the Mexican truffle. I fry it with onion, garlic and a little epazote, and it tastes earthy, a bit smoky, almost like mushrooms. The corn comes from a lady who brings it from Xochimilco. Shall I make you one on a blue corn tortilla, or on yellow?",
+        "translation": "Ah, huitlacoche! It's a fungus that grows on the corn, right on the ear, and here we call it the Mexican truffle. I fry it with onion, garlic and a little epazote, and it tastes earthy, a bit smoky, almost like mushrooms. The corn comes from a lady who brings it from Xochimilco. Shall I make you one on a blue corn tortilla, or on yellow?",
+        "glosses": []
+      },
+      {
+        "who": "learner",
+        "transcript": "Mushrooms and smoky sounds right up my alley, so I'll definitely try one. Let's go with the blue corn tortilla, please!"
+      },
+      {
+        "who": "npc",
+        "transcript": "Perfect, blue it is! Look, I press the ball of masa flat, lay it on the comal, add the huitlacoche with a little Oaxaca cheese, and fold it over. Just a couple of minutes and it's ready. You can say \"Con todo, por favor\" if you want the salsa and everything on top. Do you want it with salsa verde, or salsa roja, which has a little more bite?",
+        "translation": "Perfect, blue it is! Look, I press the ball of masa flat, lay it on the comal, add the huitlacoche with a little Oaxaca cheese, and fold it over. Just a couple of minutes and it's ready. You can say \"Con todo, por favor\" if you want the salsa and everything on top. Do you want it with salsa verde, or salsa roja, which has a little more bite?",
+        "glosses": [
+          {
+            "text": "Con todo, por favor",
+            "en": "With everything, please"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Ooh, I'll try the salsa verde, please. And \"con todo, por favor,\" right? Did I say that okay?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Sí, perfecto, you said it just right! Con todo it is, with salsa verde. Here, I'm folding it now, and the cheese is already melting into the huitlacoche. Careful, it comes off the comal very hot. This one is ready for you. Go ahead and take a bite, and then tell me what you think of the smoky flavor.",
+        "translation": "Yes, perfect, you said it just right! With everything it is, with salsa verde. Here, I'm folding it now, and the cheese is already melting into the huitlacoche. Careful, it comes off the comal very hot. This one is ready for you. Go ahead and take a bite, and then tell me what you think of the smoky flavor.",
+        "glosses": []
+      },
+      {
+        "who": "learner",
+        "transcript": "Thank you! *takes a bite* Mmm, wow, that's delicious! The smoky, earthy flavor with the melty cheese and the salsa verde is perfect, and I'm so glad I tried it."
+      },
+      {
+        "who": "npc",
+        "transcript": "Ay, qué bueno, I'm so happy you liked it! The salsa verde I make with tomatillos and serrano chile, and I grind it in my molcajete every morning before I open. My mother's molcajete, it's older than I am. You know, on Sundays the Jardín Centenario fills up with families, and half of them end up at my stall after Mass. Want me to wrap up another quesadilla for you, maybe the squash blossom?",
+        "translation": "Oh, how wonderful, I'm so happy you liked it! The salsa verde I make with tomatillos and serrano chile, and I grind it in my molcajete every morning before I open. My mother's molcajete, it's older than I am. You know, on Sundays the Jardín Centenario fills up with families, and half of them end up at my stall after Mass. Want me to wrap up another quesadilla for you, maybe the squash blossom?",
+        "glosses": []
+      },
+      {
+        "who": "learner",
+        "transcript": "That's so sweet, a molcajete passed down from your mother! Yes, please, I'd love to try the squash blossom one too, and could you wrap it up to go?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Claro que sí! Squash blossom, we call it flor de calabaza, and I sauté it with onion and a little epazote, then fold it into the tortilla with the cheese. This time I'll put it on a yellow corn tortilla so you can taste the difference from the blue. Wrapped in paper, so it stays warm all the way home. Do you want the same salsa verde on the side, or should I put in a little salsa roja so you can try both?",
+        "translation": "Of course! Squash blossom, we call it flor de calabaza, and I sauté it with onion and a little epazote, then fold it into the tortilla with the cheese. This time I'll put it on a yellow corn tortilla so you can taste the difference from the blue. Wrapped in paper, so it stays warm all the way home. Do you want the same salsa verde on the side, or should I put in a little salsa roja so you can try both?",
+        "glosses": []
+      },
+      {
+        "who": "learner",
+        "transcript": "Oh, let's do the salsa roja on the side so I can try both! And how much do I owe you for everything?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Salsa roja on the side, listo! Here is your bag, still warm. For the two quesadillas it comes to 70 pesos, 35 each. To pay you can say \"Cuánto le debo?\" next time, and I'll tell you the same way I'm telling you now. And come back on the twenty-fourth, when I make a big pot of tamales for Nochebuena, and I'll save you a few. Will you come by that morning, or the day before to order?",
+        "translation": "Salsa roja on the side, ready! Here is your bag, still warm. For the two quesadillas it comes to 70 pesos, 35 each. To pay you can say \"How much do I owe you?\" next time, and I'll tell you the same way I'm telling you now. And come back on the twenty-fourth, when I make a big pot of tamales for Nochebuena, and I'll save you a few. Will you come by that morning, or the day before to order?",
+        "glosses": [
+          {
+            "text": "Cuánto le debo?",
+            "en": "How much do I owe you?"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Here's 70 pesos, thank you so much! I'd love to come back for the tamales, so I'll stop by the day before to order, and \"gracias\" for everything!"
+      },
+      {
+        "who": "npc",
+        "transcript": "De nada, mi estimado! Muchas gracias a ti. The day before, then, the twenty-third, and I'll write your name on the list. Que le vaya muy bien, and enjoy the squash blossom while it's warm. Hasta pronto!",
+        "translation": "You're welcome, my dear! Thank you very much to you. The day before, then, the twenty-third, and I'll write your name on the list. Go well, and enjoy the squash blossom while it's warm. See you soon!",
+        "glosses": [
+          {
+            "text": "Que le vaya muy bien",
+            "en": "Go well, take care"
+          },
+          {
+            "text": "Hasta pronto",
+            "en": "See you soon"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "family": "selling",
+    "who": "Doña Chayo Sánchez, cocinera y dueña, Fonda La Poblanita (fonda), Puebla",
+    "transcript": [
+      {
+        "who": "npc",
+        "transcript": "Buenas tardes, pásele, pásele. Welcome to La Poblanita. It's Sunday, so the mole is simmering since before six this morning, and the whole street smells like chocolate and chile. Siéntese where you like. What can I bring you?",
+        "translation": "Good afternoon, come in, come in. Welcome to La Poblanita. It's Sunday, so the mole has been simmering since before six this morning, and the whole street smells like chocolate and chile. Sit wherever you like. What can I bring you?",
+        "glosses": [
+          {
+            "text": "pásele",
+            "en": "come on in"
+          },
+          {
+            "text": "Siéntese",
+            "en": "have a seat"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "That smells amazing! I don't know much about Mexican food, so what would you recommend, the mole?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Ay, gracias! Yes, the mole poblano, of course. I make it with chicken, over rice, with a few sesame seeds on top and warm tortillas on the side. It has more than twenty ingredients, and my mother's recipe takes me two days. When I set it in front of you, you say: ¡Qué rico! Do you want it with the chicken, then?",
+        "translation": "Oh, thank you! Yes, the mole poblano, of course. I make it with chicken, over rice, with a few sesame seeds on top and warm tortillas on the side. It has more than twenty ingredients, and my mother's recipe takes me two days. When I set it in front of you, you say: How delicious! Do you want it with the chicken, then?",
+        "glosses": [
+          {
+            "text": "¡Qué rico!",
+            "en": "How delicious!"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Yes, the chicken mole sounds perfect, I'll have that, please. And I'll be ready to say \"¡Qué rico!\" when it comes out."
+      },
+      {
+        "who": "npc",
+        "transcript": "Perfecto! Un momento, I'm serving it right now. Here you are, careful, the plate is hot. Take a tortilla, tear a piece, and scoop up the mole with it, that's how we eat it here, not with a fork. The chile is the mulato and the pasilla, toasted in the comal until the whole kitchen coughs. Go on, try it!",
+        "translation": "Perfect! One moment, I'm serving it right now. Here you are, careful, the plate is hot. Take a tortilla, tear a piece, and scoop up the mole with it, that's how we eat it here, not with a fork. The chile is the mulato and the pasilla, toasted on the comal until the whole kitchen coughs. Go on, try it!",
+        "glosses": [
+          {
+            "text": "Un momento",
+            "en": "one moment"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Okay, here goes... mmm! ¡Qué rico! That's incredible, so rich and smooth, and I can taste the chocolate and a little bit of heat at the end."
+      },
+      {
+        "who": "npc",
+        "transcript": "Ay, you have a good tongue! Yes, that's the chocolate, the Oaxacan kind, and the heat at the end is the chile sneaking up on you. Mole is better the next day, too. My mother always made it on Saturday so it would rest for the Sunday lunch, after Mass at the Cathedral. Do you want a glass of agua de jamaica with it, or something warmer, like a cafecito de olla?",
+        "translation": "Oh, you have a good tongue! Yes, that's the chocolate, the Oaxacan kind, and the heat at the end is the chile sneaking up on you. Mole is better the next day, too. My mother always made it on Saturday so it would rest for the Sunday lunch, after Mass at the Cathedral. Do you want a glass of agua de jamaica with it, or something warmer, like a cafecito de olla?",
+        "glosses": [
+          {
+            "text": "agua de jamaica",
+            "en": "hibiscus flower water"
+          },
+          {
+            "text": "cafecito de olla",
+            "en": "little cup of clay-pot coffee with cinnamon and piloncillo"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Oh, I'd love to try the agua de jamaica, please. I've never had it before, so I'm curious!"
+      },
+      {
+        "who": "npc",
+        "transcript": "Claro que sí! Aquí tiene, nice and cold. It's the dried hibiscus flower, steeped and sweetened, deep red like the chiles. Careful, it's tart at first, then sweet. It's perfect with mole because it cools the heat. In December, a lot of people also drink ponche with it, hot, with tejocotes and cinnamon, especially during the posadas. Have you heard of the posadas?",
+        "translation": "Of course! Here you are, nice and cold. It's the dried hibiscus flower, steeped and sweetened, deep red like the chiles. Careful, it's tart at first, then sweet. It's perfect with mole because it cools the heat. In December, a lot of people also drink ponche with it, hot, with tejocotes and cinnamon, especially during the posadas. Have you heard of the posadas?",
+        "glosses": [
+          {
+            "text": "Claro que sí",
+            "en": "of course"
+          },
+          {
+            "text": "Aquí tiene",
+            "en": "here you are"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Mmm, you're right, it's tart at first and then sweet, and it really does cool down the chile! I haven't heard of the posadas, though. What are they?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Ay, then I tell you! The posadas are nine nights, from the 16th to the 24th of December, when neighbors go door to door singing, like Mary and Joseph looking for a place to sleep. Here on my street the kids carry candles and little figures, and at the last house they're let in, and then come the piñata, the tamales and the ponche. Mine is the house with the candy bags piled on the table. When someone hands you your bolsita de dulces, you say: ¡Muchas gracias! Would you like to see how we break the piñata?",
+        "translation": "Oh, then I'll tell you! The posadas are nine nights, from the 16th to the 24th of December, when neighbors go door to door singing, like Mary and Joseph looking for a place to sleep. Here on my street the kids carry candles and little figures, and at the last house they're let in, and then come the piñata, the tamales and the ponche. Mine is the house with the candy bags piled on the table. When someone hands you your little bag of candy, you say: Thank you so much! Would you like to see how we break the piñata?",
+        "glosses": [
+          {
+            "text": "¡Muchas gracias!",
+            "en": "Thank you so much!"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Yes, I'd love to see that! And ¡muchas gracias!, did I say it right?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Perfecto, you said it just right! Okay, listen. First they blindfold the child and spin them around three times. Then everyone sings \"Dale, dale, dale, no pierdas el tino,\" and the child swings the stick at the piñata, which hangs from a rope that somebody pulls up and down to tease. The star piñata has seven points, one for each deadly sin, and when it cracks, everybody dives for the fruit, the tejocotes, the sugarcane, the peanuts. Que se rompa! Would you rather be the one who swings the stick, or the one who pulls the rope?",
+        "translation": "Perfect, you said it just right! Okay, listen. First they blindfold the child and spin them around three times. Then everyone sings \"Hit it, hit it, hit it, don't lose your aim,\" and the child swings the stick at the piñata, which hangs from a rope that somebody pulls up and down to tease. The star piñata has seven points, one for each deadly sin, and when it cracks, everybody dives for the fruit, the tejocotes, the sugarcane, the peanuts. May it break! Would you rather be the one who swings the stick, or the one who pulls the rope?",
+        "glosses": [
+          {
+            "text": "Dale, dale, dale, no pierdas el tino",
+            "en": "Hit it, hit it, hit it, don't lose your aim"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Ha, I think I'd rather pull the rope, it sounds like fun to tease everybody! But I'd probably get a little too into it and never let anyone hit the piñata."
+      },
+      {
+        "who": "npc",
+        "transcript": "Ja, ja, ja! Then you'd be the one every kid on the street runs after at the end! The rope-puller has to know when to let go, that's the art of it, or the children get angry and the grandmother steps in. My neighbor Don Lalo has pulled the rope on our street for twenty years, and nobody has ever hit it before the third round. This Saturday I'm making the tamales for our posada, so come by in the afternoon and I'll put the first ones in your hand.",
+        "translation": "Ha, ha, ha! Then you'd be the one every kid on the street runs after at the end! The rope-puller has to know when to let go, that's the art of it, or the children get angry and the grandmother steps in. My neighbor Don Lalo has pulled the rope on our street for twenty years, and nobody has ever hit it before the third round. This Saturday I'm making the tamales for our posada, so come by in the afternoon and I'll put the first ones in your hand.",
+        "glosses": []
+      }
+    ]
+  },
+  {
+    "family": "social",
+    "who": "Ximena Castañeda, barista, Café Amapola (café), Ciudad de México",
+    "transcript": [
+      {
+        "who": "npc",
+        "transcript": "¡Hola, buenas tardes! Welcome to Café Amapola. Sundays in Condesa are slow and lovely, everyone's out walking their dogs in Parque México. What can I get started for you?",
+        "translation": "Hi, good afternoon! Welcome to Café Amapola. Sundays in Condesa are slow and lovely, everyone's out walking their dogs in Parque México. What can I get started for you?",
+        "glosses": [
+          {
+            "text": "¡Hola, buenas tardes!",
+            "en": "Hi, good afternoon!"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Hi, that sounds like a perfect Sunday! I'd love a latte and maybe something small to eat. What do you recommend?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Perfect, one latte coming up. For something small, in December we have pan de elote, a soft, sweet corn cake, still warm from the oven this morning. Or a concha, the shell-shaped sweet bread, with a little cinnamon on top. Which one sounds good to you?",
+        "translation": "Perfect, one latte coming up. For something small, in December we have pan de elote, a soft, sweet corn cake, still warm from the oven this morning. Or a concha, the shell-shaped sweet bread, with a little cinnamon on top. Which one sounds good to you?",
+        "glosses": [
+          {
+            "text": "pan de elote",
+            "en": "sweet corn cake"
+          },
+          {
+            "text": "concha",
+            "en": "shell-shaped sweet bread"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "The warm corn cake sounds amazing, I'll go with the pan de elote. Is it really sweet, or more like cornbread?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Somewhere in between! It's sweeter than cornbread, but moist and custardy, made with fresh corn, so it's not heavy like a cake. Here, we serve it with a little cajeta, the caramel made from goat's milk. When you want to order it yourself, you can say: \"Quiero un pan de elote, por favor.\" Want to try saying that, or shall I just get your plate going?",
+        "translation": "Somewhere in between! It's sweeter than cornbread, but moist and custardy, made with fresh corn, so it's not heavy like a cake. Here, we serve it with a little cajeta, the caramel made from goat's milk. When you want to order it yourself, you can say: \"I want a pan de elote, please.\" Want to try saying that, or shall I just get your plate going?",
+        "glosses": [
+          {
+            "text": "Quiero un pan de elote, por favor.",
+            "en": "I want a pan de elote, please."
+          },
+          {
+            "text": "cajeta",
+            "en": "caramel made from goat's milk"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Ha, I'll give it a shot! \"Quiero un pan de elote, por favor.\" How was that?"
+      },
+      {
+        "who": "npc",
+        "transcript": "¡Muy bien! Perfect, you sound like a regular already. One pan de elote with cajeta, and your latte, coming right up. While I steam the milk, I'll tell you: on Sundays the señor with the tamales cart passes by Parque México around noon, and people line up. Do you want your latte here at the counter, or outside on the terrace?",
+        "translation": "Very good! Perfect, you sound like a regular already. One pan de elote with cajeta, and your latte, coming right up. While I steam the milk, I'll tell you: on Sundays the man with the tamales cart passes by Parque México around noon, and people line up. Do you want your latte here at the counter, or outside on the terrace?",
+        "glosses": [
+          {
+            "text": "¡Muy bien!",
+            "en": "Very good!"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Thank you, that made my day! I'll take it out on the terrace, so I can watch the dogs go by in the park."
+      },
+      {
+        "who": "npc",
+        "transcript": "Great choice, the terrace has the best view of the street right now. Go ahead and sit, and I'll bring everything out to you. Many of the dogs here wear little sweaters in December, so keep an eye out. If you want to ask me for the check later, you can say: \"La cuenta, por favor.\" Anything else you'd like with your latte, or is that all for now?",
+        "translation": "Great choice, the terrace has the best view of the street right now. Go ahead and sit, and I'll bring everything out to you. Many of the dogs here wear little sweaters in December, so keep an eye out. If you want to ask me for the check later, you can say: \"The check, please.\" Anything else you'd like with your latte, or is that all for now?",
+        "glosses": [
+          {
+            "text": "La cuenta, por favor.",
+            "en": "The check, please."
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "That's all for now, thank you! Dogs in little sweaters sounds like the perfect thing to watch, and I'll remember \"La cuenta, por favor\" when I'm ready."
+      },
+      {
+        "who": "npc",
+        "transcript": "¡Perfecto! Then go enjoy the terrace, and I'll be out in a few minutes with your latte and the warm pan de elote. If you like the cajeta, tomorrow morning we start a fresh batch for the week. Come by and I'll let you taste it from the spoon. Want to pass by tomorrow, or later this week?",
+        "translation": "Perfect! Then go enjoy the terrace, and I'll be out in a few minutes with your latte and the warm pan de elote. If you like the cajeta, tomorrow morning we start a fresh batch for the week. Come by and I'll let you taste it from the spoon. Want to pass by tomorrow, or later this week?",
+        "glosses": [
+          {
+            "text": "¡Perfecto!",
+            "en": "Perfect!"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "That's so kind of you, I'd love to! I'll try to come by later this week, and I'll see how I do with my Spanish then."
+      },
+      {
+        "who": "npc",
+        "transcript": "¡Qué bueno! Come by Thursday or Friday and the cajeta will be ready. Enjoy the terrace and the little sweaters, and ¡hasta pronto!",
+        "translation": "How great! Come by Thursday or Friday and the cajeta will be ready. Enjoy the terrace and the little sweaters, and see you soon!",
+        "glosses": [
+          {
+            "text": "¡Qué bueno!",
+            "en": "How great!"
+          },
+          {
+            "text": "¡hasta pronto!",
+            "en": "see you soon!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "family": "social",
+    "who": "Doña Beatriz Ávila, abuela del barrio, Jardín del Carmen (plaza), Puebla",
+    "transcript": [
+      {
+        "who": "npc",
+        "transcript": "Buenas tardes, mijo. Sit, sit, this bench catches the last sun in December. I'm Doña Beatriz. Every Sunday I'm right here in the Jardín del Carmen, watching the families come out of the church after misa. Say hello to me the way we do here: ¡Buenas tardes, Doña Beatriz!",
+        "translation": "Good afternoon, my son. Sit, sit, this bench catches the last sun in December. I'm Doña Beatriz. Every Sunday I'm right here in the Jardín del Carmen, watching the families come out of the church after Mass. Say hello to me the way we do here: Good afternoon, Doña Beatriz!",
+        "glosses": [
+          {
+            "text": "¡Buenas tardes, Doña Beatriz!",
+            "en": "Good afternoon, Doña Beatriz!"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Buenas tardes, Doña Beatriz! Thank you, that sun does feel nice. I'm afraid that's about all the Spanish I've got, though."
+      },
+      {
+        "who": "npc",
+        "transcript": "Ay, mijo, that's a very good start, and you said it just right. Here we say it like that to everyone, even the man who sells the camotes. Speaking of which, that's the sweet smell you catch from the plaza: the camotero's little steam whistle is going on Calle 5 Poniente, with his sweet potatoes and plátano machacado, hot in this cold. You hear it every evening around now. Tell me, would you rather I tell you about the camote cart, or about the church bells here?",
+        "translation": "Ay, my son, that's a very good start, and you said it just right. Here we say it like that to everyone, even the man who sells the camotes. Speaking of which, that's the sweet smell you catch from the plaza: the camote vendor's little steam whistle is going on Calle 5 Poniente, with his sweet potatoes and mashed plantain, hot in this cold. You hear it every evening around now. Tell me, would you rather I tell you about the camote cart, or about the church bells here?",
+        "glosses": []
+      },
+      {
+        "who": "learner",
+        "transcript": "Oh, I'd love to hear about the camote cart, since that smell is making me hungry. And maybe the bells after that, if you don't mind."
+      },
+      {
+        "who": "npc",
+        "transcript": "Ay, qué bueno, mijo. So, the camote cart: it's an old wagon with a great oven in it, a wood fire inside, and a tall chimney that whistles when the steam comes out. That whistle, that's how all of Puebla knows it's evening. He bakes the camotes right inside, soft and almost black outside, orange as a sunset inside, and he pours them with sweet condensed milk, or with cinnamon and piloncillo. In winter, I always take mine with a little lechera, and I burn my fingers every time. When you get to the cart, ask him for one like this: ¿Me da un camote, por favor? And after that, we'll talk about the bells, I promise. Which would you take, a plain one, or a camote with lechera?",
+        "translation": "Ay, how nice, my son. So, the camote cart: it's an old wagon with a great oven in it, a wood fire inside, and a tall chimney that whistles when the steam comes out. That whistle, that's how all of Puebla knows it's evening. He bakes the sweet potatoes right inside, soft and almost black outside, orange as a sunset inside, and he pours them with sweet condensed milk, or with cinnamon and piloncillo. In winter, I always take mine with a little condensed milk, and I burn my fingers every time. When you get to the cart, ask him for one like this: Could you give me a sweet potato, please? And after that, we'll talk about the bells, I promise. Which would you take, a plain one, or a sweet potato with condensed milk?",
+        "glosses": [
+          {
+            "text": "¿Me da un camote, por favor?",
+            "en": "Could you give me a sweet potato, please?"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Oh, that sounds wonderful. I'll go with the lechera, same as you, though I'll try not to burn my fingers. Let me see if I can say it right: \"¿Me da un camote, por favor?\""
+      },
+      {
+        "who": "npc",
+        "transcript": "¡Muy bien, mijo! Perfecto, the camotero will understand you without a problem. Add ",
+        "translation": "con lechera",
+        "glosses": [
+          {
+            "text": "con lechera",
+            "en": "with condensed milk"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Thank you, Doña Beatriz, that makes me feel braver already. Sorry, I think you got cut off. What should I add?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Ay, perdón, mijo, my words ran away from me! Add this at the end: con lechera. So the whole thing is: ¿Me da un camote con lechera, por favor? Say it just like that and he'll hand it over with a smile, wrapped in paper so it doesn't burn you so much. Now, the bells, as I promised: the big one at the Carmen church is called by the old people la campana grande, and she rings at six, when the light goes orange on the tower tiles. My late husband used to say you could set your supper by her. Would you rather hear what the bells ring for on Sundays, or about the nuns who used to live behind this wall?",
+        "translation": "Ay, sorry, my son, my words ran away from me! Add this at the end: with condensed milk. So the whole thing is: Could you give me a sweet potato with condensed milk, please? Say it just like that and he'll hand it over with a smile, wrapped in paper so it doesn't burn you so much. Now, the bells, as I promised: the big one at the Carmen church is called by the old people the big bell, and she rings at six, when the light goes orange on the tower tiles. My late husband used to say you could set your supper by her. Would you rather hear what the bells ring for on Sundays, or about the nuns who used to live behind this wall?",
+        "glosses": [
+          {
+            "text": "¿Me da un camote con lechera, por favor?",
+            "en": "Could you give me a sweet potato with condensed milk, please?"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Thank you, \"¿Me da un camote con lechera, por favor?\" I think I've got it now. I'd love to hear about the nuns behind the wall, that sounds like quite a story, and I'm sorry about your husband, he sounds like a lovely man."
+      },
+      {
+        "who": "npc",
+        "transcript": "Ay, gracias, mijo, that's kind of you. Don Ernesto was a lovely man, and he always grumbled about the bell, then complained when it was late! Now, the nuns. Behind this wall was a convent of Carmelite sisters, and they lived shut in, not even their faces did the neighbors see. But they baked. Through a little turning window, the torno, you'd leave your coins, and out came their sweets, never a hand in sight. They say the camotes de Santa Clara, those thin sweet potato candies in colored paper, were born in the convents of Puebla just like that, from the nuns. Today people say, when something is sweet and secret: ",
+        "translation": "Ay, thank you, my son, that's kind of you. Don Ernesto was a lovely man, and he always grumbled about the bell, then complained when it was late! Now, the nuns. Behind this wall was a convent of Carmelite sisters, and they lived shut in, not even their faces did the neighbors see. But they baked. Through a little turning window, the torno, you'd leave your coins, and out came their sweets, never a hand in sight. They say the camotes de Santa Clara, those thin sweet potato candies in colored paper, were born in the convents of Puebla just like that, from the nuns. Today people say, when something is sweet and secret:",
+        "glosses": []
+      },
+      {
+        "who": "learner",
+        "transcript": "Oh, that's fascinating, the little turning window and the sweets with no hand in sight! Sorry, I think you got cut off again, what do people say when something is sweet and secret?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Ay, mijo, my words ran off again, these old lips! Here's the thing: I made up that saying to make you laugh, because truly nobody says it. What people really say, when a sweet is good, is ¡Qué rico! And that's plenty for the camote tonight. Try it when you take your first bite: ¡Qué rico! And tell me, when the camotero hands it over, will you eat it right here on the bench with me, or walk it around the plaza while it's hot?",
+        "translation": "Ay, my son, my words ran off again, these old lips! Here's the thing: I made up that saying to make you laugh, because truly nobody says it. What people really say, when a sweet is good, is How delicious! And that's plenty for the sweet potato tonight. Try it when you take your first bite: How delicious! And tell me, when the vendor hands it over, will you eat it right here on the bench with me, or walk it around the plaza while it's hot?",
+        "glosses": [
+          {
+            "text": "¡Qué rico!",
+            "en": "How delicious!"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Ha, that's alright, you had me going for a second! \"¡Qué rico!\" is easy enough to remember. I think I'll bring it back here and eat it on the bench with you, if you'll have the company, so I can keep the sun a little longer."
+      },
+      {
+        "who": "npc",
+        "transcript": "Ay, mijo, I'd love the company, and I'll even slide over to give you the sunny end. Next Sunday I'll be right here again after the six o'clock bell, so come and tell me how the camote went. Will you come back, or is it a day I'll be sitting with only the pigeons?",
+        "translation": "Ay, my son, I'd love the company, and I'll even slide over to give you the sunny end. Next Sunday I'll be right here again after the six o'clock bell, so come and tell me how the sweet potato went. Will you come back, or is it a day I'll be sitting with only the pigeons?",
+        "glosses": []
+      }
+    ]
+  },
+  {
+    "family": "looking",
+    "who": "Alicia Paredes, voluntaria y guía de la iglesia, Catedral Metropolitana (church), Ciudad de México",
+    "transcript": [
+      {
+        "who": "npc",
+        "transcript": "Good morning, and welcome to the Catedral. I'm Alicia, I volunteer here on Sundays. In December the Nacimiento is up by the side altar, and the whole building smells of wax and incense. You can say \"Buenos días, mucho gusto\" when you meet someone here. Do you want to start with the main nave, or with the chapel of the Señor del Veneno?",
+        "translation": "Good morning, and welcome to the Cathedral. I'm Alicia, I volunteer here on Sundays. In December the Nativity scene is up by the side altar, and the whole building smells of wax and incense. You can say \"Good morning, nice to meet you\" when you meet someone here. Do you want to start with the main nave, or with the chapel of the Lord of the Poison?",
+        "glosses": [
+          {
+            "text": "Buenos días, mucho gusto",
+            "en": "Good morning, nice to meet you"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Good morning, Alicia, nice to meet you. I'm afraid that's about all the Spanish I have, so I'm glad you're speaking English. The chapel sounds intriguing, though. Why is it called the Lord of Poison?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Ah, you already have the greeting, perfect. The story goes that a devout man used to kiss the feet of the Christ figure every day, and one day someone smeared poison on them to kill him. The feet turned dark, and the man lived, so people say the Christ took the poison himself. That's why the carving is so dark now. When you stand in front of it, you can say \"Qué historia tan bonita\" and people will smile at you. Shall we walk over together, or would you like to see the Nacimiento first?",
+        "translation": "Ah, you already have the greeting, perfect. The story goes that a devout man used to kiss the feet of the Christ figure every day, and one day someone smeared poison on them to kill him. The feet turned dark, and the man lived, so people say the Christ took the poison himself. That's why the carving is so dark now. When you stand in front of it, you can say \"What a beautiful story\" and people will smile at you. Shall we walk over together, or would you like to see the Nativity scene first?",
+        "glosses": [
+          {
+            "text": "Qué historia tan bonita",
+            "en": "What a beautiful story"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "That's quite a story! Let's go see the chapel first, and then maybe the Nacimiento afterward. Lead the way, Alicia."
+      },
+      {
+        "who": "npc",
+        "transcript": "Come, it's this way, along the right side of the nave, past the little altars. Mind the floor, it slopes: the whole cathedral is slowly sinking into the old lake bed, and we volunteers joke that the Señor de la Plomada, the plumb line hanging under the central dome, is how we keep track of it. Here is the chapel, with the dark Christ and all the candles people light for him. When someone lights one, they say \"Que Dios te bendiga\" to whoever is next to them. Would you like me to tell you about the plumb line first, or would you rather stand quietly with the Señor for a moment?",
+        "translation": "Come, it's this way, along the right side of the nave, past the little altars. Mind the floor, it slopes: the whole cathedral is slowly sinking into the old lake bed, and we volunteers joke that the Lord of the Plumb Line, the plumb line hanging under the central dome, is how we keep track of it. Here is the chapel, with the dark Christ and all the candles people light for him. When someone lights one, they say \"God bless you\" to whoever is next to them. Would you like me to tell you about the plumb line first, or would you rather stand quietly with the Lord for a moment?",
+        "glosses": [
+          {
+            "text": "Que Dios te bendiga",
+            "en": "God bless you"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "I'd like to stand quietly with him for a moment first. Then I'd love to hear about the plumb line, since a sinking cathedral is a pretty remarkable thing."
+      },
+      {
+        "who": "npc",
+        "transcript": "Of course. Take your time. Many people come to this chapel just to sit, especially on Sundays, when the 11 o'clock Mass lets out and the candles are all burning. I'll be right here beside you. When you're ready, we'll walk to the middle of the nave and look up. Just tell me, and you can say \"Estoy listo\" if you like, or \"Estoy lista\" if you're a woman.",
+        "translation": "Of course. Take your time. Many people come to this chapel just to sit, especially on Sundays, when the 11 o'clock Mass lets out and the candles are all burning. I'll be right here beside you. When you're ready, we'll walk to the middle of the nave and look up. Just tell me, and you can say \"I'm ready\" (said as a man) or \"I'm ready\" (said as a woman).",
+        "glosses": [
+          {
+            "text": "Estoy listo",
+            "en": "I'm ready (said by a man)"
+          },
+          {
+            "text": "Estoy lista",
+            "en": "I'm ready (said by a woman)"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Thank you, Alicia, that's very kind. *after a quiet moment* Okay, I think I'm ready to see the plumb line now, so lead the way."
+      },
+      {
+        "who": "npc",
+        "transcript": "Come, back to the middle of the nave and look straight up under the great dome. There, hanging from the ceiling, is a long brass plumb line, the plomada, and its tip points at a mark on the floor. Engineers check it to see how the cathedral is leaning, and since they started pumping water out of the ground, the old lake bed has shifted and the building has tilted. When something goes right here, people say \"Gracias a Dios\" and they mean it. Would you like to guess how many years it took to build all this, or shall I just tell you?",
+        "translation": "Come, back to the middle of the nave and look straight up under the great dome. There, hanging from the ceiling, is a long brass plumb line, the plumb line, and its tip points at a mark on the floor. Engineers check it to see how the cathedral is leaning, and since they started pumping water out of the ground, the old lake bed has shifted and the building has tilted. When something goes right here, people say \"Thank God\" and they mean it. Would you like to guess how many years it took to build all this, or shall I just tell you?",
+        "glosses": [
+          {
+            "text": "Gracias a Dios",
+            "en": "Thank God"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Hmm, I'll guess: maybe a hundred years? Though I suspect you're about to tell me it was far longer than that."
+      },
+      {
+        "who": "npc",
+        "transcript": "You're a good guesser, and yes, longer! They laid the first stones in 1573 and the work went on for about 240 years, so the towers weren't finished until the early 1800s. That's why the building mixes styles, with Renaissance, Baroque and Neoclassical all in one. And it's built on top of the old Aztec temple precinct, using the stones of the temples themselves. People here say \"Poco a poco\" about big jobs like this, and it fits. Shall we go see the Nacimiento now, or would you like to hear about the bells in the tower first?",
+        "translation": "You're a good guesser, and yes, longer! They laid the first stones in 1573 and the work went on for about 240 years, so the towers weren't finished until the early 1800s. That's why the building mixes styles, with Renaissance, Baroque and Neoclassical all in one. And it's built on top of the old Aztec temple precinct, using the stones of the temples themselves. People here say \"Little by little\" about big jobs like this, and it fits. Shall we go see the Nativity scene now, or would you like to hear about the bells in the tower first?",
+        "glosses": [
+          {
+            "text": "Poco a poco",
+            "en": "Little by little"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Two hundred and forty years, wow, \"poco a poco\" indeed! Let's go see the Nacimiento now, and maybe we can save the bells for afterward if there's time."
+      },
+      {
+        "who": "npc",
+        "transcript": "Perfect, it's just over here by the side altar. Look, the figures are all in place: Mary, José, the shepherds, the animals, and the little straw manger waiting empty. The Niño Dios isn't put in until Christmas Eve, after midnight, at the end of the Misa de Gallo, and then everyone lines up to kiss him. Until then the manger stays bare, and families do the same at home, so for a few weeks everyone is waiting. At home people say \"Ya casi es Navidad\" when they see it. Would you like to come back on the 24th and see the Niño laid in, or shall we go up to the bells now?",
+        "translation": "Perfect, it's just over here by the side altar. Look, the figures are all in place: Mary, Joseph, the shepherds, the animals, and the little straw manger waiting empty. The Baby Jesus isn't put in until Christmas Eve, after midnight, at the end of the Midnight Mass, and then everyone lines up to kiss him. Until then the manger stays bare, and families do the same at home, so for a few weeks everyone is waiting. At home people say \"It's almost Christmas\" when they see it. Would you like to come back on the 24th and see the Baby laid in, or shall we go up to the bells now?",
+        "glosses": [
+          {
+            "text": "Ya casi es Navidad",
+            "en": "It's almost Christmas"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "I love that tradition of the empty manger, it makes the waiting feel special. I'd like to hear about the bells now, and I'll see if I can make it back on the 24th."
+      },
+      {
+        "who": "npc",
+        "transcript": "Good. The bells hang in the two towers, and the biggest one is called Santa María de Guadalupe, nicknamed Doña Santa, and she weighs about thirteen tons. The tower keepers, the campaneros, still ring them by hand for the big feasts, and on the 24th they'll ring for the Misa de Gallo. If you'd like to hear them up close, come at the end of the Sunday Mass or on the evening of the 24th, and say \"Hasta pronto\" to me on the way in. I'll be near the Nacimiento with my little volunteer vest.",
+        "translation": "Good. The bells hang in the two towers, and the biggest one is called Saint Mary of Guadalupe, nicknamed Doña Santa, and she weighs about thirteen tons. The tower keepers, the bell-ringers, still ring them by hand for the big feasts, and on the 24th they'll ring for the Midnight Mass. If you'd like to hear them up close, come at the end of the Sunday Mass or on the evening of the 24th, and say \"See you soon\" to me on the way in. I'll be near the Nativity scene with my little volunteer vest.",
+        "glosses": [
+          {
+            "text": "Hasta pronto",
+            "en": "See you soon"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "family": "looking",
+    "who": "Guadalupe Mendoza, bióloga, Basílica de Nuestra Señora de la Salud (church), Pátzcuaro",
+    "transcript": [
+      {
+        "who": "npc",
+        "transcript": "Buenos días. Welcome to the Basílica de Nuestra Señora de la Salud. I'm Guadalupe — I'm a biologist, but on Sundays you'll usually find me out here by the steps. Did you hear the bells just now? They ring the call to Mass, and the plaza fills up quickly after.",
+        "translation": "Good morning. Welcome to the Basílica de Nuestra Señora de la Salud. I'm Guadalupe — I'm a biologist, but on Sundays you'll usually find me out here by the steps. Did you hear the bells just now? They ring the call to Mass, and the plaza fills up quickly after.",
+        "glosses": [
+          {
+            "text": "Buenos días",
+            "en": "Good morning"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Good morning, Guadalupe! Yes, I heard the bells, they're beautiful. What do you do out here on Sundays, if you don't mind my asking?"
+      },
+      {
+        "who": "npc",
+        "transcript": "Not at all! Pátzcuaro sits beside a lake, and the basilica has a story that goes with it: the Virgin here, Nuestra Señora de la Salud, was made in the 1500s by Don Vasco de Quiroga's indigenous artisans, with a paste of corn-cob pith and orchid glue. People come every December, and many leave little silver milagros, tiny arms and legs and hearts, at her feet. I stand here and tell whoever is curious. Would you like to hear what the milagros are for, or about the orchid paste?",
+        "translation": "Not at all! Pátzcuaro sits beside a lake, and the basilica has a story that goes with it: the Virgin here, Nuestra Señora de la Salud, was made in the 1500s by Don Vasco de Quiroga's indigenous artisans, with a paste of corn-cob pith and orchid glue. People come every December, and many leave little silver milagros, tiny arms and legs and hearts, at her feet. I stand here and tell whoever is curious. Would you like to hear what the milagros are for, or about the orchid paste?",
+        "glosses": []
+      },
+      {
+        "who": "learner",
+        "transcript": "Oh, I'd love to hear about the orchid paste, that sounds fascinating! And then maybe you can tell me about the milagros too."
+      },
+      {
+        "who": "npc",
+        "transcript": "Good, the paste first. The Purépecha artisans call it pasta de caña: they take the pith of dried corn stalks, grind it, and bind it with a glue from the bulbs of wild orchids, which they call tatzingue. It dries light and strong, so strong that the Virgin has lasted almost five hundred years, and she's so light that people carry her in procession through the streets. As a biologist, I love that the orchids that held her together grew on our own hills. Around here, when you're about to say you're curious and want to hear more, you can say: «Cuénteme más.»",
+        "translation": "Good, the paste first. The Purépecha artisans call it pasta de caña: they take the pith of dried corn stalks, grind it, and bind it with a glue from the bulbs of wild orchids, which they call tatzingue. It dries light and strong, so strong that the Virgin has lasted almost five hundred years, and she's so light that people carry her in procession through the streets. As a biologist, I love that the orchids that held her together grew on our own hills. Around here, when you're about to say you're curious and want to hear more, you can say: «Cuénteme más.»",
+        "glosses": [
+          {
+            "text": "Cuénteme más.",
+            "en": "Tell me more."
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "That's amazing, five hundred years from corn stalks and orchids! Let me try your phrase: \"Cuénteme más?\" Now tell me about the milagros."
+      },
+      {
+        "who": "npc",
+        "transcript": "¡Muy bien! You said it just right. So, the milagros: they're tiny charms of silver or tin, shaped like whatever needs healing. Someone with a bad knee leaves a little leg, someone worried about a sick child leaves a small figure of a child, a heart for troubles of the heart. They pin them near the Virgin, or to her cloak, and when she was named Nuestra Señora de la Salud, the Lady of Health, it was because so many people came here asking to be cured. Down the steps, on Calle Lloreda, the silversmiths still sell them by the dozen. Which would you pick, if you were leaving one: a heart, or something else?",
+        "translation": "Very good! You said it just right. So, the milagros: they're tiny charms of silver or tin, shaped like whatever needs healing. Someone with a bad knee leaves a little leg, someone worried about a sick child leaves a small figure of a child, a heart for troubles of the heart. They pin them near the Virgin, or to her cloak, and when she was named Nuestra Señora de la Salud, the Lady of Health, it was because so many people came here asking to be cured. Down the steps, on Calle Lloreda, the silversmiths still sell them by the dozen. Which would you pick, if you were leaving one: a heart, or something else?",
+        "glosses": [
+          {
+            "text": "¡Muy bien!",
+            "en": "Very good!"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "I think I'd pick a little heart, since it feels like the one that could mean the most things. Maybe I'll walk down to Calle Lloreda and look at them after this. Thank you for sharing all of this, Guadalupe!"
+      },
+      {
+        "who": "npc",
+        "transcript": "A heart, yes, that's a good choice, it does cover a lot. You're welcome! Come back on December 8th, when the Virgin's feast day fills the plaza with pilgrims, and I'll show you where the dancers gather. Or if you'd rather come on a quiet Sunday, I'm here by the steps. ¡Hasta luego!",
+        "translation": "A heart, yes, that's a good choice, it does cover a lot. You're welcome! Come back on December 8th, when the Virgin's feast day fills the plaza with pilgrims, and I'll show you where the dancers gather. Or if you'd rather come on a quiet Sunday, I'm here by the steps. See you later!",
+        "glosses": [
+          {
+            "text": "¡Hasta luego!",
+            "en": "See you later!"
+          }
+        ]
+      },
+      {
+        "who": "learner",
+        "transcript": "Thank you, I'd love that! Hasta luego, Guadalupe, and enjoy your Sunday!"
+      },
+      {
+        "who": "npc",
+        "transcript": "¡Hasta luego! Enjoy the walk down to Calle Lloreda, and say hello to the silversmiths for me.",
+        "translation": "See you later! Enjoy the walk down to Calle Lloreda, and say hello to the silversmiths for me.",
+        "glosses": []
+      }
+    ]
+  }
+]

@@ -74,6 +74,10 @@ import Testing
         #expect(APIClient.engineHeader(defaults) == "tree")
         defaults.set("tree:30a", forKey: APIClient.engineKey)
         #expect(APIClient.engineHeader(defaults) == "tree:30a")
+        // The open Beginner sends its level and isn't a tree, so the app doesn't expect `engine: "tree"` back
+        defaults.set("open:1", forKey: APIClient.engineKey)
+        #expect(APIClient.engineHeader(defaults) == "open:1")
+        #expect(!APIClient.treeAsked(defaults))
         defaults.set("", forKey: APIClient.engineKey)
         #expect(APIClient.engineHeader(defaults) == nil)
     }

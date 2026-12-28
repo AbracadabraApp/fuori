@@ -1,5 +1,8 @@
 # open.md and open-levels.md changelog
 
+### 2026-12-28e (open.md)
+Changed: the Glosses paragraph and the glosses key of the reply format are out; the reply is the line and its English only, as in production. The open engine no longer asks for glosses or maps them to chips. Why: Josh, 2026-12-28: "i expected just a conversation", "you can't work from every idea like a dev plan"; chips, a help tap and a display table were ideas under discussion, not decisions. The level lines (open-levels.md) are unchanged.
+
 ### 2026-12-28d (open.md)
 Changed: the Glosses paragraph asks for only the whole phrase the character gives the learner to say, with what it means, not every word and phrase in the line. Why: a Level 1 run on six characters (2026-12-28) listed 1 to 11 glosses a turn, about 3.5 on average, whole sentences included; each gloss is a chip on screen, and Josh's first visit shows one phrase at a time. The wording is Claude's.
 
