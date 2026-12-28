@@ -424,6 +424,15 @@ public actor APIClient {
         return try await send(post("v1/live", json: Body(cityId: cityId, placeId: placeId)), signedIn: true)
     }
 
+    /// POST /v1/live/transcript: a Live visit's transcript, sent when it ends; the server writes one line to its log (Beginner 0, 2026-12-28)
+    public func sendLiveTranscript(cityId: String, placeId: String, endedBy: String, seconds: Double, lines: [(who: String, text: String)]) async throws {
+        struct Line: Encodable { let who: String; let text: String }
+        struct Body: Encodable { let cityId: String; let placeId: String; let endedBy: String; let seconds: Double; let lines: [Line] }
+        struct Reply: Decodable { let ok: Bool }
+        let body = Body(cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines.map { Line(who: $0.who, text: $0.text) })
+        let _: Reply = try await send(post("v1/live/transcript", json: body), signedIn: true)
+    }
+
     /// POST /v1/level-up: the learner's answer, yes or not yet; the level
     /// after it (a yes at the top of Beginner moves to Intermediate, at
     /// Intermediate to Advanced: D34, D35), nil from servers before 2026-11-14

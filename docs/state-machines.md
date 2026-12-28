@@ -88,5 +88,5 @@ Picking a city on the departures board opens the sheet (a selection haptic). On 
 Played only when Settings → Engine is "Live, Beginner 0"; the conversation screen and `/v1/turn` are not used.
 - **connecting**: the microphone is asked for; the server mints a token for the character (`/v1/live`: prompt, voice and `end_visit` locked in); the phone opens the Live socket and sends only the model name.
 - **talking**: on `setupComplete` the phone sends the first message ("Someone approaches.") and streams the microphone (16 kHz, voice processing on so her voice isn't heard back). Live decides when the learner has finished. If the learner speaks over her (`interrupted`) what she had queued is dropped.
-- **finished**: the back button, the swipe, backgrounding, or `end_visit` once she has finished speaking. Nothing is saved: no memory notes, no card.
+- **finished**: the back button, the swipe, backgrounding, or `end_visit` once she has finished speaking. Nothing is saved: no memory notes, no card. On the way out the phone sends the transcript (`POST /v1/live/transcript`); the server writes one `live-visit` line to its log (character, voice, seconds, turns, who ended it, the lines) and stores nothing.
 - **failed**: no microphone, no token, or the socket closed; the screen says so and the back button works.

@@ -31,6 +31,7 @@ public final class LiveVisit {
     private let playFormat = AVAudioFormat(commonFormat: .pcmFormatFloat32, sampleRate: 24_000, channels: 1, interleaved: false)!
     private var streamer: MicStreamer?
     private var closing = false
+    private let startedAt = Date()
     /// end_visit was called; the visit ends once she has finished speaking
     private var endRequested = false
     private var turnDone = true
@@ -77,6 +78,19 @@ public final class LiveVisit {
         guard phase == .connecting || phase == .talking else { return }
         stop()
         phase = .finished
+        sendTranscript()
+    }
+
+    /// The transcript goes to the server's log so it can be read (Josh, 2026-12-28); a failure is printed, not hidden
+    private func sendTranscript() {
+        guard !transcript.isEmpty else { return }
+        let lines = transcript.map { (who: $0.who == .character ? "character" : "learner", text: $0.text) }
+        let (api, cityId, placeId) = (api, city.id, place.id)
+        let (endedBy, seconds) = (endRequested ? "end_visit" : "left", Date().timeIntervalSince(startedAt))
+        Task {
+            do { try await api.sendLiveTranscript(cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines) }
+            catch { print("Live: transcript not sent: \(error)") }
+        }
     }
 
     public func backgrounded() { leave() }
