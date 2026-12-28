@@ -81,7 +81,7 @@ public final class LiveVisit {
     public func backgrounded() { leave() }
 
     private func note(_ text: String) {
-        status = "\(text) · msgs \(messages) [\(lastKeys)] · in \(chunksIn) · played \(chunksPlayed) · cut \(interruptions)"
+        status = "\(text) · engine \(engine.isRunning ? "on" : "off") player \(player.isPlaying ? "on" : "off") · msgs \(messages) [\(lastKeys)] · in \(chunksIn) · played \(chunksPlayed) · cut \(interruptions)"
         print("Live: \(status)")
     }
 
@@ -105,13 +105,10 @@ public final class LiveVisit {
     // MARK: Audio
 
     private func configureAudio() throws {
-        #if os(iOS)
-        // Voice chat mode with the voice processor on: it takes her voice out of the microphone, so she doesn't hear herself on the speaker
-        let session = AVAudioSession.sharedInstance()
-        try session.setCategory(.playAndRecord, mode: .voiceChat, options: [.defaultToSpeaker, .allowBluetoothHFP])
-        try session.setActive(true)
-        try engine.inputNode.setVoiceProcessingEnabled(true)
-        #endif
+        // The app's own audio session, as every conversation uses. Voice processing (echo cancelling) is not switched on: with it the engine
+        // started and took her audio, and played none of it (the first Live visit, 55 chunks received, 0 played, 2026-12-28), and the
+        // same code plays on the Mac without it. So she may hear herself on the speaker; noted, not fixed first (the build plan)
+        try AudioSession.activate()
         engine.attach(player)
         engine.connect(player, to: engine.mainMixerNode, format: playFormat)
         engine.prepare()
