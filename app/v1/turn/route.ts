@@ -24,7 +24,7 @@
  * answers to read one out loud) or choose (only one fits), or null. New learners, the first turns of their first conversations
  * (lib/scaffold.ts). `replies` stays for apps that don't read `stage`.
  */
-import { treePromptFile, DEFAULT_ENGINE } from '@/lib/app-tree';
+import { treePromptFile, openPromptFile, openLevelFrom, DEFAULT_ENGINE } from '@/lib/app-tree';
 import Anthropic from '@anthropic-ai/sdk';
 import { z } from 'zod';
 import { apiError, apiJson, overBudget, withLearner } from '@/lib/api';
@@ -141,6 +141,12 @@ export async function POST(request: Request) {
     const treeAsked = engineHeader === 'tree' || engineHeader.startsWith('tree:');
     const treePrompt = treeAsked ? treePromptFile(engineHeader.slice(5) || undefined) : undefined;
     if (treeAsked && !treePrompt) return apiError('bad_request', `No App Tree prompt called ${engineHeader.slice(5)}`);
+    // The open Beginner dialogue (lib/app-tree.ts openPromptFile): open, or open:<level>
+    const openAsked = engineHeader === 'open' || engineHeader.startsWith('open:');
+    const openLevel = openAsked ? openLevelFrom(engineHeader) : undefined;
+    const openPrompt = openAsked ? openPromptFile() : undefined;
+    if (openAsked && openLevel === undefined) return apiError('bad_request', `No open level called ${engineHeader.slice(5)}`);
+    if (openAsked && !openPrompt) return apiError('bad_request', 'No open prompt for this country');
 
     // What the app asked for, so a slow or odd turn can be told from the log alone (npm run profile:turns): who, the build, the hidden
     // switches as received, the learner's words as a count (not the words). On the request's own Laps, and on a draft's
@@ -243,6 +249,7 @@ export async function POST(request: Request) {
           // App Tree (lib/app-tree.ts): the app's hidden switch, Beginner ordinary visits only
           // tree, or tree:<name> from the prompt picker (lib/app-tree.ts treePromptFile)
           ...(treeAsked ? { engine: 'tree' as const, treePrompt } : {}),
+          ...(openAsked ? { engine: 'open' as const, openPrompt, openLevel } : {}),
           ...(request.headers.get('x-fuori-chips') === '1' ? { chips: true } : {}),
           welcome: body.data.welcome,
           lesson: body.data.lesson,

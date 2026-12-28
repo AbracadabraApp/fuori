@@ -879,7 +879,7 @@ public actor APIClient {
     /// "production" asks for the old production engine; neither is a tree the app should check came back
     public static func treeAsked(_ defaults: UserDefaults) -> Bool {
         guard let engine = engineHeader(defaults) else { return false }
-        return engine != productionEngine
+        return engine != productionEngine && !engine.hasPrefix("open")
     }
     public static let productionEngine = "production"
 

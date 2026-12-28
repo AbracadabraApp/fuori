@@ -290,6 +290,29 @@ export function treePromptFile(name?: string): string | undefined {
  *  (Josh, 2026-12-03: "an intermediate level that works and sounds like 13"), the production prompt with that tree's way of
  *  talking, one call per turn, no tree. Undefined when the picked prompt has none, so those visits still stop with the
  *  App Tree error rather than playing production unannounced */
+/** The prompt file for the open Beginner dialogue (x-fuori-engine: open, or open:<level>): open.md. Undefined when the country has none */
+export function openPromptFile(): string | undefined {
+  return existsSync(join(process.cwd(), 'content', pack.id, 'prompts', 'open.md')) ? 'open.md' : undefined;
+}
+
+/** The highest level open-levels.md defines */
+export const OPEN_LEVELS = 4;
+
+/** The level of an `open` or `open:<level>` header: 0 for none; undefined when it isn't a level open-levels.md has */
+export function openLevelFrom(header: string): number | undefined {
+  const named = header.slice('open'.length).replace(/^:/, '');
+  if (named === '') return 0;
+  const n = Number(named);
+  return Number.isInteger(n) && n >= 0 && n <= OPEN_LEVELS ? n : undefined;
+}
+
+/** The open Beginner dialogue's `{level}` (what the learner follows and what is new to them) and `{scaffolding}` (how the character
+ *  helps) for a level: the blocks "Level <n>: learner" and "Level <n>: scaffolding" of open-levels.md */
+export function openLevelText(level = 0): { level: string; scaffolding: string } {
+  const f = readPromptFile('open-levels.md');
+  return { level: f.block(`Level ${level}: learner`), scaffolding: f.block(`Level ${level}: scaffolding`) };
+}
+
 /** What plays when the app sends no x-fuori-engine (Josh, 2026-12-10); the header `production` plays production */
 export const DEFAULT_ENGINE = 'tree:13';
 

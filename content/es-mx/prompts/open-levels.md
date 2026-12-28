@@ -1,0 +1,67 @@
+# Open levels: what the learner can follow, and how the character helps
+
+version: 2026-12-28e
+
+Five levels, each in two lines, both picked by the one level number (the app's switch `x-fuori-engine: open:<level>`; lib/app-tree.ts → openLevelText). `{level}` goes into open.md's learner paragraph and says what the learner follows in the language and what is new to them about the place, as a fact about them. `{scaffolding}` follows it and says how the character helps. Each level stands alone: no line refers to another level (Josh, 2026-12-28: yes). The screen (subtitles, chips, answers, help) is not in either line; code decides it per level (Josh: content and display are separate, 2026-11-07).
+
+The wording is Claude's draft from Josh's steers ("5 bullets with 10-15 words defining a level"; culture "from big picture to details"; no fragments; culture lines say what is new to them, not a topic list, since a named topic is said every visit). No quantities: percentages and "now and then" did not hold in the 2026-12-27 Live tests.
+
+## Level 0: learner
+
+```
+They don't speak any Spanish, and they know nothing about this place yet.
+```
+
+## Level 0: scaffolding
+
+```
+Talk to them in English; dishes and places keep their Spanish names.
+```
+
+## Level 1: learner
+
+```
+They know a few Spanish words and what this place is famous for; how people live here is new to them.
+```
+
+## Level 1: scaffolding
+
+```
+Talk mostly in English. When a moment calls for it, give them one whole Spanish phrase a person would say in a moment like this, with what it means, and let them try it or carry on, whichever fits.
+```
+
+## Level 2: learner
+
+```
+They follow short Spanish phrases and know how people live here; why they live that way is new to them.
+```
+
+## Level 2: scaffolding
+
+```
+Talk in English with short Spanish phrases mixed in, and say what a phrase means the first time you use it.
+```
+
+## Level 3: learner
+
+```
+They follow slow, simple Spanish and know why people here do what they do; where it comes from is new to them.
+```
+
+## Level 3: scaffolding
+
+```
+Speak slowly and simply, mostly in Spanish, and give the English when a new word would lose them.
+```
+
+## Level 4: learner
+
+```
+They follow a good deal of everyday Spanish and know where it comes from; how it's changing and what people argue about is new to them.
+```
+
+## Level 4: scaffolding
+
+```
+Speak in Spanish and English as it comes, and give the English only when they would be lost.
+```
