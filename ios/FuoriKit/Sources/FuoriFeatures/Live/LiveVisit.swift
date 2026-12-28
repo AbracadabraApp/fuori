@@ -109,6 +109,8 @@ public final class LiveVisit {
         // started and took her audio, and played none of it (the first Live visit, 55 chunks received, 0 played, 2026-12-28), and the
         // same code plays on the Mac without it. So she may hear herself on the speaker; noted, not fixed first (the build plan)
         try AudioSession.activate()
+        // The microphone input is part of the engine's graph only if it's asked for before the engine starts; asked for later its format reads empty
+        _ = engine.inputNode
         engine.attach(player)
         engine.connect(player, to: engine.mainMixerNode, format: playFormat)
         engine.prepare()
@@ -169,8 +171,7 @@ public final class LiveVisit {
         note("she was cut off")
     }
 
-    /// The microphone opens once she has finished her first turn (hands-free as in the app's other visits); if she says nothing for 8 s it opens anyway.
-    /// Sending it at the same moment as the first message could be taken by Live as the learner speaking over her
+    /// The microphone opens once she has finished her first turn (hands-free as in the app's other visits)
     private func startMicIfReady() {
         guard !micStarted, turnDone, scheduled == 0, chunksIn > 0, let task else { return }
         micStarted = true
@@ -234,13 +235,6 @@ public final class LiveVisit {
             self.task = task
             note("connected, first message sent")
             send(["realtimeInput": ["text": firstTurn]])
-            Task { [weak self] in
-                try? await Task.sleep(for: .seconds(8))
-                guard let self, !self.micStarted, !self.closing else { return }
-                self.micStarted = true
-                self.startMic(task: task)
-                self.note("microphone open (no first turn heard)")
-            }
             return
         }
         if let content = json["serverContent"] as? [String: Any] {

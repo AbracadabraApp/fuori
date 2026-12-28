@@ -135,10 +135,15 @@ export function browserVoiceFor(
   return { voice: matching[hash(characterId ?? '') % matching.length], matchesGender: true };
 }
 
-/** Gemini Live's Mexican Spanish voices, from the 2026-12 Live tests (docs/open-beginner-live.md): which suit which character is unheard,
- *  so a character gets one by the same stable hash as the hosted voice, until Josh casts them. */
-const liveVoices = ['es-419-tutor-3', 'es-419-concierge-7', 'es-419-assistant-6', 'es-419-concierge-8'];
+/** Gemini Live's Mexican Spanish voices by gender (ids and genders from tests/experiments/model-compare/gemini-voices-mexico.json). The five the
+ *  2026-12 listening test heard: Josh's listener found the female assistant-2 best; casting by character is not done, so a character gets one of
+ *  its gender's voices by the same stable hash as the hosted voice. */
+const liveVoices: Record<Gender, string[]> = {
+  f: ['es-419-assistant-2', 'es-419-assistant-6', 'es-419-tutor-3'],
+  m: ['es-419-concierge-2', 'es-419-concierge-7'],
+};
 
-export function liveVoiceFor(characterId?: string): string {
-  return liveVoices[hash(characterId ?? '') % liveVoices.length];
+export function liveVoiceFor(characterId?: string, gender?: Gender): string {
+  const pool = liveVoices[gender ?? 'f'];
+  return pool[hash(characterId ?? '') % pool.length];
 }

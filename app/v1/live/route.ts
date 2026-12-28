@@ -20,7 +20,7 @@ export async function POST(request: Request) {
   return withLearner(request, 'v1 live', async (learnerId) => {
     const body = Body.safeParse(await request.json().catch(() => null));
     if (!body.success) return apiError('bad_request', 'cityId and placeId are required');
-    if (!liveVoiceFor('')) return apiError('bad_request', 'No Live visit for this country');
+    if (!liveVoiceFor('', 'f')) return apiError('bad_request', 'No Live visit for this country');
     if (!allow(`live:${learnerId}`, PER_10_MIN, 10 * 60 * 1000)) return apiError('rate_limited', 'Too many visits started; try again shortly', 60_000);
     const character = characterForVisit(body.data.cityId, body.data.placeId);
     if (!character) return apiError('not_found', 'No one is there');

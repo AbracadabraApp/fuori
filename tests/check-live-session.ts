@@ -1,8 +1,12 @@
 // The Live session's setup (lib/live-session.ts): what the minted token locks in. No call to Gemini.
-import { visits } from '@/content';
+import { visits, liveVoiceFor } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
 import { liveSetup, END_VISIT } from '@/lib/live-session';
 
+if (!liveVoiceFor('x', 'f')) {
+  console.log('live session: skipped, this country has no Live voices yet');
+  process.exit(0);
+}
 const failures: string[] = [];
 const v = visits[0];
 const c = characterForVisit(v.city.id, v.place.id);
@@ -12,6 +16,7 @@ else {
   const voice = s.generationConfig.speechConfig.voiceConfig.prebuiltVoiceConfig.voiceName;
   if (!voice) failures.push('no voice');
   if (liveSetup(c, 0).generationConfig.speechConfig.voiceConfig.prebuiltVoiceConfig.voiceName !== voice) failures.push('a character should keep one voice');
+  if (liveVoiceFor('x', 'f') === liveVoiceFor('x', 'm')) failures.push('a male and a female character should not share a voice');
   if (!s.systemInstruction.parts[0].text.includes(c.name)) failures.push('the prompt does not name the character');
   if (!s.tools[0].functionDeclarations.some((f) => f.name === END_VISIT.name)) failures.push('end_visit is not declared');
   if (!s.outputAudioTranscription) failures.push('the character\'s words are not transcribed');
