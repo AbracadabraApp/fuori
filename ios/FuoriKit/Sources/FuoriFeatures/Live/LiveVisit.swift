@@ -129,7 +129,8 @@ public final class LiveVisit {
             return
         }
         self.streamer = streamer
-        input.installTap(onBus: 0, bufferSize: 2048, format: format) { buffer, _ in streamer.feed(buffer) }
+        // Installed from the streamer, not here: the tap runs on the audio thread, and a closure written in this main-actor class traps there
+        streamer.install(on: input, format: format)
     }
 
     private func play(_ pcm: Data) {
@@ -286,6 +287,10 @@ private final class MicStreamer: @unchecked Sendable {
         guard let converter = AVAudioConverter(from: inputFormat, to: target) else { return nil }
         self.converter = converter
         self.send = send
+    }
+
+    func install(on input: AVAudioInputNode, format: AVAudioFormat) {
+        input.installTap(onBus: 0, bufferSize: 2048, format: format) { [self] buffer, _ in feed(buffer) }
     }
 
     func feed(_ buffer: AVAudioPCMBuffer) {
