@@ -1,4 +1,7 @@
 # open-live.md changelog
 
+### 2026-12-28h
+Changed: a fourth line differs for Live: "Speak briefly and take turns." becomes "Speak briefly, in no more than three short sentences, and take turns." (First tried as "no more than three sentences": five first turns went from a mean of 32 words and 10.7 s to 33 words and 11.2 s, so the sentences were simply longer; Josh then chose "short sentences".) Why: Josh's first Live visit, "turns are long"; five first turns on Live averaged 32 words, 10.7 s and 4 to 5 sentences. The number is from his Beginner length table (three sentences after an answer at levels 1 to 2) and his choice, "no more than 3". Counts before and after are in docs/prompt-trials.md.
+
 ### 2026-12-28g
 New: the three lines that differ when the open Beginner is spoken by Gemini Live: how the character hears the learner (by voice, not speech-to-text), the wind-down with a trigger of its own (when the visit has run its course) and a call to `end_visit`, and the goodbye line that calls `end_visit` and invites an early leaver back. Why: the build plan for Beginner 0 (Josh, 2026-12-28) has no notes from the app during the visit, so the prompt has to carry the ending; and a review of the assembled open.md prompt found three lines that were wrong for a voice model (the speech-to-text line, a wind-down with no trigger and with "its two answers" and a goodbye line promising an ending nothing delivered). Prompted by: Josh asked for the solutions and said "yes" to them, 2026-12-28. Not run on a model yet; the first phone visit is the test.

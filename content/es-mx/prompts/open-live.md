@@ -1,8 +1,8 @@
 # Open on Live: the three lines that differ when a voice model plays the open Beginner
 
-version: 2026-12-28g
+version: 2026-12-28h
 
-The open Beginner (open.md, Level 0) spoken by Gemini Live, a voice model that hears the learner's audio itself and has a function, `end_visit`, to call when the visit is over. `lib/live-prompt.ts` builds the Live system prompt from open.md and swaps three lines of it for the three below; everything else is open.md as it is, without its JSON reply format. Beginner 0, the first version: no notes from the app during the visit (Josh, 2026-12-28). The wording is Claude's, approved by Josh with "yes" on 2026-12-28.
+The open Beginner (open.md, Level 0) spoken by Gemini Live, a voice model that hears the learner's audio itself and has a function, `end_visit`, to call when the visit is over. `lib/live-prompt.ts` builds the Live system prompt from open.md and swaps four lines of it for the four below; everything else is open.md as it is, without its JSON reply format. Beginner 0, the first version: no notes from the app during the visit (Josh, 2026-12-28). The wording is Claude's, approved by Josh with "yes" on 2026-12-28.
 
 ## Heard
 
@@ -27,3 +27,11 @@ When they say goodbye, say goodbye back, briefly and warmly, and call end_visit.
 ```
 
 Replaces dialogue.md's "When they say goodbye… that's your whole turn, and it ends the conversation."
+
+## Length
+
+```
+Speak briefly, in no more than three short sentences, and take turns.
+```
+
+Replaces open.md's "Speak briefly and take turns." Josh, 2026-12-28, after playing Beginner 0: "turns are long"; "no more than 3"; then "try 2" (short sentences) after the plain three-sentence limit left turns at about 11 seconds. If short sentences don't work, Josh would try social pressure: give the other person a chance to talk.
