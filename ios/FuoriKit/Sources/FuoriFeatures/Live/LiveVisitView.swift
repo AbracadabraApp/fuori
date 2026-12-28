@@ -9,6 +9,7 @@ struct LiveVisitView: View {
     @State private var model: LiveVisit
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.dismiss) private var dismiss
+    @AppStorage(SettingsKey.debug) private var debug = false
     @ScaledMetric(relativeTo: .title2) private var circleSize: CGFloat = 68
 
     init(model: LiveVisit) {
@@ -22,6 +23,14 @@ struct LiveVisitView: View {
                 Portrait(url: model.character.portrait, name: model.character.name)
                     .ignoresSafeArea(edges: .bottom)
                 VStack(spacing: 12) {
+                    // With the Debug panel on: what the app has seen of the visit, a line (Beginner 0 is untested by ear)
+                    if debug {
+                        Text(model.status)
+                            .font(.system(.footnote, design: .monospaced))
+                            .foregroundStyle(Tokens.Colors.ink)
+                            .padding(8)
+                            .background(Tokens.Colors.card.opacity(0.9), in: RoundedRectangle(cornerRadius: 10))
+                    }
                     if case .failed(let message) = model.phase {
                         Text(message)
                             .font(.callout)

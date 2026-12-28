@@ -37,6 +37,13 @@ public final class LiveVisit {
     private var scheduled = 0
     /// Bumped when playback is cut off (the learner spoke over her), so buffers from before it are not counted
     private var generation = 0
+    private var micStarted = false
+    private var task: URLSessionWebSocketTask?
+    /// What the app has seen, for the Debug panel's line: Live's events and what came of her audio (Beginner 0 is untested by ear)
+    public private(set) var status = "starting"
+    private var chunksIn = 0
+    private var chunksPlayed = 0
+    private var interruptions = 0
 
     public init(city: City, place: Place, character: Character, api: APIClient) {
         self.city = city
@@ -70,6 +77,11 @@ public final class LiveVisit {
     }
 
     public func backgrounded() { leave() }
+
+    private func note(_ text: String) {
+        status = "\(text) · in \(chunksIn) · played \(chunksPlayed) · cut \(interruptions)"
+        print("Live: \(status)")
+    }
 
     private func fail(_ error: Error) {
         guard !closing else { return }
@@ -132,6 +144,7 @@ public final class LiveVisit {
             }
         }
         scheduled += 1
+        chunksIn += 1
         turnDone = false
         let gen = generation
         player.scheduleBuffer(buffer, completionCallbackType: .dataPlayedBack) { [weak self] _ in
@@ -143,14 +156,27 @@ public final class LiveVisit {
     private func played(generation gen: Int) {
         guard gen == generation else { return }
         scheduled = max(0, scheduled - 1)
+        chunksPlayed += 1
+        startMicIfReady()
         endIfDone()
     }
 
     /// The learner spoke over her: what she had queued is dropped
     private func flushPlayback() {
         generation += 1
+        interruptions += 1
         scheduled = 0
         player.stop()
+        note("she was cut off")
+    }
+
+    /// The microphone opens once she has finished her first turn (hands-free as in the app's other visits); if she says nothing for 8 s it opens anyway.
+    /// Sending it at the same moment as the first message could be taken by Live as the learner speaking over her
+    private func startMicIfReady() {
+        guard !micStarted, turnDone, scheduled == 0, chunksIn > 0, let task else { return }
+        micStarted = true
+        startMic(task: task)
+        note("microphone open")
     }
 
     private func endIfDone() {
@@ -192,7 +218,7 @@ public final class LiveVisit {
                 guard let json = try JSONSerialization.jsonObject(with: data) as? [String: Any] else { continue }
                 handle(json, task: task, firstTurn: firstTurn)
             } catch {
-                if !closing { fail(error) }
+                if !closing { note("socket ended: \(error.localizedDescription) \(task.closeCode.rawValue) \(task.closeReason.flatMap { String(data: $0, encoding: .utf8) } ?? "")"); fail(error) }
                 return
             }
         }
@@ -201,8 +227,16 @@ public final class LiveVisit {
     private func handle(_ json: [String: Any], task: URLSessionWebSocketTask, firstTurn: String) {
         if json["setupComplete"] != nil {
             phase = .talking
+            self.task = task
+            note("connected, first message sent")
             send(["realtimeInput": ["text": firstTurn]])
-            startMic(task: task)
+            Task { [weak self] in
+                try? await Task.sleep(for: .seconds(8))
+                guard let self, !self.micStarted, !self.closing else { return }
+                self.micStarted = true
+                self.startMic(task: task)
+                self.note("microphone open (no first turn heard)")
+            }
             return
         }
         if let content = json["serverContent"] as? [String: Any] {
@@ -216,9 +250,12 @@ public final class LiveVisit {
             if let t = (content["inputTranscription"] as? [String: Any])?["text"] as? String { append(.learner, t) }
             if (content["turnComplete"] as? Bool) == true {
                 turnDone = true
+                note("her turn complete")
+                startMicIfReady()
                 endIfDone()
             }
         }
+        if json["goAway"] != nil { note("Live says goodbye soon") }
         if let call = json["toolCall"] as? [String: Any], let calls = call["functionCalls"] as? [[String: Any]] {
             var responses: [[String: Any]] = []
             for c in calls {
@@ -227,6 +264,7 @@ public final class LiveVisit {
                 if name == "end_visit" { endRequested = true }
             }
             send(["toolResponse": ["functionResponses": responses]])
+            note("end_visit called")
             endIfDone()
         }
     }
