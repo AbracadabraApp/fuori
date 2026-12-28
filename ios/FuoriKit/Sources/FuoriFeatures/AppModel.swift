@@ -465,6 +465,14 @@ public final class AppModel {
     /// with no ticket seller in the way), so there is nothing to save
     func travel(to destination: City) { arrival = destination }
 
+    /// Whether the picker asks for the visit spoken by Gemini Live (Beginner 0)
+    var asksLive: Bool { UserDefaults.standard.string(forKey: APIClient.engineKey) == APIClient.liveEngine }
+
+    func liveVisit(city: City, place: Place, character: Character) -> LiveVisit? {
+        guard let api else { return nil }
+        return LiveVisit(city: city, place: place, character: character, api: api)
+    }
+
     func conversation(city: City, place: Place, character: Character) -> ConversationModel? {
         guard let content, let api, let server else { return nil }
         // Saved by the server the conversation happened on, even after a country switch

@@ -408,6 +408,22 @@ public actor APIClient {
         let _: Reply = try await send(post("v1/rate", json: Body(conversationId: conversationId, turn: turn, rating: rating, note: note, context: context)), signedIn: true)
     }
 
+    /// What POST /v1/live gives for a visit spoken by Gemini Live: a short-lived token that carries the character's prompt, voice and
+    /// the end_visit function, the model to name when connecting, and the first message to send (Beginner 0, 2026-12-28)
+    public struct LiveSession: Decodable, Sendable {
+        public let token: String
+        public let model: String
+        public let expiresAt: String
+        public let firstTurn: String
+        public let characterId: String
+    }
+
+    /// POST /v1/live: the token for a Live visit with the character at this place. The Gemini key stays on the server
+    public func liveSession(cityId: String, placeId: String) async throws -> LiveSession {
+        struct Body: Encodable { let cityId: String; let placeId: String }
+        return try await send(post("v1/live", json: Body(cityId: cityId, placeId: placeId)), signedIn: true)
+    }
+
     /// POST /v1/level-up: the learner's answer, yes or not yet; the level
     /// after it (a yes at the top of Beginner moves to Intermediate, at
     /// Intermediate to Advanced: D34, D35), nil from servers before 2026-11-14
@@ -879,9 +895,11 @@ public actor APIClient {
     /// "production" asks for the old production engine; neither is a tree the app should check came back
     public static func treeAsked(_ defaults: UserDefaults) -> Bool {
         guard let engine = engineHeader(defaults) else { return false }
-        return engine != productionEngine && !engine.hasPrefix("open")
+        return engine != productionEngine && !engine.hasPrefix("open") && engine != liveEngine
     }
     public static let productionEngine = "production"
+    /// Settings → Engine → "Live": the visit is spoken by Gemini Live and doesn't use /v1/turn at all (Beginner 0)
+    public static let liveEngine = "live"
 
     /// The app's version (CFBundleShortVersionString); nil when not running in the app (tests)
     static let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String

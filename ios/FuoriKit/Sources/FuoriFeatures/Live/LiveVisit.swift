@@ -1,0 +1,284 @@
+import AVFoundation
+import Foundation
+import Observation
+import FuoriAudio
+import FuoriCore
+import FuoriNetworking
+
+/// Beginner 0 (Josh, 2026-12-28): a visit spoken by Gemini Live. The server mints a short-lived token that carries the character's prompt,
+/// voice and the end_visit function (POST /v1/live); this connects to Live with it, sends the first message, streams the microphone and
+/// plays what comes back. No turns, no printed line, no answers: the model decides when the learner has finished and when the visit is over
+/// (it calls end_visit, or the learner leaves). Nothing is saved: no memory notes, no card (the build plan leaves them out).
+@MainActor @Observable
+public final class LiveVisit {
+    public enum Phase: Equatable { case connecting, talking, finished, failed(String) }
+    public enum Who: Sendable { case character, learner }
+    public struct Line: Equatable, Sendable { public let who: Who; public var text: String }
+
+    public private(set) var phase: Phase = .connecting
+    /// What was said by both sides, as text, in order; read from the transcripts Live sends. Kept in memory, not saved
+    public private(set) var transcript: [Line] = []
+    public let city: City
+    public let place: Place
+    public let character: Character
+
+    private let api: APIClient
+    private var socket: URLSessionWebSocketTask?
+    private var receiver: Task<Void, Never>?
+    private let engine = AVAudioEngine()
+    private let player = AVAudioPlayerNode()
+    /// What Live sends: 24 kHz 16-bit mono PCM, played as 32-bit float
+    private let playFormat = AVAudioFormat(commonFormat: .pcmFormatFloat32, sampleRate: 24_000, channels: 1, interleaved: false)!
+    private var streamer: MicStreamer?
+    private var closing = false
+    /// end_visit was called; the visit ends once she has finished speaking
+    private var endRequested = false
+    private var turnDone = true
+    private var scheduled = 0
+    /// Bumped when playback is cut off (the learner spoke over her), so buffers from before it are not counted
+    private var generation = 0
+
+    public init(city: City, place: Place, character: Character, api: APIClient) {
+        self.city = city
+        self.place = place
+        self.character = character
+        self.api = api
+    }
+
+    // MARK: Start and end
+
+    public func start() async {
+        guard phase == .connecting, socket == nil else { return }
+        guard await AudioSession.requestMicrophone() else {
+            phase = .failed("The microphone is off for Fuori. Turn it on in Settings to talk.")
+            return
+        }
+        do {
+            let live = try await api.liveSession(cityId: city.id, placeId: place.id)
+            try configureAudio()
+            try open(live)
+        } catch {
+            fail(error)
+        }
+    }
+
+    /// Every way out (back button, swipe, the goodbye): stops the audio and closes the connection
+    public func leave() {
+        guard phase == .connecting || phase == .talking else { return }
+        stop()
+        phase = .finished
+    }
+
+    public func backgrounded() { leave() }
+
+    private func fail(_ error: Error) {
+        guard !closing else { return }
+        stop()
+        phase = .failed("Couldn't start the visit. (\(error.localizedDescription))")
+    }
+
+    private func stop() {
+        closing = true
+        receiver?.cancel()
+        socket?.cancel(with: .normalClosure, reason: nil)
+        engine.inputNode.removeTap(onBus: 0)
+        streamer = nil
+        player.stop()
+        engine.stop()
+        AudioSession.deactivate()
+    }
+
+    // MARK: Audio
+
+    private func configureAudio() throws {
+        #if os(iOS)
+        // Voice chat mode with the voice processor on: it takes her voice out of the microphone, so she doesn't hear herself on the speaker
+        let session = AVAudioSession.sharedInstance()
+        try session.setCategory(.playAndRecord, mode: .voiceChat, options: [.defaultToSpeaker, .allowBluetoothHFP])
+        try session.setActive(true)
+        try engine.inputNode.setVoiceProcessingEnabled(true)
+        #endif
+        engine.attach(player)
+        engine.connect(player, to: engine.mainMixerNode, format: playFormat)
+        engine.prepare()
+        try engine.start()
+    }
+
+    private func startMic(task: URLSessionWebSocketTask) {
+        let input = engine.inputNode
+        let format = input.outputFormat(forBus: 0)
+        guard format.sampleRate > 0, format.channelCount > 0,
+              let streamer = MicStreamer(inputFormat: format, send: { pcm in
+                  let message: [String: Any] = ["realtimeInput": ["audio": ["data": pcm.base64EncodedString(), "mimeType": "audio/pcm;rate=16000"]]]
+                  guard let data = try? JSONSerialization.data(withJSONObject: message), let text = String(data: data, encoding: .utf8) else { return }
+                  task.send(.string(text)) { _ in }
+              })
+        else {
+            fail(LiveError.noMicrophone)
+            return
+        }
+        self.streamer = streamer
+        input.installTap(onBus: 0, bufferSize: 2048, format: format) { buffer, _ in streamer.feed(buffer) }
+    }
+
+    private func play(_ pcm: Data) {
+        let frames = pcm.count / 2
+        guard frames > 0, let buffer = AVAudioPCMBuffer(pcmFormat: playFormat, frameCapacity: AVAudioFrameCount(frames)),
+              let out = buffer.floatChannelData?[0] else { return }
+        buffer.frameLength = AVAudioFrameCount(frames)
+        pcm.withUnsafeBytes { raw in
+            for i in 0..<frames {
+                out[i] = Float(Int16(littleEndian: raw.loadUnaligned(fromByteOffset: i * 2, as: Int16.self))) / 32768
+            }
+        }
+        scheduled += 1
+        turnDone = false
+        let gen = generation
+        player.scheduleBuffer(buffer, completionCallbackType: .dataPlayedBack) { [weak self] _ in
+            Task { @MainActor in self?.played(generation: gen) }
+        }
+        if !player.isPlaying { player.play() }
+    }
+
+    private func played(generation gen: Int) {
+        guard gen == generation else { return }
+        scheduled = max(0, scheduled - 1)
+        endIfDone()
+    }
+
+    /// The learner spoke over her: what she had queued is dropped
+    private func flushPlayback() {
+        generation += 1
+        scheduled = 0
+        player.stop()
+    }
+
+    private func endIfDone() {
+        guard endRequested, turnDone, scheduled == 0 else { return }
+        leave()
+    }
+
+    // MARK: The connection
+
+    private func open(_ live: APIClient.LiveSession) throws {
+        guard let url = URL(string: "wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token=\(live.token)") else {
+            throw LiveError.badAddress
+        }
+        let task = URLSession.shared.webSocketTask(with: url)
+        task.resume()
+        socket = task
+        // The token holds the prompt, the voice and the function; the phone names only the model
+        send(["setup": ["model": live.model]])
+        receiver = Task { [weak self] in await self?.receive(task, firstTurn: live.firstTurn) }
+    }
+
+    private func send(_ object: [String: Any]) {
+        guard let socket, let data = try? JSONSerialization.data(withJSONObject: object), let text = String(data: data, encoding: .utf8) else { return }
+        socket.send(.string(text)) { [weak self] error in
+            if let error { Task { @MainActor in self?.fail(error) } }
+        }
+    }
+
+    private func receive(_ task: URLSessionWebSocketTask, firstTurn: String) async {
+        while !Task.isCancelled {
+            do {
+                let message = try await task.receive()
+                let data: Data
+                switch message {
+                case .string(let s): data = Data(s.utf8)
+                case .data(let d): data = d
+                @unknown default: continue
+                }
+                guard let json = try JSONSerialization.jsonObject(with: data) as? [String: Any] else { continue }
+                handle(json, task: task, firstTurn: firstTurn)
+            } catch {
+                if !closing { fail(error) }
+                return
+            }
+        }
+    }
+
+    private func handle(_ json: [String: Any], task: URLSessionWebSocketTask, firstTurn: String) {
+        if json["setupComplete"] != nil {
+            phase = .talking
+            send(["realtimeInput": ["text": firstTurn]])
+            startMic(task: task)
+            return
+        }
+        if let content = json["serverContent"] as? [String: Any] {
+            if (content["interrupted"] as? Bool) == true { flushPlayback() }
+            if let turn = content["modelTurn"] as? [String: Any], let parts = turn["parts"] as? [[String: Any]] {
+                for part in parts {
+                    if let inline = part["inlineData"] as? [String: Any], let b64 = inline["data"] as? String, let pcm = Data(base64Encoded: b64) { play(pcm) }
+                }
+            }
+            if let t = (content["outputTranscription"] as? [String: Any])?["text"] as? String { append(.character, t) }
+            if let t = (content["inputTranscription"] as? [String: Any])?["text"] as? String { append(.learner, t) }
+            if (content["turnComplete"] as? Bool) == true {
+                turnDone = true
+                endIfDone()
+            }
+        }
+        if let call = json["toolCall"] as? [String: Any], let calls = call["functionCalls"] as? [[String: Any]] {
+            var responses: [[String: Any]] = []
+            for c in calls {
+                guard let name = c["name"] as? String else { continue }
+                responses.append(["id": c["id"] as? String ?? "", "name": name, "response": ["result": "ok"]])
+                if name == "end_visit" { endRequested = true }
+            }
+            send(["toolResponse": ["functionResponses": responses]])
+            endIfDone()
+        }
+    }
+
+    private func append(_ who: Who, _ text: String) {
+        if let last = transcript.last, last.who == who {
+            transcript[transcript.count - 1].text += text
+        } else {
+            transcript.append(Line(who: who, text: text))
+        }
+    }
+}
+
+enum LiveError: LocalizedError {
+    case badAddress, noMicrophone
+    var errorDescription: String? {
+        switch self {
+        case .badAddress: "bad address"
+        case .noMicrophone: "no microphone"
+        }
+    }
+}
+
+/// The microphone as Live wants it: 16 kHz 16-bit mono, sent in pieces of about 100 ms. Runs on the audio thread
+private final class MicStreamer: @unchecked Sendable {
+    private let converter: AVAudioConverter
+    private let target = AVAudioFormat(commonFormat: .pcmFormatInt16, sampleRate: 16_000, channels: 1, interleaved: true)!
+    private var pending = Data()
+    private let send: @Sendable (Data) -> Void
+
+    init?(inputFormat: AVAudioFormat, send: @escaping @Sendable (Data) -> Void) {
+        guard let converter = AVAudioConverter(from: inputFormat, to: target) else { return nil }
+        self.converter = converter
+        self.send = send
+    }
+
+    func feed(_ buffer: AVAudioPCMBuffer) {
+        let capacity = AVAudioFrameCount(Double(buffer.frameLength) * target.sampleRate / buffer.format.sampleRate) + 16
+        guard let out = AVAudioPCMBuffer(pcmFormat: target, frameCapacity: capacity) else { return }
+        var supplied = false
+        var error: NSError?
+        converter.convert(to: out, error: &error) { _, status in
+            if supplied { status.pointee = .noDataNow; return nil }
+            supplied = true
+            status.pointee = .haveData
+            return buffer
+        }
+        guard error == nil, out.frameLength > 0, let samples = out.int16ChannelData else { return }
+        pending.append(Data(bytes: samples[0], count: Int(out.frameLength) * 2))
+        if pending.count >= 3_200 {
+            send(pending)
+            pending.removeAll(keepingCapacity: true)
+        }
+    }
+}

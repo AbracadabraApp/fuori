@@ -78,6 +78,10 @@ import Testing
         defaults.set("open:1", forKey: APIClient.engineKey)
         #expect(APIClient.engineHeader(defaults) == "open:1")
         #expect(!APIClient.treeAsked(defaults))
+        // The Live visit (Beginner 0) never calls /v1/turn, so it isn't a tree either
+        defaults.set("live", forKey: APIClient.engineKey)
+        #expect(APIClient.engineHeader(defaults) == APIClient.liveEngine)
+        #expect(!APIClient.treeAsked(defaults))
         defaults.set("", forKey: APIClient.engineKey)
         #expect(APIClient.engineHeader(defaults) == nil)
     }

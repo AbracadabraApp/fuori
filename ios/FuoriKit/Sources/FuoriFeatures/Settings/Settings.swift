@@ -257,6 +257,8 @@ struct SettingsSheet: View {
                             // (content/<country>/prompts/open.md, open-levels.md)
                             Text("Open, Level 0").tag("open:0")
                             Text("Open, Level 1").tag("open:1")
+                            // Beginner 0: the open Beginner spoken by Gemini Live, by voice, with no printed line (docs: Beginner 0 build plan)
+                            Text("Live, Beginner 0").tag("live")
                             // Tree 13: Tree 11 with no quiz (app-tree-13.md). Tree 11's row is gone (Josh, 2026-12-02: "11 is
                             // unplayable with question types"; "wire up 13; remove 11")
                         }

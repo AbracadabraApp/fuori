@@ -132,12 +132,18 @@ public struct RootView: View {
                                 PlaceListView(city: city, content: content)
                             }
                             .navigationDestination(for: PersonRoute.self) { route in
-                                if let person = content.character(route.place.characterId),
-                                   let conversation = model.conversation(city: route.city, place: route.place, character: person) {
-                                    PersonView(model: conversation)
-                                        // A level-up offer waits while this is on screen (B43)
-                                        .onAppear { model.conversationOpen = true }
-                                        .onDisappear { model.conversationOpen = false }
+                                if let person = content.character(route.place.characterId) {
+                                    if model.asksLive, let live = model.liveVisit(city: route.city, place: route.place, character: person) {
+                                        // Beginner 0: the visit spoken by Gemini Live, no printed line
+                                        LiveVisitView(model: live)
+                                            .onAppear { model.conversationOpen = true }
+                                            .onDisappear { model.conversationOpen = false }
+                                    } else if let conversation = model.conversation(city: route.city, place: route.place, character: person) {
+                                        PersonView(model: conversation)
+                                            // A level-up offer waits while this is on screen (B43)
+                                            .onAppear { model.conversationOpen = true }
+                                            .onDisappear { model.conversationOpen = false }
+                                    }
                                 }
                             }
                     }
