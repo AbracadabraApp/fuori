@@ -1,0 +1,101 @@
+<title>Acentos de México</title>
+/*STYLE*/
+<main>
+  <h1>¿De dónde suena?</h1>
+  <p>Estamos probando una voz de computadora para un juego donde se aprende español de México. Es la misma voz y la misma frase en seis grabaciones. Queremos saber si se puede lograr que suene de distintas partes de México.</p>
+  <p>Escuche cada grabación y díganos de dónde suena que es y qué tan natural suena. No hay respuestas correctas: nos interesa su oído. Tarda unos 5 minutos. Ninguna voz es una persona grabada.</p>
+  <p class="muted">La frase: “<span id="phrase"></span>”</p>
+
+  <noscript><p class="noscript">Esta página necesita JavaScript para reproducir el audio y guardar sus respuestas.</p></noscript>
+
+  <div id="clips"></div>
+
+  <div class="card">
+    <h2>Para terminar</h2>
+    <fieldset style="margin:0">
+      <legend>¿Alguna grabación sonó mal o rara? ¿Algo más que quiera decirnos? (opcional)</legend>
+      <textarea id="overall"></textarea>
+    </fieldset>
+    <div class="row">
+      <button id="copy">Copiar mis respuestas</button>
+    </div>
+    <p id="status" class="muted" role="status" aria-live="polite" style="margin-top:12px"></p>
+    <p class="muted">Cuando termine, pegue el texto copiado en un mensaje y mándelo a la persona que le compartió esta página. Sus respuestas se guardan en este aparato mientras las contesta.</p>
+    <details id="raw" hidden><summary>Si no se copió, copie este texto a mano</summary><pre id="rawtext"></pre></details>
+  </div>
+</main>
+
+<script>
+const DATA = /*DATA*/null;
+const WHERE = ['Ciudad de México', 'Norte de México (Monterrey, Chihuahua)', 'Oaxaca', 'Yucatán', 'Otra parte de México', 'No suena a México'];
+const state = { clips: DATA.clips.map(() => ({})), overall: '' };
+try {
+  const s = JSON.parse(localStorage.getItem('mx-listening-accents-1') || 'null');
+  if (s && s.clips && s.clips.length === state.clips.length) Object.assign(state, s);
+} catch (e) {}
+const save = () => { try { localStorage.setItem('mx-listening-accents-1', JSON.stringify(state)); } catch (e) {} };
+
+function radios(name, values, current, onPick) {
+  const wrap = document.createElement('div'); wrap.className = 'opts';
+  values.forEach((v) => {
+    const l = document.createElement('label');
+    const inp = Object.assign(document.createElement('input'), { type: 'radio', name, value: v, checked: String(current) === String(v) });
+    inp.addEventListener('change', () => { onPick(v); save(); });
+    const s = document.createElement('span'); s.textContent = v;
+    l.append(inp, s); wrap.append(l);
+  });
+  return wrap;
+}
+function field(legendText, control, endLabels) {
+  const f = document.createElement('fieldset');
+  const lg = document.createElement('legend'); lg.textContent = legendText; f.append(lg);
+  f.append(control);
+  if (endLabels) {
+    const row = document.createElement('div'); row.className = 'scale'; row.style.cssText = 'justify-content:space-between;margin-top:6px';
+    for (const [n, t] of [[1, endLabels[0]], [5, endLabels[1]]]) {
+      const s = document.createElement('span'); s.className = 'end'; s.textContent = n + ' = ' + t; row.append(s);
+    }
+    f.append(row);
+  }
+  return f;
+}
+
+document.getElementById('phrase').textContent = DATA.phrase;
+DATA.clips.forEach((clip, i) => {
+  const c = state.clips[i];
+  const card = document.createElement('section'); card.className = 'card';
+  const h = document.createElement('h2'); h.textContent = 'Grabación ' + (i + 1); card.append(h);
+  const a = document.createElement('audio'); a.controls = true; a.preload = 'none'; a.src = clip.audio;
+  a.setAttribute('aria-label', 'Grabación ' + (i + 1));
+  a.addEventListener('play', () => document.querySelectorAll('audio').forEach((o) => { if (o !== a) o.pause(); }));
+  const wrap = document.createElement('div'); wrap.className = 'clip'; wrap.append(a); card.append(wrap);
+  card.append(field('¿De dónde suena que es?', radios(`c${i}-where`, WHERE, c.where, (x) => { c.where = x; })));
+  card.append(field('¿Qué tan natural suena?', radios(`c${i}-natural`, [1, 2, 3, 4, 5], c.natural, (x) => { c.natural = Number(x); }), ['Muy de computadora', 'Muy de persona']));
+  document.getElementById('clips').append(card);
+});
+
+const overall = document.getElementById('overall'); overall.value = state.overall || '';
+overall.addEventListener('input', () => { state.overall = overall.value; save(); });
+
+function result() {
+  return {
+    test: 'mx-accents-2026-12-24', answeredAt: new Date().toISOString(), voice: DATA.voice, overall: state.overall,
+    clips: DATA.clips.map((clip, i) => ({ label: 'Grabación ' + (i + 1), condition: clip.condition, asked: clip.asked, where: state.clips[i].where, natural: state.clips[i].natural })),
+  };
+}
+function missing() { return state.clips.map((c, i) => (c.where && c.natural ? null : i + 1)).filter(Boolean); }
+const status = document.getElementById('status');
+function note(msg, ok) { status.textContent = msg; status.className = ok ? 'done' : 'muted'; }
+document.getElementById('copy').addEventListener('click', async () => {
+  const text = JSON.stringify(result(), null, 2);
+  const m = missing();
+  try {
+    await navigator.clipboard.writeText(text);
+    note(m.length ? 'Copiado. Le falta: grabación ' + m.join(', ') + '. Puede volver a copiar cuando termine.' : '¡Copiado! Gracias. Péguelo en un mensaje y mándelo.', !m.length);
+  } catch (e) {
+    const raw = document.getElementById('raw'); raw.hidden = false; raw.open = true;
+    document.getElementById('rawtext').textContent = text;
+    note('No se pudo copiar solo. Copie el texto de abajo a mano.', false);
+  }
+});
+</script>

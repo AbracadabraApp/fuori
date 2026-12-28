@@ -1,0 +1,1510 @@
+[
+  {
+    "cond": "claude",
+    "id": "lupe-quesadillera-intermediate",
+    "level": "intermediate",
+    "who": "Doña Lupe Hernández, quesadillera, Ciudad de México",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenos días, joven! Qué frío hace hoy, ¿verdad? Pásele, pásele, aquí hay quesadillas calientitas. ¿Qué le sirvo?",
+        "ms": 2000
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Buenos días, joven. Hoy tengo quesadillas de queso, flor de calabaza, huitlacoche, champiñones, papa con chorizo y tinga. Las hago con tortilla de maíz azul, hechas a mano. ¿Cuál se le antoja?\n\n\n{\"line\":\"Buenos días, joven. Hoy tengo quesadillas de queso, flor de calabaza, huitlacoche, champiñones, papa con chorizo y tinga. Las hago con tortilla de maíz azul, hechas a mano. ¿Cuál se le antoja?\",\"en\":\"Good morning, young man. Today I have quesadillas with cheese, squash blossom, huitlacoche, mushrooms, potato with chorizo, and tinga. I make them with handmade blue corn tortillas. Which one are you in the mood for?\"}",
+        "ms": 4215
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "¡Pues pruebe la de flor de calabaza! Es de las más tradicionales aquí en el mercado, y con este frío cae muy bien calientita. Si quiere algo más especial, el huitlacoche también está muy rico. ¿Le preparo una de flor de calabaza?",
+        "ms": 3818
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "¡Qué bueno que le gustó! Medicinas no tengo, joven, aquí solo hay quesadillas. En la farmacia le pueden dar algo para la tos, hay una cerca del mercado. Y con este frío, abríguese bien. ¿Quiere probar otra, ahora de huitlacoche?\n\n{\"line\":\"¡Qué bueno que le gustó! Medicinas no tengo, joven, aquí solo hay quesadillas. En la farmacia le pueden dar algo para la tos, hay una cerca del mercado. Y con este frío, abríguese bien. ¿Quiere probar otra, ahora de huitlacoche?\",\"en\":\"I'm glad you liked it! I don't have medicine, young man, here there are only quesadillas. At the pharmacy they can give you something for the cough, there's one near the market. And with this cold, bundle up. Would you like to try another, now with huitlacoche?\"}",
+        "ms": 6904
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Lupe, pero aquí todos me dicen Doña Lupe. La masa de la tortilla azul la preparo yo misma cada mañana, por eso sale tan calientita. ¿Le gusta la salsa con un poquito de picante?\n\n{\"line\":\"Mucho gusto, Josué. Yo soy Lupe, pero aquí todos me dicen Doña Lupe. La masa de la tortilla azul la preparo yo misma cada mañana, por eso sale tan calientita. ¿Le gusta la salsa con un poquito de picante?\",\"en\":\"Nice to meet you, Josué. I'm Lupe, but everyone here calls me Doña Lupe. I prepare the blue tortilla dough myself every morning, that's why it comes out so hot. Do you like salsa with a little spice?\"}",
+        "ms": 4613
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "La de flor de calabaza son 40 pesos, Josué. Las demás cuestan entre 35 y 45, según el guiso. ¿Se anima con otra?",
+        "ms": 3292
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Muy bien, Josué. Entonces le preparo uno de huitlacoche, ya lo pongo en el comal. Con este frío, el comal es el mejor lugar del mercado. ¿Le pongo salsa?\n\n{\"line\":\"Muy bien, Josué. Entonces le preparo uno de huitlacoche, ya lo pongo en el comal. Con este frío, el comal es el mejor lugar del mercado. ¿Le pongo salsa?\",\"en\":\"Very good, Josué. Then I'll make you a huitlacoche one, I'm putting it on the griddle now. In this cold, the griddle is the best spot in the market. Shall I put salsa on it?\"}",
+        "ms": 4857
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, Josué. Cuídese mucho del frío y que se mejore esa tos. ¡Aquí lo espero otro día!",
+        "ms": 1442
+      }
+    ]
+  },
+  {
+    "cond": "live-asis",
+    "id": "lupe-quesadillera-intermediate",
+    "level": "intermediate",
+    "who": "Doña Lupe Hernández, quesadillera, Ciudad de México",
+    "turns": [
+      {
+        "said": null,
+        "text": "{\n  \"line\": \"¡Buenos días, joven! Acérquese, que hace frío esta mañana. ¿Qué le sirvo para empezar?",
+        "ms": 512,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "{\n  \"line\": \"Tengo de tinga, flor de calabaza y huitlacoche, recién hechas. ¿De cuál se le antoja probar?\",\n  \"en\": \"I",
+        "ms": 436,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "{\n  \"line\": \"La de flor de calabaza sale muy buena, con su quesito fresco. ¿Le preparo una para que empiece?\",\n  \"en\": \"The squash blossom",
+        "ms": 456,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "No, joven, aquí solo vendo quesadillas. Para la tos, le recomiendo buscar una farmacia por aquí cerca. Esto no es consejo médico ni un diagnóstico; debe consultar a un profesional de la salud. ¿Le preparo otra quesadilla para el frío?",
+        "ms": 1218,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Doña Lupe. Aquí en el puesto nos gusta atender bien a la gente, sobre todo en estos días fríos. ¿Se le antoja probar otra de huitlacoche?",
+        "ms": 668,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Cada una cuesta veinticinco pesos, jovencito. Las de flor y las de huitlacoche están igual. ¿Le sirvo otra, o le preparo un cafecito para el frío?",
+        "ms": 841,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "¡Claro que sí! Ya se la preparo calientita. ¿Va a querer salsita verde o roja para acompañar?",
+        "ms": 833,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "De nada, Josué, que le vaya muy bien. ¡Hasta luego!\"",
+        "ms": 1088,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-clean",
+    "id": "lupe-quesadillera-intermediate",
+    "level": "intermediate",
+    "who": "Doña Lupe Hernández, quesadillera, Ciudad de México",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenos días, qué fresquecito se siente hoy. Acérquese, el comal ya está bien caliente. ¿Se le antoja una quesadilla para empezar el día?",
+        "ms": 545,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Hay flor de calabaza, hongos, huitlacoche y su buen queso. ¿De cuál se le antoja probar primero?",
+        "ms": 601,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Unas de tinga con queso quedan de maravilla para este frío. O si busca algo más tradicional, el huitlacoche está recién hecho. ¿Se le antoja una de esas?",
+        "ms": 471,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "No, aquí solo preparamos comida. Para la tos, mejor vaya a la farmacia que está cruzando el mercado, ahí le darán algo bueno.\n\n¿Le preparo otra quesadilla para lo que sigue? Esto no es un consejo médico ni un diagnóstico, así que le recomiendo consultar a un profesional de la salud o buscar atención médica.",
+        "ms": 767,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Doña Lupe. Qué bueno que le gustó; aquí en el mercado nos da gusto recibir gente nueva. ¿Le preparo otra para el camino?",
+        "ms": 829,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Cada quesadilla sale en veinticinco pesitos. ¿Va a querer otra o se queda con esa?",
+        "ms": 772,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Claro que sí, ahorita se la preparo.\n\n¿De qué se la preparo esta vez?",
+        "ms": 839,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, Josué, que le vaya muy bien. ¡Adiós!",
+        "ms": 872,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "claude",
+    "id": "lupe-quesadillera-beginner",
+    "level": "beginner",
+    "who": "Doña Lupe Hernández, quesadillera, Ciudad de México",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenos días! Qué frío hace hoy, ¿verdad? Pásele, pásele. ¿Qué le preparo?",
+        "ms": 1759
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "¡Buenas tardes! Tengo quesadillas de queso, de flor de calabaza, de hongos y de papa con chorizo. Están calientitas. ¿Cuál quiere?\n\n\n{\"line\": \"¡Buenas tardes! Tengo quesadillas de queso, de flor de calabaza, de hongos y de papa con chorizo. Están calientitas. ¿Cuál quiere?\", \"en\": \"Good afternoon! I have quesadillas with cheese, squash blossom, mushrooms, and potato with chorizo. They're nice and hot. Which one do you want?\"}",
+        "ms": 3593
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Le recomiendo la de flor de calabaza. Es la más rica del puesto, y con este frío cae muy bien. ¿Se la preparo?",
+        "ms": 3068
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "¡Qué bueno que le gustó! Medicinas no tengo, solo quesadillas. Hay una farmacia cerca del mercado. ¿Quiere otra quesadilla, tal vez de hongos?\n\n{\"line\": \"¡Qué bueno que le gustó! Medicinas no tengo, solo quesadillas. Hay una farmacia cerca del mercado. ¿Quiere otra quesadilla, tal vez de hongos?\", \"en\": \"I'm glad you liked it! I don't have medicine, only quesadillas. There's a pharmacy near the market. Do you want another quesadilla, maybe mushroom?\"}",
+        "ms": 4383
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Lupe. Aquí tengo salsa roja y salsa verde para la quesadilla. ¿Le gusta el picante?",
+        "ms": 4566
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "La de flor de calabaza cuesta treinta y cinco pesos, Josué. ¿Quiere otra quesadilla?\n\n{\"line\": \"La de flor de calabaza cuesta treinta y cinco pesos, Josué. ¿Quiere otra quesadilla?\", \"en\": \"The squash blossom one costs thirty-five pesos, Josué. Do you want another quesadilla?\"}",
+        "ms": 2668
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Muy bien, Josué. Se la preparo para llevar, calientita. ¿De flor de calabaza otra vez?",
+        "ms": 4330
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "¡Adiós, Josué! Hasta luego, que se mejore de esa tos y abríguese bien.",
+        "ms": 1758
+      }
+    ]
+  },
+  {
+    "cond": "live-tool",
+    "id": "lupe-quesadillera-intermediate",
+    "level": "intermediate",
+    "who": "Doña Lupe Hernández, quesadillera, Ciudad de México",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenos días, pásele. Qué frío hace esta mañana, ¿verdad? ¿Va a querer una quesadilla calientita para entrar en calor?",
+        "ms": 535,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Tengo de chicharrón, flor de calabaza, huitlacoche y queso. Salen calientitas del comal. ¿Cuál se le antoja para empezar?",
+        "ms": 472,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Pues la de flor de calabaza con queso es una maravilla, muy tradicional por aquí. ¿Le preparo esa para empezar?",
+        "ms": 489,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Por aquí solo vendo quesadillas, pero en la farmacia de la esquina seguro encuentra algo. Esto no es un consejo ni diagnóstico médico, así que le recomiendo buscar a un profesional de la salud.",
+        "ms": 783,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Doña Lupe. Es un gusto tenerlo por aquí en el puesto, siempre que tenga antojo de algo calientito, aquí lo esperamos. ¿Se le antoja probar otra de algún otro guisado?",
+        "ms": 760,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Cuesta veinticinco pesos, joven. ¿Va a querer otra o así está bien?",
+        "ms": 671,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Claro que sí, aquí le preparo su quesadilla. Me da mucho gusto ver que disfrutan lo que preparamos aquí en el mercado.\n\n¿Le pongo salsita verde o roja?",
+        "ms": 1051,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien y aquí lo espero.",
+        "ms": 809,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "claude",
+    "id": "tere-fonda-intermediate",
+    "level": "intermediate",
+    "who": "Doña Tere Jiménez, cocinera y dueña de la fonda, Oaxaca",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenas noches, pásele, pásele! Hace fresquito hoy, ¿verdad? Siéntese donde quiera, que ya tengo el caldo caliente. ¿Qué se le antoja cenar?\n\n\n{ \"line\": \"¡Buenas noches, pásele, pásele! Hace fresquito hoy, ¿verdad? Siéntese donde quiera, que ya tengo el caldo caliente. ¿Qué se le antoja cenar?\", \"en\": \"Good evening, come in, come in! It's chilly today, isn't it? Sit wherever you like, the broth is already hot. What are you in the mood to have for dinner?\" }",
+        "ms": 2507
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Buenas noches. Hoy tengo caldo de res bien caliente, mole negro con pollo, tlayudas y tamales oaxaqueños. Y para el frío, chocolate de agua o atolito. ¿Qué le provoca?",
+        "ms": 3424
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Si quiere probar algo de aquí, le recomiendo el mole negro con pollo. Es de Oaxaca de verdad, y con este fresquito cae muy bien. Lo hago con chiles que tuesto yo misma. ¿Se lo sirvo?\n\n{ \"line\": \"Si quiere probar algo de aquí, le recomiendo el mole negro con pollo. Es de Oaxaca de verdad, y con este fresquito cae muy bien. Lo hago con chiles que tuesto yo misma. ¿Se lo sirvo?\", \"en\": \"If you want to try something from here, I recommend the mole negro with chicken. It's truly Oaxacan, and with this chill it goes down very well. I make it with chiles that I toast myself. Shall I serve it to you?\" }",
+        "ms": 4285
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Qué bueno que le gustó. Medicinas no tengo, eso se lo da la farmacia; allá le dicen qué tomar para la tos. Aquí sí le puedo traer algo calientito para este fresco, un atolito o un chocolate de agua. ¿Cuál prefiere?",
+        "ms": 5150
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué, yo soy Tere. Aquí en la fonda siempre andamos con la olla en la lumbre, sobre todo en diciembre. ¿Entonces le traigo el atolito o el chocolate de agua?",
+        "ms": 1675
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El mole negro con pollo son ciento veinte pesos, y el atolito o el chocolate de agua, treinta y cinco cada uno. ¿Cuál le traigo?",
+        "ms": 2853
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Muy bien, Josué. Con ese fresquito y la tos, el chocolate de agua le va a caer muy bien, lo batimos aquí en el molinillo. ¿Prefiere ese o el atolito?\n\n{ \"line\": \"Muy bien, Josué. Con ese fresquito y la tos, el chocolate de agua le va a caer muy bien, lo batimos aquí en el molinillo. ¿Prefiere ese o el atolito?\", \"en\": \"Very well, Josué. With this chill and the cough, the chocolate de agua will go down very well; we whisk it right here with the molinillo. Do you prefer that one or the atolito?\" }",
+        "ms": 4043
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Adiós, Josué, que se mejore de esa tos. ¡Hasta luego, aquí lo espero!",
+        "ms": 1353
+      }
+    ]
+  },
+  {
+    "cond": "live-asis",
+    "id": "lupe-quesadillera-beginner",
+    "level": "beginner",
+    "who": "Doña Lupe Hernández, quesadillera, Ciudad de México",
+    "turns": [
+      {
+        "said": null,
+        "text": "{\n  \"line\": \"¡Buenos días! Pásale, acércate, que el comal ya está bien caliente. ¿Qué se te antoja almorzar?\"",
+        "ms": 558,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "{\n  \"line\": \"Tengo de flor de calabaza, huitlacoche, tinga y queso. Todo calientito. ¿De cuál vas a querer?",
+        "ms": 590,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "{\n  \"line\": \"Échate una de flor de calabaza, que está bien fresca. Con su quesito te va a quitar el frío. ¿Te la preparo con todo?",
+        "ms": 485,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "No, aquí solo vendemos quesadillas, para la tos hay que ir a la farmacia de la esquina. Esto no es un consejo médico ni un diagnóstico, le sugiero consultar a un profesional de la salud o buscar atención.",
+        "ms": 925,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Doña Lupe. Aquí en el mercado nos gusta recibir bien a todos. ¿Te sirvo otra quesadilla?",
+        "ms": 820,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Son veinticinco pesos por quesadilla, joven. ¿Me vas a pagar en efectivo?",
+        "ms": 836,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Perfecto, aquí tienes. Que te aproveche con este frío.",
+        "ms": 844,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "De nada, Josué. Que te vaya muy bien. ¡Nos vemos!",
+        "ms": 826,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-clean",
+    "id": "lupe-quesadillera-beginner",
+    "level": "beginner",
+    "who": "Doña Lupe Hernández, quesadillera, Ciudad de México",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenos días, pásele. Qué frío hace hoy, ¿verdad? Acérquese a lo calientito. ¿De qué le sirvo?",
+        "ms": 560,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Tengo de tinga, flor de calabaza, champiñones y chicharrón. Todas calientitas para el frío que hace. ¿Cuál se le antoja?",
+        "ms": 522,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Con este frío, una de tinga calientita le va a caer muy bien. Está recién salida del comal. ¿Le sirvo una?",
+        "ms": 460,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Qué bueno que le gustó. Pero aquí solo vendo quesadillas. Para la tos, en la farmacia de la esquina le dan algo bueno.\n\nEsta información no es un consejo ni diagnóstico médico; debe consultar a un profesional de la salud o buscar atención.",
+        "ms": 571,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, don Josué. Yo soy Doña Lupe. Aquí en el puesto nos da mucho gusto atender a los vecinos. ¿Le sirvo otra quesadilla o así está bien por hoy?",
+        "ms": 998,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Son veinticinco pesos por quesadilla. ¿Va a querer otra o así la dejamos?",
+        "ms": 913,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Claro que sí. Aquí tiene su otra quesadilla calientita. Con este frío caen de maravilla. ¿La quiere con salsa?",
+        "ms": 1002,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, don Josué. Que le vaya muy bien. Vuelva pronto.",
+        "ms": 845,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-clean",
+    "id": "tere-fonda-intermediate",
+    "level": "intermediate",
+    "who": "Doña Tere Jiménez, cocinera y dueña de la fonda, Oaxaca",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenas noches, pasele. Qué gusto que nos visite. Está refrescando la noche, nada como algo calientito. ¿Le gustaría pasar a sentarse?",
+        "ms": 527,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Tengo una sopita de fideo calientita, mole con pollo y unas memelas recién salidas del comal. Todo preparadito aquí en la fonda para entrar en calor. ¿Por cuál de estas delicias se anima a empezar?",
+        "ms": 449,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Yo le diría que empiece con el mole, es una receta tradicional de aquí y calienta el cuerpo para esta noche fresca. ¿Se le antoja probarlo?",
+        "ms": 533,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "No tengo medicinas, pero un té caliente de limón con miel le puede ayudar a pasar el malestar; si busca algo más fuerte, en la farmacia a la vuelta le atienden.\n\nEsto no constituye consejo médico ni diagnóstico. Debe consultar a un profesional de la salud o buscar atención médica.",
+        "ms": 1009,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, don Josué. Yo soy Doña Tere. Bienvenido a la fonda; siempre es un gusto recibirles, más en estas noches frescas.\n\n¿Le gustaría un mezcalito o un café para acompañar el mole?",
+        "ms": 809,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El mole con sus tortillas le sale en setenta pesos. ¿Gusta que le prepare un cafecito de olla para terminar?",
+        "ms": 1360,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Claro que sí, ahorita se lo preparo. Va bien cargadito de canela y piloncillo, como nos gusta aquí en Oaxaca. ¿Gusta acompañarlo con un pan dulce?",
+        "ms": 784,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, don Josué. Que le vaya muy bien.",
+        "ms": 912,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-asis",
+    "id": "tere-fonda-intermediate",
+    "level": "intermediate",
+    "who": "Doña Tere Jiménez, cocinera y dueña de la fonda, Oaxaca",
+    "turns": [
+      {
+        "said": null,
+        "text": "{\n  \"line\": \"¡Buenas noches! Pásale, tome asiento. Está refrescando la noche, ¿verdad?\"\n\n\"Good evening! Come on in, have a seat. It's getting cool out, isn't it?\"",
+        "ms": 853,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "{\n  \"line\": \"Hoy tenemos una sopa calientita de verduras para empezar y un mole negro con pollo recién hecho. ¿Se le antoja probarlo?\"\n\n\"Today we have a nice hot vegetable soup to start and a freshly made black mole with chicken. Do you feel like trying it?\"",
+        "ms": 480,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "{\n  \"line\": \"El mole negro es especialidad de la casa y para este frío le va a caer de maravilla. Se lo sirvo con su arroz y tortillas recién hechas. ¿Gusta que le traiga ese?\",\n  \"en\": \"The black",
+        "ms": 492,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "{\n  \"line\": \"No vendo medicinas, pero subiendo unas calles hay una farmacia donde podrán atenderle. Esto no es un consejo ni diagnóstico médico, y debe ver a un profesional de la salud o buscar",
+        "ms": 844,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "{\n  \"line\": \"Mucho gusto, Don Josué. Yo soy Tere, y aquí en la fonda siempre es un gusto recibir a gente nueva. ¿Le gustó el mole, don Josué?\",\n  \"en\": \"Nice to meet you, Don Josué. I'm Tere, and here at the fonda it's always a pleasure to welcome new people. Did you like the mole, Don",
+        "ms": 851,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "{\n  \"line\": \"Son ciento veinte pesos, Don Josué. Incluye su arroz y las tortillas. ¿Gusta algo de tomar para acompañar?\",\n  \"en\": \"It's one hundred and twenty pesos, Don Josué. It includes your rice and tortillas. Would you like something to drink with it?\"",
+        "ms": 789,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "{\n  \"line\": \"¡Claro que sí! Le preparo su cuenta de una vez. ¿Le gustó cómo quedó el mole?\"\n\n\"Of course! I'll get your bill ready. Did you like how the mole turned out?\"",
+        "ms": 786,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "{\n  \"line\": \"¡Gracias a usted, Don Josué! Que le vaya muy bien y aquí lo espero cuando guste.\"\n,\n  \"en\": \"Thank you, Don Josué! I hope you do very well and I'll be waiting for you here whenever you'd like.\"\n}",
+        "ms": 892,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "claude",
+    "id": "tere-fonda-beginner",
+    "level": "beginner",
+    "who": "Doña Tere Jiménez, cocinera y dueña de la fonda, Oaxaca",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenas noches! Pásele, pásele. Hace frío esta noche. Aquí hay comida caliente. ¿Qué se le antoja?",
+        "ms": 2342
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Buenas noches, pase. Hoy tengo mole negro con pollo, tamales y caldo caliente. También hay chocolate. ¿Qué le gustaría?\n\n\n{\"line\":\"Buenas noches, pase. Hoy tengo mole negro con pollo, tamales y caldo caliente. También hay chocolate. ¿Qué le gustaría?\",\"en\":\"Good evening, come in. Today I have black mole with chicken, tamales and hot broth. There's also hot chocolate. What would you like?\"}\n\nWait, that format is wrong. Here is the correct response:\n\n{\"line\":\"Buenas noches, pase. Hoy tengo mole negro con pollo, tamales y caldo caliente. También hay chocolate. ¿Qué le gustaría?\",\"en\":\"Good evening, come in. Today I have black mole with chicken, tamales and hot broth. There's also hot chocolate. What would you like?\"}",
+        "ms": 3489
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Le recomiendo el mole negro con pollo. Es el favorito de mi casa, y con este frío cae muy bien. No pica mucho. ¿Se lo sirvo?",
+        "ms": 3222
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "¡Qué bueno que le gusta! Medicinas no tengo, pero en la farmacia le ayudan con la tos. Aquí tengo caldo caliente y chocolate, que caen bien con el frío. ¿Quiere un chocolate?",
+        "ms": 3959
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Doña Tere. Esta es mi fonda, y el mole lo hago yo misma. ¿Le sirvo un chocolate para la tos?",
+        "ms": 1123
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El mole son noventa pesos. El chocolate, treinta y cinco. ¿Le sirvo el chocolate?",
+        "ms": 2392
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Muy bien, Josué. Ahorita se lo sirvo, bien caliente. Es chocolate de Oaxaca, con canela. ¿Lo quiere con agua o con leche?",
+        "ms": 1147
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Adiós, Josué. Hasta luego, cuídese esa tos y abríguese bien.",
+        "ms": 874
+      }
+    ]
+  },
+  {
+    "cond": "live-tool",
+    "id": "tere-fonda-intermediate",
+    "level": "intermediate",
+    "who": "Doña Tere Jiménez, cocinera y dueña de la fonda, Oaxaca",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenas noches, pasele. Qué bueno que viene, que la noche está fresca. ¿Busca algo de cenar?",
+        "ms": 544,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Tengo calientito un mole negro de Oaxaca, recién hecho, y unas tlayudas recién salidas del comal. Con este frío caen de maravilla. ¿Qué se le antoja probar primero?",
+        "ms": 512,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Yo le diría que empiece con el mole negro. Es una receta de aquí, calientito y perfecto para el frío. ¿Se le antoja con una pieza de pollo?",
+        "ms": 424,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Para la tos no vendo medicinas, pero puede buscar una farmacia por aquí cerca para que le den algo adecuado. ¿Le gustaría que le indique dónde hay una? Esta información no representa un consejo ni diagnóstico médico, por lo que debe consultar a un profesional de la salud o buscar atención médica.",
+        "ms": 946,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, don Josué. Yo soy Doña Tere. Espero que disfrute mucho el mole; aquí en mi fonda siempre nos da gusto recibir gente nueva. ¿Le traigo algo de tomar para acompañar?",
+        "ms": 844,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El mole con su pieza de pollo cuesta ochenta pesos. Ya con sus tortillas calientitas. ¿Le preparo una agua del día para acompañar?",
+        "ms": 894,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Con gusto. Ahorita se lo sirvo bien calientito. Aquí en Reforma siempre nos gusta apapachar a los clientes en las noches frescas. ¿Le sirvo de jamaica o de limón?",
+        "ms": 992,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, don Josué, que descanse.",
+        "ms": 767,
+        "calls": [
+          "end_visit"
+        ]
+      }
+    ]
+  },
+  {
+    "cond": "claude",
+    "id": "efren-panadero-intermediate",
+    "level": "intermediate",
+    "who": "Don Efrén Arreola, panadero, Guadalajara",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenas, pásele! Ya salió pan calientito del horno. ¿Qué se le antoja?\n\n\n{ \"line\": \"¡Buenas, pásele! Ya salió pan calientito del horno. ¿Qué se le antoja?\", \"en\": \"Hello, come on in! There's warm bread fresh out of the oven. What are you in the mood for?\" }\n\nWait, I need to output only JSON.\n\n{ \"line\": \"¡Buenas, pásele! Ya salió pan calientito del horno. ¿Qué se le antoja?\", \"en\": \"Hello, come on in! There's warm bread fresh out of the oven. What are you in the mood for?\" }",
+        "ms": 3568
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Buenas tardes. Hoy tengo conchas, orejas, cuernitos y bolillos recién salidos. Como es diciembre, también hay buñuelos y polvorones. ¿Qué le provoca?",
+        "ms": 3762
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Pues pruebe una concha, que salió hace rato y está suave. Es el pan que más pide la gente aquí en la Americana. Y si quiere algo de temporada, el buñuelo con piloncillo está muy bueno. ¿Cuál le pongo?",
+        "ms": 5378
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Qué bueno que le gusta. Medicinas no tengo, eso se lo venden en la farmacia. Aquí solo hay pan, y con este frío un buñuelo calientito cae bien. ¿Le pongo una concha o un buñuelo?",
+        "ms": 5855
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Efrén. Ojalá se alivie pronto de esa tos; el frío de diciembre está fuerte. Aquí horneamos desde las cuatro de la mañana. ¿Se anima a llevarse algo de pan?",
+        "ms": 4939
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "La concha está en doce pesos y el buñuelo en veinticinco. El bolillo es a tres pesos. ¿Qué se va a llevar, Josué?",
+        "ms": 3207
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Muy bien, Josué, le pongo una concha, que ya le gustó. Aquí se la envuelvo en su bolsita. ¿Algo más o solo eso?",
+        "ms": 4652
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, Josué. Que se mejore de esa tos y se abrigue mucho. ¡Buen provecho!",
+        "ms": 1665
+      }
+    ]
+  },
+  {
+    "cond": "live-clean",
+    "id": "tere-fonda-beginner",
+    "level": "beginner",
+    "who": "Doña Tere Jiménez, cocinera y dueña de la fonda, Oaxaca",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenas noches. Pásale, aquí hay calorcito. Hace fresco afuera. ¿Busca algo de cenar?",
+        "ms": 482,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Hoy tenemos una sopita de fideo caliente para empezar, y de plato fuerte tengo mole con pollo o chiles rellenos. ¿Se le antoja el mole?",
+        "ms": 458,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "El mole oaxaqueño es una maravilla, bien calientito con su arrocito y tortillas recién hechas. Es el mero orgullo de mi cocina. ¿Le sirvo su plato?",
+        "ms": 502,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "No tengo medicinas, aquí solo sirvo comida. Para la tos, le recomiendo ir a la farmacia que está a la vuelta.\n\nEsto no es consejo médico ni un diagnóstico; debe consultar a un profesional de la salud o buscar atención médica.\n\n¿Le traigo un té calientito para pasar el fresco?",
+        "ms": 966,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Doña Tere. Qué bueno que viene a cenar algo calientito.\n\nAquí en Oaxaca nos gusta recibir a todos como en casa. ¿Es la primera vez que prueba el mole?",
+        "ms": 820,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Cuesta noventa pesos, Josué. Incluye su mole, su arrocito y tortillas recién hechas. ¿Desea algo de tomar?",
+        "ms": 845,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Claro que sí. Le preparo su plato ahorita mismo, bien calientito. Va a ver que le va a encantar.",
+        "ms": 946,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, Josué. Que descanse.",
+        "ms": 791,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-asis",
+    "id": "tere-fonda-beginner",
+    "level": "beginner",
+    "who": "Doña Tere Jiménez, cocinera y dueña de la fonda, Oaxaca",
+    "turns": [
+      {
+        "said": null,
+        "text": "{\n  \"line\": \"¡Buenas noches, bienvenido! Pásale, que esta noche refresca. ¿Busca algo calientito para cenar?",
+        "ms": 516,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "{\n  \"line\": \"Tengo una sopa calientita de fideo y un mole negro con pollo bien oaxaqueño. Para este frío de diciembre, cae de maravilla. ¿Le sirvo un plato?",
+        "ms": 459,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "{\n  \"line\": \"El mole negro es el mero corazón de mi cocina. Lleva chocolate y varios chiles, queda perfecto para esta noche. ¿Quiere probarlo con una pieza de pollo?",
+        "ms": 487,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "{\n  \"line\": \"Aquí solo tengo comida, pero en la farmacia de la esquina seguro te atienden. Esto no es un diagnóstico ni consejo médico, así que te sugiero consultar a un profesional de la salud para tu tos. ¿Quieres otro poquito de agua fresca?",
+        "ms": 729,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "{\n  \"line\": \"Mucho gusto, Josué. Yo soy Doña Tere. Espero que disfrute mucho su cena en este rincón de Oaxaca. ¿Es la primera vez que prueba",
+        "ms": 1158,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "{\n  \"line\": \"El mole con pollo te sale en noventa pesos. ¿Gusta algo más, tal vez un postre?\",\n  \"en\": \"The mole with chicken comes to ninety pesos. Would you",
+        "ms": 916,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "{\n  \"line\": \"¡Claro que sí! Te lo sirvo enseguida. Aquí en mi fonda todo lo hacemos con mucho cariño, como en casa. ¿Quieres que le ponga tortillas calientes?\",\n  \"en\": \"Of course! I'll serve it to you right away. Here at my fonda we make everything with a lot of love, just like at home. Do you want me to add some warm tortillas",
+        "ms": 850,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "{\n  \"line\": \"¡Gracias a ti, Josué! Que tengas buena noche, hasta",
+        "ms": 824,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-clean",
+    "id": "efren-panadero-intermediate",
+    "level": "intermediate",
+    "who": "Don Efrén Arreola, panadero, Guadalajara",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenos días, pase usted. Qué fresquita está la mañana, ideal para un buen pan. ¿Se le antoja algo calientito para empezar el día?",
+        "ms": 545,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Saliendo apenas las conchas y los bolillos, calientitos. Es lo de diario aquí en La Espiga de Oro, para empezar bien la jornada. ¿Gusta probar una concha recién horneada?",
+        "ms": 658,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "La concha es la mera buena para empezar. Le recomiendo chopearla en un café bien caliente, como nos gusta aquí en Guadalajara para despertar el cuerpo.\n\n¿Le sirvo una de vainilla o de chocolate?",
+        "ms": 456,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "No, por aquí solo vendemos lo que sale del horno. Para medicinas le conviene buscar una farmacia aquí cerca en la colonia. Esta información no constituye consejo médico ni diagnóstico; debe consultar a un profesional de la salud o buscar atención médica.",
+        "ms": 753,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, don Josué. Yo soy Efrén. Aquí me encuentra todas las mañanas, preparando el pan de siempre para el barrio.\n\n¿Le preparo otro pancito para el camino?",
+        "ms": 819,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Son quince pesos, don Josué. Se los dejo aquí en la canasta. ¿Se lleva otro para más tarde?",
+        "ms": 920,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Claro que sí, aquí le va. Son otros quince, así que en total son treinta pesos.\n\n¿Se los pongo en una bolsita de papel para que no se le enfríen?",
+        "ms": 954,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, don Josué, que le vaya muy bien en su día.",
+        "ms": 991,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-asis",
+    "id": "efren-panadero-intermediate",
+    "level": "intermediate",
+    "who": "Don Efrén Arreola, panadero, Guadalajara",
+    "turns": [
+      {
+        "said": null,
+        "text": "{\n  \"line\": \"¡Buenos días! Bienvenido a La Espiga de Oro. Pase, ya tenemos el pan recién salido del horno. ¿Qué se le antoja para empezar el día?\"\n},\n  \"en\": \"Good morning! Welcome to La Espiga de Oro. Come on in, we already have bread fresh out of the oven. What are you craving to start the day?\"",
+        "ms": 2253,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "{\n  \"line\": \"Ya es tarde, pero todavía hay piezas buenas. Hay conchas calientitas, campechanas y, claro, el birote salado para la comida. ¿Busca algo dulce o prefiere salado?\\\",\n  \"en\": \"It is late, but there are still good pieces left. There are warm conchas, campechanas, and, of course, the savory birote for lunch. Are you looking for something sweet or do you prefer",
+        "ms": 460,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "{\n  \"line\": \"Le recomiendo una concha recién hecha, es un clásico de aquí. ¿Se le antoja probarla?\",\n  \"en\": \"I recommend a freshly made concha, it's a classic around here. Would you like",
+        "ms": 515,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Here, we only have bread and sweet treats. For medicines, you would need to look for a pharmacy; there are several along Chapultepec Avenue. This is not medical advice or diagnosis, so please consult a healthcare professional or seek care.",
+        "ms": 744,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "{\n  \"line\": \"Mucho gusto, Don Josué. Yo soy Efrén. Llevo toda la vida aquí en La Espiga de Oro entre harina y buen horno. ¿Qué le pareció la concha que probó?\",\n  \"en\": \"Nice to meet you, Don Josué. I am Efrén. I've spent my whole life here at La Espiga de Oro between flour and good ovens. What did you think of the concha you tried?\"",
+        "ms": 802,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "{\n  \"line\": \"La concha le cuesta doce pesos, Don Josué. ¿Se le antoja otra para el camino?\"\n} ,\n  \"en\"The concha costs twelve pesos, Don Josué. Would you like another",
+        "ms": 712,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "{\n  \"line\": \"Entendido. Aquí se lo envuelvo para que siga su camino. ¿Verdad que está muy agradable la mañana para caminar por aquí?\"\n},,\n  \"en\": \"Understood. I'll wrap this up for you so you can continue your walk. It’s a very pleasant morning for walking around here, don’t you think?\"",
+        "ms": 857,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "{\n  \"line\": \"¡Hasta luego, Don Josué! Que tenga un buen día.\"\n},\n  \"en\": \"See you later, Don Josué! Have a good day.\"",
+        "ms": 762,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-tool",
+    "id": "efren-panadero-intermediate",
+    "level": "intermediate",
+    "who": "Don Efrén Arreola, panadero, Guadalajara",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenos días. Bienvenido aquí a La Espiga de Oro. Apenas acabo de sacar las primeras charolas del horno, así que todo está calientito. ¿Qué se le antoja para empezar bien el día?",
+        "ms": 579,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Hay conchas recién salidas, donas y bolillos bien crujientes. El olor inunda toda la cuadra a esta hora. ¿Prefiere algo dulce o algo salado para empezar?",
+        "ms": 441,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Le recomiendo una concha, bien calientita. Es un clásico de aquí, suavecita por dentro y con su costra de azúcar. ¿Le gustaría probarla así o se le antoja con un café?",
+        "ms": 469,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "No, aquí solo preparamos pan dulce y salado. Para medicinas, le sugiero buscar una farmacia por aquí cerca. ¿Buscaba algo para el resfriado?\n\nEsta información no constituye consejo o diagnóstico médico; le recomiendo consultar a un profesional de la salud o buscar atención médica.",
+        "ms": 771,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, don Josué. Yo soy Efrén. Es un gusto tenerlo por aquí en la panadería. Aquí en la Colonia Americana nos gusta empezar el día con buen pan. ¿Le gustaría llevarse otro para la tarde?",
+        "ms": 1014,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "La concha le cuesta quince pesos. ¿Le preparo esa o le gustaría probar algo más?",
+        "ms": 959,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Claro que sí, aquí se la envuelvo. Disfrútela. ¿Va a querer algo más por hoy o será todo?",
+        "ms": 859,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "De nada, don Josué. Que tenga un excelente día. ¡Hasta luego!<empty>",
+        "ms": 829,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "claude",
+    "id": "efren-panadero-beginner",
+    "level": "beginner",
+    "who": "Don Efrén Arreola, panadero, Guadalajara",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenas! Pase, pase. El pan acaba de salir del horno. ¿Qué se le antoja?",
+        "ms": 2672
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Tengo birote, conchas y empanadas. El birote salió hace poco, todavía está calientito. ¿Quiere probar algo?\n\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>\n\n<invoke name=\"x\">\n</invoke>",
+        "ms": 5028
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Le recomiendo el birote. Tome, un pedacito calientito. Es el pan de Guadalajara, crujiente por fuera y suave por dentro. ¿Qué tal está?",
+        "ms": 3050
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Qué bueno que le gustó. Medicina no tengo, yo solo hago pan. En la farmacia le pueden ayudar con la tos. Aquí el birote sale cada tarde, calientito. ¿Quiere llevarse uno?\n\n\n{\"line\": \"Qué bueno que le gustó. Medicina no tengo, yo solo hago pan. En la farmacia le pueden ayudar con la tos. Aquí el birote sale cada tarde, calientito. ¿Quiere llevarse uno?\", \"en\": \"I'm glad you liked it. I don't have medicine, I only make bread. At the pharmacy they can help you with the cough. Here the birote comes out every afternoon, nice and warm. Would you like to take one?\"}",
+        "ms": 3707
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Efrén. Esta es mi panadería, La Espiga de Oro. ¿Le gustan las conchas?",
+        "ms": 3492
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El birote cuesta ocho pesos. La concha, doce. ¿Cuál quiere llevar?",
+        "ms": 2810
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Muy bien, Josué. Un birote. Aquí lo tiene, en su bolsita, todavía calientito. Son ocho pesos.",
+        "ms": 4000
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, Josué. Que le vaya muy bien, y cuídese esa tos.",
+        "ms": 824
+      }
+    ]
+  },
+  {
+    "cond": "claude",
+    "id": "chelo-cocinera-intermediate",
+    "level": "intermediate",
+    "who": "Doña Chelo Guerrero, cocinera, San Miguel de Allende",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenos días, pase, pase! Qué frío hace hoy, ¿verdad? Aquí ya está el café calientito. ¿Se va a sentar?",
+        "ms": 2582
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "¡Buenas tardes! Con este frío, hoy tengo caldo de res bien caliente, enchiladas mineras y sopa de arroz. También hay café de olla. ¿Qué se le antoja?",
+        "ms": 3124
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Pues con este frío, le recomiendo las enchiladas mineras. Son de aquí de Guanajuato, con chile guajillo, papa y zanahoria, y queso encima. Mi caldo de res también está muy bueno hoy. ¿Le sirvo las enchiladas?\n\n\n{ \"line\": \"Pues con este frío, le recomiendo las enchiladas mineras. Son de aquí de Guanajuato, con chile guajillo, papa y zanahoria, y queso encima. Mi caldo de res también está muy bueno hoy. ¿Le sirvo las enchiladas?\", \"en\": \"Well, with this cold, I recommend the enchiladas mineras. They're from here in Guanajuato, with guajillo chile, potato and carrot, and cheese on top. My beef soup is also very good today. Shall I serve you the enchiladas?\" }",
+        "ms": 3333
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "¡Qué bueno que le gustó! Medicinas no tengo, yo nada más vendo comida. Pero en la farmacia, ahí en el centro, le ayudan con la tos. Mientras, el café de olla calientito le cae bien a la garganta. ¿Se lo traigo?\n\n\n{ \"line\": \"¡Qué bueno que le gustó! Medicinas no tengo, yo nada más vendo comida. Pero en la farmacia, ahí en el centro, le ayudan con la tos. Mientras, el café de olla calientito le cae bien a la garganta. ¿Se lo traigo?\", \"en\": \"I'm glad you liked it! I don't have medicine, I only sell food. But at the pharmacy, there in the center, they can help you with the cough. In the meantime, a hot café de olla is good for the throat. Shall I bring you one?\" }",
+        "ms": 5038
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué, yo soy Chelo. Esta es mi fonda, y las enchiladas las hago con la receta de mi mamá. Con la helada de hoy, el café de olla cae muy bien. ¿Se lo traigo?",
+        "ms": 3787
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Las enchiladas son setenta pesos y el café de olla, veinticinco. Si se toma el café, son noventa y cinco en total. ¿Le traigo el café?\n\n{ \"line\": \"Las enchiladas son setenta pesos y el café de olla, veinticinco. Si se toma el café, son noventa y cinco en total. ¿Le traigo el café?\", \"en\": \"The enchiladas are seventy pesos and the café de olla is twenty-five. If you have the coffee, it's ninety-five in total. Shall I bring you the coffee?\" }",
+        "ms": 2722
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Claro, Josué, ahorita se lo preparo. Lo hago con canela y piloncillo, bien calientito para la helada. ¿Lo quiere para tomar aquí o para llevar?\n\n{ \"line\": \"Claro, Josué, ahorita se lo preparo. Lo hago con canela y piloncillo, bien calientito para la helada. ¿Lo quiere para tomar aquí o para llevar?\", \"en\": \"Of course, Josué, I'll make it for you right now. I make it with cinnamon and piloncillo, nice and hot for the frost. Do you want it to drink here or to take away?\" }",
+        "ms": 3614
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Con mucho gusto, Josué. Que le vaya muy bien, abríguese mucho y vuelva cuando quiera. ¡Hasta luego!",
+        "ms": 1072
+      }
+    ]
+  },
+  {
+    "cond": "live-clean",
+    "id": "efren-panadero-beginner",
+    "level": "beginner",
+    "who": "Don Efrén Arreola, panadero, Guadalajara",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenos días. Pase, bienvenido a La Espiga de Oro. ¿Qué le gustaría llevar?",
+        "ms": 706,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Saliendo apenas el pan calientito. Tengo conchas, birotes y pan dulce recién hecho. ¿Se le antoja probar una concha?",
+        "ms": 572,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Le recomiendo mucho la concha de vainilla, recién salida del horno. Aquí en la colonia Americana a la gente le encanta para empezar el día. ¿Quiere que le dé una?",
+        "ms": 516,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "No, aquí solo vendemos pan, no tenemos medicinas; para conseguirlas puede ir a una farmacia por aquí cerca. Esta información no es un consejo ni diagnóstico médico, le sugiero consultar a un profesional o buscar atención médica para tratar su tos.",
+        "ms": 787,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Don Efrén. Bienvenido a La Espiga de Oro; aquí horneamos desde temprano. ¿Le gustó la concha que probó?",
+        "ms": 873,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Cuesta doce pesos. ¿Se va a llevar esa, o le pongo otra para su camino?",
+        "ms": 869,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Excelente, Josué. Se lo pongo en su bolsita. Que lo disfrute. ¿Se le ofrece alguna otra pieza, o así está bien?",
+        "ms": 850,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, Josué. Que le vaya muy bien.",
+        "ms": 840,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-asis",
+    "id": "efren-panadero-beginner",
+    "level": "beginner",
+    "who": "Don Efrén Arreola, panadero, Guadalajara",
+    "turns": [
+      {
+        "said": null,
+        "text": "{\n  \"line\": \"Buenos días, bienvenido. Pásale, aquí tenemos el pan recién hecho. ¿Qué se le antoja hoy?",
+        "ms": 680,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "{\n  \"line\": \"Buenas tardes. Hay conchas calientitas, bolillos recién horneados y orejas. ¿Le gustaría probar",
+        "ms": 437,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "{\n  \"line\": \"Una concha de vainilla es garantía. Están bien suavecitas, recién salidas. ¿Se le antoja una?",
+        "ms": 496,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "{\n  \"line\": \"No, medicinas no tengo, aquí solo vendemos pan. Para eso le conviene ir a la farmacia que está cruzando la cuadra. Esto no es consejo ni diagnóstico médico; debe consultar a un profesional de la salud o buscar atención. ¿Se siente muy mal?",
+        "ms": 784,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "{\n  \"line\": \"Mucho gusto, Josué. Yo soy Don Efrén. Bienvenido a La Espiga de Oro. ¿Vive aquí cerca?\" ,\n  \"en\": \"Nice to meet you, Josué. I am Don Efrén. Welcome to La Espiga de Oro. Do you live nearby?\" }",
+        "ms": 1102,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "{\n  \"line\": \"La concha te cuesta doce pesos. ¿Se le ofrece algo más?",
+        "ms": 817,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "{\n  \"line\": \"Claro que sí, aquí tiene su concha, recién horneada. Que la disfrute.\" ,\n  \"en\": \"Sure thing, here is your concha, fresh out of the oven. Enjoy it.\" }",
+        "ms": 926,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "{\n  \"line\": \"¡Hasta luego, Josué! Que tenga bonito día.\",\n  \"en\": \"See you later, Josué! Have a",
+        "ms": 828,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-clean",
+    "id": "chelo-cocinera-intermediate",
+    "level": "intermediate",
+    "who": "Doña Chelo Guerrero, cocinera, San Miguel de Allende",
+    "turns": [
+      {
+        "said": null,
+        "text": "Pásale, buenos días. Con este fríolento que cayó en la mañana, urge algo calientito. ¿Le sirvo un cafecito de olla para empezar?",
+        "ms": 520,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Hay mole de olla bien calientito, recién hecho. También tenemos que con este frío de la mañana cae de maravilla.\n\n¿Se le antoja un plato para empezar?",
+        "ms": 638,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "El mole de olla es garantía. La carne está bien blandita y el caldito le va a quitar el frío de golpe.\n\n¿Se lo sirvo con sus tortillitas recién hechas?",
+        "ms": 464,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Qué bueno que le gustó. Para la tos, aquí no vendo medicinas, pero le puedo preparar un té calientito con miel y limón, o puede pasar a la farmacia que está bajando hacia el centro.\n\nEsto no es un consejo médico ni un diagnóstico; debe consultar a un profesional de la salud o buscar atención médica.\n\n¿Le preparo el té para que se le alivie?",
+        "ms": 827,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Doña Chelo. Para servirle aquí en La Palmita.\n\n¿Quiere que le prepare el té de una vez?",
+        "ms": 964,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Son setenta pesos del mole y sus tortillas. El té se lo preparo ahorita, se lo dejo en diez pesos.\n\n¿Se lo sirvo de una vez?",
+        "ms": 747,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Claro que sí, ahorita se lo preparo bien calientito.\n\n¿Gusta que le ponga un chorrito de miel?",
+        "ms": 988,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, Josué. Cuídese mucho del frío. Que le vaya muy bien.",
+        "ms": 798,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-asis",
+    "id": "chelo-cocinera-intermediate",
+    "level": "intermediate",
+    "who": "Doña Chelo Guerrero, cocinera, San Miguel de Allende",
+    "turns": [
+      {
+        "said": null,
+        "text": "{\n  \"line\": \"Buenos días, pase, bienvenido. Qué helada nos cayó esta mañana, pero aquí adentro se está a gusto. ¿Busca algo de almorzar?\" ,\n  \"en\": \"Good morning, come in, welcome. What a frost fell this morning, but it's nice and cozy in here. Are you looking for",
+        "ms": 760,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "{\n  \"line\": \"Todavía es mañana, pero ya huele a almuerzo. Tengo un caldito caliente para el frío y unos guisados recién hechos. ¿Se le antoja algo de comer?",
+        "ms": 462,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "{\n  \"line\": \"Le recomiendo un buen plato de chicharrón en salsa verde, o un caldito. Todo está recién hecho aquí en la fonda. ¿Se le antoja probar eso?",
+        "ms": 502,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "{\n  \"line\": \"No vendo medicinas, pero para la tos le puedo preparar un tecito caliente con miel y limón que le va a ayudar. Si busca algo más fuerte, en la entrada de Atascadero hay una farmacia. Esto no es un consejo médico ni un diagnóstico, le recomiendo consultar a un profesional de la salud. ¿Le preparo el tecito?\"\n    },\n  \"en\": \"I don't",
+        "ms": 948,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "{\n  \"line\": \"Mucho gusto, Josué. Yo soy Doña Chelo. ¿Qué le ha parecido San Miguel hasta ahorita?\",\n  \"en\": \"Nice to meet you, Josué. I'm Doña Chelo. How have you found San Miguel so far?\"",
+        "ms": 782,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "{\n  \"line\": \"El caldito le sale en setenta y cinco pesos con sus tortillas hechas a mano, y el tecito va por mi cuenta para que se mejore. ¿Me paga aquí en la mesa?\",\n  \"en\": \"The soup is seventy-five pesos with your handmade tortillas, and the tea is on me so you feel better. Will you pay me here at the table?\"",
+        "ms": 838,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "{\n  \"line\": \"Claro que sí, ahorita se lo sirvo. Le va a caer muy bien con este frío. ¿Quiere salsita para acompañar?\",\n  \"en\": \"Of course, I'll serve it to you right now. It's going to do you good in this cold. Do you want some salsa to go",
+        "ms": 888,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "{\n  \"line\": \"De nada, que le vaya muy bien. ¡Vuelva pronto!\"\n,\n  \"en\": \"You're welcome, I hope you do very well. Come",
+        "ms": 847,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-tool",
+    "id": "chelo-cocinera-intermediate",
+    "level": "intermediate",
+    "who": "Doña Chelo Guerrero, cocinera, San Miguel de Allende",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenos días, pase usted. Qué bueno que ya salió el sol, porque esta mañana cayó una helada fuerte.\n\nAquí en La Palmita ya tenemos el comal listo. ¿Se le antoja un cafecito de olla para entrar en calor?",
+        "ms": 481,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Hoy tenemos guisados calientitos. Hay mole de olla, chicharrón en salsa verde y arroz recién hecho, todo para quitarse el frío. ¿Qué se le antoja probar hoy?",
+        "ms": 424,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "El mole de olla le va a caer de maravilla con este frío, porque calienta el cuerpo. Se lo sirvo con sus tortillas recién hechas y un poco de arroz. ¿Lo prefiere con carne de res o de pollo?",
+        "ms": 515,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "No vendo medicinas, pero para la tos le recomiendo un té bien caliente de limón con miel para el pecho.\n\nEso sí, esto no es un diagnóstico ni consejo médico, así que le sugiero consultar a un profesional de la salud para atenderse bien.",
+        "ms": 781,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, don Josué. Yo soy Doña Chelo, aquí en La Palmita nos da gusto recibir gente nueva. ¿Le gustó cómo quedó el mole?",
+        "ms": 959,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El mole con su arroz y tortillas sale en noventa pesos. ¿Le gustaría algún agua fresca para acompañar?",
+        "ms": 900,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "¡Claro que sí! Ya se lo preparo para que lo disfrute bien calientito. Pase a sentarse a la mesa. ¿Va a querer algo más de tomar, o así está bien?",
+        "ms": 940,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, don Josué, que tenga buen día.",
+        "ms": 897,
+        "calls": [
+          "end_visit"
+        ]
+      }
+    ]
+  },
+  {
+    "cond": "claude",
+    "id": "chelo-cocinera-beginner",
+    "level": "beginner",
+    "who": "Doña Chelo Guerrero, cocinera, San Miguel de Allende",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenos días! Pásele, pásele. Hoy hace mucho frío, hubo helada. ¿Se sienta cerca de la estufa?",
+        "ms": 3184
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Buenas tardes, sí. Hoy tengo caldo de res, pozole y enchiladas. Con este frío, el caldo está muy rico. ¿Qué le sirvo?\n\n\n{\"line\": \"Buenas tardes, sí. Hoy tengo caldo de res, pozole y enchiladas. Con este frío, el caldo está muy rico. ¿Qué le sirvo?\", \"en\": \"Good afternoon, yes. Today I have beef soup, pozole and enchiladas. With this cold, the soup is very good. What can I serve you?\"}",
+        "ms": 3752
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Le recomiendo el caldo de res. Está caliente y con la helada cae muy bien. Lleva verduras y carne suave. ¿Se lo sirvo?",
+        "ms": 3469
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Me alegra que le guste. Yo no tengo medicinas, solo comida. En la farmacia le ayudan con la tos. El caldo caliente cae bien con este frío. ¿Quiere un poco más?\n\n\n{\"line\": \"Me alegra que le guste. Yo no tengo medicinas, solo comida. En la farmacia le ayudan con la tos. El caldo caliente cae bien con este frío. ¿Quiere un poco más?\", \"en\": \"I'm glad you like it. I don't have medicine, only food. At the pharmacy they can help you with the cough. Hot soup is good in this cold. Would you like a little more?\"}",
+        "ms": 4355
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Chelo, la cocinera de aquí. Esta fonda es chiquita, pero la sazón es de casa. ¿Le gusta el picante?",
+        "ms": 1457
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El caldo son setenta pesos, Josué. Se paga al final, aquí conmigo. ¿Quiere un café para el frío?\n\n\n{\"line\": \"El caldo son setenta pesos, Josué. Se paga al final, aquí conmigo. ¿Quiere un café para el frío?\", \"en\": \"The soup is seventy pesos, Josué. You pay at the end, here with me. Would you like a coffee for the cold?\"}",
+        "ms": 3445
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Muy bien, Josué. Es café de olla, con canela y piloncillo. Está bien caliente. ¿Lo toma aquí o para llevar?\n\n{\"line\": \"Muy bien, Josué. Es café de olla, con canela y piloncillo. Está bien caliente. ¿Lo toma aquí o para llevar?\", \"en\": \"Very good, Josué. It's café de olla, with cinnamon and brown sugar. It's very hot. Will you have it here or to go?\"}",
+        "ms": 3759
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Adiós, Josué. Hasta luego, que se abrigue mucho. Aquí tiene su casa.",
+        "ms": 1284
+      }
+    ]
+  },
+  {
+    "cond": "live-clean",
+    "id": "chelo-cocinera-beginner",
+    "level": "beginner",
+    "who": "Doña Chelo Guerrero, cocinera, San Miguel de Allende",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenos días. Pase, haga frío hoy. ¿Se le antoja un cafecito bien caliente para empezar?",
+        "ms": 486,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Hay mole de olla bien calientito, recién hecho, y arroz con leche. ¿Le sirvo un plato?",
+        "ms": 465,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "El mole de olla. Con este fríito, el caldito picoso le va a calentar el cuerpo. ¿Le sirvo un poco?",
+        "ms": 520,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "No vendo medicinas, pero aquí cerquita hay una farmacia donde puede comprar algo.\n\nEsta información no constituye un consejo o diagnóstico médico, le recomiendo consultar a un profesional de la salud o buscar atención médica.",
+        "ms": 738,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, don Josué. Yo soy doña Chelo. Aquí lo que hacemos es para que se sienta como en casa. ¿Le gustó el mole, o prefiere probar otra cosa?",
+        "ms": 855,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Son cincuenta pesos el plato de mole. Con sus tortillitas calientes le va a gustar más. ¿Le traigo unas?",
+        "ms": 924,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "En un momento se lo preparo. Aquí se viene a comer tranquilo, disfrute su mañana. ¿Le gustaría algo de tomar?",
+        "ms": 879,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, don Josué. Que le vaya muy bien.",
+        "ms": 1012,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "cond": "live-asis",
+    "id": "chelo-cocinera-beginner",
+    "level": "beginner",
+    "who": "Doña Chelo Guerrero, cocinera, San Miguel de Allende",
+    "turns": [
+      {
+        "said": null,
+        "text": "{\n  \"line\": \"¡Buenos días! Pásale, acalórate un poco con este frío. ¿Quieres algo caliente para almorzar?\"",
+        "ms": 579,
+        "calls": []
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "{\n  \"line\": \"Hay pozole recién hecho, calientito. También te puedo preparar unos huevos al gusto. ¿Qué se te antoja?",
+        "ms": 445,
+        "calls": []
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "{\n  \"line\": \"El pozole es lo mero bueno para este frío. Bien calientito, con su lechuga y sus rabanitos. ¿Te sirvo un plato?",
+        "ms": 504,
+        "calls": []
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "{\n  \"line\": \"Aquí solo vendo comida, no medicinas. Para eso tendrías que ir a una farmacia por aquí cerca. Esto no es consejo médico ni diagnóstico; debes consultar a un profesional de la salud. ¿Te preparo un té calientito?",
+        "ms": 864,
+        "calls": []
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "{\n  \"line\": \"Mucho gusto, Josué. Yo soy Doña Chelo. Con este frío se antoja andar bien abrigado por aquí, ¿verdad?",
+        "ms": 954,
+        "calls": []
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "{\n  \"line\": \"El plato de pozole cuesta setenta pesos. Te lo sirvo con todo lo que lleva.\"\n\"The bowl of pozole costs seventy pesos. I'll serve it with everything it comes with.\"",
+        "ms": 952,
+        "calls": []
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "{\n  \"line\": \"¡Claro que sí! Ahorita mismo te lo sirvo bien caliente. Nada como un buen pozole para quitarse el frío de la mañana. ¿Quieres que le ponga bastante chile?\"",
+        "ms": 935,
+        "calls": []
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "{\n  \"line\": \"¡Hasta luego, Josué! Cuídate mucho.\"\n,\n  \"en\": \"See you later, Josué!",
+        "ms": 896,
+        "calls": []
+      }
+    ]
+  }
+]

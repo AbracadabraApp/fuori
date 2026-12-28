@@ -1,5 +1,14 @@
 # Fuori Development Progress
 
+## 2026-12-28 (laptop): the open Beginner dialogue on Gemini Live, a branch not merged
+
+- **Josh's direction:** a Beginner on Live, in parallel to what exists, started from the production prompt with less control: the model decides, the prompt describes the situation and the learner. Level 0 teaches culture and no language by design; its spoken dialogue is mostly English. Old problems coming back are information about the prompt, to remove at the cause, not a verdict on the model.
+- **Built, on branch `live-open` (pushed, 95ed33d5 and 64ec32e2; not merged, not released):** `content/es-mx/prompts/open-0.md` (production's character.md with Tree 13 / Intermediate 13 sentences word for word, Josh's cut in the questions paragraph, a `{level}` line from `open-levels.md`, Level 0 only), the engine `x-fuori-engine: open` (`openPromptFile`, `openLevelText`, a branch in `take-turn.ts`, endings at the Beginner numbers), a changelog (`changelog/open.md`) and a `docs/prompt-trials.md` entry. No app row for it; not run end to end through the route.
+- **Live tests (gemini-live-1, text, six characters, a model as the learner):** with Intermediate 13's questions paragraph, turns ending on a question fell from 32 of 48 to 12 of 54; where-are-you-from 0 of 6 in every run; culture read as particular. The Close note gave Spanish goodbyes at an all-English level; `end_visit` ended the visit on the right turn in 4 of 6 (two looped on goodbye); generic-Mexico filler (tejocote, "Doña Rosa", café de olla) recurs without here lines. Details and counts: `docs/open-beginner-live.md`; where things stand: `docs/handoff-2026-12-28-open-beginner.md` (on the branch).
+- **Process, for the next session:** Claude wrote prompt text of its own into runs before Josh saw it, shortened source sentences, labelled a draft as production-based, and moved Live to the last step as a "clarification"; Josh corrected each. Show every prompt in full with sources before a run, keep source as source, say a plan change as a change; the test-designer review is retired (CLAUDE.md still says kept).
+- **Also committed to main today:** the earlier Live model comparison in `tests/experiments/model-compare/` (voice, accent, identity and culture tests, listening-page scripts and templates, the 2026-12-24 report) without the generated audio and the four generated listening-test pages (about 38 MB; regenerate with the make-listening-page scripts), `tests/conversations/culture-read.ts` and its two scripts, and `docs/00-tour.md`. The December 24 report labels experimental `levels.md` Beginner prompts as production's; not corrected.
+- **Open:** the reply format at Level 0, the Close note and early-goodbye gap (shared dialogue.md), making `end_visit` reliable, voices and accent switching, real beginners, an app row to play it (needs a build and Josh's yes to install), Levels 1 to 4.
+
 
 ## 2026-12-08: B83, the Learn card's fact printed twice
 

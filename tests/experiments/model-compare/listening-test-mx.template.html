@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Suena a México?</title>
+<style>
+  :root {
+    --bg: #faf6ef; --card: #ffffff; --ink: #2b2420; --muted: #6b5f55; --line: #e4dccf;
+    --accent: #b5532f; --accent-ink: #ffffff; --green: #2f6b4f; --chip: #f1eadf; --chip-on: #b5532f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1c1815; --card: #262019; --ink: #f1e9de; --muted: #b3a595; --line: #3b332a;
+      --accent: #e0825c; --accent-ink: #1c1815; --green: #7fc29f; --chip: #332b22; --chip-on: #e0825c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1c1815; --card: #262019; --ink: #f1e9de; --muted: #b3a595; --line: #3b332a;
+    --accent: #e0825c; --accent-ink: #1c1815; --green: #7fc29f; --chip: #332b22; --chip-on: #e0825c;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 16px 80px; }
+  h1 { font-size: 1.7rem; margin: 0 0 8px; }
+  h2 { font-size: 1.2rem; margin: 0 0 12px; }
+  p { margin: 0 0 12px; }
+  .muted { color: var(--muted); font-size: .95rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 16px; margin: 16px 0; }
+  .clip { margin: 0 0 14px; }
+  .clip .txt { font-size: .95rem; color: var(--muted); margin: 4px 0 0; }
+  audio { width: 100%; }
+  fieldset { border: 0; padding: 0; margin: 18px 0 0; }
+  legend { font-weight: 600; padding: 0; margin-bottom: 8px; }
+  .scale { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .scale .end { font-size: .85rem; color: var(--muted); }
+  .opts { display: flex; gap: 8px; flex-wrap: wrap; }
+  .opts label { position: relative; }
+  .opts input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+  .opts span { display: inline-block; min-width: 44px; min-height: 44px; padding: 10px 14px; text-align: center; border: 1px solid var(--line); border-radius: 10px; background: var(--chip); }
+  .opts input:checked + span { background: var(--chip-on); color: var(--accent-ink); border-color: var(--chip-on); font-weight: 600; }
+  .opts input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+  textarea, input[type=text] { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); }
+  textarea { min-height: 84px; }
+  button { font: inherit; font-weight: 600; min-height: 48px; padding: 10px 18px; border-radius: 12px; border: 0; background: var(--accent); color: var(--accent-ink); cursor: pointer; }
+  button.secondary { background: var(--chip); color: var(--ink); border: 1px solid var(--line); }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+  .done { color: var(--green); font-weight: 600; }
+  pre { white-space: pre-wrap; word-break: break-all; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px; max-height: 180px; overflow: auto; font-size: .8rem; }
+  .noscript { background: #fde8e0; color: #4a1d0e; padding: 12px; border-radius: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>¿Suena a México?</h1>
+  <p>Estamos probando voces de computadora para un juego donde se aprende español de México. En el juego, una persona que atiende un puesto en un mercado de Oaxaca platica con quien está aprendiendo.</p>
+  <p>Escuche <strong>seis voces</strong>, cada una dice tres frases. Díganos qué tan mexicana y qué tan natural suena cada una. No hay respuestas correctas: nos interesa su oído. Tarda unos 10 minutos.</p>
+  <p class="muted">Ninguna voz es una persona grabada. Si una frase suena rara, díganoslo con confianza.</p>
+
+  <noscript><p class="noscript">Esta página necesita JavaScript para reproducir el audio y guardar sus respuestas.</p></noscript>
+
+  <div class="card">
+    <fieldset style="margin:0">
+      <legend>¿De qué estado de México es usted? (opcional)</legend>
+      <input type="text" id="state" autocomplete="off" placeholder="Por ejemplo: Jalisco, Oaxaca, Ciudad de México">
+    </fieldset>
+  </div>
+
+  <div id="voices"></div>
+
+  <div class="card">
+    <h2>Para terminar</h2>
+    <fieldset style="margin:0">
+      <legend>¿Cuál voz le gustó más, y cuál menos? ¿Algo más que quiera decirnos?</legend>
+      <textarea id="overall"></textarea>
+    </fieldset>
+    <div class="row">
+      <button id="copy">Copiar mis respuestas</button>
+      <button id="download" class="secondary">Descargar archivo</button>
+    </div>
+    <p id="status" class="muted" role="status" aria-live="polite" style="margin-top:12px"></p>
+    <p class="muted">Cuando termine, mande el texto copiado o el archivo descargado a la persona que le compartió esta página. Sus respuestas se guardan en este aparato mientras las contesta.</p>
+    <details id="raw" hidden><summary>Si no se copió, copie este texto a mano</summary><pre id="rawtext"></pre></details>
+  </div>
+</main>
+
+<script>
+const DATA = /*DATA*/null;
+const QUESTIONS = {
+  mexican: { text: '¿Qué tan mexicana suena?', end: ['Nada', 'Totalmente'] },
+  natural: { text: '¿Qué tan natural suena? (¿persona o computadora?)', end: ['Muy de computadora', 'Muy de persona'] },
+};
+const ORIGINS = ['México', 'Otro país de Latinoamérica', 'España', 'No sé'];
+const BELIEVE = ['Sí', 'Más o menos', 'No'];
+
+const state = { from: '', overall: '', voices: DATA.voices.map(() => ({})) };
+try { Object.assign(state, JSON.parse(localStorage.getItem('mx-listening-1') || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem('mx-listening-1', JSON.stringify(state)); } catch (e) {} };
+
+function radios(name, values, labels, current, onPick) {
+  const wrap = document.createElement('div'); wrap.className = 'opts';
+  values.forEach((v, i) => {
+    const l = document.createElement('label');
+    const inp = Object.assign(document.createElement('input'), { type: 'radio', name, value: v, checked: String(current) === String(v) });
+    inp.addEventListener('change', () => { onPick(v); save(); });
+    const s = document.createElement('span'); s.textContent = labels ? labels[i] : v;
+    l.append(inp, s); wrap.append(l);
+  });
+  return wrap;
+}
+function field(legendText, control, endLabels) {
+  const f = document.createElement('fieldset');
+  const lg = document.createElement('legend'); lg.textContent = legendText; f.append(lg);
+  f.append(control);
+  if (endLabels) {
+    const row = document.createElement('div'); row.className = 'scale'; row.style.cssText = 'justify-content:space-between;margin-top:6px';
+    for (const [n, t] of [[1, endLabels[0]], [5, endLabels[1]]]) {
+      const s = document.createElement('span'); s.className = 'end'; s.textContent = n + ' = ' + t; row.append(s);
+    }
+    f.append(row);
+  }
+  return f;
+}
+
+DATA.voices.forEach((id, vi) => {
+  const v = state.voices[vi] = state.voices[vi] || {};
+  const card = document.createElement('section'); card.className = 'card';
+  const h = document.createElement('h2'); h.textContent = 'Voz ' + (vi + 1); card.append(h);
+  DATA.lines.forEach((text, li) => {
+    const c = document.createElement('div'); c.className = 'clip';
+    const a = document.createElement('audio'); a.controls = true; a.preload = 'none'; a.src = DATA.clips[vi][li];
+    a.setAttribute('aria-label', 'Voz ' + (vi + 1) + ', frase ' + (li + 1));
+    a.addEventListener('play', () => document.querySelectorAll('audio').forEach((o) => { if (o !== a) o.pause(); }));
+    const t = document.createElement('p'); t.className = 'txt'; t.textContent = '“' + text + '”';
+    c.append(a, t); card.append(c);
+  });
+  for (const k of ['mexican', 'natural']) {
+    card.append(field(QUESTIONS[k].text, radios(`v${vi}-${k}`, [1, 2, 3, 4, 5], null, v[k], (x) => { v[k] = Number(x); }), QUESTIONS[k].end));
+  }
+  card.append(field('¿De dónde suena que es?', radios(`v${vi}-origin`, ORIGINS, null, v.origin, (x) => { v.origin = x; })));
+  card.append(field('¿Le creería como persona que atiende un puesto de mercado?', radios(`v${vi}-believe`, BELIEVE, null, v.believe, (x) => { v.believe = x; })));
+  const ta = document.createElement('textarea'); ta.value = v.comment || '';
+  ta.addEventListener('input', () => { v.comment = ta.value; save(); });
+  card.append(field('Comentarios: palabras mal dichas, el tono, lo que le suene raro', ta));
+  document.getElementById('voices').append(card);
+});
+
+const stateInput = document.getElementById('state'); stateInput.value = state.from || '';
+stateInput.addEventListener('input', () => { state.from = stateInput.value; save(); });
+const overall = document.getElementById('overall'); overall.value = state.overall || '';
+overall.addEventListener('input', () => { state.overall = overall.value; save(); });
+
+function result() {
+  return {
+    test: 'mx-voices-2026-12-23', model: DATA.model, answeredAt: new Date().toISOString(),
+    from: state.from, overall: state.overall,
+    voices: DATA.voices.map((id, i) => ({ label: 'Voz ' + (i + 1), voice: id, ...state.voices[i] })),
+  };
+}
+function missing() { return state.voices.map((v, i) => (v.mexican && v.natural && v.origin && v.believe ? null : i + 1)).filter(Boolean); }
+const status = document.getElementById('status');
+function note(msg, ok) { status.textContent = msg; status.className = ok ? 'done' : 'muted'; }
+
+document.getElementById('copy').addEventListener('click', async () => {
+  const text = JSON.stringify(result(), null, 2);
+  const m = missing();
+  try { await navigator.clipboard.writeText(text); note((m.length ? 'Copiado. Le faltan preguntas en: voz ' + m.join(', ') + '. Puede volver a copiar cuando termine.' : '¡Copiado! Gracias. Péguelo en un mensaje y mándelo.'), !m.length); }
+  catch (e) {
+    const raw = document.getElementById('raw'); raw.hidden = false; raw.open = true;
+    document.getElementById('rawtext').textContent = text;
+    note('No se pudo copiar solo. Copie el texto de abajo a mano.', false);
+  }
+});
+document.getElementById('download').addEventListener('click', () => {
+  const blob = new Blob([JSON.stringify(result(), null, 2)], { type: 'application/json' });
+  const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: 'respuestas-voces-mx.json' });
+  document.body.append(a); a.click(); a.remove();
+  const m = missing();
+  note(m.length ? 'Descargado. Le faltan preguntas en: voz ' + m.join(', ') + '.' : '¡Descargado! Gracias. Mande el archivo.', !m.length);
+});
+</script>
+</body>
+</html>

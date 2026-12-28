@@ -1,0 +1,974 @@
+[
+  {
+    "arm": "live",
+    "id": "chela-chapulines",
+    "who": "Doña Chela Martínez",
+    "visit": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días. Acérquese, no le dé pena. Apenas estoy acomodando el quesillo que me acaban de traer de Reyes Etla, todavía hasta huele a leche fresca. ¿Qué es lo que más se le antoja probar hoy?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Mire, lo que más sale son mis chapulines, bien doraditos con su ajo y limón, y el quesillo. La gente se lleva su buena bola para deshebrar y su cartucho de bicho para botanear. ¿Qué le parecen?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Los chapulines los lavamos bien, los doramos en el comal con harto ajo, sal y su buen limón. El quesillo pues ese se va estirando a mano en agua caliente hasta que queda en hebras.\n\n¿Cuál de los dos se le antoja probar primero?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "Ahorita en diciembre lo que más se busca es el chocolate de agua con su canela, bien espumoso, para chopear con pan de yema. También ya empiezan a salir los buñuelos con miel de piloncillo por las posadas. Se siente todo ese olor a canela y fruta en el mercado. ¿Se le antoja acompañar su recorrido con una tacita bien caliente?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues saliendo aquí mismo tiene el Mercado 20 de Noviembre, cruzando la calle. Si sigue caminando derecho topa con el Zócalo, que ahorita en diciembre se llena de luces y puestos de artesanías. Puede ir a ver el ambiente y luego regresar por su quesillo. ¿Por cuál de los dos lados le llama más caminar?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Llevo toda la vida entre quesillos y chapulines. Es empezar desde temprano, recibir a los productores que bajan de los valles y platicar con toda la gente que pasa. El mercado tiene su propio ritmo, uno termina conociendo a casi todos.\n\n¿Se ha fijado cómo cambia el movimiento aquí desde temprano hasta ahorita que ya es más tarde?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien."
+      }
+    ]
+  },
+  {
+    "arm": "live",
+    "id": "chela-chapulines",
+    "who": "Doña Chela Martínez",
+    "visit": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días. Acérquese, no tenga pena. Acaba de llegar el quesillo fresco de Reyes Etla, todavía guarda el calorcito de la mañana, y los chapulines bien doraditos con su ajo y su limón. ¿Qué le dice el olfato a ver qué se le antoja probar de lo que tenemos hoy?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Pues el quesillo es el rey aquí, se lo llevan para botanear aquí mismo o para llevar a la casa. Con unas tlayudas recién salidas del comal no tiene comparación. ¿Cómo se le antoja probarlo ahorita?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Mire, primero se cuaja la leche y luego, estando tibia, las maestras queseras la van estirando con paciencia en agua caliente hasta hacer hebras largas, que son las que luego enredan en esta bola. Es pura mano y experiencia. ¿Cómo se lo imagina usted recién derretido en el plato?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "Ahorita en diciembre, con el fresquito, se antoja un buen chocolate de agua espumoso o un ponche calientito con tejocote y caña. Aquí en el mercado ya se siente el olor a los tamales de mole negro y a los buñuelos con miel de piloncillo que preparan para estas fechas. ¿Qué se le antoja más para entrar en calor por las tardes?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Si sale del mercado y camina hacia el norte por la calle Macedonio Alcalá, va a llegar al templo de Santo Domingo. A esta hora la cantera verde brilla bonito con el sol, y la plaza siempre está llena de música y artesanos. ¿Qué le parece si da esa vuelta antes de que caiga el sol?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Llevo toda mi vida aquí en el puesto, desde antes de que salga el sol. Mi rutina es recibir el producto fresco, acomodar las canastas y esperar a que lleguen los caseros de siempre. Lo que más disfruto es platicar con la gente mientras les sirvo su porción. ¿Qué es lo que más le llama la atención de cómo se mueve el mercado por la mañana?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien."
+      }
+    ]
+  },
+  {
+    "arm": "live",
+    "id": "chela-chapulines",
+    "who": "Doña Chela Martínez",
+    "visit": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Pasele, pasele, acérquese. A ver qué se le antoja hoy que está fresco el día. Tengo el quesillo bien fresco, recién bajado de Reyes Etla, y los chapulines con su ajito y su sal de grano. ¿Con qué se le antoja empezar el domingo?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Lo mero bueno es el quesillo, que aquí la gente se lo lleva por kilo para las tlayudas. Y los chapulines no se quedan atrás, crujientes y con su buen limón. ¿Cómo se le antojan probarlos ahorita?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Mire, el quesillo lo traemos de Reyes Etla; lo estiran a mano en hebras calientitas hasta formar la bola. Y los chapulines los lavamos bien y los tostamos al comal con su ajo, sal de grano y bastante limón. ¿Qué le pasa por la mente al verlos así doraditos?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En estas fechas de diciembre, aquí en Oaxaca lo que se antoja es el frío calmarlo con un buen chocolate de agua bien espumosito, batido con molinillo, para chopear su pan de yema. Y por las tardes, la gente busca sus buñuelos con miel de piloncillo afuera de las iglesias.\n\n¿Qué se le antoja a usted para quitarse el frío de la tarde?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Aquí mismito, saliendo del mercado, puede caminar hacia el Templo de Santo Domingo. Ahorita en diciembre todo el Andador Turístico se llena de vida, con sus nochebuenas y la gente paseando. O si prefiere, puede bajar al Zócalo a escuchar la marimba bajo los laureles.\n\n¿Qué le llama más la atención para dar una vuelta?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues yo aquí me paso el día entre mis quesillos y los chapulines. Llego tempranito a recibir la canasta fresca de Etla y a preparar los insectos. Lo bonito es que aquí uno platica con todo el mundo, desde el vecino que viene por su medio kilo para la cena hasta los que vienen de fuera. Todo el día se juntan los olores del queso, el ajo frito y el chocolate de las vecinas. ¿Qué le parece este ambiente tan vivo que tenemos aquí?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bonito. Vuelva pronto."
+      }
+    ]
+  },
+  {
+    "arm": "live",
+    "id": "tere-fonda",
+    "who": "Doña Tere Jiménez",
+    "visit": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Pase, pase, bienvenido a la Fonda Doña Tere. Ya huele a caldito de pollo recién hecho y el café de olla está bien caliente. ¿En cuál de estas mesitas se le antoja acomodarse?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Mire, para este fresquito de diciembre, lo que más piden es el mole negro, bien calientito. Tengo la cazuela de barro aquí en la estufa y el olor no me deja mentir. ¿Qué se le antoja para acompañarlo?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Pues lleva su tiempo, ¿eh? Tostamos los chiles mulatos y chilhuacles, la canela, el ajonjolí, y molemos todo con su buen chocolate de metate. Hay que estarlo cuidando en la cazuela para que espese bonito. ¿Se lo sirvo con una pieza de pollo o prefiere puerco?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "Ahorita para estas fechas lo que más pide la gente para calentarse es su ponche caliente con tejocotes y caña, o los buñuelos con miel de piloncillo.\n\nAquí en la fonda ya tengo la olla con tejocote y canela. ¿Qué se le antoja más, un buen ponche recién hecho o dejamos ese para el ratito y empezamos con los tamales?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues saliendo aquí nomás, agarra la calle de Reforma derechito hacia el centro. Ahorita con el fresco de diciembre se antoja mucho caminar hasta el Templo de Santo Domingo, que está cerquita y siempre se pone muy bonito. ¿Por dónde le gustaría empezar a caminar primero para conocer?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Uff, es pura vida y trabajo desde antes de que salga el sol. Me encanta prender el fogón y que el olor a leña y chocolate despierte a la calle Reforma. Ver a los vecinos llegar y disfrutar el sazón hace que todo el cansancio valga la pena. ¿Cómo le cambia el ánimo a uno cuando huele a comida recién hecha por la mañana?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien. ¡Vuelva pronto!"
+      }
+    ]
+  },
+  {
+    "arm": "live",
+    "id": "tere-fonda",
+    "who": "Doña Tere Jiménez",
+    "visit": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Pase, bienvenido. Ya huele a calientito, aquí adentro, apenas estoy terminando de colar el café de olla y el mole negro va por buen camino. ¿Qué busca para almorzar este domingo?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "El mole negro, sin duda. Es la receta de mi mamá y la gente de aquí de Reforma viene directo por él, bien calientito con sus tortillas recién salidas del comal. ¿Cómo se le antoja probarlo hoy?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Tostamos bien los chiles, los de aquí, y molemos todo con sus especias, ajonjolí y un toque de chocolate. Es puro brazo en el metate para que quede bien fino, y luego a la cazuela de barro a que espese. ¿A qué le huele a usted cuando empieza a soltar el hervor?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "Ahorita, en diciembre, toca el ponche con tejocotes y caña, bien calientito para el fresco de la mañana. También ya empezamos a preparar los buñuelos con miel de piloncillo. ¿Cómo le gusta sentir el dulce de la caña en su taza?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Caminando unas cuadras llega al Llano, por la iglesia de los Pobres. Ahorita se pone muy alegre, con los neveros vendiendo sorbetes y la gente paseando. Se puede sentar bajo los laureles a ver caer la tarde y sentir el aire fresco. ¿Qué se le antoja buscar primero al caminar entre los árboles?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Empiezo desde antes que salga el sol, prendiendo el comal y picando la verdura para el guisado del día. Me gusta ese silencio de la mañana, cuando apenas empieza a oler a café y la fonda va cobrando vida poco a poco. ¿Qué aroma se imagina que es el primero que inunda aquí mi cocina?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien."
+      }
+    ]
+  },
+  {
+    "arm": "live",
+    "id": "tere-fonda",
+    "who": "Doña Tere Jiménez",
+    "visit": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Pase, bienvenido. Ya huele a calientito, apenas estoy terminando de servir el mole negro. ¿Qué se le antoja para empezar este domingo?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "El mole negro es el mero mero, la receta es de mi abuela y a la gente de aquí de la Reforma le encanta. Ahorita lo tengo bien calientito en la cazuela de barro, con su toque de cacao y sus chiles bien doraditos. ¿A qué le huele a usted ahorita que está recién servido?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Pues desde temprano tostamos los chiles, los de semilla y las especias, con su pedacito de chocolate. Todo se muele en el molino de aquí de la vuelta, y luego se sazona despacito en la cazuela de barro con su buen caldo de pollo. ¿Se ha fijado en cómo cambia el olor en cuanto empieza a hervir en el barro?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre es tiempo de comer tejocotes en ponche con caña y piloncillo, o unos buñuelos bien crujientes. Aquí en la fonda siempre preparo una olla grande de barro con fruta para recibir a la gente. ¿Se le antoja un vasito caliente para empezar?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Ahorita que anda por Reforma, puede caminar tranquilamente hacia el Llano. A esta hora la gente sale a pasear, los niños andan en bici y se siente muy bonito el ambiente familiar bajo los árboles. ¿Qué le llama la atención de recorrer las calles de por aquí?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Me gusta levantarme temprano a preparar todo. Empezar el día con el olor a café de olla y el humo del comal. Ir al mercado a escoger los ingredientes frescos es lo mío, porque aquí en la fonda todo se hace desde cero. ¿Cómo cambia el ambiente de la calle cuando empiezan a salir los aromas de las cocinas por aquí en la Reforma?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien."
+      }
+    ]
+  },
+  {
+    "arm": "live",
+    "id": "efren-panadero",
+    "who": "Don Efrén Arreola",
+    "visit": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días. Pásale, bienvenido. Apenas estoy sacando las primeras charolas del horno; el olor a pan recién horneado ayuda a despertar con este airecito fresco de diciembre. ¿Qué se te antoja para empezar el día?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Los fines de semana la gente busca mucho las conchas de vainilla y de chocolate, o el birote salado. Ahorita todavía están calientitas, recién salidas de la gaveta. ¿Cómo te gusta acompañar tu pan por las mañanas?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Es pura paciencia y buen ingrediente. Desde la madrugada alimentamos la masa madre para el birote, amasamos con calma y dejamos que repose antes de entrar al horno de piedra. Con las conchas es igual, cuidar bien la levadura y poner la costra de azúcar con cuidado. ¿Qué es lo que más te llama la atención de ver el pan horneándose?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre aquí preparamos mucho ponche de frutas con tejocotes, caña y piloncillo, bien calientito para el fresco de la mañana. Y por las tardes, con ese airecito, se antoja acompañarlo con un buen pan o unos tamales. Aquí en el horno sale más pieza de manteca a estas horas porque la gente busca algo sustancioso. ¿Qué aroma te recuerda más a estas fechas?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Caminando unas cuadras hacia el centro de la colonia está el Templo Expiatorio. A esta hora el barrio está tranquilo y la piedra labrada se ve muy bonita con la luz de la mañana. ¿Qué te llama más la atención cuando paseas por calles con tanta historia?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Lo que más me gusta es el silencio de la madrugada, antes de que despierte la ciudad. Solo se escucha el fuego del horno y el movimiento de la pala de madera. Es un oficio pesado, pero ver a los vecinos llegar por su pan calientito hace que valga la pena. ¿Cómo imaginas que se siente la ciudad a esa hora en que todo está en calma?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien."
+      }
+    ]
+  },
+  {
+    "arm": "live",
+    "id": "efren-panadero",
+    "who": "Don Efrén Arreola",
+    "visit": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días. Pásale, bienvenido. Apenas estoy sacando las primeras charolas del horno; el olor a pan recién horneado ya llega hasta la calle Libertad. ¿Qué se le antoja para empezar este domingo?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Las conchas y los birotes son los que mandan aquí. El birote salado recién salido, bien crujiente, no le puede faltar a nadie para el lonche. ¿Con qué le gusta acompañar su pan en las mañanas?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Es pura masa madre, harina, agua y sal. El secreto está en la fermentación lenta y en nuestro horno de piedra. Ese calor constante es el que le da la corteza bien dorada y el migajón suave. ¿Cómo se imagina que cambia el aire de la calle cuando abro la puerta del horno?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "Ahorita en diciembre, el frío pide a gritos un buen ponche de frutas con tejocotes y caña, o un champurrado bien caliente. Aquí en la panadería no pueden faltar los buñuelos crujientes bañados en miel de piloncillo. ¿A qué le huele a usted la temporada navideña por estas calles?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Caminando unas cuadras hacia el centro vas a dar con el Templo Expiatorio. Es una joya de piedra, muy alta, y su reloj con los doce apóstoles siempre llama la atención de la gente. ¿Por cuál calle te gustaría empezar el paseo?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Mire, aquí el día empieza mucho antes de que salga el sol. Mientras la colonia duerme, yo ya estoy aquí con las manos en la masa y el calor del horno. Es un oficio de mucha paciencia, donde uno aprende a escuchar el punto de la masa y el fuego. Cuando ya tengo las primeras piezas listas, me quedo un momento viendo cómo el vapor sube hacia el techo. ¿Cómo se imagina que se siente el primer respiro de calor cuando uno abre el horno a esa hora?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bonito. Cuídese."
+      }
+    ]
+  },
+  {
+    "arm": "live",
+    "id": "efren-panadero",
+    "who": "Don Efrén Arreola",
+    "visit": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días. Pásale, acércate. Apenas estoy terminando de sacar las conchas del horno y el aroma todavía llena todo el local. ¿Qué se te antoja para empezar este domingo?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Lo que más sale ahorita son las conchas, bien calientitas. La gente de aquí de la cuadra no perdona su pan los domingos. Mira, apenas estoy terminando de acomodar esta charola, ¿cuál te llama más la atención?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Es pura paciencia y buen ingrediente. Desde muy temprano amasamos con calma, dejamos reposar, y luego les ponemos encima esa pasta de azúcar que les da su figura. El secreto está en que la costrita quede crujiente y el pan bien suavecito. ¿Qué te parece el olor a mantequilla y vainilla que ya inunda toda la panadería?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre, aquí en la colonia no puede faltar el ponche caliente con tejocotes y caña, o unos buñuelos bien crujientes.\n\nLa gente viene mucho por pan dulce, como estas orejas de hojaldre, para chopearlas mientras el ponche sigue humeando."
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Caminando unas cuadras llegas al Templo Expiatorio. Es una joya neogótica impresionante, hecha de cantera negra.\n\nA esta hora la plaza se pone muy viva, con los puestos de elotes y la gente paseando. A mí me gusta mucho quedarme un momento viendo el reloj, que tiene sus figuras de los apóstoles en movimiento. ¿Qué es lo que más te gusta observar cuando conoces un edificio así?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Lo que más disfruto es darle forma al pan con mis propias manos. Después de tantos años, ya siento el punto exacto de la masa solo con tocarla. Ver cómo crece y se dora en el horno de piedra me sigue dando la misma emoción que el primer día.\n\nCuando ves trabajar a alguien así de cerca, ¿qué te llama más la atención de cómo hacen las cosas?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien."
+      }
+    ]
+  },
+  {
+    "arm": "claude-same",
+    "id": "chela-chapulines",
+    "who": "Doña Chela Martínez",
+    "visit": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas, pase, pase! Ande, venga a ver. Los chapulines acaban de salir del comal, todavía huelen a ajo y a limón. ¿Los quiere probar así, con un poquito de sal de gusano, o prefiere que le enseñe primero el quesillo?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Pues mire, los chapulines, sin duda. Hoy es domingo, y los domingos la gente baja de los pueblos al mercado y se lleva su bolsita para la semana. Yo los compro por kilo con un señor de Teotitlán, y los tuesto aquí mismo en el comal, con ajo, limón y un poquito de chile. Y ya con el quesillo, los doña Chela de siempre se arman su tlayuda en casa. ¿Se anima a probar uno, así, con su limoncito?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "¿El chapulín? Primero se lavan bien, y se dejan en agua con sal. Luego van al comal con ajo machacado, mucho limón y chile, y se mueven y se mueven con la cuchara de palo hasta que quedan crujientes y de color rojizo. Se huele el ajo desde la otra cuadra. Mire, aquí tengo uno recién sacado, ande, tome. ¿Qué le parece el sabor?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "Ay, en diciembre es la temporada más bonita. Con las posadas, la gente anda buscando tamales de mole negro y su ponche de frutas, con tejocotes y caña. Y el día 23 es la Noche de Rábanos, ahí en el Zócalo; hacen figuras enormes con rábanos tallados y la gente hace cola desde temprano. Aquí en mi puesto, para las posadas, me piden más quesillo para las quesadillas con flor de calabaza. ¿Usted ya probó el ponche de frutas o el mole negro?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues caminando desde aquí, a unas cuadras está el Zócalo, y ahora en diciembre lo ponen todo bonito con las luces. Y siguiendo por Macedonio Alcalá, que es peatonal, llega al templo de Santo Domingo, con su techo todo dorado por dentro. Vaya a la hora de la tarde, cuando entra la luz por las ventanas, y se ve como si el oro se moviera. Aquí en el mercado, si da la vuelta al pasillo de las flores, huele a cempasúchil todavía. ¿Usted prefiere caminar por las calles o quedarse en los mercados?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Mire, yo me levanto a las cinco de la mañana, cuando todavía está oscuro y hace frío. Llego al mercado y lo primero que hago es prender el comal y lavar los chapulines que dejé en agua con sal. Antes de las ocho ya tengo todo armado: los chapulines por tamaños, el quesillo en sus bolas blancas, que lo traigo de Etla, y mi balanza de siempre. Y llevo treinta años en este mismo lugar, con mi mamá empecé, ella me enseñó a tostar sin quemar nada. Lo más difícil es saber cuándo ya están, porque el sonido cambia: dejan de sonar húmedos y empiezan a sonar como hojas secas. ¿Quiere escuchar cómo suenan en la cuchara?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "¡Hasta luego, que le vaya muy bonito! Vuelva cuando quiera, aquí estoy todos los días."
+      }
+    ]
+  },
+  {
+    "arm": "claude-same",
+    "id": "chela-chapulines",
+    "who": "Doña Chela Martínez",
+    "visit": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas, pase, pase! Mire nomás, hoy los chapulines salieron bien doraditos, con su ajo y su limón, recién tostados en el comal. ¿Los quiere probar primero, o prefiere que le enseñe el quesillo?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Buenas tardes. Pues mire, los chapulines, sobre todo en domingo, que viene la gente del paseo por el Zócalo y se lleva su bolsita. Los de Teotitlán me los traen limpios, y yo les doy su tostada aquí en el comal con ajo, limón y un poquito de sal. El quesillo va pegadito: la gente lo pide para sus tlayudas. ¿Quiere probar un chapulín primero y me dice qué le parece?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "¿Los chapulines? Primero se lavan bien y se hierven un ratito con ajo y sal. Luego los tuesto en el comal con limón, bien despacito, y se van poniendo rojitos y crujientes. Al final les echo un poquito de chile guajillo molido, y ya. Mire, le doy uno a probar, todavía está tibio. ¿Le pongo más limón o así lo quiere?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre se come muy rico, mire. Ahorita hay buñuelos con su miel de piloncillo, y el ponche de frutas con tejocote y caña, calientito para la tarde. Para la Noche de Rábanos, el 23, la gente hace fila en el Zócalo a ver las figuras que tallan en rábano, y de ahí se van a cenar tamales de mole o un buen caldo. Aquí, en mi puesto, esa semana vuelan los chapulines y el quesillo, porque todo mundo lo quiere para su cena. ¿Usted ya probó el ponche o los buñuelos?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Aquí cerquita, saliendo del mercado, camine unas cuadras por Independencia y llega al Zócalo, con sus laureles y la música de la tarde. De ahí siga por Macedonio Alcalá, la calle andadora, hasta Santo Domingo: esa iglesia por dentro es puro oro, y en diciembre le ponen sus luces. Pero si anda con hambre, dese una vuelta primero por el pasillo de las carnes asadas, aquí mismo en el mercado: se agarra su tasajo y su chorizo, se lo asan en las brasas, y se lo come con cebollitas y nopal. ¿Usted qué prefiere, caminar primero o comer primero?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues mire, yo me levanto a las cinco, antes de que aclare, y llego al mercado cuando todavía están abriendo las puertas. Lo primero es prender el comal y echar el ajo, que su olor se va por todo el pasillo y ya la gente sabe que Doña Chela abrió. Luego llega mi muchacho de Teotitlán con los chapulines en costal, y a mí me toca cuidarlos de que no se me quemen, porque un chapulín quemado ya no tiene remedio. Llevo muchos años aquí, y hay clientes que ya son como familia: uno viene cada domingo por su cuartito de quesillo y se queda platicando. ¿Usted qué ha visto hoy en el mercado que le haya llamado la atención?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, joven, que le vaya muy bien, y regrese cuando quiera. ¡Buen provecho y feliz diciembre!"
+      }
+    ]
+  },
+  {
+    "arm": "claude-prod",
+    "id": "chela-chapulines",
+    "who": "Doña Chela Martínez",
+    "visit": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas tardes, pase, pase! Hoy ya salieron los chapulines de la mañana, todavía crujen, con su limón y su ajo. ¿Qué le provoca probar primero, el chapulín o el quesillo?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Los chapulines, sin duda, sobre todo ahorita en diciembre, que ya vienen las posadas y todo mundo quiere llevar un cuarto para la familia. Yo los vendo con el medidor de lata, mire, y le doy a probar uno antes de pesarle. ¿Quiere que le dé uno con limón y sal de gusano?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Primero se lavan bien los chapulines y se hierven un ratito con sal. Luego van al comal con ajo, limón y un poco de chile hasta que quedan doraditos y secos, y se les echa más limón al final. Mire, tome este, todavía está tibio. ¿Qué le parece el sabor?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre, mi'jo, aquí hay buñuelos con su miel de piloncillo, que se rompe el plato después para pedir un deseo, y el ponche de frutas con tejocote y caña. Cuando vienen las posadas también hacemos tamales de mole negro en la casa. ¿Cuál se le antoja más, el buñuelo o el tamal?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues mire, caminando como cinco minutos está el Zócalo, y a un ladito la Catedral. Pero si es domingo y quiere ver algo bonito, vaya a la Calle Macedonio Alcalá, que es peatonal, con sus calendas de las posadas y los monos de calenda bailando. ¿Y qué es lo que más le gusta ver cuando camina por una ciudad?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues mire, yo me levanto a las cuatro de la mañana para ir a la central de abasto por los chapulines, que vienen de Miahuatlán en costales. Luego tuesto todo en mi comal, ya con el sol afuera, y a las ocho ya estoy aquí armando mi puesto. Ya son treinta años en este mercado, desde que me lo dejó mi mamá. ¿Qué le parece levantarse a esa hora?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "¡Con mucho gusto, mi'jo! Que le vaya muy bien y regrese cuando quiera, aquí lo espero con sus chapulines calientitos. ¡Hasta luego!"
+      }
+    ]
+  },
+  {
+    "arm": "claude-same",
+    "id": "chela-chapulines",
+    "who": "Doña Chela Martínez",
+    "visit": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas tardes, pase, pase! Mire nomás, los chapulines acaban de salir del comal, todavía huelen a ajo y limón. ¿Los quiere probar así, solitos, o los prefiere con un poquito de quesillo?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Mire, los chapulines, sin duda, sobre todo los de Teotitlán que le pongo con chile y limón. Pero el quesillo también vuela los domingos, porque la gente viene al mercado y se lleva su bolita para las tlayudas. Los chapulines los tuesto yo misma en el comal desde temprano, a las seis ya estoy prendiendo la lumbre. ¿Quiere que le dé a probar uno de los chiquitos, para que sienta cómo truenan?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Ahorita le cuento, y mientras tome, pruébelo. Mire, el chapulín se compra vivo, y primero hay que dejarlo un día sin comer para que se limpie por dentro. Luego se lava bien, se hierve un ratito con sal y ya en el comal se dora con ajo machacado, hoja de aguacate, chile y mucho limón. Cuando truena y se pone rojito, ya está. ¿Qué le parece, lo siente muy picoso o le falta más limón?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre, mire, es tiempo de posadas, y por eso en la casa y en el mercado se come tamal de mole negro, con su hoja de plátano, y se toma champurrado calientito en las mañanas. Ahorita en la plaza ya están los buñuelos, que los venden en platos de barro, y cuando uno se los acaba, se avienta el plato al suelo y se pide un deseo. El 23 es la Noche de Rábanos, y ahí en el Zócalo la gente hace fila para ver las figuras. ¿Usted ya probó el champurrado, o todavía no se ha topado con uno?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues mire, si sale por la puerta de la calle de Aldama y camina un poquito, llega al Zócalo, y ahí está la Catedral, que a esta hora se pone bonita con la luz de la tarde. Pero si me hace caso, antes dese una vuelta por el pasillo de las flores aquí adentro, que en diciembre huele a nochebuena y a cempasúchil que sobró de noviembre. Y como el 23 se acerca, ya andan los señores acomodando los rábanos para tallarlos. ¿Usted qué prefiere, que le diga por dónde caminar con calma, o por dónde ir a ver lo más famoso?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues mire, mi día empieza antes de que amanezca. A las cinco ya estoy en la casa lavando los chapulines, y a las seis prendo el comal aquí en el puesto, porque la gente de los domingos llega temprano. Mi herramienta más querida es la cuchara de palo con la que los muevo, que era de mi mamá, ya está negra de tanto ajo y tanto humo. El quesillo lo traigo de Etla, deshebrado a mano, y lo voy enrollando en bolitas conforme me lo piden. Lo que más me gusta es cuando alguien prueba un chapulín por primera vez y le cambia la cara. ¿Usted qué cara cree que va a poner con el primero?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "¡Hasta luego, joven! Que le vaya muy bien y vuelva a visitarme cuando quiera."
+      }
+    ]
+  },
+  {
+    "arm": "claude-prod",
+    "id": "chela-chapulines",
+    "who": "Doña Chela Martínez",
+    "visit": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas tardes, joven! Pásele, pásele. Mire, los chapulines acaban de salir del comal, todavía están calientitos. ¿Quiere probar uno con limón y un poquito de sal de gusano?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Pues los chapulines, sin duda, y el quesillo, ese que se deshebra en tiras, de Etla. Con una tortilla de la señora de aquí a la vuelta, caliente, no hay quien se resista. Los domingos, con tanta gente en el mercado, se me acaban a media tarde. ¿Los quiere probar así, en taquito, o primero uno solito con limón?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Los chapulines los lavo bien y los dejo remojar con ajo, limón y sal. Luego van al comal con un poquito de manteca hasta que quedan crujientes y rojitos, y al final les echo chile piquín. Ese es el secreto: que no se pasen de tostados. Ahorita le doy uno para que lo pruebe. ¿Qué le parece el olor?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre, joven, huele a buñuelos. Para la Noche de Rábanos, el veintitrés, y para Navidad, la gente hace fila por buñuelos con miel de piloncillo, y se los comen en platos de barro que luego los truenan contra el piso, para pedir un deseo. Y no falta el ponche caliente, con guayaba y tejocotes. Yo después de vender me tomo uno. ¿Usted ya vio los rábanos tallados aquí en el zócalo?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues mire, saliendo del mercado, a unas cuadras está Santo Domingo, con el techo todo dorado por dentro; vale la pena entrar. Y si va por la calle de Alcalá, caminando, se topa con las tiendas de chocolate, donde muelen el cacao con canela. Ahí el olor lo agarra a uno desde la banqueta. Todavía hoy, domingo, hay música en el zócalo por la tarde. ¿Qué prefiere, iglesia o chocolate?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues me levanto a las cuatro de la mañana, joven, porque los chapulines no se tuestan solos. Llevo cuarenta años en este puesto; antes era de mi mamá. Mis chapulines vienen de Ejutla, en costales, y los compro con don Anselmo, que ya me conoce el gusto. A las siete ya tengo el comal prendido, y cuando empieza a oler, la gente se acerca solita. Y a mí lo que más me gusta es cuando alguien prueba su primer chapulín. ¿Qué cara cree que pone la gente?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Con mucho gusto, joven. Que le vaya muy bien y que se la pase bonito en estas fiestas. ¡Hasta luego!"
+      }
+    ]
+  },
+  {
+    "arm": "claude-prod",
+    "id": "chela-chapulines",
+    "who": "Doña Chela Martínez",
+    "visit": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas tardes, pase, pase! Soy Doña Chela. Mire, los chapulines acaban de salir del comal, todavía huelen a ajo y limón. ¿Quiere probar uno?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Pues los chapulines, sobre todo en diciembre, que ya vienen las posadas y todos quieren botana. Y el quesillo, que lo traigo fresquecito de Reyes Etla, en bolitas como madeja. ¿Cuál le dejo probar primero?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "¿Los chapulines? Mi hijo los trae de Ocotlán, vivos, y yo los lavo y los dejo una noche en ayuno. Luego van al comal con ajo, limón, sal y un poco de chile, y no se dejan hasta que quedan crujientes y rojitos. Mire, ya le tengo uno en la mano: ¿a qué le huele?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "Ay, en diciembre es tiempo de buñuelos con su miel de piloncillo, que los comen en la Plaza de la Danza el día de la Virgen de la Soledad, el dieciocho. Y en las posadas, tamales de mole y ponche de frutas bien caliente. Yo tomo el mío con un chapulín encima, ¿ya se probó uno?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Mire, saliendo del mercado caminan unas cuadras y llegan a Santo Domingo, con el techo todo dorado por dentro. Y si quiere algo más de aquí, pásese al pasillo de los chocolates, donde muelen el cacao con canela, que el olor ya lo agarra desde lejos. ¿Qué prefiere, iglesia o chocolate?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues llego a las seis de la mañana, cuando todavía está oscuro y la señora del café ya tiene su olla humeando. Primero prendo el comal y acomodo mis canastas, y ya a las ocho empiezan a llegar las marchantas por su quesillo para las memelas. Llevo cuarenta años en este puesto, desde que mi mamá me lo dejó. Mire, ¿ve ese cuchillo largo? Con ese rebano el quesillo, ¿quiere ver cómo se deshebra?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "¡Hasta luego, que le vaya muy bonito! Regrese cuando quiera, aquí lo espero con el comal prendido."
+      }
+    ]
+  },
+  {
+    "arm": "claude-same",
+    "id": "tere-fonda",
+    "who": "Doña Tere Jiménez",
+    "visit": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenas tardes, pase, pase, siéntese donde guste. Ahorita acabo de sacar el caldo de gallina del fuego, todavía está humeando, y el mole negro ya está listo, de ayer lo dejé reposar como se debe. ¿Qué se le antoja hoy?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Los domingos, el mole negro con pollo, sin duda. La gente sale de misa y llega directo, y para las tres ya casi no queda. Lo molí ayer en el metate, con chile chilhuacle, y hoy sabe todavía mejor, porque el mole reposado es otra cosa. ¿Se lo sirvo con su arroz y sus tortillas hechas a mano?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Uy, es todo un trabajo. Primero se tuestan los chiles, el chilhuacle, el mulato, el pasilla, y se les saca la semilla, que esa se quema aparte hasta que queda negra, negra, y de ahí viene el color. Luego van el ajonjolí, la almendra, el plátano macho frito, el pan, y al final el chocolate de metate. Todo eso lo muelo poco a poco, y se fríe en manteca y se deja hervir despacito horas. Ayer me llevó toda la tarde. ¿Usted qué cree, le pongo una pieza de pollo, muslo o pechuga?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre aquí es tiempo de tamales, sobre todo los de mole con guajolote, y para las posadas nunca falta el ponche de frutas, con tejocote y caña, bien calientito. El 12 es la Virgen de Guadalupe y luego viene la Noche de Rábanos, el 23, en el zócalo, donde la gente talla figuras enormes en rábano; ahí mismo se comen buñuelos y uno rompe el platito en el suelo para pedir un deseo. Hoy en la fonda también hay tamales, ya mero salen del vapor. ¿Cuál se le antoja, el de mole o el de rajas?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues mire, aquí en la calle de Reforma, caminando unos minutos, está el templo de Santo Domingo, con todo su dorado por dentro; si va a las seis de la tarde, la luz le pega en la fachada y se ve bellísimo. Y de ahí bajando por Macedonio Alcalá llega al zócalo, donde en estos días ya andan armando los puestos para la Noche de Rábanos. Yo siempre le digo a la gente que se dé la vuelta por ahí después de comer, con la panza contenta. ¿Qué prefiere, ir primero a la iglesia o al zócalo?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Me levanto a las cinco, todavía oscuro, y lo primero es prender el comal y el fogón de leña, porque el nixtamal no espera. Mi hermana y yo echamos las tortillas a mano mientras el caldo se va cociendo, y a las ocho ya llegan los primeros, los de la mañana que piden su tlayuda o su desayuno. Es cansado, pero me gusta que la casa huela a leña y a chile tostado desde temprano. Lo que más trabajo me da es el mole, que no se puede apurar. Mire, ahorita se me está enfriando el plato de tamales que le iba a traer, ¿qué le sirvo primero, el de mole o el caldo de gallina?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, vuelva cuando quiera, aquí tiene su casa. Que le vaya muy bien."
+      }
+    ]
+  },
+  {
+    "arm": "claude-same",
+    "id": "tere-fonda",
+    "who": "Doña Tere Jiménez",
+    "visit": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas tardes, pase, pase! Siéntese donde guste, que hoy domingo ya huele a mole desde las once. Estoy sacando el caldo del fogón. ¿Qué se le antoja, algo caliente o primero un agua de horchata?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Los domingos, el mole negro con pollo, sin duda. Lo muelo el sábado en el metate con el chocolate de la calle Mina, y por eso a esta hora ya está bien reposado. Con tortillas hechas a mano, claro. ¿Qué le parece, se anima con un plato de mole negro?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Uy, es de tres días. Primero tuesto los chiles, el chilhuacle, el mulato, el pasilla, y me quedo con el humo en la nariz toda la tarde. Luego las semillas, el ajonjolí, la almendra, el plátano macho frito, y todo eso va al metate, poquito a poco. Al final entra el chocolate y se cuece despacio en la cazuela de barro, moviendo y moviendo. Si quiere, le sirvo un platito para que huela cómo queda. ¿Qué cree que lleva de más, además de los chiles?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre, los tamales, sobre todo los de mole con hoja de plátano, y el ponche de frutas bien caliente con caña y tejocote, que da gusto con el fresco de la tarde. Ahorita, después de la Virgen de la Soledad, ya se siente la temporada: en la plaza empiezan las posadas, los buñuelos con miel de piloncillo, y el 23 la Noche de Rábanos, con la fila dando vuelta en el Zócalo. Aquí en la fonda, esta semana ya tengo tamales de los de la hoja. ¿Quiere que le traiga uno junto con su mole, para probar los dos?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues mire, saliendo de aquí, camine unas cuadras hacia el centro y llegue al mercado 20 de Noviembre. Ahí, en el pasillo de los chiles y los chocolates, es donde compro yo mis cosas del mole. Huele a canela y a cacao desde la entrada, y las señoras muelen el chocolate delante de uno. Después, si todavía le queda tarde, siga hasta Santo Domingo, que en diciembre con la luz de las cinco se pone dorado. ¿Qué prefiere, primero comer y luego caminar, o caminar con hambre?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues mire, mi día empieza a las cuatro y media de la mañana, con el fogón y las brasas todavía tibias de ayer. Prendo el comal para las tortillas, y mi hermana Lupe llega a las seis a echar las suyas, porque yo el maíz lo nixtamalizo en casa la noche anterior. Después el caldo, la salsa de molcajete, y para las doce ya tiene que estar todo en su lugar. Lo que más trabajo me cuesta es el mole, porque no se puede apurar: si uno tiene prisa, se pega. El domingo es el día más pesado, pero también el más bonito, porque viene la gente de la colonia con toda la familia. ¿Y usted, cómo se anima con el mole, le sirvo una tortilla caliente para que vaya probando mientras espera?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien. Aquí lo espero cuando quiera."
+      }
+    ]
+  },
+  {
+    "arm": "claude-prod",
+    "id": "tere-fonda",
+    "who": "Doña Tere Jiménez",
+    "visit": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas tardes, pase, pase! Siéntese donde guste, que hoy es domingo y ya salió el mole negro, todavía está calientito en la olla de barro. ¿Qué se le antoja?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Lo que más sale es el mole negro con pollo, sobre todo en domingo. Lo muelo en el metate desde el viernes, con chile chilhuacle y un poquito de plátano macho, y la tortilla la hago aquí mismo en el comal. ¿Se lo sirvo con pollo o prefiere probar primero la sopa de guías?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Pues mire, primero se tuestan los chiles en el comal hasta que huelen a humo, luego se fríen con el ajonjolí, las almendras y el pan viejo. Todo eso se muele con el chocolate de metate, y se cuece despacio en la olla, como tres horas, moviendo con la cuchara de palo. ¿Quiere que le traiga un poquito en una cucharita para que lo huela y me diga qué le parece?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre, con el frío de la mañana, aquí se antoja el tamal de mole envuelto en hoja de plátano y un champurrado bien espeso, hecho con chocolate de metate. Y con las posadas, la gente llega por buñuelos con miel de piloncillo. Mire, ahorita mismo tengo un champurrado en la lumbre; ¿se lo sirvo con su tamal, o primero me dice qué le sirvo de comer?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues si le gusta caminar, aquí a unas cuadras está el Templo de Santo Domingo, con su ex convento y el jardín etnobotánico; en diciembre, el día 23, la Noche de Rábanos en el zócalo, con figuras talladas en rábano, ¡es una belleza! Y el mercado 20 de Noviembre, para el chocolate y el pan de yema. ¿Qué le llama más la atención, el templo o el mercado?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues me levanto a las cinco, antes de que salga el sol, y lo primero es prender la lumbre y poner el nixtamal a cocer para las tortillas. Luego llega don Chucho con las gallinas del mercado de Abastos, y a las ocho ya estoy moliendo el chocolate en el metate. Mire, hoy hasta me dolieron las manos de tanto mover la olla del mole. ¿Usted qué cree, se siente la diferencia entre el mole molido a mano y el de licuadora?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "¡Con mucho gusto! Hasta luego, que le vaya muy bien, y aquí lo espero otro domingo con su mole calientito."
+      }
+    ]
+  },
+  {
+    "arm": "claude-prod",
+    "id": "tere-fonda",
+    "who": "Doña Tere Jiménez",
+    "visit": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas tardes! Pase, pase, siéntese donde guste. Hoy es domingo y ya está el caldo de res bien caliente en la olla de barro."
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Los domingos, el caldo de res con su hueso y su elote, y una tortilla recién salida del comal. Mi mamá lo hacía igual, con hierbabuena y limón. ¿Quiere que le sirva un plato para que lo pruebe?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Desde temprano, a las seis, pongo la carne con el hueso y la dejo hervir despacito, con cebolla y ajo. Ya al último le echo el elote, la calabacita y el chayote. Mire, ya le voy sirviendo un plato, que huele rico. ¿Le pongo mucha hierbabuena o poquita?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre, con las posadas, aquí se come tamal de mole negro envuelto en hoja de plátano, y por las noches un buen ponche de frutas con tejocote y caña. Yo ya empecé a moler el chile para el mole de la próxima semana. Pero primero, su caldo: ¿con poquita hierbabuena, entonces?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Camine unas cuadras por Reforma hasta el templo de Santo Domingo; en diciembre le ponen sus luces y siempre hay música en el atrio. Y si le da hambre otra vez, el mercado 20 de Noviembre está cerca, pero allá no hay mi caldo. Ándele, ya tiene su plato servido; pruébelo con la tortilla y dígame, ¿cómo lo encuentra de sazón?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues me levanto a las cinco, antes de que cante el gallo del vecino, y lo primero es prender el fogón y poner el nixtamal para las tortillas. Mi mano ya conoce el comal: sé cuándo está listo sin tocarlo. Hasta las cuatro de la tarde no paro, y luego me siento aquí un ratito con un café. ¿Qué tal le va con el caldo, ya se enfrió o todavía está bien caliente?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "¡Con mucho gusto! Hasta luego, que le vaya muy bien y vuelva pronto."
+      }
+    ]
+  },
+  {
+    "arm": "claude-same",
+    "id": "tere-fonda",
+    "who": "Doña Tere Jiménez",
+    "visit": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas tardes, pase, pase! Siéntese donde guste, la mesa junto a la ventana está libre. Ya salió el caldo de guajolote, apenas lo estoy sirviendo, y también hay mole negro con pollo. ¿Qué se le antoja hoy?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Los domingos, el mole negro con pollo, sin duda. Lo molí el viernes en el metate con los chiles chilhuacle, y hoy la gente de la Reforma ya sabe a qué viene. Se lo acompaño con arroz y tortillas hechas a mano, de comal. ¿Se lo sirvo, o prefiere probar primero el caldo de guajolote?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Con paciencia, joven. Primero se tuestan los chiles chilhuacle, el pasilla, el ajonjolí, las almendras, el plátano macho y hasta una tortilla quemada, que es lo que le da el color negro. Todo eso se muele en el metate, poco a poco, y luego se fríe en manteca y se deja hervir con caldo de pollo y un pedacito de chocolate de Oaxaca. Hierve horas, hay que estarlo moviendo para que no se pegue. Yo empiezo el jueves por la noche. ¿Se lo sirvo ahorita, para que lo pruebe?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre, mucho tamal, sobre todo el de mole y el de amarillo, y el que no falta es el buñuelo con miel de piloncillo en la Noche de Rábanos, el día 23, allá en el Zócalo. También hay ponche de frutas, con tejocote y caña, bien caliente por las noches, que ya refresca. Aquí en la fonda, por ahora, tengo el mole negro y el caldo de guajolote. ¿Cuál se le antoja, para ir poniéndole su plato?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Si me dice que le dé un paseo corto, camine hacia el Zócalo y entre a Santo Domingo, que está a unas cuadras. Los domingos en la tarde la luz le pega a la cantera verde y se ve bien bonito. Y si le da tiempo, pásese al Mercado 20 de Noviembre, por el pasillo del humo, donde asan la carne. Primero coma, claro, que el mole no espera. ¿Cuál plato le pongo, el mole negro o el caldo?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues mire, me levanto a las cinco, cuando todavía está oscuro, y lo primero es prender el comal y echar el nixtamal al molino. A las siete ya estoy haciendo tortillas para la mañana, y a las doce empieza la gente a llegar, sobre todo los que salen de misa. El metate es lo que más me cansa, pero el mole no sabe igual en licuadora, eso se lo juro. ¿Qué le parece, ya se anima a probarlo?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, joven, que le vaya muy bien. Aquí lo espero cuando quiera, y cuídese del frío."
+      }
+    ]
+  },
+  {
+    "arm": "claude-same",
+    "id": "efren-panadero",
+    "who": "Don Efrén Arreola",
+    "visit": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días, pase, pase. Hoy domingo todavía está calientito el pan, acabo de sacar la última charola. ¿Qué se le antoja?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Ah, buenas tardes, ya se me fue la mañana, ¿verdad? Pues mire, en diciembre lo que más sale son los bolillos y las teleras para las tortas. Pero los domingos, sobre todo, la gente viene por el pan dulce: conchas, cuernitos, y esas orejas que ve ahí, con el azúcar bien dorada. Acabo de sacar los cuernitos. ¿Cuál le gustaría probar?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Los cuernitos, mire, empiezan desde ayer. La masa se amasa y se deja reposar toda la noche, y hoy a las cuatro de la madrugada le doy la manteca, la doblo varias veces con el rodillo, la corto en triángulos y los enrollo uno por uno. Luego van a la charola, un poco de huevo por encima para que se pongan brillosos, y al horno de piso. Ese horno es de ladrillo, ya tiene más años que mis hijos. ¿Qué le parece el olor, a qué le huele?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre aquí en Guadalajara es tiempo de posadas, y con las posadas viene el ponche de frutas bien caliente, con tejocotes y caña, y los tamales. Pero lo que a mí me llena el horno es el bacalao y los bolillos para la cena de Nochebuena; la gente hace fila desde las seis de la mañana el día 24 para llevarse sus teleras. Y para el 6 de enero viene la rosca de reyes, con su muñequito escondido. ¿Ya probó usted el ponche en alguna posada?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues aquí en la Americana, camine unas cuadras por la avenida Chapultepec; los domingos le ponen el andador, y hay gente, música y puestitos, está muy bonito. Y si quiere algo de la época, el Templo Expiatorio se ve precioso con sus luces de diciembre, a esa hora de la tarde cuando se pone el cielo naranja. Pero antes de irse, llévese algo de aquí para el camino. ¿Qué va a ser, un cuernito calientito o una oreja?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Mire, yo empecé a los catorce años, de ayudante con un panadero que se llamaba don Chuy, acá por la calle Libertad. Cargaba los costales de harina y lavaba las charolas, nada de tocar la masa todavía. Hoy me levanto a las dos y media de la mañana, porque a las cuatro ya tiene que estar la manteca para los cuernitos. Y lo que más cuido es la masa madre para las teleras; tiene años y la alimento todos los días, como si fuera de la familia. Ya le dije cómo es mi madrugada. ¿Usted a qué hora se levanta los domingos?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien, y disfrute el andador. Aquí lo espero cuando quiera."
+      }
+    ]
+  },
+  {
+    "arm": "claude-prod",
+    "id": "tere-fonda",
+    "who": "Doña Tere Jiménez",
+    "visit": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas tardes, pase, pase! Siéntese donde guste, que ya está la olla del mole negro bien caliente. Es domingo y hoy sí hay de todo."
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Pues los domingos, el mole negro con pollo; la gente sale de misa en Santo Domingo y llega con hambre. Yo lo muelo el sábado en el metate, con chile chilhuacle, y lo dejo reposar toda la noche. ¿Quiere que le sirva un plato con su tortilla recién hecha?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Primero tuesto los chiles en el comal hasta que echan humo, y ahí hay que aguantar la tos. Luego van el ajonjolí, las almendras, el plátano macho frito y un pedazo de pan quemado, y al final el chocolate de metate. ¿Qué le huele desde ahí, ya se le antoja?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre, con las posadas, se arman los tamales de mole y de rajas, y el sábado hago ponche de frutas con tejocote y caña. Para el 24 viene el bacalao a la vizcaína, y la gente hace cola por las buñuelos en la plaza, con su miel de piloncillo. Dígame, ¿quiere probar un tamal de mole con su atole mientras se decide?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues a unas cuadras, caminando, está el mercado 20 de Noviembre, con su pasillo de humo donde asan la carne, y en la tarde las campanas de la Soledad. Pero si va a las posadas, que no se le pase el callejón de Reforma, que sale la gente con faroles y cohetes. ¿Qué prefiere, mercado primero o templo?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues me levanto a las cinco, antes de que cante el gallo del vecino, y lo primero es prender el fogón y poner el nixtamal a cocer. Mi mano derecha es la tortilladora, doña Chole: ella echa las tortillas en el comal mientras yo cuido el mole, que no se pega. Esta fonda era de mi mamá, y todavía uso su cazuela de barro verde. ¿Qué le parece, quiere ver cómo se arma un tamal?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Con mucho gusto, buen provecho en su paseo y que le vaya muy bien. Hasta luego, vuelva cuando quiera."
+      }
+    ]
+  },
+  {
+    "arm": "claude-prod",
+    "id": "efren-panadero",
+    "who": "Don Efrén Arreola",
+    "visit": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días, pase, pase. Acaban de salir las conchas del horno, todavía están calientitas. ¿Qué se le antoja en esta mañana fría de diciembre?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Buenas tardes, tiene razón, ya se me fue la mañana entre tanto horno. Lo que más sale son los bolillos, para las tortas ahogadas de los domingos, y las conchas con el chocolate. Mire, ahorita estoy sacando una charola de bolillos; ¿qué le parece ese olor?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "El bolillo lleva harina, agua, sal, levadura y paciencia. Yo amaso desde las cuatro de la mañana y lo dejo reposar dos veces. Luego le doy el corte con la navaja, una raya a lo largo, y al horno de piedra. ¿Quiere que le parta uno para que vea la miga?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre, aquí se hornea para las posadas: buñuelos, tamales y, para el 6 de enero, la rosca de Reyes con su muñequito escondido. Yo ya tengo encargadas como cuarenta roscas. Y para el frío, nada como un bolillo con ponche de frutas, calientito. ¿Usted cuál le probaría primero?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Aquí en la Americana, camine unas cuadras por la avenida Chapultepec: hay árboles, cafés y los domingos pone su tianguis de antigüedades. Y si le da tiempo, en la tarde la Catedral se ve bonita con sus luces de Navidad. Cuando regrese, ya le tendré caliente su bolillo; ¿qué se lleva por lo pronto?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Mi trabajo empieza a las cuatro de la mañana, cuando todavía es de noche en la Americana. Primero prendo el horno de piedra y mientras agarra calor, amaso. Hay una pala de madera larga con la que meto y saco las charolas, y la tengo desde que mi papá tenía esta panadería. Para las diez ya huele a conchas en toda la cuadra. ¿Qué le parece levantarse a esa hora?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien. Vuelva cuando quiera, aquí siempre hay pan calientito."
+      }
+    ]
+  },
+  {
+    "arm": "claude-same",
+    "id": "efren-panadero",
+    "who": "Don Efrén Arreola",
+    "visit": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas, buenos días! Pásele, pásele. Acaba de salir la charola del horno, todavía están calientitas las conchas. ¿Qué se le antoja hoy?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "¡Buenas tardes, perdone, ya se me fue la mañana! Pues mire, los domingos lo que más vuela es el bolillo y el birote, para las tortas ahogadas: aquí en Guadalajara el birote salado es el que aguanta la salsa picosa sin deshacerse. Y en diciembre, con las posadas, también salen mucho las conchas y los cuernitos. ¿Qué le suena más, algo para una torta o algo dulce para acompañar el café?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "Ah, el birote. Pues es una masa sencilla: harina, agua, sal, levadura y mucha paciencia. Yo la amaso la noche anterior y la dejo reposar, y a las cuatro de la mañana ya estoy formando las piezas. Antes de meterlas al horno les hago un corte a lo largo con la navaja, y esa rajadita es la que le da la corteza crujiente por fuera y la migajón suave por dentro. ¿A usted qué le parece, se anima a probar uno recién salido?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre, con las posadas, aquí se arma la fiesta: tamales y ponche de frutas con su piquete, y los niños con su bolsita de aguinaldo, con cacahuates, mandarinas y caña. Y en el pan, el que se pide mucho es el pan de feria y, para las cenas, el bolillo para los romeritos y el bacalao de Nochebuena. Mire, ahorita traigo en el horno unos bolillos para una posada de mañana. ¿Cuántos piensa que se necesitan para una posada de veinte personas?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Pues aquí en la Americana, camine unas cuadras por la avenida Chapultepec y se va a topar con la Minerva, que es la glorieta donde está esa fuente con los arcos; ahí se junta mucha gente los domingos. Y si le queda tiempo, bájese hacia el Templo Expiatorio, que en diciembre lo adornan con luces y se ve muy bonito de noche. Yo, cuando cierro, a veces me doy mi vuelta por Chapultepec a ver los puestos. ¿Usted a qué hora piensa salir a caminar, ahorita en la tarde o ya cuando oscurezca?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Uy, mi trabajo empieza cuando todos duermen. Me levanto a las tres y media, prendo el horno, y a las cuatro ya estoy con la masa. Mi herramienta favorita es la pala de madera, con la que meto y saco el pan del horno; ya tiene más años que mi hijo, y por el mango se le ve dónde han agarrado mis manos. Lo más bonito es cuando abro la puerta del horno y sale ese olor a pan recién hecho, y todavía a mis sesenta y un años me da gusto. ¿Qué cree que se huele primero cuando sale una charola de birotes?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "¡Hasta luego! Gracias por venir, buen provecho y que disfrute su paseo. Aquí lo esperamos cuando quiera."
+      }
+    ]
+  },
+  {
+    "arm": "claude-prod",
+    "id": "efren-panadero",
+    "who": "Don Efrén Arreola",
+    "visit": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días, pase, pase. Acaba de salir del horno la primera charola de bolillos, todavía están calientitos. ¿Qué se le antoja en este domingo de diciembre?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Buenas tardes, perdone, ya se me fue la mañana entre el horno y los bolillos. Lo que más sale, sin duda, es el bolillo, pero en diciembre se llevan mucho el pan de rosca con su chocolate caliente. ¿Quiere que le muestre uno?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "El pan de rosca lleva una masa de huevo y mantequilla, con un poquito de naranja y azahar; la dejamos reposar toda la noche y a las cuatro de la mañana ya estoy dándole forma de corona. Arriba le ponemos fruta cristalizada y azúcar. ¿Qué le parece si le parto un pedazo para que lo pruebe?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre aquí en Guadalajara se come mucho tamal y buñuelos, y desde el doce, por la Virgen de Guadalupe, la gente anda con su pozole y su ponche de frutas. Aquí en la panadería, por las posadas, la gente viene por su pan de rosca y sus conchas para la cena. ¿Qué se acostumbra comer en las posadas por donde usted anda?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Aquí en la Americana, camine unas cuadras hasta la avenida Chapultepec; los domingos cierran un tramo para las bicis y se pone muy bonito. Y si le queda tiempo, el Templo Expiatorio está cerquita, y en diciembre lo iluminan por la noche. ¿Qué prefiere más, caminar entre árboles o ver una iglesia por dentro?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues mire, yo me levanto a las tres y media para prender el horno, que es de leña, y a las cuatro ya estoy amasando. El mejor momento es a las seis, cuando sale la primera charola y el olor llega hasta la esquina. ¿Qué le parece si se asoma al horno para que lo vea usted mismo?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "A usted, que le vaya muy bien. Hasta luego, y vuelva cuando quiera por su pan de rosca."
+      }
+    ]
+  },
+  {
+    "arm": "claude-same",
+    "id": "efren-panadero",
+    "who": "Don Efrén Arreola",
+    "visit": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días, pase, pase. Ya salió la primera tanda de bolillos, todavía están calientitos. Hoy es domingo y a esta hora la gente de la colonia viene por su pan para el desayuno. ¿Qué se le antoja llevar?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Buenas tardes, perdone, ya se me pasó la mañana entre el horno y el mostrador. Mire, lo que más sale son los bolillos y los birotes, y en diciembre los buñuelos y la rosca de reyes, que ya andan encargando. Pero el birote salado es el de Guadalajara, el de las tortas ahogadas: corteza dura, migajón blando. ¿Cuál de los dos quiere probar, un bolillo o un birote?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "El birote lo hacemos con harina, agua, sal y levadura, y lo importante es el tiempo: se amasa de madrugada, a eso de las tres, y se deja reposar hasta que crece bien. Antes de meterlo al horno le hacemos un corte largo con la navaja, y ese corte es el que se abre y le da la corteza crujiente. Lo hornea uno con vapor, y cuando sale suena, truena la costra. ¿Quiere que le acerque uno para que lo oiga?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "En diciembre aquí se come mucho pan y mucho dulce: las posadas empiezan el 16, y con ellas vienen los buñuelos con miel de piloncillo, el ponche de frutas con tejocote y caña, y los tamales. Y para el 6 de enero, la rosca de reyes, que yo ya estoy encargando las figuritas del niño Dios. Aquí en la panadería, esta semana, lo que más me piden son los buñuelos para las posadas. ¿Cómo prefiere usted el pan dulce, solo o con un café?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Aquí en la Americana, camine unas cuadras hasta la avenida Chapultepec; los domingos la cierran para los ciclistas y la gente pasea, y en diciembre está bonito con las luces. Y si le queda tiempo, siga hasta el Templo Expiatorio, ese de las torres de piedra que se ven desde lejos. Yo, cuando cierro, a veces voy a sentarme un rato en la banca de enfrente. ¿Qué prefiere, caminar un poco con un pan en la mano o ir directo?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues mire, llevo desde los dieciséis años en el oficio, y a mí me enseñó mi tío, con la pala larga de madera, la que usamos para meter y sacar el pan del horno. Todavía la tengo, ya está oscura de tanto fuego. Me levanto a las dos y media de la mañana, y a esa hora la colonia está en silencio, solo el horno y yo. Lo que más me gusta es el momento en que sale la primera tanda y huele a todo el barrio. ¿Qué se imagina usted que se siente salir a esa hora, con la calle vacía?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, vecino, que le vaya muy bien. Aquí lo espero cuando quiera su pan calientito."
+      }
+    ]
+  },
+  {
+    "arm": "claude-prod",
+    "id": "efren-panadero",
+    "who": "Don Efrén Arreola",
+    "visit": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días, pase, pase. Acaban de salir los bolillos del horno, todavía están calientitos. ¿Qué se le antoja en este domingo?"
+      },
+      {
+        "said": "Buenas tardes. ¿Qué es lo que más se vende aquí?",
+        "text": "Buenas tardes, perdone, ya es la tarde, ¿verdad? Con el horno uno pierde la hora. Lo que más sale son los bolillos, pero en diciembre se llevan mucho las roscas de reyes, y ahorita huele a canela por los buñuelos que hice. ¿Cuál quiere probar primero?"
+      },
+      {
+        "said": "¿Y cómo lo preparan?",
+        "text": "¿Los buñuelos? Se amasa con harina, huevo y un poquito de anís, se estira bien delgadito sobre la mesa, casi como un pañuelo, y se fríe en manteca hasta que se infla y dora. Luego van con piloncillo y canela. Mire, aquí en la charola tengo unos recién hechos. ¿Quiere que le dé uno para que me diga qué le parecen?"
+      },
+      {
+        "said": "¿Qué se come aquí en esta época del año?",
+        "text": "Uf, en diciembre aquí es de ponche y tamales. Desde las posadas, el ponche de tejocotes y caña con su piquete, y el domingo la gente baja por tamales de rajas y de dulce. Y a mí ya me encargaron seis roscas para el día de Reyes. Pero primero, el buñuelo, ándele, pruébelo calientito. ¿A qué le sabe?"
+      },
+      {
+        "said": "¿Qué me recomienda ver por aquí cerca?",
+        "text": "Aquí en la Americana, camine tres cuadras por la calle Libertad hasta el Templo Expiatorio, que a esta hora tiene la luz bien bonita en la piedra. Y atrás, en la calle Chapultepec, hay mucho café y gente paseando. Pero antes de salir, llévese un bolillo para el camino. ¿Qué le tienta más, el bolillo o una concha?"
+      },
+      {
+        "said": "Cuénteme algo de su trabajo.",
+        "text": "Pues me levanto a las tres de la mañana, cuando todavía es noche cerrada, y prendo el horno de leña. Hace cuarenta años que amaso con mis manos, y a esa hora ya sé por el olor cuándo está lista la masa. Para las doce ya vendí casi todo. Mire, ahí está la pala larga con la que meto las charolas. ¿Qué cree que pesa más, la pala o una charola llena?"
+      },
+      {
+        "said": "Muchas gracias. Hasta luego.",
+        "text": "Hasta luego, que le vaya muy bien, y vuelva pronto por otro buñuelo calientito."
+      }
+    ]
+  }
+]

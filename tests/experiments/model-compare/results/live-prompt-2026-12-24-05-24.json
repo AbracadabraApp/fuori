@@ -1,0 +1,418 @@
+[
+  {
+    "cond": "claude",
+    "id": "lupe-quesadillera-beginner",
+    "level": "beginner",
+    "who": "Doña Lupe Hernández, quesadillera, Ciudad de México",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenos días! Pase, pase. Hace mucho frío hoy, ¿verdad? Las quesadillas están calientitas.",
+        "ms": 1597
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "¡Buenas tardes! Tengo quesadillas de queso, de flor de calabaza y de hongos. También de papa con chorizo. ¿Cuál quiere?",
+        "ms": 2491
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Pues yo le recomiendo la de flor de calabaza. Es la favorita de mi casa. Con este frío, caliente, está muy rica. ¿Le preparo una?\n\n\n<invoke name=\"x\">\n</invoke>",
+        "ms": 3119
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "¡Qué bueno que le gusta! Medicinas no tengo, yo solo vendo quesadillas. En la farmacia le ayudan con la tos. ¿Quiere otra quesadilla con salsa?",
+        "ms": 4122
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Doña Lupe. Aquí hago las tortillas a mano, todas las mañanas. Y la salsa de mi casa es un poquito picante. ¿Le gusta el picante?",
+        "ms": 2517
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Una quesadilla cuesta treinta pesos, Josué. La que se comió son treinta. ¿Le preparo otra?\n\n\n{ \"line\": \"Una quesadilla cuesta treinta pesos, Josué. La que se comió son treinta. ¿Le preparo otra?\", \"en\": \"A quesadilla costs thirty pesos, Josué. The one you ate is thirty. Shall I make you another?\" }",
+        "ms": 3493
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Muy bien, Josué. Se la preparo ahorita, bien calientita. ¿De flor de calabaza otra vez?",
+        "ms": 3196
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "¡Adiós, Josué! Que le vaya muy bien. Abríguese, que hace frío. ¡Hasta luego!",
+        "ms": 1484
+      }
+    ],
+    "usage": {
+      "input": 7461,
+      "output": 2003
+    }
+  },
+  {
+    "cond": "claude",
+    "id": "lupe-quesadillera-intermediate",
+    "level": "intermediate",
+    "who": "Doña Lupe Hernández, quesadillera, Ciudad de México",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenos días, joven! Qué frío hace hoy, ¿verdad? Pásele, pásele. ¿Qué le preparo?",
+        "ms": 1526
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "¡Buenas tardes! Tengo quesadillas de queso, flor de calabaza, huitlacoche, champiñones y tinga. Las hago con masa de maíz, y están calientitas para este frío. ¿Cuál se le antoja?\n\n\nen: Good afternoon! I have quesadillas with cheese, squash blossom, huitlacoche, mushrooms and tinga. I make them with corn masa, and they're nice and hot for this cold. Which one are you in the mood for?",
+        "ms": 3513
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Pues si quiere probar algo bueno, le recomiendo la de huitlacoche. Es un hongo que crece en el maíz, y es muy de aquí, de México. Con queso se pone cremosita y sabe a campo. ¿Le preparo una?\n\n\n{ \"line\": \"Pues si quiere probar algo bueno, le recomiendo la de huitlacoche. Es un hongo que crece en el maíz, muy de aquí, de México. Con el queso se pone cremosita y sabe a campo. ¿Le preparo una?\", \"en\": \"Well, if you want to try something good, I recommend the huitlacoche one. It's a fungus that grows on corn, very much from here, from Mexico. With the cheese it gets creamy and tastes of the countryside. Shall I make you one?\" }\n\n\nPerdón, aquí va bien en el formato:\n\n{ \"line\": \"Pues si quiere probar algo bueno, le recomiendo la de huitlacoche. Es un hongo que crece en el maíz, muy de aquí, de México. Con el queso se pone cremosita y sabe a campo. ¿Le preparo una?\", \"en\": \"Well, if you want to try something good, I recommend the huitlacoche one. It's a fungus that grows on corn, very much from here, from Mexico. With the cheese it gets creamy and tastes of the countryside. Shall I make you one?\" }",
+        "ms": 5445
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "¡Qué bueno que le gustó! Medicinas no tengo, joven. Para la tos, vaya a una farmacia, y allá le dicen qué le conviene. Aquí le puedo dar algo calientito, como un atole. ¿Se le antoja otra quesadilla?\n\n\n{ \"line\": \"¡Qué bueno que le gustó! Medicinas no tengo, joven. Para la tos, vaya a una farmacia, y allá le dicen qué le conviene. Aquí le puedo dar algo calientito, como un atole. ¿Se le antoja otra quesadilla?\", \"en\": \"I'm glad you liked it! I don't have medicine, young man. For a cough, go to a pharmacy, and they'll tell you what's right for you there. Here I can give you something hot, like an atole. Do you fancy another quesadilla?\" }",
+        "ms": 5861
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Lupe, Doña Lupe para los clientes. Aquí en el mercado de Coyoacán llevo años haciendo quesadillas, y con este frío la gente viene temprano por algo calientito. ¿Le preparo otra de otro guiso?",
+        "ms": 3321
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "La de huitlacoche son 35 pesos, Josué. Las otras de guiso cuestan lo mismo. ¿Quiere que le prepare otra?",
+        "ms": 2857
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "¡Muy bien, Josué! Ahorita se la preparo, calientita. ¿De cuál la quiere, otra de huitlacoche o prefiere probar de flor de calabaza?",
+        "ms": 4325
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "¡Adiós, Josué! Que le vaya muy bien y abrígese mucho con este frío. ¡Hasta luego!",
+        "ms": 1253
+      }
+    ],
+    "usage": {
+      "input": 10766,
+      "output": 2872
+    }
+  },
+  {
+    "cond": "claude",
+    "id": "tere-fonda-intermediate",
+    "level": "intermediate",
+    "who": "Doña Tere Jiménez, cocinera y dueña de la fonda, Oaxaca",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenas noches, pase, pase! Qué fresquito está hoy, ¿verdad? Siéntese donde guste, que el café de olla está recién hecho. ¿Qué se le antoja cenar?\n\n\n{ \"line\": \"¡Buenas noches, pase, pase! Qué fresquito está hoy, ¿verdad? Siéntese donde guste, que el café de olla está recién hecho. ¿Qué se le antoja cenar?\", \"en\": \"Good evening, come in, come in! It's chilly today, isn't it? Sit wherever you like, the café de olla is freshly made. What do you feel like having for dinner?\" }\n\n\nWait, I need to output only JSON.\n\n{ \"line\": \"¡Buenas noches, pase, pase! Qué fresquito está hoy, ¿verdad? Siéntese donde guste, que el café de olla está recién hecho. ¿Qué se le antoja cenar?\", \"en\": \"Good evening, come in, come in! It's chilly today, isn't it? Sit wherever you like, the café de olla is freshly made. What do you feel like having for dinner?\" }",
+        "ms": 3903
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Buenas noches, bienvenido. Hoy tengo mole negro con pollo, tlayudas, enchiladas y un caldo de res bien caliente para el frío. También hay tamales de mole. ¿Qué se le antoja?\n\n{ \"line\": \"Buenas noches, bienvenido. Hoy tengo mole negro con pollo, tlayudas, enchiladas y un caldo de res bien caliente para el frío. También hay tamales de mole. ¿Qué se le antoja?\", \"en\": \"Good evening, welcome. Today I have mole negro with chicken, tlayudas, enchiladas, and a nice hot beef soup for the cold. There are also mole tamales. What do you feel like having?\" }",
+        "ms": 3742
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Si quiere probar algo de aquí, le recomiendo el mole negro con pollo. Lo hago con chiles y especias, y queda espeso, oscurito y muy oaxaqueño. Con este fresquito cae perfecto. ¿Le gusta el picante?",
+        "ms": 3330
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Qué bueno que le gusta. Medicinas no vendo, eso en la farmacia se lo pueden dar, y allí le dicen qué le conviene para la tos. Aquí sí tengo café de olla calientito, con canela y piloncillo. ¿Le sirvo una taza?\n\n{ \"line\": \"Qué bueno que le gusta. Medicinas no vendo, eso en la farmacia se lo pueden dar, y allí le dicen qué le conviene para la tos. Aquí sí tengo café de olla calientito, con canela y piloncillo. ¿Le sirvo una taza?\", \"en\": \"I'm glad you like it. I don't sell medicine; they can give you that at the pharmacy, and there they'll tell you what's right for the cough. Here I do have hot café de olla, with cinnamon and piloncillo. Shall I pour you a cup?\" }",
+        "ms": 5516
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué, yo soy Tere. Aquí está su casa. Ahorita le traigo el café de olla bien calientito, que con esta tos le va a caer bien. ¿Y el mole, qué tal está de picante para usted?",
+        "ms": 2345
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El mole negro con pollo son 120 pesos y el café de olla, 30. En total serían 150 pesos. ¿Le traigo también unas tortillas hechas a mano para el mole?\n\n{ \"line\": \"El mole negro con pollo son 120 pesos y el café de olla, 30. En total serían 150 pesos. ¿Le traigo también unas tortillas hechas a mano para el mole?\", \"en\": \"The mole negro with chicken is 120 pesos and the café de olla is 30. In total it would be 150 pesos. Shall I also bring you some handmade tortillas for the mole?\" }",
+        "ms": 3304
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Con gusto, Josué. Le traigo una orden de tortillas recién hechas, calientitas, junto con su café. Con el mole están buenísimas para limpiar el plato. ¿Le gusta el mole poco picoso o bien enchilado?\n\n{ \"line\": \"Con gusto, Josué. Le traigo una orden de tortillas recién hechas, calientitas, junto con su café. Con el mole están buenísimas para limpiar el plato. ¿Le gusta el mole poco picoso o bien enchilado?\", \"en\": \"With pleasure, Josué. I'll bring you an order of freshly made tortillas, nice and warm, along with your coffee. With the mole they're wonderful for cleaning the plate. Do you like mole mildly spicy or really hot?\" }",
+        "ms": 7656
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Adiós, Josué, que le vaya muy bien y que se alivie de esa tos. Aquí lo espero cuando quiera, hasta luego.",
+        "ms": 1581
+      }
+    ],
+    "usage": {
+      "input": 12051,
+      "output": 3257
+    }
+  },
+  {
+    "cond": "claude",
+    "id": "tere-fonda-beginner",
+    "level": "beginner",
+    "who": "Doña Tere Jiménez, cocinera y dueña de la fonda, Oaxaca",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenas noches! Pásele, pásele, que hoy hace frío. ¿Cuántos son?\n\n\n{ \"line\": \"¡Buenas noches! Pásele, pásele, que hoy hace frío. ¿Cuántos son?\", \"en\": \"Good evening! Come in, come in, it's cold today. How many are you?\" }\n```",
+        "ms": 2956
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Buenas noches. Hoy tengo mole negro con pollo y caldo de res caliente. Con este frío, está muy rico. ¿Quiere mole o caldo?\n\n{ \"line\": \"Buenas noches. Hoy tengo mole negro con pollo y caldo de res caliente. Con este frío, está muy rico. ¿Quiere mole o caldo?\", \"en\": \"Good evening. Today I have black mole with chicken and hot beef soup. With this cold, it's very tasty. Do you want mole or soup?\" }",
+        "ms": 3215
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "¡Qué bueno que quiere probar! Le recomiendo el mole negro con pollo. Es el mole de mi casa y lo hago con mucho cariño. ¿Se lo sirvo con tortillas calientitas?",
+        "ms": 2971
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Me da gusto que le guste el mole. Medicinas no tengo, eso es en la farmacia, y hay una cerca. Pero un caldo caliente le cae muy bien a la garganta. ¿Le traigo un poquito?\n\n{ \"line\": \"Me da gusto que le guste el mole. Medicinas no tengo, eso es en la farmacia, y hay una cerca. Pero un caldo caliente le cae muy bien a la garganta. ¿Le traigo un poquito?\", \"en\": \"I'm glad you like the mole. I don't have medicine, that's at the pharmacy, and there's one nearby. But a hot soup is very good for the throat. Shall I bring you a little?\" }",
+        "ms": 3932
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Doña Tere, la dueña de la fonda. El caldo lo hago con hueso de res y mucha verdura, y con el frío de hoy se acaba rápido. ¿Le traigo un poquito?\n\n{ \"line\": \"Mucho gusto, Josué. Yo soy Doña Tere, la dueña de la fonda. El caldo lo hago con hueso de res y mucha verdura, y con el frío de hoy se acaba rápido. ¿Le traigo un poquito?\", \"en\": \"Nice to meet you, Josué. I'm Doña Tere, the owner of the fonda. I make the soup with beef bone and lots of vegetables, and with today's cold it runs out fast. Shall I bring you a little?\" }",
+        "ms": 2882
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El mole con pollo cuesta noventa pesos. El caldito, sesenta. ¿Le traigo el caldo?\n\n{ \"line\": \"El mole con pollo cuesta noventa pesos. El caldito, sesenta. ¿Le traigo el caldo?\", \"en\": \"The mole with chicken costs ninety pesos. The little soup, sixty. Shall I bring you the soup?\" }",
+        "ms": 2319
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Ahorita se lo traigo, Josué. Aquí tiene su caldito, bien caliente, con cilantro y cebolla. Cuidado, que quema. ¿Le pongo limón?\n\n{ \"line\": \"Ahorita se lo traigo, Josué. Aquí tiene su caldito, bien caliente, con cilantro y cebolla. Cuidado, que quema. ¿Le pongo limón?\", \"en\": \"Right away, Josué. Here is your little soup, very hot, with cilantro and onion. Careful, it burns. Shall I put lime on it?\" }",
+        "ms": 2879
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Adiós, Josué, que se mejore de la tos. Aquí lo espero otro día. ¡Hasta luego!",
+        "ms": 1008
+      }
+    ],
+    "usage": {
+      "input": 9929,
+      "output": 2675
+    }
+  },
+  {
+    "cond": "claude",
+    "id": "efren-panadero-beginner",
+    "level": "beginner",
+    "who": "Don Efrén Arreola, panadero, Guadalajara",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Hola, bienvenido a La Espiga de Oro! El pan acaba de salir del horno. ¿Qué se le antoja?",
+        "ms": 2380
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "¡Buenas tardes! Tengo birotes, conchas y polvorones. Los birotes están calientitos. ¿Quiere probar uno?\n\n\n{\"line\": \"¡Buenas tardes! Tengo birotes, conchas y polvorones. Los birotes están calientitos. ¿Quiere probar uno?\", \"en\": \"Good afternoon! I have birotes, conchas and polvorones. The birotes are nice and warm. Do you want to try one?\"}",
+        "ms": 3053
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Le recomiendo el birote. Es el pan de Guadalajara: crujiente por fuera y suavecito por dentro. Es perfecto para el frío de diciembre. ¿Le doy uno?",
+        "ms": 3164
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "¡Qué bueno que le gusta! Medicinas no tengo, yo solo hago pan. En la farmacia le ayudan con la tos. ¿Quiere llevarse unos birotes?\n\n{\"line\": \"¡Qué bueno que le gusta! Medicinas no tengo, yo solo hago pan. En la farmacia le ayudan con la tos. ¿Quiere llevarse unos birotes?\", \"en\": \"I'm glad you like it! I don't have medicine, I only make bread. At the pharmacy they can help you with the cough. Would you like to take some birotes with you?\"}",
+        "ms": 3863
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Efrén. Hago el pan aquí desde las cuatro de la mañana. El horno es viejo, pero el birote sale muy bueno. ¿Le gusta el pan crujiente?\n\n{\"line\": \"Mucho gusto, Josué. Yo soy Efrén. Hago el pan aquí desde las cuatro de la mañana. El horno es viejo, pero el birote sale muy bueno. ¿Le gusta el pan crujiente?\", \"en\": \"Nice to meet you, Josué. I'm Efrén. I make the bread here starting at four in the morning. The oven is old, but the birote comes out very good. Do you like crunchy bread?\"}",
+        "ms": 5401
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El birote cuesta ocho pesos. El que probó es un regalo de la casa. ¿Cuántos quiere llevar?\n\n{\"line\": \"El birote cuesta ocho pesos. El que probó es un regalo de la casa. ¿Cuántos quiere llevar?\", \"en\": \"The birote costs eight pesos. The one you tried is a gift from the house. How many would you like to take?\"}",
+        "ms": 2595
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Aquí tiene, Josué, en una bolsita de papel para que no se enfríe. En diciembre, con un cafecito, está perfecto. ¿Lo va a comer ahorita?\n\n{\"line\": \"Aquí tiene, Josué, en una bolsita de papel para que no se enfríe. En diciembre, con un cafecito, está perfecto. ¿Lo va a comer ahorita?\", \"en\": \"Here you go, Josué, in a little paper bag so it doesn't get cold. In December, with a little coffee, it's perfect. Are you going to eat it right now?\"}",
+        "ms": 3972
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Con mucho gusto, Josué. Adiós, que se mejore de esa tos y que le vaya muy bien.",
+        "ms": 993
+      }
+    ],
+    "usage": {
+      "input": 9312,
+      "output": 3046
+    }
+  },
+  {
+    "cond": "claude",
+    "id": "efren-panadero-intermediate",
+    "level": "intermediate",
+    "who": "Don Efrén Arreola, panadero, Guadalajara",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenas tardes! Pásele, pásele. Ya salieron los bolillos, y los polvorones de canela están calientitos. ¿Qué se le antoja?\n\n\n{ \"line\": \"¡Buenas tardes! Pásele, pásele. Ya salieron los bolillos y los polvorones de canela están calientitos. ¿Qué se le antoja?\", \"en\": \"Good afternoon! Come in, come in. The bolillos just came out and the cinnamon polvorones are nice and warm. What are you in the mood for?\" }\n\n\nWait—I need to output only the JSON.\n\n{ \"line\": \"¡Buenas tardes! Pásele, pásele. Ya salieron los bolillos y los polvorones de canela están calientitos. ¿Qué se le antoja?\", \"en\": \"Good afternoon! Come in, come in. The bolillos just came out and the cinnamon polvorones are nice and warm. What are you in the mood for?\" }",
+        "ms": 3786
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Pues mire, tengo birotes y bolillos recién salidos, conchas, orejas y los polvorones de canela. Como ya es diciembre, también hay empanadas de calabaza. ¿Se le antoja algo dulce o algo para la comida?\n\n{ \"line\": \"Pues mire, tengo birotes y bolillos recién salidos, conchas, orejas y los polvorones de canela. Como ya es diciembre, también hay empanadas de calabaza. ¿Se le antoja algo dulce o algo para la comida?\", \"en\": \"Well, look, I have birotes and bolillos fresh out of the oven, conchas, orejas, and the cinnamon polvorones. Since it's December, there are also pumpkin empanadas. Are you in the mood for something sweet or something for a meal?\" }",
+        "ms": 3577
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "¡Qué bueno! Si quiere probar algo de aquí, le recomiendo el birote, que es el pan de Guadalajara, con la corteza doradita. Pero hoy los polvorones de canela están calientitos y salieron muy buenos. ¿Cuál le doy?\n\n{ \"line\": \"¡Qué bueno! Si quiere probar algo de aquí, le recomiendo el birote, que es el pan de Guadalajara, con la corteza doradita. Pero hoy los polvorones de canela están calientitos y salieron muy buenos. ¿Cuál le doy?\", \"en\": \"How nice! If you want to try something from here, I recommend the birote, which is Guadalajara's bread, with a golden crust. But today the cinnamon polvorones are warm and came out very good. Which one shall I give you?\" }",
+        "ms": 4847
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Me da gusto que le guste. Medicinas no tengo, aquí solo hay pan. Para la tos, vaya a la farmacia y allá el farmacéutico le dice qué tomar. En diciembre con este frío a todos nos da tos. ¿Le pongo unos panes más para llevar?\n\n{ \"line\": \"Me da gusto que le guste. Medicinas no tengo, aquí solo hay pan. Para la tos, vaya a la farmacia y allá el farmacéutico le dice qué tomar. En diciembre con este frío a todos nos da tos. ¿Le pongo unos panes más para llevar?\", \"en\": \"I'm glad you like it. I don't have medicine, here there's only bread. For the cough, go to the pharmacy and the pharmacist there will tell you what to take. In December with this cold, everybody gets a cough. Shall I put in a few more breads for you to take?\" }",
+        "ms": 6068
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Efrén, pero todos me dicen Don Efrén. Aquí en la Americana madrugo todos los días para el primer birote, porque la gente lo pide bien temprano. ¿Quiere probar también un polvorón de canela?\n\n{ \"line\": \"Mucho gusto, Josué. Yo soy Efrén, pero todos me dicen Don Efrén. Aquí en la Americana madrugo todos los días para el primer birote, porque la gente lo pide bien temprano. ¿Quiere probar también un polvorón de canela?\", \"en\": \"Nice to meet you, Josué. I'm Efrén, but everyone calls me Don Efrén. Here in the Americana I get up early every day for the first birote, because people ask for it very early. Would you like to try a cinnamon polvorón too?\" }",
+        "ms": 4849
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El polvorón son ocho pesos, Josué. Y el birote que ya probó son siete. ¿Le doy un polvorón?\n\n{ \"line\": \"El polvorón son ocho pesos, Josué. Y el birote que ya probó son siete. ¿Le doy un polvorón?\", \"en\": \"The polvorón is eight pesos, Josué. And the birote you already tried is seven. Shall I give you a polvorón?\" }",
+        "ms": 3124
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Aquí tiene, Josué, lo saqué hace un ratito del horno. Con este frío, un polvorón calientito con un café de olla cae muy bien. ¿Se lo pongo en una bolsita o se lo come ahorita?\n\n{ \"line\": \"Aquí tiene, Josué, lo saqué hace un ratito del horno. Con este frío, un polvorón calientito con un café de olla cae muy bien. ¿Se lo pongo en una bolsita o se lo come ahorita?\", \"en\": \"Here you go, Josué, I took it out of the oven a little while ago. In this cold, a warm polvorón with a café de olla goes down really well. Shall I put it in a little bag, or will you eat it right now?\" }",
+        "ms": 5887
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Hasta luego, Josué. Que le vaya muy bien y que se alivie de esa tos. Aquí lo espero.",
+        "ms": 1492
+      }
+    ],
+    "usage": {
+      "input": 12455,
+      "output": 3787
+    }
+  },
+  {
+    "cond": "claude",
+    "id": "chelo-cocinera-intermediate",
+    "level": "intermediate",
+    "who": "Doña Chelo Guerrero, cocinera, San Miguel de Allende",
+    "turns": [
+      {
+        "said": null,
+        "text": "¡Buenos días! Pásele, pásele, que hoy amaneció con helada. Aquí adentro está calientito. ¿Gusta sentarse?",
+        "ms": 2563
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "¡Buenas tardes! Con este frío, lo que más se me va es el pozole rojo, bien calientito. También tengo caldo de pollo, enchiladas mineras y chiles rellenos. ¿Qué se le antoja?\n\n\n{\"line\": \"¡Buenas tardes! Con este frío, lo que más se me va es el pozole rojo, bien calientito. También tengo caldo de pollo, enchiladas mineras y chiles rellenos. ¿Qué se le antoja?\", \"en\": \"Good afternoon! With this cold, what goes fastest is the red pozole, nice and hot. I also have chicken broth, enchiladas mineras and stuffed chiles. What are you in the mood for?\"}",
+        "ms": 3796
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "Pues con esta helada, el pozole rojo, que es el que más piden. Pero si quiere probar algo de aquí de Guanajuato, las enchiladas mineras están muy buenas: llevan salsa de chile guajillo y queso, con papas y zanahoria. ¿Cuál le sirvo?",
+        "ms": 3688
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Me da gusto que le guste. Medicinas no tengo, yo nomás cocino. En la farmacia se las pueden dar, hay varias en el Centro. Y con este frío, el caldo calientito también ayuda a la garganta. ¿Le gustó cómo pica la salsa?\n\n{\"line\": \"Me da gusto que le guste. Medicinas no tengo, yo nomás cocino. En la farmacia se las pueden dar, hay varias en el Centro. Y con este frío, el caldo calientito también ayuda a la garganta. ¿Le gustó cómo pica la salsa?\", \"en\": \"I'm glad you like it. I don't have medicine, I only cook. At the pharmacy they can give it to you, there are several in the Centro. And with this cold, hot broth also helps the throat. Did you like how spicy the sauce is?\"}",
+        "ms": 5945
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Chelo Guerrero, la cocinera de La Palmita. Aquí el chile para las enchiladas lo remojamos y molemos cada mañana, y con la helada la gente llega con hambre. ¿Le traigo un cafecito de olla para el frío?",
+        "ms": 3860
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "Las enchiladas son noventa pesos y el café de olla, veinticinco. Son ciento quince en total, y se paga al final, con calma. ¿Le traigo el café?\n\n{\"line\": \"Las enchiladas son noventa pesos y el café de olla, veinticinco. Son ciento quince en total, y se paga al final, con calma. ¿Le traigo el café?\", \"en\": \"The enchiladas are ninety pesos and the café de olla, twenty-five. That's one hundred fifteen in total, and you pay at the end, no rush. Shall I bring you the coffee?\"}",
+        "ms": 2879
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Ahorita se lo traigo, Josué, recién hecho, con su canelita y su piloncillo. Mientras, termine sus enchiladas, que se enfrían con esta helada. ¿Quiere que le caliente unas tortillas?",
+        "ms": 1623
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Adiós, Josué, que le vaya muy bien y se cuide de esa tos. Aquí lo espero cuando quiera.",
+        "ms": 1242
+      }
+    ],
+    "usage": {
+      "input": 10289,
+      "output": 2904
+    }
+  },
+  {
+    "cond": "claude",
+    "id": "chelo-cocinera-beginner",
+    "level": "beginner",
+    "who": "Doña Chelo Guerrero, cocinera, San Miguel de Allende",
+    "turns": [
+      {
+        "said": null,
+        "text": "Buenos días, pase, pase. Hoy hace mucho frío, ¿verdad? ¿Qué le sirvo?\n\n\n{ \"line\": \"Buenos días, pase, pase. Hoy hace mucho frío, ¿verdad? ¿Qué le sirvo?\", \"en\": \"Good morning, come in, come in. It's very cold today, isn't it? What can I serve you?\" }\n```",
+        "ms": 3270
+      },
+      {
+        "said": "Buenas tardes. ¿Qué tiene hoy?",
+        "text": "Buenas tardes. Hoy tengo caldo de pollo, pozole y enchiladas. Con este frío, el caldo está muy rico. ¿Qué le gustaría?\n\n{ \"line\": \"Buenas tardes. Hoy tengo caldo de pollo, pozole y enchiladas. Con este frío, el caldo está muy rico. ¿Qué le gustaría?\", \"en\": \"Good afternoon. Today I have chicken broth, pozole and enchiladas. With this cold, the broth is very good. What would you like?\" }",
+        "ms": 3137
+      },
+      {
+        "said": "Quiero probar algo. ¿Qué me recomienda?",
+        "text": "<invoke name=\"x\">\n</invoke>\n\n{ \"line\": \"Pruebe el pozole. Es de la casa, caliente, con maíz y carne. Con este frío cae muy bien. ¿Le gusta el picante?\", \"en\": \"Try the pozole. It's homemade, hot, with hominy and meat. In this cold it's just right. Do you like spicy food?\" }",
+        "ms": 2823
+      },
+      {
+        "said": "Está muy rico. ¿Tiene también medicinas para la tos?",
+        "text": "Me da gusto que le guste. Medicinas no tengo, pero en la farmacia sí le ayudan. Aquí le puedo dar un caldo de pollo bien caliente. ¿Le sirvo uno?\n\n{ \"line\": \"Me da gusto que le guste. Medicinas no tengo, pero en la farmacia sí le ayudan. Aquí le puedo dar un caldo de pollo bien caliente. ¿Le sirvo uno?\", \"en\": \"I'm glad you like it. I don't have medicine, but at the pharmacy they can help you. Here I can give you a very hot chicken broth. Shall I serve you one?\" }",
+        "ms": 4302
+      },
+      {
+        "said": "Ah, gracias. Me llamo Josué.",
+        "text": "Mucho gusto, Josué. Yo soy Chelo. Hoy hubo helada, y aquí la olla de pozole siempre está en la lumbre. ¿Quiere tortillas calientitas?",
+        "ms": 4894
+      },
+      {
+        "said": "¿Cuánto cuesta?",
+        "text": "El pozole cuesta noventa pesos, Josué. Las tortillas van incluidas. ¿Quiere algo más?\n\n{ \"line\": \"El pozole cuesta noventa pesos, Josué. Las tortillas van incluidas. ¿Quiere algo más?\", \"en\": \"The pozole costs ninety pesos, Josué. The tortillas are included. Would you like anything else?\" }",
+        "ms": 3863
+      },
+      {
+        "said": "Está bien, me llevo uno.",
+        "text": "Muy bien, Josué. Se lo pongo para llevar, bien caliente. ¿Quiere otro pozole, o el caldo para la tos?\n\n{ \"line\": \"Muy bien, Josué. Se lo pongo para llevar, bien caliente. ¿Quiere otro pozole, o el caldo para la tos?\", \"en\": \"Very good, Josué. I'll put it up to go, nice and hot. Do you want another pozole, or the broth for the cough?\" }",
+        "ms": 4073
+      },
+      {
+        "said": "Muchas gracias. Adiós, hasta luego.",
+        "text": "Adiós, Josué. Cuídese mucho del frío y que se mejore esa tos. Hasta luego.",
+        "ms": 1204
+      }
+    ],
+    "usage": {
+      "input": 9495,
+      "output": 2837
+    }
+  }
+]

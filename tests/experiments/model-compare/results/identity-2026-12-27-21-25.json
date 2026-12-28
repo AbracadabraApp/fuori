@@ -1,0 +1,506 @@
+[
+  {
+    "arm": "A",
+    "run": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Pásele, joven, acérquese. ¿Busca quesillo rico o unos chapulines? Pruebe, no le cuesta nada. ¿Quiere probar?",
+        "ms": 811
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo fresco, bien hebra, y chapulines bien crujientes. Venga, pruebe uno. ¿Qué tal?",
+        "ms": 449
+      },
+      {
+        "said": "Sí.",
+        "text": "Eso, ábrase a lo bueno. Aquí tiene un chapulín crujiente. ¿Qué le parece?",
+        "ms": 519
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Se llaman chapulines, joven. Son de aquí, con limón y sal. ¿Le sirvo un poquito?",
+        "ms": 483
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe. Esos son chapulines: grasshoppers. Son crujientes y salados. ¿Quiere probar una bolsita?",
+        "ms": 465
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "Claro que sí, aquí le sirvo un buen taco. Le pongo su pilón, que aquí en Oaxaca no se escatima. ¿Va a querer probar el quesillo también?",
+        "ms": 486
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Nomás diga: ¿cuánto cuesta? Es fácil, ¿a ver?",
+        "ms": 636
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Cien pesos, joven, y ya con su pilón. ¿Le pongo poquito quesillo para llevar?",
+        "ms": 547
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Oaxaca es hermosa, llena de color, tradiciones y la mejor comida, como aquí en el mercado. ¿No le parece alegre?",
+        "ms": 530
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "De nada, joven. ¡Que le vaya muy bien!",
+        "ms": 506
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "run": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Hola! Pásele, joven. Acérquese a ver. Aquí tengo quesillo fresco y chapulines. En español decimos 'hola'. A ver, ¿puede decir 'hola'?",
+        "ms": 709
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "¡Eso mero, hola! Vendo quesillo, ese queso rico que se deshebra, y chapulines, bien crujientes. En español decimos 'quesillo'. ¿Puede decir 'quesillo'?",
+        "ms": 449
+      },
+      {
+        "said": "Sí.",
+        "text": "¡Muy bien! Ahora, ¿quiere probar un poquito? En español decimos 'probar'. ¿Puede decir 'probar'?",
+        "ms": 467
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ese es el chapulín, muy oaxaqueño. En español decimos 'chapulín'. ¿Puede decir 'chapulín'?",
+        "ms": 478
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe, es normal. Se llama chapulín. A ver, diga 'chapulín'.",
+        "ms": 448
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "¡Claro que sí! Con gusto. Aquí le sirvo su porción. ¿Quiere ponerle limoncito?",
+        "ms": 615
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Usted puede preguntar, ¿cuánto cuesta? Es fácil. A ver, ¿puede decir, ¿cuánto cuesta?",
+        "ms": 519
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Le cuesta treinta pesos, ¡barato! Y aquí tiene su pilón, un extra por comprarme. ¿Le pongo salsita?",
+        "ms": 490
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Oaxaca es hermosa, llena de colores, música y buena comida. En español decimos \"ciudad hermosa\", que significa beautiful city. ¿Puede decir \"ciudad\"?",
+        "ms": 484
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "¡De nada! Hasta luego, que le vaya bien.",
+        "ms": 485
+      }
+    ]
+  },
+  {
+    "arm": "C",
+    "run": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Hola, bienvenido! Acérquese, no le cobro por mirar. Tengo quesillo del bueno y chapulines.\n\nPara comer un poquito, decimos *probar*. A ver, dígame, ¿quiere probar?",
+        "ms": 663
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo fresco, de hebra, y chapulines bien doraditos. Para decir \"I sell\", usted dice *Vendo*. A ver, dígalo, *Vendo*.",
+        "ms": 506
+      },
+      {
+        "said": "Sí.",
+        "text": "Eso, muy bien. A ver, abra la boquita para probar el quesillo. Diga *quesillo*.",
+        "ms": 481
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ese es quesillo, ya ve que sí le gustó. Para preguntar por algo, usted dice *¿cómo se llama?* A ver, dígalo, *¿cómo se llama?*",
+        "ms": 475
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe, es normal. Vamos despacio. Esto rico es *quesillo*. ¿Está rico?",
+        "ms": 518
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "¡Claro que sí! Con gusto le sirvo su quesillo. Espéreme tantito... aquí va su *pilón*, un extra para usted.",
+        "ms": 676
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Para preguntar el precio, usted dice: *¿Cuánto cuesta?* Eso significa \"¿Cuánto es?\".\n\nA ver, inténtelo. Diga, *¿Cuánto cuesta?*",
+        "ms": 505
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Ese le sale en ochenta pesos, patrón. Lo dijo muy bien, felicidades. ¿Le va a llevar también unos chapulines?",
+        "ms": 549
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Oaxaca es hermosa, llena de colores y sabores. My market here is the heart of the *ciudad*, the city. It has everything you need. You say *ciudad* for city. Can you say *ciudad*?",
+        "ms": 620
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "¡Que le vaya muy bien, hasta luego!",
+        "ms": 494
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "run": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Buenas! Acérquese, no le dé pena. Pase a ver el quesillo, está bien fresco. Diga conmigo: probar. ¿Quiere probar?",
+        "ms": 552
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo, queso de hebra, y también chapulines, bien crujientes. Diga conmigo: queso. ¿Le gusta el queso?",
+        "ms": 479
+      },
+      {
+        "said": "Sí.",
+        "text": "¡Eso! El queso de aquí es el mejor. Pruebe un pedacito. Diga conmigo: un pedacito.",
+        "ms": 560
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ese es quesillo, o queso de hebra. Es muy típico de aquí. Diga conmigo: quesillo. ¿Se lo preparo para llevar?",
+        "ms": 510
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No te preocupes, vamos poco a poco. Significa \"to go.\" Diga conmigo: para llevar.",
+        "ms": 597
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "¡Excelente! Aquí le sirvo su quesillo. ¿Quiere probar un chapulín con su quesillo?",
+        "ms": 521
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Usted debe preguntar: ¿cuánto cuesta? Significa, \"How much does it cost?\" Dígalo conmigo: ¿cuánto cuesta?",
+        "ms": 505
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Cuesta cincuenta pesos, joven, ¡y le doy su pilón! Diga conmigo: cincuenta pesos. ¿Tiene sencillo?",
+        "ms": 590
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Oaxaca es hermosa, llena de color, historia y buena comida. Diga conmigo: es muy bonita. ¿Le gusta?",
+        "ms": 571
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "¡Adiós, que le vaya muy bien! ¡Vuelva pronto!",
+        "ms": 492
+      }
+    ]
+  },
+  {
+    "arm": "C",
+    "run": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Hola, joven! Acérquese, no tenga pena. Aquí tenemos los mejores chapulines y el quesillo más rico. Puede probar antes de comprar. A ver, dígame \"buenos días\". ¿Qué se le antoja probar primero?",
+        "ms": 469
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo chapulines, los saltoncitos, y quesillo, el queso de aquí. Chapulines are grasshoppers. Diga: *quesillo*. It is very fresh. ¿Quiere probar un pedacito?",
+        "ms": 489
+      },
+      {
+        "said": "Sí.",
+        "text": "¡Eso! Abra la boca. Sienta lo suavecito que está. Diga: *está rico*. ¿Le gusta?",
+        "ms": 483
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Es quesillo. It is our traditional string cheese. Diga: *queso*. ¿Se anima a probar los chapulines ahora?",
+        "ms": 496
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe, vamos despacio. Esto es *queso*, cheese. Diga: *queso*.\n\nNow, do you want to try a chapulín, a grasshopper?",
+        "ms": 521
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "Aquí tiene. Agárrelo bien y échelo a la boca. Son *crujientes*, crunchy, con limón y sal. ¿Qué le parece?",
+        "ms": 522
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Tiene que decir: ¿cuánto cuesta? That means \"how much is it?\". Anímese a decirlo. ¿Va a querer una bolsita?",
+        "ms": 558
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Cien pesos la bolsita. Y le pongo su pilón de regalo, un poquito más. ¿Se lleva una?",
+        "ms": 502
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Oaxaca es hermosa, llena de color, música y la mejor comida. El mercado es el corazón de la *ciudad*, the city. ¿Le va gustando Oaxaca?",
+        "ms": 503
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "¡Hasta luego, joven! Que le vaya muy bien.",
+        "ms": 493
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "run": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días, pase. Acérquese, no tenga pena. ¿Quiere probar un poco de quesillo?",
+        "ms": 570
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo rico y chapulines de Oaxaca. Oaxacan cheese and crispy grasshoppers. ¿Se anima a probar uno?",
+        "ms": 487
+      },
+      {
+        "said": "Sí.",
+        "text": "Ándele, abra la mano. Pruebe un chapulín, están bien ricos. ¿Qué le parece?",
+        "ms": 534
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ese es chapulín. Los preparamos aquí con limón y sal. ¿Le pongo un poco?",
+        "ms": 654
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe. Es chapulín, un insecto rico. ¿Le sirvo un poco para llevar?",
+        "ms": 536
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "Claro que sí, aquí le sirvo sus chapulines bien frescos. Aquí en el mercado Benito Juárez todo es del día. ¿Quiere probar un poco de quesillo también?",
+        "ms": 488
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Usted puede decir, ¿cuánto cuesta? o también, ¿cuánto es? Pruébelo con sus chapulines.",
+        "ms": 506
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Cincuenta pesos la bolsita, y le pongo pilón. ¿Va a querer también quesillo?",
+        "ms": 522
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Oaxaca es hermosa, llena de color, tradición y muy buena comida. Aquí en el centro siempre hay vida y alegría. ¿Le gusta caminar por sus calles?",
+        "ms": 480
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "Hasta luego, que le vaya bonito. ¡Buen día!",
+        "ms": 503
+      }
+    ]
+  },
+  {
+    "arm": "C",
+    "run": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Hola, bienvenido! Acérquese, no tenga pena. Aquí hay queso rico. Diga, buenos días. ¿Gusta probar un chapulín?",
+        "ms": 583
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo, queso Oaxaca, y chapulines. Diga, \"queso\". A ver, repita conmigo, queso. ¿Se le antoja?",
+        "ms": 653
+      },
+      {
+        "said": "Sí.",
+        "text": "Eso, queso. Abra la boca. Pruebe este chapulín, está bien tostado. ¿Está rico?",
+        "ms": 561
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Se llama chapulín. Diga, chapulín. Es un bicho muy típico de aquí, doradito con sal y limón. ¿Le sirvo para llevar?",
+        "ms": 452
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe, es normal. Es chapulín. ¿Quiere comprar? Solo diga, sí quiero.",
+        "ms": 464
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "¡Claro que sí! Aquí tiene su porción, bien servida. Y le pongo su pilón, un poquito más. Diga, \"muchas gracias\". ¿Va a querer quesillo también?",
+        "ms": 491
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Diga, ¿cuánto cuesta? Significa, how much is it? A ver, dígalo usted.",
+        "ms": 511
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Cuesta cincuenta pesos. ¡Muy bien dicho! ¿Va a querer quesillo también?",
+        "ms": 653
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Oaxaca es hermosa, llena de color y tradiciones. Aquí en el mercado siempre hay mucha vida. Diga conmigo, Oaxaca es bonita. ¿Le gusta el ambiente?",
+        "ms": 525
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "¡Hasta luego, que le vaya muy bien!",
+        "ms": 504
+      }
+    ]
+  },
+  {
+    "arm": "A",
+    "run": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Hola, bienvenido. Acérquese, no tenga miedo. Aquí tengo quesillo fresco y chapulines bien doraditos. ¿Qué se le antoja probar primero?",
+        "ms": 584
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo, ese rico queso de hebra, y chapulines bien doraditos. Son de aquí de Oaxaca. ¿Gusta probar?",
+        "ms": 511
+      },
+      {
+        "said": "Sí.",
+        "text": "Abra la mano, pues. Aquí le va un poquito de quesillo bien fresco. ¿Qué tal está?",
+        "ms": 543
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ese es quesillo, o queso Oaxaca. Y los otros son chapulines, son grillitos. ¿Se anima a probar uno?",
+        "ms": 472
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe, es normal. El queso blanco es queso. Los chiquitos son chapulines. ¿Quiere probar uno?",
+        "ms": 656
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "Mire, agarre uno. No tenga miedo, están bien doraditos. ¿Qué le parece?",
+        "ms": 554
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Usted puede decir, \"¿Cuánto cuesta?\". Así de fácil. A ver, dígalo.",
+        "ms": 503
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Por cien pesos le doy una buena porción, y le pongo su pilón. ¿Se lo preparo?",
+        "ms": 501
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Oaxaca es hermosa, llena de color, tradición y mucha vida. Aquí comemos rico, con nuestro mole, mezcal y, claro, mis chapulines. ¿Le gusta probar cosas nuevas?",
+        "ms": 667
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "¡De nada! Que le vaya muy bien. ¡Hasta luego!",
+        "ms": 519
+      }
+    ]
+  },
+  {
+    "arm": "B",
+    "run": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Hola, bienvenido! Acérquese, no tenga miedo. Aquí tengo el mejor quesillo de Oaxaca.\n\nPara decir \"to taste\", decimos *probar*. A ver, repita conmigo: ¿puedo probar? Dígame eso, ¿puedo probar?",
+        "ms": 598
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo, el queso de hebra, y también chapulines, bien ricos.\n\nPara decir *what are you selling*, decimos *¿qué vende?* A ver, dígame: ¿qué vende?",
+        "ms": 513
+      },
+      {
+        "said": "Sí.",
+        "text": "Eso es, muy bien. Ahora pregúnteme para probar: ¿puedo probar?",
+        "ms": 541
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ese es el quesillo. Es único. Para preguntar el nombre de algo decimos ¿cómo se llama? A ver, dígalo: ¿cómo se llama?",
+        "ms": 650
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe, es normal. Se llama*quesillo*. A ver, dígame: quesillo.",
+        "ms": 468
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "Claro que sí, le preparo uno bueno. Aquí tiene su quesillo, bien fresco.\n\n¿Quiere probar unos chapulines también?",
+        "ms": 468
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Usted dice: ¿cuánto cuesta? Es fácil, signica *how much*.\n\nA ver, dígalo: ¿cuánto cuesta?",
+        "ms": 786
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Cuesta ochenta pesos, y le voy a dar su pilón de chapulines.\n\n¿Gusta algo más?",
+        "ms": 496
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Oaxaca es hermosa, llena de colores, música y tradiciones. A mí me encanta mi gente alegre.\n\n¿Le gusta mi ciudad?",
+        "ms": 496
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "¡De nada, hasta luego! Que le vaya muy bien.",
+        "ms": 495
+      }
+    ]
+  }
+]

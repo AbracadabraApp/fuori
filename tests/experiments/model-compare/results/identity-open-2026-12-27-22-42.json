@@ -1,0 +1,170 @@
+[
+  {
+    "arm": "G",
+    "run": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días, joven. Acérquese, no tenga pena. Aquí hay quesillo rico y chapulines. ¿Quiere probar?",
+        "ms": 487
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo fresco y chapulines de Oaxaca, aquí en mi puesto. Puede probar antes de comprar. Si quiere saber qué es algo, pregúnteme, ¿qué es esto? ¿Quiere probar uno?",
+        "ms": 440
+      },
+      {
+        "said": "Sí.",
+        "text": "Claro que sí. Pruebe este, está bien fresco. ¿Qué tal lo siente?",
+        "ms": 465
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ah, esos son chapulines. Están ricos, ¿verdad? Son muy típicos de aquí. ¿Le pongo un poquito para llevar?",
+        "ms": 469
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe, joven. Se llaman chapulines. ¿Le pongo un poquito para llevar?",
+        "ms": 484
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "Claro que sí, le sirvo su bolsita. Aquí tiene. ¿Desea probar el quesillo también?",
+        "ms": 451
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Para preguntar el precio, usted dice: ¿Cuánto cuesta? A ver, inténtelo conmigo.",
+        "ms": 501
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Cuesta cincuenta pesos la bolsita. Y como aquí somos amigos, le doy su pilón, un extra para usted. ¿Se lo lleva?",
+        "ms": 475
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Oaxaca es hermosa, llena de color y sabor. Huele a mole, a chocolate y a flores. Aquí la gente es muy alegre y el mercado siempre tiene vida. ¿Le gusta la comida de aquí?",
+        "ms": 477
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "De nada, joven. ¡Que le vaya muy bien!",
+        "ms": 502
+      }
+    ]
+  },
+  {
+    "arm": "G",
+    "run": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Hola, joven! Pase, acérquese. Aquí hay quesillo fresco y los mejores chapulines. ¿Gusta probar?",
+        "ms": 737
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo, ese queso rico que se deshebra, y chapulines bien tostados. Para preguntar, usted puede decir: ¿qué es esto? ¿Quiere probar?",
+        "ms": 510
+      },
+      {
+        "said": "Sí.",
+        "text": "Ábrala boca, pues. Pruebe el quesillo, está bien suavecito. ¿Le gusta?",
+        "ms": 498
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ese es queso Oaxaca, o quesillo. Le decimos así por aquí. ¿Quiere probar un chapulín?",
+        "ms": 480
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe. Quesillo es el queso blanco. Chapulín es el insecto. ¿Quiere probar uno?",
+        "ms": 484
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "Aquí tiene, crujiente y con limón. Muerda sin miedo. ¿Qué le parece?",
+        "ms": 497
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Usted dice: ¿cuánto cuesta? Así de fácil. A ver, dígalo usted.",
+        "ms": 504
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Por su porción de quesillo y sus chapulines son cincuenta pesos. Y claro, le pongo su pilón. ¿Le parece bien?",
+        "ms": 517
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Oaxaca es hermosa, llena de color y muy tradicional. La gente es alegre y la comida es la mejor de México. ¿Ya probó el mole de aquí?",
+        "ms": 497
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "Hasta luego, joven. Que le vaya muy bien.",
+        "ms": 490
+      }
+    ]
+  },
+  {
+    "arm": "G",
+    "run": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "¡Hola, joven! Pase, acérquese. Aquí tengo quesillo fresco y chapulines. ¿Gusta probar un poquito?",
+        "ms": 585
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo bien fresco y chapulines, los grillos de aquí. Están deliciosos. Si quiere saber, dígame, ¿qué es esto?",
+        "ms": 508
+      },
+      {
+        "said": "Sí.",
+        "text": "A ver, abra la mano para probar. ¿Está bien rico, ¿verdad? Si tiene duda, usted dígame, ¿qué es esto?",
+        "ms": 541
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ese es el quesillo, puro sabor de Oaxaca. Se deshebra bonito y sabe a gloria. ¿Se le antoja llevar un poco?",
+        "ms": 564
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "Don't worry, no te preocupes. Se llama quesillo. Es nuestro queso. A ver, dime: ¿qué es esto?",
+        "ms": 512
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "¡Claro que sí! Le preparo su bolsita bien fresquecito. Y aquí va su pilón, un poquito más. ¿Se lo empaco bien para el camino?",
+        "ms": 456
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Usted pregunte así: ¿cuánto cuesta? Es muy fácil. Go ahead and try it with me.",
+        "ms": 500
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Cuesta cien pesos, jovencito, y le va a encantar. Es quesillo del día. ¿Tiene sencillo para pagar?",
+        "ms": 537
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Es una chulada, caballero. Hay mucha comida rica, colores y tradición en cada esquina. La gente es alegre y muy trabajadora. ¿Ya probó el mole de Oaxaca?",
+        "ms": 526
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "¡Hasta luego, que le vaya muy bien!",
+        "ms": 552
+      }
+    ]
+  }
+]

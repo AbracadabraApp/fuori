@@ -1,0 +1,170 @@
+[
+  {
+    "arm": "F",
+    "run": 1,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenos días, pase, pase. Acérquese. Aquí tenemos quesillo fresco y chapulines bien ricos. ¿Gusta probar?",
+        "ms": 557
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo y chapulines. Si quiere saber qué es algo, puede decir: ¿Qué es esto? (What is this?). Son de aquí, de Oaxaca. ¿Le gustaría probar uno?",
+        "ms": 497
+      },
+      {
+        "said": "Sí.",
+        "text": "Claro, aquí tiene. Pruebe este chapulín, está bien crujiente. ¿Le gusta?",
+        "ms": 502
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ese es quesillo, queso de hebra. Es de aquí mismo. ¿Quiere probar?",
+        "ms": 472
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe. Es quesillo, queso de aquí. Pruebe un poquito, ¿sí?",
+        "ms": 536
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "Muy bien, le doy el más fresco. ¿Va a querer chapulines también?",
+        "ms": 441
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Puede decir: ¿Cuánto cuesta? (How much is it?). Aquí en el mercado todos nos entendemos.",
+        "ms": 499
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Cincuenta pesos el quesillo, bien fresco. ¿Se lleva los chapulines también para el pilón?",
+        "ms": 484
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Antes de contarle, ¿se acuerda cómo preguntar qué es algo? Si no, se dice: ¿Qué es esto?\n\nOaxaca es maravillosa, llena de color, música y mucha tradición en sus mercados. ¿Le gusta conocer mercados nuevos?",
+        "ms": 517
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "De nada. ¡Que le vaya muy bien!",
+        "ms": 518
+      }
+    ]
+  },
+  {
+    "arm": "F",
+    "run": 2,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Bienvenidos, pasen a ver. Aquí tenemos los mejores quesillos y chapulines del mercado. ¿Gustan probar?",
+        "ms": 528
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Vendo quesillo fresco y chapulines bien sabrosos. Si tienes duda, puedes decir, ¿qué es esto?, que significa *what is this*. ¿Te animas a probar?",
+        "ms": 497
+      },
+      {
+        "said": "Sí.",
+        "text": "Eso me gusta. Abre la mano, ten. Prueba primero el quesillo. ¿Qué tal está?",
+        "ms": 463
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ese es el chapulín, crujiente y con limón. A ver, prueba poquito. ¿Qué te parece?",
+        "ms": 485
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No te preocupes, con calma. Esto es chapulín. Pruébalo.",
+        "ms": 607
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "Claro que sí, aquí va tu porción. Y te pongo tu pilón, para que te lleves más.",
+        "ms": 481
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Puedes decir, ¿cuánto cuesta?, que significa *how much is it*. El quesillo es bien fresco.",
+        "ms": 479
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Son cincuenta pesos la porción, jovencito. ¿Te parece bien?",
+        "ms": 503
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "Antes de contarte, a ver si te acuerdas, ¿cómo se decía *what is this*? Era, ¿qué es esto?. Oaxaca es hermosa, llena de colores, de mole y de mucha vida aquí en el mercado.",
+        "ms": 491
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "Igual para ti, que te vaya muy bien. ¡Hasta luego!",
+        "ms": 529
+      }
+    ]
+  },
+  {
+    "arm": "F",
+    "run": 3,
+    "turns": [
+      {
+        "said": "Someone approaches.",
+        "text": "Buenas tardes, jovencito. Acérquese, venga. Tengo quesillo fresco y chapulines. ¿Quiere probar?",
+        "ms": 532
+      },
+      {
+        "said": "Hi. What are you selling?",
+        "text": "Ya le decía, vendo quesillo bien fresco y chapulines crujientes. Para preguntar, puede decir ¿Qué es esto?, que significa What is this? ¿Se le antoja probar?",
+        "ms": 483
+      },
+      {
+        "said": "Sí.",
+        "text": "Ahí le va. Pruebe el quesillo, blandito, y un chapulín crujiente. ¿Qué tal?",
+        "ms": 497
+      },
+      {
+        "said": "It's good. What is this one called?",
+        "text": "Ese es el quesillo. Es de rancho, bien sabroso. ¿Le gusta el sabor?",
+        "ms": 507
+      },
+      {
+        "said": "I'm sorry, I didn't understand.",
+        "text": "No se preocupe, aquí despacio. Esto es quesillo. Es el queso de aquí. ¿Quiere un poco?",
+        "ms": 530
+      },
+      {
+        "said": "Quiero uno, por favor.",
+        "text": "Claro que sí, ahorita se lo preparo. Este quesillo está recién hecho. Le pongo su pilón, su extra, para que disfrute bien.",
+        "ms": 482
+      },
+      {
+        "said": "How do I ask how much it costs?",
+        "text": "Para saber el precio, usted dice ¿cuánto cuesta?, que significa How much is it? Salió bien sabroso el queso de hoy.",
+        "ms": 489
+      },
+      {
+        "said": "Cuánto cuesta?",
+        "text": "Cuesta ochenta pesos, joven, y ya lleva su pilón. Es bien fresco, directo del rancho.",
+        "ms": 476
+      },
+      {
+        "said": "Tell me about your city.",
+        "text": "A ver, antes de contarle, ¿se acuerda cómo se preguntaba por algo que no conocía?\n\nEs *¿qué es esto?*.\n\nOaxaca es hermosa, joven. Un lugar lleno de tradición, con sus calles de cantera verde, su música y su gente. ¿Le gusta conocer mercados?",
+        "ms": 529
+      },
+      {
+        "said": "Gracias. Adiós.",
+        "text": "De nada, joven. Que le vaya muy bien y regrese pronto.",
+        "ms": 506
+      }
+    ]
+  }
+]

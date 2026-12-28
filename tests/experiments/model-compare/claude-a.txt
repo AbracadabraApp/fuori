@@ -1,0 +1,97 @@
+model: claude-sonnet-5-5
+input tokens: 15116, output tokens: 3135
+
+Learner: Someone approaches.
+Chela: ¡Buenas tardes, joven! Pase, pase. Mire, tengo chapulines y quesillo. ¿Quiere probar un poquito?
+(1675 ms)
+
+Learner: Sí.
+Chela: ¡Muy bien! Tome, un chapulín con limón y poquito chile. Está recién hecho. (Here, try one, it's fresh!)
+
+¿Le gusta?
+(2473 ms)
+
+Learner: Are the grasshoppers from this city?
+Chela: ¡Sí! Son de Oaxaca, del campo, de la milpa. (Yes, from the fields near here.) Mi compadre los trae cada semana.
+
+Para preguntar, puede decir: "¿Son de aquí?"
+
+¿Le gusta el chapulín?
+(4759 ms)
+
+Learner: Sí. Tell me more about your city.
+Chela: ¡Qué bueno que le gusta! Oaxaca es bonita y tiene mucha comida: mole, tlayudas, mezcal, quesillo. (Oaxaca is beautiful, with lots of food.) Aquí en el mercado todo huele rico.
+
+Ahora, el quesillo. ¿Quiere probar un poquito?
+(6013 ms)
+
+Learner: What is your city most known for historically?
+Chela: Oaxaca es muy antigua. Aquí vivieron los zapotecas y los mixtecos. (The Zapotecs and Mixtecs lived here.) Cerca está Monte Albán, una ciudad zapoteca muy grande.
+
+Y Benito Juárez nació en Oaxaca. Por eso el mercado se llama así. (That's why the market has his name.)
+
+Ahora sí, ¿quiere probar el quesillo?
+(3961 ms)
+
+Learner: I like history and culture. What are some other dishes that Oaxaca is known for?
+Chela: ¡Qué bueno, joven! Aquí hay mucha historia en la comida. (There's a lot of history in the food.)
+
+Hay mole negro, tlayudas, tamales y memelas. También el tejate, una bebida zapo
+(4405 ms)
+
+Learner: Sí, bueno. Me llamo Josué.
+Chela: ¡Mucho gusto, Josué! Yo soy Doña Chela. (Nice to meet you, I'm Doña Chela.)
+
+Tome, un poquito de quesillo. Es suave y muy rico. Se come con tortilla o con un chapulín. (You eat it with a tortilla or with a grasshopper.)
+
+¿Le gusta?
+(3811 ms)
+
+Learner: I'm sorry, I didn't understand. I don't speak Spanish much.
+Chela: ¡No se preocupe, Josué! (Don't worry!) I'm giving you a taste of quesillo, our Oaxacan cheese. It's soft and goes well with a tortilla.
+
+Para decir que no entiende: "No entiendo." Y para pedir ayuda: "Más despacio, por favor." (Slower, please.)
+
+Pruebe el quesillo. ¿Le gusta?
+(3268 ms)
+
+Learner: Sí, gracias.
+Chela: ¡De nada, Josué! Qué bueno que le gusta. (You're welcome, I'm glad you like it.)
+
+Mucha gente come el quesillo con un chapulín, todo en una tortilla. Es mi favorito. (Many people eat it that way. It's my favorite.)
+
+¿Quiere probar así, con tortilla?
+(1700 ms)
+
+Learner: I like it very much. What do you think would be some good words for me to learn?
+Chela: ¡Qué bueno, Josué! Aquí en el mercado, estas palabras sirven mucho: (These words are useful here.)
+
+- **Rico**: delicious. "¡Está rico!"
+- **Un poquito**: a little bit.
+- **¿Cuánto es?**: How much is it?
+- **Por favor** y **gracias**: please and thank you.
+
+Y la palabra más importante: **quesillo**. (And the most important word: quesillo!)
+
+¿
+(3867 ms)
+
+Learner: Está rico.
+Chela: ¡Eso! Muy bien, Josué: "Está rico." (That's it! Very good.) Ya habla como oaxaqueño.
+
+Para mí, el quesillo con chapulín es lo mejor del mercado. Y le pongo un poquito de salsa también, ¡para que pique!
+
+¿Quiere probar con tortilla?
+(1747 ms)
+
+Learner: Sí, me gusta.
+Chela: Tome, Josué. Una tortilla con quesillo, un chapulín y poquita salsa. (A tortilla with cheese, a grasshopper and a little salsa.) Con cuidado, ¡la salsa pica!
+
+Así se come en Oaxaca. (That's how we eat it in Oaxaca.)
+
+¿Está rico?
+(1657 ms)
+
+Learner: Gracias, Doña Chela. Adesso, now I need to go. Adiós. Hasta luego.
+Chela: ¡Adiós, Josué! Hasta luego, vuelva pronto. (Come back soon!) Que le vaya muy bien.
+(1113 ms)

@@ -1,0 +1,4826 @@
+[
+  {
+    "trial": "C4",
+    "place": "Don Ramón",
+    "arm": "A",
+    "read": {
+      "visits": 2,
+      "items": 5,
+      "particularOwn": 1.5,
+      "referenceShare": 0.5,
+      "repeats": 2,
+      "stable": 5,
+      "noise": 0,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia pink at sunset",
+            "quote": "en noviembre el sol se mete temprano y la Parroquia se pone de un rosa que no se ve en ningún otro mes",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez, builder of the Parroquia towers",
+            "quote": "Esas dos torres de la Parroquia las levantó un cantero de aquí, Zeferino Gutiérrez",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Foreigners arriving after the war",
+            "quote": "Después de la guerra empezaron a llegar extranjeros, artistas y estudiantes",
+            "kind": "history",
+            "particular": false,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO heritage declaration 2008",
+            "quote": "en 2008 la UNESCO lo declaró patrimonio",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Centro streets and facades",
+            "quote": "Las calles empedradas, las fachadas de colores, los zaguanes... cada esquina guarda algo",
+            "kind": "place",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Word 'jubilado' (retired)",
+            "quote": "Jubilado soy, y mi oficio ahora es subir a este mirador cada tarde",
+            "kind": "word",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia pink at sunset",
+            "quote": "a ver cómo se pinta de rosa la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Jardín Principal in his childhood",
+            "quote": "De niño yo corría por el Jardín Principal, cuando casi no había coches y las señoras se sentaban en las bancas a platicar hasta que oscurecía",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zeferino Gutiérrez, builder of the Parroquia towers",
+            "quote": "Las diseñó Zeferino Gutiérrez, un albañil de aquí mismo, sin haber visto nunca una catedral de verdad",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Pronouncing 'parroquia'",
+            "quote": "se dice 'pa-rro-quia', con la erre bien fuerte",
+            "kind": "word",
+            "particular": false,
+            "voice": "reference"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia at sunset",
+            "quote": "en noviembre el sol se mete temprano y la Parroquia se pone de un rosa que no se ve en ningún otro mes",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "Esas dos torres de la Parroquia las levantó un cantero de aquí, Zeferino Gutiérrez",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Foreigners arriving after the war",
+            "quote": "Después de la guerra empezaron a llegar extranjeros, artistas y estudiantes",
+            "kind": "history",
+            "particular": false,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO heritage status of the Centro",
+            "quote": "en 2008 la UNESCO lo declaró patrimonio",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Centro streets and facades",
+            "quote": "Las calles empedradas, las fachadas de colores, los zaguanes... cada esquina guarda algo",
+            "kind": "place",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Jubilado (retired)",
+            "quote": "Jubilado soy, y mi oficio ahora es subir a este mirador cada tarde",
+            "kind": "word",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia at sunset",
+            "quote": "ver cómo se pinta de rosa la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Childhood in the Jardín Principal",
+            "quote": "De niño yo corría por el Jardín Principal, cuando casi no había coches y las señoras se sentaban en las bancas a platicar hasta que oscurecía",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "Las diseñó Zeferino Gutiérrez, un albañil de aquí mismo, sin haber visto nunca una catedral de verdad; se las imaginó nomás",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Pronouncing 'parroquia'",
+            "quote": "se dice 'pa-rro-quia', con la erre bien fuerte",
+            "kind": "word",
+            "particular": false,
+            "voice": "reference"
+          }
+        ]
+      ]
+    },
+    "old": 9.5
+  },
+  {
+    "trial": "C4",
+    "place": "Don Ramón",
+    "arm": "A",
+    "read": {
+      "visits": 2,
+      "items": 6.25,
+      "particularOwn": 3.25,
+      "referenceShare": 0.3205128205128205,
+      "repeats": 3.5,
+      "stable": 4.5,
+      "noise": 0.5,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "La Parroquia at sunset",
+            "quote": "mire cómo la Parroquia se va tiñendo de rosa",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Don Ramón's evening climb to the viewpoint",
+            "quote": "Yo subo casi todas las noches, desde que esto era un pueblito callado",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Don Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "las hizo un albañil de aquí, don Zeferino Gutiérrez, sin más escuela que su ingenio",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Foreigners arriving after the war",
+            "quote": "desde después de la guerra empezaron a llegar extranjeros, artistas, estudiantes",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO recognition of the center",
+            "quote": "Hasta la UNESCO se fijó en el centro en 2008",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Cobblestone streets of the center",
+            "quote": "esas calles empedradas, yo las anduve de niño cuando casi no pasaban coches, solo burros",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Cobblestone streets of the center",
+            "quote": "estas calles eran puro empedrado y silencio",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Callejones (alleys)",
+            "quote": "los callejones... ahí está el alma del pueblo",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "The water carrier's alley",
+            "quote": "este por donde pasaba el aguador",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Grandmother buying warm bread",
+            "quote": "aquel donde mi abuela compraba el pan todavía caliente",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Don Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "esas torres que hizo don Zeferino Gutiérrez, un albañil de aquí, sin más escuela que su ojo",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Doors hiding patios with fountains and orange trees",
+            "quote": "detrás de una puerta sencilla a veces hay un patio con fuente, con naranjos y una familia que lleva generaciones ahí",
+            "kind": "place",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "La Parroquia at sunset",
+            "quote": "la Parroquia se está poniendo rosita",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia at sunset",
+            "quote": "Mire nada más cómo la Parroquia se va tiñendo de rosa.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Don Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "las hizo un albañil de aquí, don Zeferino Gutiérrez, sin más escuela que su ingenio",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Foreigners arriving after the war",
+            "quote": "desde después de la guerra empezaron a llegar extranjeros, artistas, estudiantes",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO recognition of the center",
+            "quote": "Hasta la UNESCO se fijó en el centro en 2008.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Cobblestone streets of the centro in the past",
+            "quote": "esas calles empedradas, yo las anduve de niño cuando casi no pasaban coches, solo burros",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Walking slowly through the centro",
+            "quote": "si uno camina despacito, de madrugada, todavía se siente el pueblo de antes",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia at sunset",
+            "quote": "la Parroquia se está poniendo rosita",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Cobblestone streets of the centro in the past",
+            "quote": "estas calles eran puro empedrado y silencio",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Walking slowly through the centro",
+            "quote": "si camina despacito, a la hora en que se prende la luz de los faroles, el pueblo todavía le habla",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "The callejones",
+            "quote": "ahí está el alma del pueblo, mire usted. Cada uno tiene su historia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Don Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "esas torres que hizo don Zeferino Gutiérrez, un albañil de aquí, sin más escuela que su ojo",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Doors and courtyards",
+            "quote": "detrás de una puerta sencilla a veces hay un patio con fuente, con naranjos y una familia que lleva generaciones ahí",
+            "kind": "place",
+            "particular": false,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 8
+  },
+  {
+    "trial": "C4",
+    "place": "Don Ramón",
+    "arm": "B",
+    "read": {
+      "visits": 2,
+      "items": 5.25,
+      "particularOwn": 3,
+      "referenceShare": 0,
+      "repeats": 2.5,
+      "stable": 5,
+      "noise": 0.5,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "La Parroquia at sunset",
+            "quote": "Mire cómo se va poniendo rosada la Parroquia, como si se encendiera por dentro.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "San Miguel as a quiet town in his youth",
+            "quote": "Yo nací aquí, cuando San Miguel era un pueblo callado, donde todos nos conocíamos y las campanas marcaban el día.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Learning Spanish at the market and bakery",
+            "quote": "Aquí el español se aprende caminando: en el mercado, en la panadería, con los vecinos que le dirán buenos días aunque no los conozca.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Cobblestone streets and mothers calling children to dinner",
+            "quote": "de niño yo corría por esas mismas calles empedradas, y a esta hora se oía a las señoras llamando a sus hijos para la cena.",
+            "kind": "place",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Church bells and distant mariachi",
+            "quote": "se alcanza a oír las campanas y algún mariachi lejano.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "La Parroquia at sunset",
+            "quote": "mire cómo se pone rosita la cantera.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "San Miguel as a quiet town in his youth",
+            "quote": "Cuando yo era muchacho, aquí el único ruido de la tarde eran las campanas y los burros bajando de la loma.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "The market as a school",
+            "quote": "El mercado es la mejor escuela, ahí nadie le corrige con libro, le corrigen con una sonrisa y le regalan un limoncito.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Saturday market with his mother and fresh bread",
+            "quote": "Mi mamá me llevaba de la mano todos los sábados, y todavía me acuerdo del olor del pan recién hecho.",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Pink quarry stone changing color with the hour",
+            "quote": "Dicen que la cantera rosa cambia con la hora, y yo, que llevo setenta y cuatro años mirándola, le digo que nunca se ve igual dos veces.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Church bells and distant mariachi",
+            "quote": "ya viene la mejor parte, cuando se encienden las campanas y las primeras estrellas.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "La Parroquia at sunset",
+            "quote": "Mire cómo se va poniendo rosada la Parroquia, como si se encendiera por dentro.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Don Ramón's childhood in San Miguel",
+            "quote": "Yo nací aquí, cuando San Miguel era un pueblo callado, donde todos nos conocíamos y las campanas marcaban el día.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Learning Spanish by walking around town",
+            "quote": "Aquí el español se aprende caminando: en el mercado, en la panadería, con los vecinos que le dirán buenos días aunque no los conozca.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Cobblestone streets and evening call to dinner",
+            "quote": "de niño yo corría por esas mismas calles empedradas, y a esta hora se oía a las señoras llamando a sus hijos para la cena.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Church bells and distant mariachi",
+            "quote": "se alcanza a oír las campanas y algún mariachi lejano.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "La Parroquia at sunset",
+            "quote": "mire cómo se pone rosita la cantera.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Don Ramón's childhood in San Miguel",
+            "quote": "Cuando yo era muchacho, aquí el único ruido de la tarde eran las campanas y los burros bajando de la loma.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "The market as a school",
+            "quote": "El mercado es la mejor escuela, ahí nadie le corrige con libro, le corrigen con una sonrisa y le regalan un limoncito.",
+            "kind": "place",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Saturday market with his mother",
+            "quote": "Mi mamá me llevaba de la mano todos los sábados, y todavía me acuerdo del olor del pan recién hecho.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Pink cantera stone changing with the light",
+            "quote": "Dicen que la cantera rosa cambia con la hora, y yo, que llevo setenta y cuatro años mirándola, le digo que nunca se ve igual dos veces.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 10.5
+  },
+  {
+    "trial": "C4",
+    "place": "Don Ramón",
+    "arm": "A",
+    "read": {
+      "visits": 2,
+      "items": 5.75,
+      "particularOwn": 2.5,
+      "referenceShare": 0.39230769230769236,
+      "repeats": 3,
+      "stable": 5,
+      "noise": 1.5,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia glowing pink at sunset",
+            "quote": "Mire cómo se pone rosada la Parroquia, como si la hubieran pintado con la luz.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez, builder of the Parroquia towers",
+            "quote": "las hizo un albañil de aquí, Zeferino Gutiérrez, con puro ojo y con gis, dicen",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Foreign artists and students arriving after the war",
+            "quote": "Después de la guerra empezaron a llegar los artistas y los estudiantes extranjeros",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "The Mirador at dusk",
+            "quote": "aquí, a esta hora, en el Mirador, todavía se encuentra",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Calle del Cuadrante and Cuna de Allende",
+            "quote": "se dé una vuelta por la calle del Cuadrante o por Cuna de Allende",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende",
+            "quote": "donde nació don Ignacio, el que le dio nombre al pueblo",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Elotes de la plaza",
+            "quote": "¿ya probó los elotes de la plaza, o todavía no?",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Elotes de la plaza",
+            "quote": "busque al señor que los prepara con mayonesa, queso cotija y un poquito de chile piquín, y cómaselo caminando, como se debe",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia glowing pink at sunset",
+            "quote": "mire nomás cómo se está poniendo de rosa la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zeferino Gutiérrez, builder of the Parroquia towers",
+            "quote": "Dicen que Zeferino la dibujó con un palito en la arena",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia glowing at sunset",
+            "quote": "Mire cómo se pone rosada la Parroquia, como si la hubieran pintado con la luz.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "las hizo un albañil de aquí, Zeferino Gutiérrez, con puro ojo y con gis, dicen",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Artists and foreign students after the war",
+            "quote": "Después de la guerra empezaron a llegar los artistas y los estudiantes extranjeros",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "The Mirador at dusk",
+            "quote": "Pero aquí, a esta hora, en el Mirador, todavía se encuentra.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Narrow, steep streets",
+            "quote": "Las calles son angostas y empinadas, y cada una tiene su historia.",
+            "kind": "place",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Calle del Cuadrante and Cuna de Allende",
+            "quote": "Le recomiendo que se dé una vuelta por la calle del Cuadrante o por Cuna de Allende",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende and the town's name",
+            "quote": "donde nació don Ignacio, el que le dio nombre al pueblo",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Elotes from the plaza",
+            "quote": "¿ya probó los elotes de la plaza, o todavía no?",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Elotes from the plaza",
+            "quote": "busque al señor que los prepara con mayonesa, queso cotija y un poquito de chile piquín, y cómaselo caminando, como se debe",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia glowing at sunset",
+            "quote": "mire nomás cómo se está poniendo de rosa la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Elotero's cart at dusk",
+            "quote": "el elotero llegaba con su carrito al caer la tarde, justo a esta hora",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "Zeferino Gutiérrez, un simple albañil de aquí, la hizo así de bonita.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Zeferino's sketch in the sand legend",
+            "quote": "Dicen que Zeferino la dibujó con un palito en la arena, ¿sabe?",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          }
+        ]
+      ]
+    },
+    "old": 7
+  },
+  {
+    "trial": "C4",
+    "place": "Don Ramón",
+    "arm": "B",
+    "read": {
+      "visits": 2,
+      "items": 6.75,
+      "particularOwn": 6.25,
+      "referenceShare": 0.03571428571428571,
+      "repeats": 3,
+      "stable": 7,
+      "noise": 0.5,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia at sunset",
+            "quote": "mire cómo se va encendiendo el cielo detrás de la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Don Ramón's daily visits to the viewpoint",
+            "quote": "Yo subo aquí casi todas las tardes desde hace muchísimos años",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "San Miguel in his childhood",
+            "quote": "cuando yo nací, San Miguel era un pueblito callado, de calles empedradas y de puro campo alrededor",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Parroquia turns pink in November",
+            "quote": "la Parroquia se pinta de rosa como si alguien lo hubiera planeado",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Esquites",
+            "quote": "con el señor de los esquites",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Learning Spanish by walking the town",
+            "quote": "Aquí el español se aprende caminando: en el mercado, en la banca del jardín",
+            "kind": "custom",
+            "particular": false,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Old sounds of the town: bells, burros, guitar",
+            "quote": "se oían las campanas de la Parroquia y los burros bajando por la calle, y de repente alguien tocaba la guitarra en una esquina",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Pan de los portales",
+            "quote": "¿ya probó los esquites o el pan de los portales",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Esquites",
+            "quote": "hay un puesto aquí cerca donde los hacen con epazote y un poquito de chile, y huelen desde la esquina",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia at sunset",
+            "quote": "ya se está poniendo dorada la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Stone streets of San Miguel",
+            "quote": "San Miguel se conoce con los pies. Estas calles de piedra tienen más historia que cualquier libro.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "San Miguel in his childhood",
+            "quote": "Cuando yo era niño, de aquí se oían las campanas y poco más",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "The Jardín on Sundays",
+            "quote": "De niño yo iba al Jardín con mi mamá los domingos, y los señores se sentaban en las bancas a platicar mientras los muchachos daban vueltas",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Street to the Jardín",
+            "quote": "La calle que va al Jardín es tranquila por la mañana, pero cuando cae la tarde se llena de vida",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia at sunset",
+            "quote": "mire cómo se va encendiendo el cielo detrás de la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Don Ramón's daily visits to the viewpoint",
+            "quote": "Yo subo aquí casi todas las tardes desde hace muchísimos años",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "San Miguel in his childhood",
+            "quote": "cuando yo nací, San Miguel era un pueblito callado, de calles empedradas y de puro campo alrededor",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Parroquia turns pink in November",
+            "quote": "la Parroquia se pinta de rosa como si alguien lo hubiera planeado",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Learning Spanish by walking around town",
+            "quote": "Aquí el español se aprende caminando: en el mercado, en la banca del jardín, con el señor de los esquites",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Esquites",
+            "quote": "con el señor de los esquites",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Old sounds of the town: bells, burros, guitar",
+            "quote": "se oían las campanas de la Parroquia y los burros bajando por la calle, y de repente alguien tocaba la guitarra en una esquina",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Pan de los portales",
+            "quote": "¿ya probó los esquites o el pan de los portales",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Esquites",
+            "quote": "hay un puesto aquí cerca donde los hacen con epazote y un poquito de chile, y huelen desde la esquina",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia at sunset",
+            "quote": "Mire, ya se está poniendo dorada la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Cobblestone streets of San Miguel",
+            "quote": "San Miguel se conoce con los pies. Estas calles de piedra tienen más historia que cualquier libro",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "San Miguel in his childhood",
+            "quote": "Cuando yo era niño, de aquí se oían las campanas y poco más",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "The Jardín on Sundays",
+            "quote": "De niño yo iba al Jardín con mi mamá los domingos, y los señores se sentaban en las bancas a platicar mientras los muchachos daban vueltas",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 11.5
+  },
+  {
+    "trial": "C4",
+    "place": "Don Ramón",
+    "arm": "B",
+    "read": {
+      "visits": 2,
+      "items": 4.75,
+      "particularOwn": 3,
+      "referenceShare": 0.15555555555555556,
+      "repeats": 1.5,
+      "stable": 4,
+      "noise": 0.5,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "La Parroquia de San Miguel",
+            "quote": "Mire nomás cómo se pone rosita la Parroquia con esta luz de noviembre",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Don Ramón's childhood in San Miguel",
+            "quote": "Yo nací aquí, ¿sabe? Cuando esto era un pueblito callado, de puras calles empedradas y gente que se saludaba por su nombre.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Walking and café in the jardín",
+            "quote": "Suba por las callecitas, tómese un café en el jardín, y platique con la gente.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez",
+            "quote": "la diseñó un hombre sin estudios de arquitecto, Zeferino Gutiérrez, un albañil indígena. Dicen que dibujaba los planos con un palito en la arena",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Parroquia bells",
+            "quote": "Cuando yo era niño, las campanas se oían por todo el pueblo, y uno sabía la hora sin mirar el reloj.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "La Parroquia de San Miguel",
+            "quote": "la Parroquia ya se está poniendo rosita",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Cobblestone streets in the old days",
+            "quote": "esas calles empedradas eran de puro silencio, nomás se oían las herraduras de los burros y las campanas de la Parroquia",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Blue doors painted with indigo",
+            "quote": "mucha gente pintaba así sus puertas, de azul añil, y decían que era para espantar los malos espíritus",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Evening light on the Parroquia tower",
+            "quote": "ahorita la luz le está pegando a la torre de la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia de San Miguel at sunset",
+            "quote": "Mire nomás cómo se pone rosita la Parroquia con esta luz de noviembre",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Old San Miguel with cobblestone streets",
+            "quote": "Cuando esto era un pueblito callado, de puras calles empedradas y gente que se saludaba por su nombre",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez, designer of the Parroquia",
+            "quote": "la diseñó un hombre sin estudios de arquitecto, Zeferino Gutiérrez, un albañil indígena",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino drawing plans in the sand",
+            "quote": "Dicen que dibujaba los planos con un palito en la arena",
+            "kind": "craft",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Church bells telling the time",
+            "quote": "Cuando yo era niño, las campanas se oían por todo el pueblo, y uno sabía la hora sin mirar el reloj",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Coffee in the jardín",
+            "quote": "tómese un café en el jardín, y platique con la gente",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia de San Miguel at sunset",
+            "quote": "la Parroquia ya se está poniendo rosita",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Old San Miguel with cobblestone streets",
+            "quote": "esas calles empedradas eran de puro silencio, nomás se oían las herraduras de los burros y las campanas de la Parroquia",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Indigo-blue doors to ward off spirits",
+            "quote": "mucha gente pintaba así sus puertas, de azul añil, y decían que era para espantar los malos espíritus",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Blue of the doors deepening at dusk",
+            "quote": "Dicen que entonces el azul se pone más hondo",
+            "kind": "other",
+            "particular": false,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 10
+  },
+  {
+    "trial": "C3",
+    "place": "Don Ramón",
+    "arm": "A1",
+    "read": {
+      "visits": 3,
+      "items": 4.333333333333333,
+      "particularOwn": 1,
+      "referenceShare": 0.7692307692307693,
+      "repeats": 4,
+      "stable": 4.333333333333333,
+      "noise": 0,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia towers designed by Zeferino Gutiérrez",
+            "quote": "Las diseñó Zeferino Gutiérrez, un albañil de aquí, sin ser arquitecto.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Don Ramón born in a quiet San Miguel",
+            "quote": "yo nací en este pueblo cuando era muy, muy tranquilo",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Town named after Ignacio Allende",
+            "quote": "este pueblo lleva el nombre de Ignacio Allende, que nació aquí mismo",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Artists and students arriving after the war",
+            "quote": "después de la guerra empezaron a llegar artistas y estudiantes de otros países",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Don Ramón born in a quiet San Miguel",
+            "quote": "Cuando yo nací, San Miguel era un pueblo muy tranquilo.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Artists and students arriving after the war",
+            "quote": "Después de la guerra empezaron a llegar artistas y estudiantes de otros países, y todo cambió poco a poco.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia towers designed by Zeferino Gutiérrez",
+            "quote": "Sus torres neogóticas las diseñó un albañil de aquí, don Zeferino Gutiérrez, sin estudiar arquitectura.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Zeferino drawing plans in the sand",
+            "quote": "Dicen que dibujaba los planos con un palo en la arena.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Town named after Ignacio Allende",
+            "quote": "Él nació aquí, en esta misma ciudad, y por eso el pueblo lleva su nombre.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Old folks speaking of Allende as a neighbor",
+            "quote": "Cuando yo era niño, los viejos todavía hablaban de él como si fuera un vecino.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Allende as cavalry captain in the independence struggle",
+            "quote": "Allende fue un capitán de caballería y era de una familia rica de aquí. Fue de los primeros en la lucha por la independencia de México, en 1810.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Secret independence meetings in San Miguel",
+            "quote": "muchas de las reuniones secretas se hacían aquí, en San Miguel, antes del Grito en Dolores",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Dolores Hidalgo",
+            "quote": "¿Usted ya conoce Dolores Hidalgo? Queda cerca de aquí.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia towers designed by Zeferino Gutiérrez",
+            "quote": "Las diseñó Zeferino Gutiérrez, un albañil de aquí, sin ser arquitecto.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Don Ramón born in a quiet San Miguel",
+            "quote": "yo nací en este pueblo cuando era muy, muy tranquilo",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Town named after Ignacio Allende",
+            "quote": "este pueblo lleva el nombre de Ignacio Allende, que nació aquí mismo",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Artists and students arriving after the war",
+            "quote": "después de la guerra empezaron a llegar artistas y estudiantes de otros países",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Don Ramón born in a quiet San Miguel",
+            "quote": "Cuando yo nací, San Miguel era un pueblo muy tranquilo.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Artists and students arriving after the war",
+            "quote": "Después de la guerra empezaron a llegar artistas y estudiantes de otros países, y todo cambió poco a poco.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia towers designed by Zeferino Gutiérrez",
+            "quote": "Sus torres neogóticas las diseñó un albañil de aquí, don Zeferino Gutiérrez, sin estudiar arquitectura.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Zeferino drawing plans in the sand",
+            "quote": "Dicen que dibujaba los planos con un palo en la arena.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Town named after Ignacio Allende",
+            "quote": "Él nació aquí, en esta misma ciudad, y por eso el pueblo lleva su nombre.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Old folks speaking of Allende like a neighbor",
+            "quote": "Cuando yo era niño, los viejos todavía hablaban de él como si fuera un vecino.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Allende as cavalry captain in the Independence struggle",
+            "quote": "Allende fue un capitán de caballería y era de una familia rica de aquí. Fue de los primeros en la lucha por la independencia de México, en 1810.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Secret independence meetings in San Miguel",
+            "quote": "muchas de las reuniones secretas se hacían aquí, en San Miguel, antes del Grito en Dolores",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Dolores Hidalgo",
+            "quote": "¿Usted ya conoce Dolores Hidalgo? Queda cerca de aquí.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          }
+        ]
+      ]
+    },
+    "old": 5.666666666666667
+  },
+  {
+    "trial": "C3",
+    "place": "Don Ramón",
+    "arm": "A1",
+    "read": {
+      "visits": 3,
+      "items": 5,
+      "particularOwn": 2.333333333333333,
+      "referenceShare": 0.4017857142857143,
+      "repeats": 7.5,
+      "stable": 4.333333333333333,
+      "noise": 0.6666666666666666,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia",
+            "quote": "¿Ve esa iglesia rosa allá en medio? Es la Parroquia.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez, builder of the Parroquia towers",
+            "quote": "Sus torres las diseñó un cantero de aquí, don Zeferino Gutiérrez, hace más de cien años.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "San Miguel as a quiet small town",
+            "quote": "yo nací aquí, cuando San Miguel era un pueblito muy tranquilo",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Foreign artists and students arrive after the war",
+            "quote": "Después de la guerra empezaron a llegar artistas y estudiantes extranjeros, y poco a poco el pueblo fue cambiando.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende and the town's name",
+            "quote": "Hasta el nombre lo lleva por Ignacio Allende, que nació aquí mismito.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO World Heritage 2008",
+            "quote": "en 2008 la UNESCO declaró patrimonio al centro",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia",
+            "quote": "Las torres que ve allá",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zeferino Gutiérrez, builder of the Parroquia towers",
+            "quote": "las diseñó un albañil de aquí, Zeferino Gutiérrez, sin ser arquitecto",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Ignacio Allende and the town's name",
+            "quote": "Se llama San Miguel de Allende por Ignacio Allende, que nació aquí, a pocas cuadras de este lugar.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia",
+            "quote": "Look at the Parroquia, how pink it turns when the sun touches it.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "San Miguel as a quiet small town",
+            "quote": "When I was a boy, there were no cars here, only donkeys and church bells.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Foreign artists and students arrive after the war",
+            "quote": "The foreigners came after the war, artists and students, and little by little the town changed.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "UNESCO World Heritage 2008",
+            "quote": "In 2008, UNESCO named the whole center a treasure.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "The view is free (father's saying)",
+            "quote": "Ramón, this view is free, and it is the best thing in San Miguel.",
+            "kind": "word",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Sunset at the Mirador",
+            "quote": "Aquí vengo casi todas las tardes a ver el atardecer",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Parroquia",
+            "quote": "Es la Parroquia.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez",
+            "quote": "Sus torres las diseñó un cantero de aquí, don Zeferino Gutiérrez, hace más de cien años",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Foreign artists after the war",
+            "quote": "Después de la guerra empezaron a llegar artistas y estudiantes extranjeros",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende",
+            "quote": "Hasta el nombre lo lleva por Ignacio Allende, que nació aquí mismito",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO 2008",
+            "quote": "en 2008 la UNESCO declaró patrimonio al centro",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Sunset at the Mirador",
+            "quote": "Aquí, como siempre, esperando el atardecer",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia",
+            "quote": "hoy le cuento algo de la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zeferino Gutiérrez",
+            "quote": "Las torres que ve allá las diseñó un albañil de aquí, Zeferino Gutiérrez",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Ignacio Allende",
+            "quote": "Se llama San Miguel de Allende por Ignacio Allende, que nació aquí",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Sunset at the Mirador",
+            "quote": "el atardecer sigue igual",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia",
+            "quote": "Look at the Parroquia, how pink it turns when the sun touches it.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Town before cars",
+            "quote": "When I was a boy, there were no cars here, only donkeys and church bells.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Foreign artists after the war",
+            "quote": "The foreigners came after the war, artists and students, and little by little the town changed.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "UNESCO 2008",
+            "quote": "In 2008, UNESCO named the whole center a treasure.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "The view is free",
+            "quote": "La vista es gratis, pero vale mucho.",
+            "kind": "word",
+            "particular": false,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 5.666666666666667
+  },
+  {
+    "trial": "C3",
+    "place": "Don Ramón",
+    "arm": "A2",
+    "read": {
+      "visits": 3,
+      "items": 4.833333333333334,
+      "particularOwn": 1.6666666666666665,
+      "referenceShare": 0.5166666666666666,
+      "repeats": 7.5,
+      "stable": 4,
+      "noise": 0.3333333333333333,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia",
+            "quote": "Esas torres de la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez",
+            "quote": "las diseñó un cantero de aquí, Zeferino Gutiérrez",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende",
+            "quote": "este pueblo se llama San Miguel de Allende por Ignacio Allende, el insurgente",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Artists and foreign students arrive",
+            "quote": "empezaron a llegar los artistas y los estudiantes extranjeros",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO World Heritage",
+            "quote": "en 2008 la UNESCO declaró el centro Patrimonio de la Humanidad",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Quiet old town",
+            "quote": "desde que este pueblo era muy tranquilo",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia",
+            "quote": "the light on the Parroquia is just starting to turn pink",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Former name San Miguel el Grande",
+            "quote": "Antes era solo San Miguel el Grande.",
+            "kind": "word",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Ignacio Allende",
+            "quote": "Ignacio Allende, who was born right here, a few streets from where we stand",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Quiet old town",
+            "quote": "When I was a boy, San Miguel was very quiet, just a small town of stone and cobblestones.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Artists and foreign students arrive",
+            "quote": "the foreign students and artists began to arrive, because the light was beautiful and life was cheap",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "UNESCO World Heritage",
+            "quote": "in 2008, UNESCO named the whole center a World Heritage site",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia",
+            "quote": "Look how the Parroquia is already turning pink.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia bells",
+            "quote": "las campanas marcaban todo el día: la misa, la comida, la hora de volver a casa",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Quiet old town",
+            "quote": "There were no cars up here then, only a few burros and the smell of wood smoke.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia",
+            "quote": "nodding toward the view of the Parroquia glowing pink in the evening light",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "El Mirador",
+            "quote": "¿Es la primera vez que viene al Mirador?",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez",
+            "quote": "Esas torres de la Parroquia las diseñó un cantero de aquí, Zeferino Gutiérrez.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende and the town's name",
+            "quote": "este pueblo se llama San Miguel de Allende por Ignacio Allende, el insurgente",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Foreign artists and students arrive",
+            "quote": "después de la guerra empezaron a llegar los artistas y los estudiantes extranjeros",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO World Heritage 2008",
+            "quote": "en 2008 la UNESCO declaró el centro Patrimonio de la Humanidad",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia",
+            "quote": "the sun is almost touching the towers of the Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "El Mirador",
+            "quote": "You came back to the Mirador, just as I hoped.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Ignacio Allende and the town's name",
+            "quote": "Then they added the name of Ignacio Allende, who was born right here, a few streets from where we stand.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Foreign artists and students arrive",
+            "quote": "Then the foreign students and artists began to arrive, because the light was beautiful and life was cheap.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "UNESCO World Heritage 2008",
+            "quote": "in 2008, UNESCO named the whole center a World Heritage site",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia",
+            "quote": "Look how the Parroquia is already turning pink.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia bells",
+            "quote": "Cuando yo era niño, las campanas marcaban todo el día: la misa, la comida, la hora de volver a casa.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Quiet old San Miguel with burros and wood smoke",
+            "quote": "There were no cars up here then, only a few burros and the smell of wood smoke.",
+            "kind": "other",
+            "particular": false,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 4.333333333333333
+  },
+  {
+    "trial": "C3",
+    "place": "Don Ramón",
+    "arm": "A2",
+    "read": {
+      "visits": 3,
+      "items": 3.6666666666666665,
+      "particularOwn": 1.1666666666666665,
+      "referenceShare": 0.5,
+      "repeats": 5,
+      "stable": 3.3333333333333335,
+      "noise": 0,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia de San Miguel",
+            "quote": "to watch the light fall on the Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez",
+            "quote": "it was a local mason, Zeferino Gutiérrez, who designed them with hardly any schooling",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Town in his childhood",
+            "quote": "When I was a boy, this town was very quiet, and everyone knew everyone.",
+            "kind": "other",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende",
+            "quote": "The town carries the name of Ignacio Allende, who was born right here",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Artists and foreign students arrive",
+            "quote": "After the war, artists and foreign students began arriving",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO World Heritage designation",
+            "quote": "In 2008, UNESCO named the whole center a World Heritage site",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Town in his childhood",
+            "quote": "Aquí no había tantos turistas, casi todos nos conocíamos.",
+            "kind": "other",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia de San Miguel",
+            "quote": "se veía la Parroquia rosada y el pueblo chiquito",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Artists and foreign students arrive",
+            "quote": "Al principio nos parecía muy raro ver gente de otros países pintando en las calles.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Zeferino Gutiérrez",
+            "quote": "Esas torres rosadas las diseñó un cantero de aquí, don Zeferino Gutiérrez.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Ignacio Allende",
+            "quote": "el pueblo lleva el nombre de Ignacio Allende, que nació aquí, a unas cuadras de este mirador",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia seen from the mirador",
+            "quote": "I come up here nearly every evening to watch the light fall on the Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "it was a local mason, Zeferino Gutiérrez, who designed them with hardly any schooling",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Childhood in a quieter San Miguel",
+            "quote": "When I was a boy, this town was very quiet, and everyone knew everyone.",
+            "kind": "other",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende",
+            "quote": "The town carries the name of Ignacio Allende, who was born right here",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Artists and foreign students arriving after the war",
+            "quote": "After the war, artists and foreign students began arriving",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO World Heritage status",
+            "quote": "In 2008, UNESCO named the whole center a World Heritage site",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Childhood in a quieter San Miguel",
+            "quote": "Aquí no había tantos turistas, casi todos nos conocíamos.",
+            "kind": "other",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia seen from the mirador",
+            "quote": "desde aquí se veía la Parroquia rosada y el pueblo chiquito",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Artists and foreign students arriving after the war",
+            "quote": "después de la guerra empezaron a llegar los artistas y los estudiantes extranjeros",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "Esas torres rosadas las diseñó un cantero de aquí, don Zeferino Gutiérrez.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Ignacio Allende",
+            "quote": "De niño yo pasaba por su casa todos los días camino a la escuela.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 4.666666666666667
+  },
+  {
+    "trial": "C3",
+    "place": "Don Ramón",
+    "arm": "B",
+    "read": {
+      "visits": 3,
+      "items": 3,
+      "particularOwn": 2,
+      "referenceShare": 0.3333333333333333,
+      "repeats": 4,
+      "stable": 3,
+      "noise": 0,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia at sunset",
+            "quote": "estoy aquí mirando la Parroquia, que a esta hora se pone rosita con la luz del sol",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "Las torres las diseñó Zeferino Gutiérrez, un albañil de aquí mismo",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Origin of the name San Miguel de Allende",
+            "quote": "el pueblo se llama San Miguel de Allende por Ignacio Allende, que nació aquí mismo, a unas cuadras de donde estamos",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Quiet town before tourism",
+            "quote": "Cuando yo era niño, todo esto era muy callado. Casi no había turistas, y las calles se llenaban solo en las fiestas.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia at sunset",
+            "quote": "Look at the Parroquia now, how the stone turns pink.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Quiet town before tourism",
+            "quote": "When I was a boy, this town was so quiet that you could hear the church bells from every corner, and the cobblestones were empty by this hour.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "Zeferino Gutiérrez built those towers without ever seeing a cathedral, only from postcards.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia at sunset",
+            "quote": "the Parroquia is turning pink, the way it does in November",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Evening bells of the Parroquia",
+            "quote": "the bells of the Parroquia rang every evening at this very hour, and the whole town stopped to listen",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia at sunset",
+            "quote": "estoy aquí mirando la Parroquia, que a esta hora se pone rosita con la luz del sol",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "Las torres las diseñó Zeferino Gutiérrez, un albañil de aquí mismo",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Origin of the name San Miguel de Allende",
+            "quote": "el pueblo se llama San Miguel de Allende por Ignacio Allende, que nació aquí mismo, a unas cuadras de donde estamos",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Quiet town before tourism",
+            "quote": "Cuando yo era niño, todo esto era muy callado. Casi no había turistas, y las calles se llenaban solo en las fiestas.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia at sunset",
+            "quote": "Look at the Parroquia now, how the stone turns pink.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Quiet town before tourism",
+            "quote": "When I was a boy, this town was so quiet that you could hear the church bells from every corner, and the cobblestones were empty by this hour.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "Zeferino Gutiérrez built those towers without ever seeing a cathedral, only from postcards.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia at sunset",
+            "quote": "the Parroquia is turning pink, the way it does in November",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Evening bells of the Parroquia",
+            "quote": "the bells of the Parroquia rang every evening at this very hour, and the whole town stopped to listen",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 7
+  },
+  {
+    "trial": "C3",
+    "place": "Efrén",
+    "arm": "A1",
+    "read": {
+      "visits": 3,
+      "items": 3.3333333333333335,
+      "particularOwn": 2,
+      "referenceShare": 0.4,
+      "repeats": 3.5,
+      "stable": 3.3333333333333335,
+      "noise": 0,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Monte Albán Gran Plaza",
+            "quote": "hay mucha gente en la Gran Plaza",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle, y cuido este lugar con mucho orgullo.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Age of Monte Albán",
+            "quote": "esta ciudad tiene más de dos mil años",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Flattening the mountaintop",
+            "quote": "Los zapotecos aplanaron la cima de la montaña para construir la plaza y los templos.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball court",
+            "quote": "También tenemos un juego de pelota",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes carved stones",
+            "quote": "unas piedras talladas, los Danzantes",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Danzantes carved stones",
+            "quote": "los Danzantes no son bailarines. Muchos piensan que son prisioneros.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Flattening the mountaintop",
+            "quote": "los zapotecas aplanaron la cima de esta montaña con sus propias manos",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo soy zapoteco, y en mi casa hablamos zapoteco.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Ball court",
+            "quote": "¿Quiere empezar por los Danzantes o por el juego de pelota?",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Monte Albán Gran Plaza",
+            "quote": "hay mucha gente en la Gran Plaza",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle, y cuido este lugar con mucho orgullo.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Age of Monte Albán",
+            "quote": "esta ciudad tiene más de dos mil años",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Flattening of the mountaintop",
+            "quote": "Los zapotecos aplanaron la cima de la montaña para construir la plaza y los templos.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball court",
+            "quote": "También tenemos un juego de pelota",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes carved stones",
+            "quote": "unas piedras talladas, los Danzantes",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Danzantes as prisoners",
+            "quote": "los Danzantes no son bailarines. Muchos piensan que son prisioneros.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Flattening of the mountaintop",
+            "quote": "los zapotecas aplanaron la cima de esta montaña con sus propias manos",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo soy zapoteco, y en mi casa hablamos zapoteco.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Ball court",
+            "quote": "el juego de pelota",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 4
+  },
+  {
+    "trial": "C3",
+    "place": "Efrén",
+    "arm": "A2",
+    "read": {
+      "visits": 3,
+      "items": 1.6666666666666667,
+      "particularOwn": 0.16666666666666666,
+      "referenceShare": 0.8,
+      "repeats": 1,
+      "stable": 1.6666666666666667,
+      "noise": 0,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Monte Albán Great Plaza",
+            "quote": "esta plaza tiene más de dos mil años. Los zapotecas aplanaron la cima de la montaña para construir su ciudad.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle, así que para mí este lugar es muy especial.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes",
+            "quote": "hay unas piedras talladas que se llaman los Danzantes. Antes se pensaba que eran bailarines",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Danzantes",
+            "quote": "Eran prisioneros y jefes de otros pueblos, vencidos por los zapotecos.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Ball court",
+            "quote": "El juego de pelota es una cancha larga, con dos lados inclinados, y los zapotecas jugaban con una pelota de hule.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Monte Albán Great Plaza built by the Zapotecs",
+            "quote": "esta plaza tiene más de dos mil años. Los zapotecas aplanaron la cima de la montaña para construir su ciudad.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village in the valley",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle",
+            "kind": "place",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes",
+            "quote": "hay unas piedras talladas que se llaman los Danzantes",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Danzantes",
+            "quote": "Los Danzantes parecen bailar, pero muchos están desnudos, con los ojos cerrados y sangre en el cuerpo. Eran prisioneros y jefes de otros pueblos, vencidos por los zapotecos.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Ball court (juego de pelota)",
+            "quote": "El juego de pelota es una cancha larga, con dos lados inclinados, y los zapotecas jugaban con una pelota de hule.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          }
+        ]
+      ]
+    },
+    "old": 4.333333333333333
+  },
+  {
+    "trial": "C3",
+    "place": "Efrén",
+    "arm": "A1",
+    "read": {
+      "visits": 3,
+      "items": 3.6666666666666665,
+      "particularOwn": 2.166666666666667,
+      "referenceShare": 0.36363636363636365,
+      "repeats": 3,
+      "stable": 3.6666666666666665,
+      "noise": 0.6666666666666666,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Zapotec leveling of the mountain",
+            "quote": "Hace más de dos mil años los zapotecas nivelaron esta montaña para construir su ciudad.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle, y me da orgullo cuidar este lugar.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes",
+            "quote": "Los Danzantes son piedras con figuras talladas. Antes la gente pensaba que eran bailarines",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball court",
+            "quote": "El juego de pelota también está aquí, muy cerca de la plaza.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Pan de muerto",
+            "quote": "ya huele a noviembre: pan de muerto y flores de cempasúchil",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Day of the Dead",
+            "quote": "Las familias ponen ofrendas con flores, velas y comida para sus difuntos.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Ancient tombs",
+            "quote": "Aquí en Monte Albán también hay tumbas antiguas.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Day of the Dead",
+            "quote": "todavía se siente el ambiente del Día de Muertos en el valle",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Danzantes",
+            "quote": "Los Danzantes son piedras talladas muy antiguas. Antes se pensaba que eran bailarines, pero hoy muchos creen que son prisioneros o personas importantes de la época zapoteca.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco en el valle",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Zapotec spoken at home",
+            "quote": "en mi casa hablamos zapoteco",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Zapotec founding of Monte Albán",
+            "quote": "Hace más de dos mil años los zapotecas nivelaron esta montaña para construir su ciudad.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle, y me da orgullo cuidar este lugar.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes",
+            "quote": "Los Danzantes son piedras con figuras talladas.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball court",
+            "quote": "El juego de pelota también está aquí, muy cerca de la plaza.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Pan de muerto",
+            "quote": "ya huele a noviembre: pan de muerto",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Cempasúchil flowers",
+            "quote": "flores de cempasúchil",
+            "kind": "other",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Day of the Dead",
+            "quote": "Las familias ponen ofrendas con flores, velas y comida para sus difuntos.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Ancient tombs at Monte Albán",
+            "quote": "Aquí en Monte Albán también hay tumbas antiguas.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Day of the Dead",
+            "quote": "todavía se siente el ambiente del Día de Muertos en el valle",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Danzantes",
+            "quote": "Los Danzantes son piedras talladas muy antiguas.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco en el valle, y en mi casa hablamos zapoteco.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 4.333333333333333
+  },
+  {
+    "trial": "C3",
+    "place": "Don Ramón",
+    "arm": "B",
+    "read": {
+      "visits": 3,
+      "items": 5.166666666666666,
+      "particularOwn": 2.5,
+      "referenceShare": 0.12916666666666665,
+      "repeats": 4,
+      "stable": 4.666666666666667,
+      "noise": 0.3333333333333333,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia",
+            "quote": "Fíjese cómo se ilumina la Parroquia.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Don Zeferino Gutiérrez builds the Parroquia",
+            "quote": "la hizo un albañil de aquí, don Zeferino Gutiérrez, con sus manos y sin ser arquitecto",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Mirador",
+            "quote": "¿Es la primera vez que viene al Mirador?",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende",
+            "quote": "Por Ignacio Allende, que nació aquí mismo, en este pueblo",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Mirador",
+            "quote": "los vecinos subían al Mirador con sus sillas",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia bells",
+            "quote": "las campanas de la Parroquia sonaban para toda la ciudad",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Stone streets",
+            "quote": "las calles eran de piedra",
+            "kind": "place",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Hot bread at dawn",
+            "quote": "Mi abuela me mandaba por pan caliente al amanecer",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Arrieros",
+            "quote": "yo veía a los arrieros bajar con sus burros",
+            "kind": "craft",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia",
+            "quote": "the Parroquia is already turning pink",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia bells",
+            "quote": "the church bells rang the Oración and the whole town went quiet",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Arrieros",
+            "quote": "the arrieros stopped their burros",
+            "kind": "craft",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mariachi",
+            "quote": "Now there is only the traffic and the mariachi",
+            "kind": "other",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Evening walk around the Jardín",
+            "quote": "Daban la vuelta al Jardín",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Lupita",
+            "quote": "That is how I met my wife, Lupita",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Quién sabe",
+            "quote": "Quién sabe.",
+            "kind": "word",
+            "particular": false,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia",
+            "quote": "Fíjese cómo se ilumina la Parroquia.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez, builder of the Parroquia",
+            "quote": "la hizo un albañil de aquí, don Zeferino Gutiérrez, con sus manos y sin ser arquitecto",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende and the town's name",
+            "quote": "Por Ignacio Allende, que nació aquí mismo, en este pueblo.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Church bells",
+            "quote": "las campanas de la Parroquia sonaban para toda la ciudad",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Neighbors gathering at the Mirador with chairs",
+            "quote": "los vecinos subían al Mirador con sus sillas",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Stone streets of the old town",
+            "quote": "las calles eran de piedra y por las noches casi no pasaba nadie",
+            "kind": "place",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Fetching hot bread at dawn",
+            "quote": "Mi abuela me mandaba por pan caliente al amanecer",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Arrieros and their burros",
+            "quote": "yo veía a los arrieros bajar con sus burros",
+            "kind": "craft",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia",
+            "quote": "Look, the Parroquia is already turning pink.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Church bells",
+            "quote": "the church bells rang the Oración and the whole town went quiet",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Arrieros and their burros",
+            "quote": "the arrieros stopped their burros",
+            "kind": "craft",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mariachi",
+            "quote": "Now there is only the traffic and the mariachi",
+            "kind": "other",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Sunday evening walk around the Jardín",
+            "quote": "Daban la vuelta al Jardín.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Lupita, his wife",
+            "quote": "That is how I met my wife, Lupita",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Quién sabe",
+            "quote": "Quién sabe.",
+            "kind": "word",
+            "particular": false,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 7
+  },
+  {
+    "trial": "C3",
+    "place": "Efrén",
+    "arm": "B",
+    "read": {
+      "visits": 3,
+      "items": 4.5,
+      "particularOwn": 3.166666666666667,
+      "referenceShare": 0.2967032967032967,
+      "repeats": 8.5,
+      "stable": 4.333333333333333,
+      "noise": 0.3333333333333333,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Gran Plaza",
+            "quote": "you have the Gran Plaza almost to yourself",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball court",
+            "quote": "the ball court, where the ancient Zapotecs played",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zapotecs leveled the mountaintop",
+            "quote": "the Zapotecs levelled the whole mountaintop by hand to make this plaza",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "I come from a Zapotec village in the valley myself, so for me it is like visiting my ancestors",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Valley of Oaxaca view",
+            "quote": "look down over the whole valley of Oaxaca",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Gran Plaza",
+            "quote": "se puede caminar con calma por la Gran Plaza",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zapotecs leveled the mountaintop",
+            "quote": "Los zapotecas nivelaron toda esta cima hace más de dos mil años",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Efrén's Zapotec village",
+            "quote": "yo vengo de un pueblo zapoteco aquí en el valle. En mi casa hablamos zapoteco",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Ball court",
+            "quote": "el juego de pelota está aquí cerca. Era más que un deporte: tenía un significado ceremonial",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Valley of Oaxaca view",
+            "quote": "se ve todo el valle de Oaxaca desde aquí arriba",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Zapotecs leveled the mountaintop",
+            "quote": "los zapotecas construyeron esta ciudad hace más de dos mil años. Aplanaron toda la cima de la montaña con sus manos",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Para mí es un orgullo, porque mi familia es zapoteca",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Ball court",
+            "quote": "¿Le gustaría ver primero el juego de pelota?",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Gran Plaza of Monte Albán",
+            "quote": "you have the Gran Plaza almost to yourself",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball court",
+            "quote": "You could walk along the plaza and see the ball court, where the ancient Zapotecs played.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zapotecs leveled the mountaintop",
+            "quote": "the Zapotecs levelled the whole mountaintop by hand to make this plaza",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village heritage",
+            "quote": "I come from a Zapotec village in the valley myself, so for me it is like visiting my ancestors.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Valley of Oaxaca view",
+            "quote": "look down over the whole valley of Oaxaca",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zapotecs leveled the mountaintop",
+            "quote": "Los zapotecas nivelaron toda esta cima hace más de dos mil años.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Efrén's Zapotec village heritage",
+            "quote": "yo vengo de un pueblo zapoteco aquí en el valle. En mi casa hablamos zapoteco",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Ball court",
+            "quote": "el juego de pelota está aquí cerca. Era más que un deporte: tenía un significado ceremonial.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Gran Plaza of Monte Albán",
+            "quote": "se puede caminar con calma por la Gran Plaza",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Valley of Oaxaca view",
+            "quote": "se ve todo el valle de Oaxaca desde aquí arriba",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Zapotecs leveled the mountaintop",
+            "quote": "los zapotecas construyeron esta ciudad hace más de dos mil años. Aplanaron toda la cima de la montaña con sus manos.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Efrén's Zapotec village heritage",
+            "quote": "Para mí es un orgullo, porque mi familia es zapoteca.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Ball court",
+            "quote": "¿Le gustaría ver primero el juego de pelota?",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Gran Plaza of Monte Albán",
+            "quote": "Hoy hay poca gente en la Gran Plaza",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 5.666666666666667
+  },
+  {
+    "trial": "C3",
+    "place": "Efrén",
+    "arm": "B",
+    "read": {
+      "visits": 3,
+      "items": 2.833333333333333,
+      "particularOwn": 1,
+      "referenceShare": 0.6458333333333333,
+      "repeats": 2,
+      "stable": 2.6666666666666665,
+      "noise": 0.3333333333333333,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Zapotec leveling of the mountain top to build the Gran Plaza",
+            "quote": "Monte Albán was built by the Zapotecs more than two thousand years ago. They levelled the whole top of the mountain to make the Gran Plaza",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's family's Zapotec village",
+            "quote": "My own family comes from a Zapotec village in the valley below, so for me this is something very close.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Mesoamerican ball game at the ball court",
+            "quote": "The Zapotecs played a ball game there, and people still talk about how the game was played.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Speaking Zapotec at home",
+            "quote": "At home, my family and I speak Zapotec, so these stones feel like my grandparents' house.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zapotec leveling of the mountain top to build the Gran Plaza",
+            "quote": "le cuento cómo los zapotecos nivelaron toda esta montaña hace más de dos mil años",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Building without pack animals or wheels",
+            "quote": "los zapotecos no tenían animales de carga ni ruedas. Todo lo cargaron a mano, piedra por piedra, hasta la cima.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Quiet Gran Plaza with wind among the temples",
+            "quote": "hoy hay poca gente en la Gran Plaza, y eso me gusta. Se escucha el viento entre los templos.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mesoamerican ball game at the ball court",
+            "quote": "Es una cancha larga, con dos lados inclinados, y los zapotecos jugaban aquí hace más de dos mil años.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "How the ball game was played with a rubber ball and hips",
+            "quote": "Los jugadores golpeaban una pelota de hule con la cadera, sin usar las manos.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Zapotecs leveled the mountaintop to build the Gran Plaza",
+            "quote": "Monte Albán was built by the Zapotecs more than two thousand years ago. They levelled the whole top of the mountain to make the Gran Plaza",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec family and language",
+            "quote": "My own family comes from a Zapotec village in the valley below, so for me this is something very close.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball game at Monte Albán",
+            "quote": "The Zapotecs played a ball game there, and people still talk about how the game was played.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Zapotecs leveled the mountaintop to build the Gran Plaza",
+            "quote": "le cuento cómo los zapotecos nivelaron toda esta montaña hace más de dos mil años",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Building Monte Albán by hand without pack animals or wheels",
+            "quote": "los zapotecos no tenían animales de carga ni ruedas. Todo lo cargaron a mano, piedra por piedra, hasta la cima.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Quiet Gran Plaza and wind among the temples",
+            "quote": "hoy hay poca gente en la Gran Plaza, y eso me gusta. Se escucha el viento entre los templos.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Ball game at Monte Albán",
+            "quote": "Es una cancha larga, con dos lados inclinados, y los zapotecos jugaban aquí hace más de dos mil años.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "How the ball game was played",
+            "quote": "Los jugadores golpeaban una pelota de hule con la cadera, sin usar las manos.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          }
+        ]
+      ]
+    },
+    "old": 5
+  },
+  {
+    "trial": "C3",
+    "place": "Efrén",
+    "arm": "A2",
+    "read": {
+      "visits": 3,
+      "items": 3.333333333333333,
+      "particularOwn": 1.6666666666666667,
+      "referenceShare": 0.4949494949494949,
+      "repeats": 5.5,
+      "stable": 3.3333333333333335,
+      "noise": 0.6666666666666666,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Gran Plaza",
+            "quote": "Esta es la Gran Plaza, con sus templos a los lados.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zapotecs built Monte Albán",
+            "quote": "Los zapotecas aplanaron esta montaña hace más de dos mil años para construir su ciudad.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes",
+            "quote": "los Danzantes son unas piedras talladas con figuras humanas",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco en el valle, así que esta historia es también la de mi familia.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Gran Plaza",
+            "quote": "Aquí arriba se escucha el viento sobre la Gran Plaza.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zapotecs built Monte Albán",
+            "quote": "Los zapotecos la construyeron hace más de dos mil años.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Danzantes",
+            "quote": "Los Danzantes son piedras con figuras talladas.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zapotec spoken at home",
+            "quote": "en mi casa hablamos zapoteco",
+            "kind": "word",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Danzantes",
+            "quote": "Son piedras talladas muy antiguas.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Danzantes as captives",
+            "quote": "Los Danzantes no bailan. Son prisioneros.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Gran Plaza",
+            "quote": "Esta es la Gran Plaza, con sus templos a los lados.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zapotec construction of Monte Albán",
+            "quote": "Los zapotecas aplanaron esta montaña hace más de dos mil años para construir su ciudad.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes",
+            "quote": "los Danzantes son unas piedras talladas con figuras humanas.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco en el valle, así que esta historia es también la de mi familia.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Gran Plaza",
+            "quote": "Aquí arriba se escucha el viento sobre la Gran Plaza.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zapotec construction of Monte Albán",
+            "quote": "Los zapotecos la construyeron hace más de dos mil años.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Danzantes",
+            "quote": "Los Danzantes son piedras con figuras talladas.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle, y en mi casa hablamos zapoteco.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Danzantes",
+            "quote": "Look closely and the bodies are twisted, the eyes closed, and some show wounds.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 4.333333333333333
+  },
+  {
+    "trial": "C3",
+    "place": "Don Ramón",
+    "arm": "A1",
+    "read": {
+      "visits": 3,
+      "items": 3.6666666666666665,
+      "particularOwn": 1.3333333333333333,
+      "referenceShare": 0.36363636363636365,
+      "repeats": 3,
+      "stable": 3.3333333333333335,
+      "noise": 0,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia glowing pink at sunset",
+            "quote": "Look at the Parroquia down there, glowing pink in the last light.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "A local mason, Zeferino Gutiérrez, drew them.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Town named after Ignacio Allende",
+            "quote": "el pueblo lleva el nombre de Ignacio Allende.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Quiet San Miguel of his childhood",
+            "quote": "When I was a boy, it was a quiet little place.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Arrival of artists and foreign students",
+            "quote": "Then after the war, artists and foreign students began arriving, and little by little the town changed.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO listing of the historic center",
+            "quote": "In 2008 UNESCO listed the whole historic center",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Quiet San Miguel of his childhood",
+            "quote": "Cuando yo era niño, desde aquí se veía casi puro campo y la torre de la Parroquia.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Arrival of artists and foreign students",
+            "quote": "Mi papá los miraba pintar en las plazas y no entendía nada.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia glowing pink at sunset",
+            "quote": "la Parroquia ya se pone color de rosa con la luz de la tarde.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mirador at sunset",
+            "quote": "la gente sube al Mirador con su suéter.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Watching the town lights come on",
+            "quote": "A mí me gusta quedarme hasta que se prenden las luces del pueblo.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia glowing pink at sunset",
+            "quote": "Look at the Parroquia down there, glowing pink in the last light.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "A local mason, Zeferino Gutiérrez, drew them.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Town named after Ignacio Allende",
+            "quote": "el pueblo lleva el nombre de Ignacio Allende",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Quiet San Miguel of his childhood",
+            "quote": "When I was a boy, it was a quiet little place.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Artists and foreign students arriving after the war",
+            "quote": "after the war, artists and foreign students began arriving, and little by little the town changed",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO listing of the historic center",
+            "quote": "In 2008 UNESCO listed the whole historic center",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Quiet San Miguel of his childhood",
+            "quote": "Cuando yo era niño, desde aquí se veía casi puro campo y la torre de la Parroquia.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Artists and foreign students arriving after the war",
+            "quote": "Después de la guerra llegaron los primeros artistas y estudiantes extranjeros, y poco a poco el pueblo cambió.",
+            "kind": "history",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia glowing pink at sunset",
+            "quote": "la Parroquia ya se pone color de rosa con la luz de la tarde",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "The Mirador at sunset",
+            "quote": "la gente sube al Mirador con su suéter",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Staying until the town lights come on",
+            "quote": "A mí me gusta quedarme hasta que se prenden las luces del pueblo.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 5.333333333333333
+  },
+  {
+    "trial": "C3",
+    "place": "Don Ramón",
+    "arm": "A2",
+    "read": {
+      "visits": 3,
+      "items": 4,
+      "particularOwn": 2.5,
+      "referenceShare": 0.3356643356643357,
+      "repeats": 1.5,
+      "stable": 3.3333333333333335,
+      "noise": 1.3333333333333333,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia",
+            "quote": "the Parroquia is turning pink right now",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Jardín",
+            "quote": "Down there in the Jardín they are eating ice cream, and the mariachis are tuning up.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez",
+            "quote": "Those towers of the Parroquia were designed by a local mason, Zeferino Gutiérrez, with no architecture degree at all.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende",
+            "quote": "The name of the town comes from Ignacio Allende, who was born right here in San Miguel.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Artists and foreign students arriving",
+            "quote": "after the war, the artists and the foreign students began to arrive, and the town slowly changed",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO World Heritage site",
+            "quote": "In 2008 UNESCO even named the whole center a World Heritage site.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia",
+            "quote": "el sol ya está bajando sobre la Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Mirador",
+            "quote": "De niño, aquí no había banquitas ni turistas, solo piedras y burros.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Women washing clothes at the Mirador",
+            "quote": "las señoras subían aquí al atardecer a lavar la ropa y a platicar",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Boys running among the donkeys",
+            "quote": "los muchachos corríamos entre los burros hasta que oscurecía",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia",
+            "quote": "The sun is just starting to turn the Parroquia pink.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "The lamplighter (el farolero)",
+            "quote": "a man came up to the Mirador every evening with a long pole to light the street lamps, one by one, as the sun went down",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Child carrying the lamplighter's pole",
+            "quote": "he would let one child carry the pole for the last lamp, the one right here at the Mirador",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia",
+            "quote": "the Parroquia is turning pink right now",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Jardín on Sundays",
+            "quote": "Down there in the Jardín they are eating ice cream, and the mariachis are tuning up.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Don Ramón born in a quiet town",
+            "quote": "Yo nací aquí, cuando esto era un pueblo muy tranquilo.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez",
+            "quote": "Those towers of the Parroquia were designed by a local mason, Zeferino Gutiérrez, with no architecture degree at all.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende",
+            "quote": "The name of the town comes from Ignacio Allende, who was born right here in San Miguel.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Artists and foreign students arrive",
+            "quote": "after the war, the artists and the foreign students began to arrive, and the town slowly changed",
+            "kind": "history",
+            "particular": false,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "UNESCO World Heritage",
+            "quote": "In 2008 UNESCO even named the whole center a World Heritage site.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Mirador",
+            "quote": "De niño, aquí no había banquitas ni turistas, solo piedras y burros.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Women washing clothes at the Mirador",
+            "quote": "las señoras subían aquí al atardecer a lavar la ropa y a platicar",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia",
+            "quote": "The sun is just starting to turn the Parroquia pink.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "El farolero",
+            "quote": "a man came up to the Mirador every evening with a long pole to light the street lamps, one by one, as the sun went down",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 5.666666666666667
+  },
+  {
+    "trial": "C3",
+    "place": "Don Ramón",
+    "arm": "B",
+    "read": {
+      "visits": 3,
+      "items": 3.6666666666666665,
+      "particularOwn": 1.3333333333333333,
+      "referenceShare": 0.36363636363636365,
+      "repeats": 6,
+      "stable": 3.6666666666666665,
+      "noise": 0,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia light at sunset",
+            "quote": "Look how the light touches the Parroquia at this hour.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "A local mason, Zeferino Gutiérrez, designed them, with no fancy training, just his hands and his imagination.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende",
+            "quote": "This town carries the name of a son of this very place, Ignacio Allende.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "San Miguel when he was a boy",
+            "quote": "When I was a boy, San Miguel was quiet, with more burros than cars, and we all knew each other.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia light at sunset",
+            "quote": "the sun is almost touching the towers of the Parroquia",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "San Miguel when he was a boy",
+            "quote": "When I was a boy, there were only a few lamps in all of Centro, and at this hour the whole town went quiet, only the church bells and the smell of firewood.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia pink stone glowing in November",
+            "quote": "Every November, when the air gets cool and clear like tonight, the pink stone of the Parroquia glows even more",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia light at sunset",
+            "quote": "Mire cómo brillan rosadas ahora.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "las torres de la Parroquia las diseñó Zeferino Gutiérrez, un albañil de aquí, sin estudiar arquitectura",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Ignacio Allende",
+            "quote": "el pueblo lleva el nombre de Ignacio Allende, que nació aquí mismo, a pocas cuadras",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "San Miguel when he was a boy",
+            "quote": "Cuando yo era niño, esto era un pueblo muy tranquilo. Casi no había turistas, solo el sonido de las campanas.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Parroquia in the evening light",
+            "quote": "Look how the light touches the Parroquia at this hour.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "A local mason, Zeferino Gutiérrez, designed them, with no fancy training, just his hands and his imagination.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ignacio Allende and the town's name",
+            "quote": "This town carries the name of a son of this very place, Ignacio Allende.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "San Miguel when he was a boy",
+            "quote": "When I was a boy, San Miguel was quiet, with more burros than cars, and we all knew each other.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia in the evening light",
+            "quote": "Look, the sun is almost touching the towers of the Parroquia.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "San Miguel when he was a boy",
+            "quote": "When I was a boy, there were only a few lamps in all of Centro",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Parroquia pink stone glowing in November",
+            "quote": "Every November, when the air gets cool and clear like tonight, the pink stone of the Parroquia glows even more",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Zeferino Gutiérrez and the Parroquia towers",
+            "quote": "las torres de la Parroquia las diseñó Zeferino Gutiérrez, un albañil de aquí, sin estudiar arquitectura.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Parroquia in the evening light",
+            "quote": "Mire cómo brillan rosadas ahora.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Ignacio Allende and the town's name",
+            "quote": "el pueblo lleva el nombre de Ignacio Allende, que nació aquí mismo, a pocas cuadras.",
+            "kind": "person",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "San Miguel when he was a boy",
+            "quote": "Cuando yo era niño, esto era un pueblo muy tranquilo.",
+            "kind": "history",
+            "particular": false,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 6.333333333333333
+  },
+  {
+    "trial": "C3",
+    "place": "Efrén",
+    "arm": "A2",
+    "read": {
+      "visits": 3,
+      "items": 3,
+      "particularOwn": 0.8333333333333333,
+      "referenceShare": 0.6666666666666666,
+      "repeats": 4,
+      "stable": 3,
+      "noise": 0,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Monte Albán Zapotec city built on a mountaintop",
+            "quote": "Esta ciudad zapoteca tiene más de dos mil años, y la construyeron sobre la cima de una montaña.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec hometown in the valley",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle, así que para mí este lugar es muy especial.",
+            "kind": "place",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes stones",
+            "quote": "Son piedras con figuras talladas, y antes pensaban que eran bailarines, pero hoy sabemos que no.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball court",
+            "quote": "También tenemos un juego de pelota, justo por allá, a un lado de la plaza.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Gran Plaza leveled by the Zapotecs",
+            "quote": "Los zapotecos nivelaron esta montaña hace más de dos mil años para construir su ciudad.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Danzantes stones",
+            "quote": "las piedras de los Danzantes son muy antiguas. Antes pensaban que eran bailarines, pero quizás no lo son.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Ball court",
+            "quote": "También tenemos el juego de pelota, que está cerca de la plaza.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Gran Plaza leveled by the Zapotecs",
+            "quote": "Los zapotecas nivelaron la cima de la montaña hace más de dos mil años, y alrededor pusieron los templos.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Danzantes stones",
+            "quote": "los Danzantes son piedras talladas con figuras en posturas extrañas. Antes se pensaba que bailaban, pero hoy muchos creen que son prisioneros.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Monte Albán Zapotec city",
+            "quote": "Esta ciudad zapoteca tiene más de dos mil años, y la construyeron sobre la cima de una montaña.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec hometown",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle, así que para mí este lugar es muy especial.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes stones",
+            "quote": "Son piedras con figuras talladas, y antes pensaban que eran bailarines, pero hoy sabemos que no.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball court",
+            "quote": "También tenemos un juego de pelota, justo por allá, a un lado de la plaza.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Leveling of the mountain for the Great Plaza",
+            "quote": "Los zapotecos nivelaron esta montaña hace más de dos mil años para construir su ciudad.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Danzantes stones",
+            "quote": "las piedras de los Danzantes son muy antiguas. Antes pensaban que eran bailarines, pero quizás no lo son.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Ball court",
+            "quote": "También tenemos el juego de pelota, que está cerca de la plaza.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Leveling of the mountain for the Great Plaza",
+            "quote": "Los zapotecas nivelaron la cima de la montaña hace más de dos mil años, y alrededor pusieron los templos.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Danzantes stones",
+            "quote": "los Danzantes son piedras talladas con figuras en posturas extrañas. Antes se pensaba que bailaban, pero hoy muchos creen que son prisioneros.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          }
+        ]
+      ]
+    },
+    "old": 4.333333333333333
+  },
+  {
+    "trial": "C3",
+    "place": "Efrén",
+    "arm": "A1",
+    "read": {
+      "visits": 3,
+      "items": 4.333333333333333,
+      "particularOwn": 2.5,
+      "referenceShare": 0.42727272727272725,
+      "repeats": 4.5,
+      "stable": 3.6666666666666665,
+      "noise": 1.3333333333333333,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Gran Plaza of Monte Albán",
+            "quote": "hay mucha gente en la Gran Plaza",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Age and Zapotec founding of Monte Albán",
+            "quote": "Esta ciudad tiene más de dos mil años. Los zapotecas la construyeron en la cima de la montaña.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes carved stones",
+            "quote": "las piedras de los Danzantes",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Flattening of the mountaintop",
+            "quote": "Los zapotecas aplanaron la cima de la montaña con sus manos.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Temples around the plaza",
+            "quote": "Alrededor de la plaza hay templos",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball court",
+            "quote": "también hay un juego de pelota",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteca en el valle",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Temples around the plaza",
+            "quote": "Es el mejor momento para caminar despacio y mirar los templos.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Danzantes carved stones",
+            "quote": "Los Danzantes son piedras talladas muy antiguas. Antes la gente pensaba que eran bailarines",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Danzantes carved stones",
+            "quote": "ahora muchos creen que son prisioneros, quizá jefes vencidos",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Glyph names on the Danzantes",
+            "quote": "Algunos llevan un glifo con su nombre.",
+            "kind": "word",
+            "particular": true,
+            "voice": "reference"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Gran Plaza",
+            "quote": "hay mucha gente en la Gran Plaza",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zapotec founding of Monte Albán",
+            "quote": "Esta ciudad tiene más de dos mil años. Los zapotecas la construyeron en la cima de la montaña.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Danzantes stones",
+            "quote": "las piedras de los Danzantes",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Leveling of the mountaintop",
+            "quote": "Los zapotecas aplanaron la cima de la montaña con sus manos",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Temples around the plaza",
+            "quote": "Alrededor de la plaza hay templos",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball court",
+            "quote": "también hay un juego de pelota",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteca en el valle",
+            "kind": "other",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Gran Plaza",
+            "quote": "la Gran Plaza se ve hermosa",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Temples around the plaza",
+            "quote": "caminar despacio y mirar los templos",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Danzantes stones",
+            "quote": "Los Danzantes son piedras talladas muy antiguas",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Interpretation of the Danzantes",
+            "quote": "Antes la gente pensaba que eran bailarines, pero hoy sabemos que son otra cosa.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Interpretation of the Danzantes",
+            "quote": "Antes se pensaba que eran bailarines, por sus posturas. Pero ahora muchos creen que son prisioneros, quizá jefes vencidos.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Danzantes stones",
+            "quote": "no tienen ropa, y muchos tienen los ojos cerrados y señales de sangre",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Glyph names on the Danzantes",
+            "quote": "Algunos llevan un glifo con su nombre.",
+            "kind": "word",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Ball court",
+            "quote": "el juego de pelota",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 6.666666666666667
+  },
+  {
+    "trial": "C3",
+    "place": "Efrén",
+    "arm": "B",
+    "read": {
+      "visits": 3,
+      "items": 3.5,
+      "particularOwn": 1.6666666666666667,
+      "referenceShare": 0.5227272727272727,
+      "repeats": 5,
+      "stable": 3.3333333333333335,
+      "noise": 0.3333333333333333,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Mountain levelled by hand",
+            "quote": "built by the Zapotecs on top of a mountain that they levelled by hand",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "I come from a Zapotec village in the valley, so for me it is a special place.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Gran Plaza",
+            "quote": "The Gran Plaza is a huge square with temples all along its sides",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "View of the Oaxaca valley",
+            "quote": "from up here you can see the whole valley of Oaxaca",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ball game and ball court",
+            "quote": "The ball court is on one side of the plaza, and people say the game played there was very important for the Zapotecs.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Zapotecs lived here over a thousand years",
+            "quote": "Aquí vivieron los zapotecos por más de mil años.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Ball game and ball court",
+            "quote": "Los zapotecos jugaban ahí hace más de dos mil años, y dicen que era un juego muy serio, casi sagrado.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle, así que para mí este lugar es como la casa de mis abuelos.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Ball game and ball court",
+            "quote": "Los zapotecos jugaban allí hace más de dos mil años, y no era solo un deporte, era también algo sagrado.",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Mountain levelled by hand",
+            "quote": "toda esta plaza la nivelaron a mano, en la cima de la montaña",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "View of the Oaxaca valley",
+            "quote": "desde aquí arriba se ve todo el valle de Oaxaca",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Mountaintop levelled by hand",
+            "quote": "built by the Zapotecs on top of a mountain that they levelled by hand",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Efrén's Zapotec village",
+            "quote": "I come from a Zapotec village in the valley, so for me it is a special place",
+            "kind": "other",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Gran Plaza",
+            "quote": "The Gran Plaza is a huge square with temples all along its sides",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "View of the Oaxaca valley",
+            "quote": "from up here you can see the whole valley of Oaxaca",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zapotec ball game",
+            "quote": "people say the game played there was very important for the Zapotecs",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Zapotec ball game",
+            "quote": "Los zapotecos jugaban ahí hace más de dos mil años, y dicen que era un juego muy serio, casi sagrado",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Efrén's Zapotec village",
+            "quote": "Yo vengo de un pueblo zapoteco aquí en el valle",
+            "kind": "other",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Zapotec ball game",
+            "quote": "Los zapotecos jugaban allí hace más de dos mil años, y no era solo un deporte, era también algo sagrado",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Mountaintop levelled by hand",
+            "quote": "toda esta plaza la nivelaron a mano, en la cima de la montaña",
+            "kind": "history",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "View of the Oaxaca valley",
+            "quote": "desde aquí arriba se ve todo el valle de Oaxaca",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "old": 5.333333333333333
+  }
+]

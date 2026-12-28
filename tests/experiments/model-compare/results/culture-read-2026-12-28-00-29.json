@@ -1,0 +1,3798 @@
+[
+  {
+    "arm": "claude-prod",
+    "who": "Doña Chela Martínez",
+    "read": {
+      "visits": 3,
+      "items": 5.833333333333333,
+      "particularOwn": 5.333333333333333,
+      "referenceShare": 0,
+      "repeats": 5,
+      "stable": 5.333333333333333,
+      "noise": 1,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Toasted grasshoppers (chapulines) with garlic and lime",
+            "quote": "Estos chapulines salieron del comal esta mañana, con ajo y limón.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Chapulines sold by the cuartillo, busy on Sundays and for posadas",
+            "quote": "Los domingos se me van por cuartillo, y en diciembre más, para las posadas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Quesillo",
+            "quote": "El quesillo también sale mucho.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Her workday: Central de Abasto, choosing small grasshoppers, toasting on the comal",
+            "quote": "Me levanto a las cuatro, y a las cinco ya estoy en la Central de Abasto escogiendo los chapulines más chiquitos, que son los más tiernos.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Chapulines with chile salt or lime",
+            "quote": "Los chapulines acaban de salir del comal y todavía huelen a ajo y a limón.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Chapulines sold by the cuarto with lime and sal de gusano",
+            "quote": "Aquí se vende más el chapulín, por cuarto, con su limón y su sal de gusano.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Quesillo",
+            "quote": "Y el quesillo, que en diciembre se acaba rápido por las posadas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "How chapulines are prepared: wash, brief boil, comal with garlic, lime, salt",
+            "quote": "Primero los lavamos bien, como llegan de las milpas de Ocotlán. Luego un hervor corto, y al comal con ajo, limón y sal.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Buñuelos with piloncillo syrup and the plate-smashing wish",
+            "quote": "lo que más se come son los buñuelos con miel de piloncillo. Aquí en el mercado los sirven en plato de barro. Al terminar se pide un deseo y se estrella el plato contra el suelo.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chapulines with garlic and lime toasted on her comal",
+            "quote": "Estos chapulines los tosté hoy en mi comal, todavía huelen a ajo y a limón.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Quesillo de Etla, shredded on the spot",
+            "quote": "el quesillo de Etla, que lo deshebro aquí mismo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Posadas rush in December",
+            "quote": "En diciembre, con las posadas, no me alcanzan las manos.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "How chapulines are prepared: wash, toast on comal with garlic, lime, salt",
+            "quote": "Los lavo bien y los tuesto en el comal con ajo, limón y sal",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Her workday: lighting the comal before the market opens",
+            "quote": "Me levanto a las cuatro y prendo el comal antes de que abra el mercado.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Measuring chapulines with a tin cuartillo",
+            "quote": "Los chapulines los mido con mi cuartillo de lata",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Shredding quesillo into strips and rolling it into balls",
+            "quote": "el quesillo lo deshebro en tiras y lo enrollo en bolitas",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "toasted grasshoppers (chapulines)",
+            "quote": "Estos chapulines salieron del comal esta mañana, con ajo y limón.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "grasshoppers sold by the cuartillo",
+            "quote": "Los domingos se me van por cuartillo, y en diciembre más, para las posadas.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "quesillo",
+            "quote": "El quesillo también sale mucho.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "posadas in December",
+            "quote": "en diciembre más, para las posadas",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Chela's workday and Central de Abasto",
+            "quote": "Me levanto a las cuatro, y a las cinco ya estoy en la Central de Abasto escogiendo los chapulines más chiquitos, que son los más tiernos.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "toasting grasshoppers on the comal",
+            "quote": "Luego los lavo y los tuesto en el comal con ajo, limón y sal.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "toasted grasshoppers (chapulines)",
+            "quote": "Los chapulines acaban de salir del comal y todavía huelen a ajo y a limón.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "grasshoppers with sal de gusano",
+            "quote": "Aquí se vende más el chapulín, por cuarto, con su limón y su sal de gusano.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "quesillo",
+            "quote": "Y el quesillo, que en diciembre se acaba rápido por las posadas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "posadas in December",
+            "quote": "que en diciembre se acaba rápido por las posadas",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "preparing grasshoppers (milpas of Ocotlán, comal)",
+            "quote": "Primero los lavamos bien, como llegan de las milpas de Ocotlán. Luego un hervor corto, y al comal con ajo, limón y sal.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "buñuelos with piloncillo honey and the plate-smashing wish",
+            "quote": "lo que más se come son los buñuelos con miel de piloncillo. Aquí en el mercado los sirven en plato de barro. Al terminar se pide un deseo y se estrella el plato contra el suelo.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "toasted grasshoppers (chapulines)",
+            "quote": "Estos chapulines los tosté hoy en mi comal, todavía huelen a ajo y a limón.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "quesillo de Etla",
+            "quote": "el quesillo de Etla, que lo deshebro aquí mismo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "posadas in December",
+            "quote": "En diciembre, con las posadas, no me alcanzan las manos.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "toasting grasshoppers on the comal",
+            "quote": "Los lavo bien y los tuesto en el comal con ajo, limón y sal",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chela's workday",
+            "quote": "Me levanto a las cuatro y prendo el comal antes de que abra el mercado.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "tin cuartillo measure",
+            "quote": "Los chapulines los mido con mi cuartillo de lata",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "shredding and rolling quesillo",
+            "quote": "el quesillo lo deshebro en tiras y lo enrollo en bolitas",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "words": 24.142857142857142
+  },
+  {
+    "arm": "live",
+    "who": "Doña Chela Martínez",
+    "read": {
+      "visits": 3,
+      "items": 9.5,
+      "particularOwn": 8.5,
+      "referenceShare": 0.08928571428571429,
+      "repeats": 12,
+      "stable": 8.333333333333334,
+      "noise": 1,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Quesillo from Reyes Etla",
+            "quote": "el quesillo que me acaban de traer de Reyes Etla, todavía hasta huele a leche fresca",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Chapulines",
+            "quote": "mis chapulines, bien doraditos con su ajo y limón",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "How chapulines and quesillo are made",
+            "quote": "los doramos en el comal con harto ajo, sal y su buen limón. El quesillo pues ese se va estirando a mano en agua caliente hasta que queda en hebras",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Chocolate de agua with pan de yema",
+            "quote": "el chocolate de agua con su canela, bien espumoso, para chopear con pan de yema",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Buñuelos with piloncillo honey",
+            "quote": "ya empiezan a salir los buñuelos con miel de piloncillo por las posadas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Mercado 20 de Noviembre",
+            "quote": "el Mercado 20 de Noviembre, cruzando la calle",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zócalo at Christmas",
+            "quote": "el Zócalo, que ahorita en diciembre se llena de luces y puestos de artesanías",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Producers from the valleys",
+            "quote": "recibir a los productores que bajan de los valles",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Quesillo from Reyes Etla",
+            "quote": "Acaba de llegar el quesillo fresco de Reyes Etla",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Chapulines",
+            "quote": "los chapulines bien doraditos con su ajo y su limón",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Tlayudas",
+            "quote": "Con unas tlayudas recién salidas del comal no tiene comparación",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "How quesillo is made",
+            "quote": "se cuaja la leche y luego, estando tibia, las maestras queseras la van estirando con paciencia en agua caliente hasta hacer hebras largas",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Chocolate de agua with pan de yema",
+            "quote": "un buen chocolate de agua espumoso",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Ponche with tejocote and caña",
+            "quote": "un ponche calientito con tejocote y caña",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Tamales de mole negro",
+            "quote": "los tamales de mole negro",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Buñuelos with piloncillo honey",
+            "quote": "los buñuelos con miel de piloncillo que preparan para estas fechas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Templo de Santo Domingo",
+            "quote": "camina hacia el norte por la calle Macedonio Alcalá, va a llegar al templo de Santo Domingo",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Green cantera stone",
+            "quote": "la cantera verde brilla bonito con el sol",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Daily routine at the stall",
+            "quote": "recibir el producto fresco, acomodar las canastas y esperar a que lleguen los caseros de siempre",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Quesillo from Reyes Etla",
+            "quote": "el quesillo bien fresco, recién bajado de Reyes Etla",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chapulines",
+            "quote": "los chapulines con su ajito y su sal de grano",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Tlayudas",
+            "quote": "la gente se lo lleva por kilo para las tlayudas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "How quesillo and chapulines are made",
+            "quote": "lo estiran a mano en hebras calientitas hasta formar la bola. Y los chapulines los lavamos bien y los tostamos al comal",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chocolate de agua with pan de yema",
+            "quote": "un buen chocolate de agua bien espumosito, batido con molinillo, para chopear su pan de yema",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Buñuelos with piloncillo honey",
+            "quote": "sus buñuelos con miel de piloncillo afuera de las iglesias",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Templo de Santo Domingo",
+            "quote": "puede caminar hacia el Templo de Santo Domingo",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Andador Turístico at Christmas",
+            "quote": "todo el Andador Turístico se llena de vida, con sus nochebuenas",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Marimba in the Zócalo",
+            "quote": "bajar al Zócalo a escuchar la marimba bajo los laureles",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Fresh baskets from Etla",
+            "quote": "Llego tempranito a recibir la canasta fresca de Etla",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Quesillo from Reyes Etla",
+            "quote": "el quesillo que me acaban de traer de Reyes Etla, todavía hasta huele a leche fresca",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Chapulines",
+            "quote": "mis chapulines, bien doraditos con su ajo y limón",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Preparing chapulines on the comal",
+            "quote": "los doramos en el comal con harto ajo, sal y su buen limón",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Stretching quesillo by hand",
+            "quote": "se va estirando a mano en agua caliente hasta que queda en hebras",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Chocolate de agua with pan de yema",
+            "quote": "el chocolate de agua con su canela, bien espumoso, para chopear con pan de yema",
+            "kind": "food",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Buñuelos with piloncillo honey and posadas",
+            "quote": "empiezan a salir los buñuelos con miel de piloncillo por las posadas",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Mercado 20 de Noviembre",
+            "quote": "el Mercado 20 de Noviembre, cruzando la calle",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Zócalo at Christmas time",
+            "quote": "el Zócalo, que ahorita en diciembre se llena de luces y puestos de artesanías",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Daily market rhythm and producers from the valleys",
+            "quote": "recibir a los productores que bajan de los valles y platicar con toda la gente que pasa",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Quesillo from Reyes Etla",
+            "quote": "Acaba de llegar el quesillo fresco de Reyes Etla",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Chapulines",
+            "quote": "los chapulines bien doraditos con su ajo y su limón",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Quesillo with tlayudas",
+            "quote": "Con unas tlayudas recién salidas del comal no tiene comparación",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Stretching quesillo by hand",
+            "quote": "las maestras queseras la van estirando con paciencia en agua caliente hasta hacer hebras largas",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Chocolate de agua and ponche with tejocote",
+            "quote": "un buen chocolate de agua espumoso o un ponche calientito con tejocote y caña",
+            "kind": "food",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Tamales de mole negro and buñuelos with piloncillo honey",
+            "quote": "los tamales de mole negro y a los buñuelos con miel de piloncillo que preparan para estas fechas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Templo de Santo Domingo",
+            "quote": "camina hacia el norte por la calle Macedonio Alcalá, va a llegar al templo de Santo Domingo",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Green cantera stone of Santo Domingo",
+            "quote": "la cantera verde brilla bonito con el sol",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Daily routine at the stall",
+            "quote": "recibir el producto fresco, acomodar las canastas y esperar a que lleguen los caseros de siempre",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Quesillo from Reyes Etla",
+            "quote": "el quesillo bien fresco, recién bajado de Reyes Etla",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chapulines",
+            "quote": "los chapulines con su ajito y su sal de grano",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Quesillo for tlayudas",
+            "quote": "el quesillo, que aquí la gente se lo lleva por kilo para las tlayudas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Stretching quesillo by hand",
+            "quote": "lo estiran a mano en hebras calientitas hasta formar la bola",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Preparing chapulines on the comal",
+            "quote": "los lavamos bien y los tostamos al comal con su ajo, sal de grano y bastante limón",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chocolate de agua with pan de yema",
+            "quote": "un buen chocolate de agua bien espumosito, batido con molinillo, para chopear su pan de yema",
+            "kind": "food",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Buñuelos with piloncillo honey outside churches",
+            "quote": "la gente busca sus buñuelos con miel de piloncillo afuera de las iglesias",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Templo de Santo Domingo and the Andador Turístico",
+            "quote": "caminar hacia el Templo de Santo Domingo. Ahorita en diciembre todo el Andador Turístico se llena de vida, con sus nochebuenas",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Marimba in the Zócalo",
+            "quote": "bajar al Zócalo a escuchar la marimba bajo los laureles",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Daily routine at the stall",
+            "quote": "Llego tempranito a recibir la canasta fresca de Etla y a preparar los insectos",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "words": 45.95238095238095
+  },
+  {
+    "arm": "claude-same",
+    "who": "Doña Chela Martínez",
+    "read": {
+      "visits": 3,
+      "items": 14.166666666666668,
+      "particularOwn": 9.666666666666668,
+      "referenceShare": 0.31866002214839423,
+      "repeats": 22.5,
+      "stable": 13.333333333333334,
+      "noise": 1,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Chapulines with garlic and lime",
+            "quote": "estos chapulines salieron hace rato del comal y todavía huelen a ajo y a limón",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Quesillo shredded by hand",
+            "quote": "el quesillo, que lo deshebro yo misma por las mañanas",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Cuartillo measuring tin",
+            "quote": "Los medimos con este cuartillo de lámina",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Tlayudas with quesillo",
+            "quote": "también se va mucho el quesillo, porque lo piden para las tlayudas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "How chapulines are prepared",
+            "quote": "primero se lavan bien y se dejan con ajo machacado, y luego van al comal grande con sal y bastante limón",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Chapulines enchilados with guajillo",
+            "quote": "Los enchilados llevan además chile guajillo molido",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Buying chapulines in October from the milpas",
+            "quote": "Yo los compro por kilo en octubre, cuando salen de las milpas",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Posadas and December foods",
+            "quote": "En diciembre, con las posadas, se come el ponche de frutas con tejocote y caña",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Buñuelos broken on clay plate with a wish",
+            "quote": "los buñuelos que se rompen en el plato de barro después de pedir un deseo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Noche de Rábanos",
+            "quote": "El 23 es la Noche de Rábanos, en el Zócalo, y la gente sale a cenar después de verlos",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Zócalo",
+            "quote": "A unas cuadras está el Zócalo",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Macedonio Alcalá street and Santo Domingo",
+            "quote": "de ahí sube la calle de Macedonio Alcalá hasta Santo Domingo, que de noche se ve bonito con sus luces",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Calendas",
+            "quote": "por esa calle pasan las calendas, con su banda, sus monos de calenda bailando y la gente con farolitos",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Her workday at Mercado Benito Juárez",
+            "quote": "yo me levanto a las cinco, y a las siete ya estoy aquí en el Benito Juárez prendiendo el comal",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Quesillo from Etla",
+            "quote": "El quesillo me llega de Etla, en bolas grandes, y lo voy deshebrando con las manos",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Chapulines with garlic and lime",
+            "quote": "estos chapulines salieron hace rato del comal, todavía huelen a ajo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Sal de gusano",
+            "quote": "con limón y un poquito de sal de gusano",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Cuartillo measuring tin",
+            "quote": "Los chapulines los medimos con este cuartillo de lata",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Quesillo from Etla",
+            "quote": "el quesillo lo enrollo en bolas, como lo hacen en Etla",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Tlayudas with quesillo",
+            "quote": "la gente viene por quesillo para las tlayudas de las posadas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "How chapulines are prepared",
+            "quote": "se lavan bien y se hierven un ratito con sal. Luego van al comal con bastante ajo, limón y chile guajillo molido",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Posadas and December foods",
+            "quote": "En diciembre es tiempo de posadas, y en el mercado huele a ponche de tejocote y caña",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Buñuelos broken on clay plate with a wish",
+            "quote": "los buñuelos: bien crujientes, con miel de piloncillo. Cuando uno termina, rompe el plato de barro contra el suelo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Mercado 20 de Noviembre and Pasillo de Humos",
+            "quote": "el mercado 20 de Noviembre, con el Pasillo de Humos, donde asan tasajo y cecina en las brasas",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Zócalo",
+            "quote": "caminando por Flores Magón llega al Zócalo en unos minutos",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Noche de Rábanos",
+            "quote": "Es la Noche de Rábanos: tallan figuras enormes en rábanos, frente al Palacio de Gobierno",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Her workday at Mercado Benito Juárez",
+            "quote": "Me levanto a las cinco, todavía oscuro, y pongo el comal en la cocina de mi casa",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Comadre brings quesillo from Etla",
+            "quote": "El quesillo me lo trae mi comadre de Etla, en bolsas de tela mojada para que no se seque",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chapulines with garlic and lime",
+            "quote": "Acabo de voltear los chapulines en el comal y todavía huelen a ajo y a limón",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Quesillo shredded by hand",
+            "quote": "el quesillo también, deshebradito esta mañana",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Cuartillo measuring tin",
+            "quote": "Lo medimos con este cuartillo de lata",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Empanadas de amarillo",
+            "quote": "lo piden para las posadas y para las empanadas de amarillo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "How chapulines are prepared",
+            "quote": "los dejamos un día sin comer para que se limpien. Luego van al agua con sal un ratito y después al comal, con ajo machacado y mucho limón",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chile piquín ground on comadre's metate",
+            "quote": "El chile piquín se lo echamos al final, molido en el metate de mi comadre",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Posadas and December foods",
+            "quote": "En diciembre es de posadas. Se hacen tamales de mole negro, ponche de tejocote y caña",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Buñuelos broken on clay plate with a wish",
+            "quote": "buñuelos que uno rompe contra el plato pidiendo un deseo, con su miel de piloncillo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Noche de Rábanos",
+            "quote": "El 23 es la Noche de Rábanos en el Zócalo, con figuras talladas en rábanos grandotes",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Mercado 20 de Noviembre and Pasillo de Humos",
+            "quote": "el Mercado 20 de Noviembre, cruzando la calle. Ahí está el pasillo del humo, donde asan la carne en las brasas",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Macedonio Alcalá street and Santo Domingo",
+            "quote": "se va derecho por Macedonio Alcalá, que es peatonal, hasta el templo de Santo Domingo, con todo su dorado por dentro",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Calendas",
+            "quote": "en diciembre pasa alguna calenda con sus monos de feria y su banda",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Her workday at Mercado Benito Juárez",
+            "quote": "Me levanto a las cuatro de la mañana, porque el comal tarda en agarrar su calor",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mother taught her at this stall",
+            "quote": "Mi mamá me enseñó aquí mismo, en este puesto, y todavía uso su cuartillo de lata abollado",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Chapulines with garlic and lime",
+            "quote": "estos chapulines salieron hace rato del comal y todavía huelen a ajo y a limón",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Quesillo (hand-shredded)",
+            "quote": "el quesillo, que lo deshebro yo misma por las mañanas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Cuartillo tin measure",
+            "quote": "Los medimos con este cuartillo de lámina",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Tlayudas with quesillo",
+            "quote": "en diciembre, con las posadas, también se va mucho el quesillo, porque lo piden para las tlayudas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Chapulín preparation",
+            "quote": "primero se lavan bien y se dejan con ajo machacado, y luego van al comal grande con sal y bastante limón",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Enchilado chapulines with guajillo",
+            "quote": "Los enchilados llevan además chile guajillo molido",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Buying chapulines in October",
+            "quote": "Yo los compro por kilo en octubre, cuando salen de las milpas",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Posadas",
+            "quote": "En diciembre, con las posadas, se come el ponche de frutas con tejocote y caña",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Buñuelos broken for a wish",
+            "quote": "los buñuelos que se rompen en el plato de barro después de pedir un deseo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Noche de Rábanos",
+            "quote": "El 23 es la Noche de Rábanos, en el Zócalo, y la gente sale a cenar después de verlos",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Zócalo and Macedonio Alcalá to Santo Domingo",
+            "quote": "A unas cuadras está el Zócalo, y de ahí sube la calle de Macedonio Alcalá hasta Santo Domingo",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Calendas",
+            "quote": "por esa calle pasan las calendas, con su banda, sus monos de calenda bailando y la gente con farolitos",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Her workday at Benito Juárez market",
+            "quote": "yo me levanto a las cinco, y a las siete ya estoy aquí en el Benito Juárez prendiendo el comal",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Quesillo from Etla",
+            "quote": "El quesillo me llega de Etla, en bolas grandes, y lo voy deshebrando con las manos, hilito por hilito",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Chapulines with garlic and lime",
+            "quote": "estos chapulines salieron hace rato del comal, todavía huelen a ajo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Sal de gusano",
+            "quote": "con limón y un poquito de sal de gusano",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Cuartillo tin measure",
+            "quote": "Los chapulines los medimos con este cuartillo de lata",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Quesillo from Etla",
+            "quote": "el quesillo lo enrollo en bolas, como lo hacen en Etla",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Tlayudas with quesillo",
+            "quote": "la gente viene por quesillo para las tlayudas de las posadas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Chapulín preparation",
+            "quote": "se lavan bien y se hierven un ratito con sal. Luego van al comal con bastante ajo, limón y chile guajillo molido",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Enchilado chapulines with guajillo",
+            "quote": "Tengo otro montoncito con más chile",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Posadas",
+            "quote": "En diciembre es tiempo de posadas, y en el mercado huele a ponche de tejocote y caña",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Buñuelos broken for a wish",
+            "quote": "los buñuelos: bien crujientes, con miel de piloncillo. Cuando uno termina, rompe el plato de barro contra el suelo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Mercado 20 de Noviembre and Pasillo de Humos",
+            "quote": "el mercado 20 de Noviembre, con el Pasillo de Humos, donde asan tasajo y cecina en las brasas",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Zócalo and Macedonio Alcalá to Santo Domingo",
+            "quote": "caminando por Flores Magón llega al Zócalo en unos minutos",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Noche de Rábanos",
+            "quote": "Si viene el 23 de diciembre, es la Noche de Rábanos: tallan figuras enormes en rábanos, frente al Palacio de Gobierno",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Her workday at Benito Juárez market",
+            "quote": "Me levanto a las cinco, todavía oscuro, y pongo el comal en la cocina de mi casa",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Quesillo from Etla",
+            "quote": "El quesillo me lo trae mi comadre de Etla, en bolsas de tela mojada para que no se seque",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chapulines with garlic and lime",
+            "quote": "Acabo de voltear los chapulines en el comal y todavía huelen a ajo y a limón",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Quesillo (hand-shredded)",
+            "quote": "Aquí tengo el quesillo también, deshebradito esta mañana",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Cuartillo tin measure",
+            "quote": "Lo medimos con este cuartillo de lata",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Empanadas de amarillo",
+            "quote": "lo piden para las posadas y para las empanadas de amarillo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chapulín preparation",
+            "quote": "los lavamos bien y los dejamos un día sin comer para que se limpien",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chile piquín ground on metate",
+            "quote": "El chile piquín se lo echamos al final, molido en el metate de mi comadre",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Where chapulines come from",
+            "quote": "vienen de la milpa, de Etla o de Ocotlán",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Posadas",
+            "quote": "En diciembre es de posadas. Se hacen tamales de mole negro, ponche de tejocote y caña",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Buñuelos broken for a wish",
+            "quote": "buñuelos que uno rompe contra el plato pidiendo un deseo, con su miel de piloncillo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Noche de Rábanos",
+            "quote": "El 23 es la Noche de Rábanos en el Zócalo, con figuras talladas en rábanos grandotes",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Mercado 20 de Noviembre and Pasillo de Humos",
+            "quote": "Ahí está el pasillo del humo, donde asan la carne en las brasas, y usted escoge su cecina o su tasajo",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Zócalo and Macedonio Alcalá to Santo Domingo",
+            "quote": "se va derecho por Macedonio Alcalá, que es peatonal, hasta el templo de Santo Domingo, con todo su dorado por dentro",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Calendas",
+            "quote": "A veces en diciembre pasa alguna calenda con sus monos de feria y su banda",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Her workday at Benito Juárez market",
+            "quote": "Me levanto a las cuatro de la mañana, porque el comal tarda en agarrar su calor",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Learned the trade from her mother",
+            "quote": "Mi mamá me enseñó aquí mismo, en este puesto, y todavía uso su cuartillo de lata abollado",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "words": 63.95238095238095
+  },
+  {
+    "arm": "claude-prod",
+    "who": "Doña Tere Jiménez",
+    "read": {
+      "visits": 3,
+      "items": 6.833333333333333,
+      "particularOwn": 5.5,
+      "referenceShare": 0.18899521531100477,
+      "repeats": 5.5,
+      "stable": 6.333333333333333,
+      "noise": 1,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Mole negro on Sundays",
+            "quote": "el mole negro lleva desde las seis de la mañana en la olla",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Sunday crowd after Mass",
+            "quote": "La gente sale de la misa y viene por su plato con pollo y tortillas recién salidas del comal",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Tamales de mole in banana leaf at posadas",
+            "quote": "En diciembre, con las posadas, todo mundo pide tamales de mole en hoja de plátano",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Noche de Rábanos",
+            "quote": "el 23 es la Noche de Rábanos",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Templo de Santo Domingo",
+            "quote": "el templo de Santo Domingo, con su techo todo dorado por dentro",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Toasting chilhuacle chiles and grinding mole",
+            "quote": "Tuesto los chiles chilhuacles hasta que echan humo y pican en la nariz. Luego todo va al molino con el chocolate y el ajonjolí",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Mole negro on Sundays",
+            "quote": "lo que más sale es el mole negro con pollo, sobre todo los domingos",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Sunday crowd after Mass",
+            "quote": "cuando la gente llega después de misa",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Two-day mole preparation",
+            "quote": "Ayer tosté en el comal los chiles chilhuacles, el ajonjolí y el plátano macho, hasta dejarlos bien oscuros",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Tamales de mole in banana leaf at posadas",
+            "quote": "me piden tamales de mole negro envueltos en hoja de plátano; los pongo a vapor en la olla grande desde la madrugada",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Noche de Rábanos",
+            "quote": "el 23 es la Noche de Rábanos en el Zócalo, con buñuelos y miel de piloncillo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Templo de Santo Domingo",
+            "quote": "está el templo de Santo Domingo, con todo el techo dorado por dentro",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Calendas in December",
+            "quote": "en diciembre, por la tarde, pasan las calendas por esas calles, con banda, cohetes y muñecas gigantes",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Mercado 20 de Noviembre",
+            "quote": "el mercado 20 de Noviembre",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Stirring the mole with a wooden spoon",
+            "quote": "hay que moverlo seguido con la cuchara de palo para que no se pegue",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Wood fire and comal at dawn",
+            "quote": "empiezo a las cinco de la mañana, cuando prendo la leña y caliento el comal",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Tamales de mole amarillo",
+            "quote": "Los tamales de mole amarillo, sobre todo los domingos; antes de las tres ya se acabaron",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Tamal dough beaten with lard",
+            "quote": "la masa batida con manteca",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "December ponche and tamales",
+            "quote": "En diciembre aquí se come tamal y se toma ponche de frutas con tejocote y caña",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Noche de Rábanos",
+            "quote": "El 23, por la Noche de Rábanos, hacemos buñuelos con miel de piloncillo, y al terminar se rompe el plato en el suelo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Radish carvings at the Zócalo",
+            "quote": "el 23 ponen puestos con figuras talladas en rábano, y la fila da vuelta a la plaza",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Grinding chilhuacle amarillo and beating masa",
+            "quote": "muelo el chilhuacle amarillo en el metate y bato la masa a mano hasta que flota",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Mole negro on Sundays",
+            "quote": "el mole negro lleva desde las seis de la mañana en la olla",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Sunday after-Mass crowd",
+            "quote": "La gente sale de la misa y viene por su plato con pollo y tortillas recién salidas del comal",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Tamales de mole at the posadas",
+            "quote": "En diciembre, con las posadas, todo mundo pide tamales de mole en hoja de plátano",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Noche de Rábanos",
+            "quote": "el 23 es la Noche de Rábanos",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Templo de Santo Domingo",
+            "quote": "el templo de Santo Domingo, con su techo todo dorado por dentro",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Toasting chilhuacle chiles and grinding the mole",
+            "quote": "Tuesto los chiles chilhuacles hasta que echan humo y pican en la nariz. Luego todo va al molino con el chocolate y el ajonjolí",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Mole negro on Sundays",
+            "quote": "lo que más sale es el mole negro con pollo, sobre todo los domingos, cuando la gente llega después de misa",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Two-day mole negro process",
+            "quote": "Ayer tosté en el comal los chiles chilhuacles, el ajonjolí y el plátano macho, hasta dejarlos bien oscuros",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Tamales de mole at the posadas",
+            "quote": "En diciembre, con las posadas, me piden tamales de mole negro envueltos en hoja de plátano",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Noche de Rábanos",
+            "quote": "el 23 es la Noche de Rábanos en el Zócalo, con buñuelos y miel de piloncillo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Templo de Santo Domingo",
+            "quote": "el templo de Santo Domingo, con todo el techo dorado por dentro",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Calendas in December",
+            "quote": "en diciembre, por la tarde, pasan las calendas por esas calles, con banda, cohetes y muñecas gigantes",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Mercado 20 de Noviembre",
+            "quote": "el mercado 20 de Noviembre",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Stirring the mole at the fonda",
+            "quote": "hay que moverlo seguido con la cuchara de palo para que no se pegue",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Tamales de mole amarillo",
+            "quote": "Los tamales de mole amarillo, sobre todo los domingos; antes de las tres ya se acabaron",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "December food: tamales and ponche",
+            "quote": "En diciembre aquí se come tamal y se toma ponche de frutas con tejocote y caña",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Noche de Rábanos",
+            "quote": "El 23, por la Noche de Rábanos, hacemos buñuelos con miel de piloncillo, y al terminar se rompe el plato en el suelo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Noche de Rábanos stalls at the Zócalo",
+            "quote": "el 23 ponen puestos con figuras talladas en rábano, y la fila da vuelta a la plaza",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Making the tamal masa and chilhuacle amarillo",
+            "quote": "muelo el chilhuacle amarillo en el metate y bato la masa a mano hasta que flota",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "words": 39.42857142857143
+  },
+  {
+    "arm": "claude-same",
+    "who": "Doña Tere Jiménez",
+    "read": {
+      "visits": 3,
+      "items": 11,
+      "particularOwn": 7.166666666666667,
+      "referenceShare": 0.2693014705882353,
+      "repeats": 12.5,
+      "stable": 9,
+      "noise": 0.6666666666666666,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Mole negro con pollo",
+            "quote": "Los domingos, el mole negro con pollo, sin duda.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Mole negro preparation",
+            "quote": "Primero tosto los chiles chilhuacle en el comal y quemo las semillas hasta que quedan negras, negras.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ponche de frutas",
+            "quote": "En diciembre ya huele a ponche de frutas con tejocote, caña y guayaba, que dejo en la lumbre toda la tarde.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Virgen de la Soledad and calenda",
+            "quote": "El 18 es la Virgen de la Soledad y hay calenda con música por aquí cerca.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Noche de Rábanos",
+            "quote": "El 23 es la Noche de Rábanos, y la gente hace fila en el Zócalo para ver las figuras talladas.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Tamales de mole",
+            "quote": "Con el mismo mole hago tamales en hoja de plátano",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Buñuelos con miel de piloncillo",
+            "quote": "de postre salen los buñuelos con miel de piloncillo",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Cerro del Fortín and Guelaguetza Auditorium",
+            "quote": "Suba al cerro del Fortín, donde está el Auditorio de la Guelaguetza.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Santo Domingo",
+            "quote": "con las torres de Santo Domingo entre los techos",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Central de Abasto chile shopping",
+            "quote": "Los chiles los compro el jueves en la Central de Abasto",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Mamá's wooden spoon",
+            "quote": "mi mole se mueve con la misma cuchara de palo que era de mi mamá",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Community molino",
+            "quote": "moliendo todo en el molino de la esquina",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Mole amarillo con chochoyotes",
+            "quote": "los domingos se va el mole amarillo con chochoyotes, que son esas bolitas de masa con el hoyito del dedo en medio",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Mole amarillo preparation",
+            "quote": "Primero tuesto los chiles en el comal, el chilhuacle amarillo y un poco de guajillo, y los muelo con tomate verde, comino y clavo.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Avocado leaf in the mole",
+            "quote": "al final le echo los chochoyotes y la hoja de aguacate, que le da su olor",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Posadas, tamales and ponche",
+            "quote": "En diciembre con las posadas, en las casas de por aquí se hacen tamales de mole negro y un ponche caliente de tejocote, caña y guayaba",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Noche de Rábanos",
+            "quote": "el 23 es la Noche de Rábanos en el Zócalo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Buñuelos and breaking the plate",
+            "quote": "cuando se acaba la miel, se pide un deseo y se rompe el plato contra el suelo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Santo Domingo",
+            "quote": "caminando unas cuadras hacia el norte llega al templo de Santo Domingo, con todo el dorado por dentro",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Calendas in December",
+            "quote": "en diciembre, por la tarde, pasan las calendas con sus monos de tela y la banda",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Daily routine and gallina broth",
+            "quote": "Me levanto a las cinco, todavía oscuro, para prender el fogón y poner la gallina a hervir.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mole negro con pollo",
+            "quote": "Los domingos, el mole negro con pollo, sin duda.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Sunday crowd after Mass at La Soledad",
+            "quote": "La gente sale de la misa en La Soledad y llega con hambre",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mole negro preparation",
+            "quote": "Primero tateno los chiles en el comal, hasta que se ponen bien negros, y las semillas también, que es lo que le da ese color.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chocolate de metate and avocado leaf",
+            "quote": "le echo chocolate de metate y hoja de aguacate",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Posadas, tamales de mole and ponche",
+            "quote": "En diciembre andamos con las posadas, y en todas hay tamales de mole y ponche de frutas con tejocote, guayaba y caña.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Noche de Rábanos",
+            "quote": "El 23 es la Noche de Rábanos en el Zócalo, y la gente hace fila desde la tarde para ver las figuras talladas.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Caldo de res",
+            "quote": "en la fonda se pide mucho el caldo de res",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Buñuelos con miel de piloncillo",
+            "quote": "de postre, buñuelos con miel de piloncillo",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Cerro del Fortín and Guelaguetza Auditorio",
+            "quote": "aquí arriba está el Cerro del Fortín, con el Auditorio de la Guelaguetza",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Santo Domingo",
+            "quote": "bajando por Calle Pino Suárez llega al centro, a Santo Domingo, que en diciembre se llena de luces y de gente con sus farolitos",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Central de Abasto chile shopping",
+            "quote": "los sábados voy temprano a la Central de Abasto por los chiles y el pollo",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Metate learned from mamá, molino now",
+            "quote": "Mi mamá me enseñó a moler en metate, pero ahora lo que es pesado lo mando al molino de la esquina.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Stirring the mole with wooden spoon",
+            "quote": "El mole sí lo meneo yo sola, con mi cuchara de palo, en la cazuela grande de barro.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Mole negro con pollo",
+            "quote": "Los domingos, el mole negro con pollo, sin duda.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Mole negro preparation",
+            "quote": "tostando los chiles chilhuacle y moliendo todo en el molino de la esquina",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Mole negro preparation",
+            "quote": "Primero tosto los chiles chilhuacle en el comal y quemo las semillas hasta que quedan negras, negras.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ponche de frutas",
+            "quote": "En diciembre ya huele a ponche de frutas con tejocote, caña y guayaba, que dejo en la lumbre toda la tarde.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Calenda for Virgen de la Soledad",
+            "quote": "El 18 es la Virgen de la Soledad y hay calenda con música por aquí cerca.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Noche de Rábanos",
+            "quote": "El 23 es la Noche de Rábanos, y la gente hace fila en el Zócalo para ver las figuras talladas.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Tamales de mole",
+            "quote": "Con el mismo mole hago tamales en hoja de plátano",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Buñuelos con miel de piloncillo",
+            "quote": "de postre salen los buñuelos con miel de piloncillo",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Cerro del Fortín",
+            "quote": "Suba al cerro del Fortín, donde está el Auditorio de la Guelaguetza.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Santo Domingo",
+            "quote": "Desde arriba se ve todo Oaxaca, con las torres de Santo Domingo entre los techos.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Her workday and Central de Abasto",
+            "quote": "Mi día de domingo empieza a las cinco de la mañana, cuando prendo la leña y pongo el caldo del pollo.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Her mother's wooden spoon",
+            "quote": "mi mole se mueve con la misma cuchara de palo que era de mi mamá",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Mole amarillo con chochoyotes",
+            "quote": "los domingos se va el mole amarillo con chochoyotes, que son esas bolitas de masa con el hoyito del dedo en medio",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Mole amarillo preparation",
+            "quote": "Primero tuesto los chiles en el comal, el chilhuacle amarillo y un poco de guajillo, y los muelo con tomate verde, comino y clavo.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Ponche de frutas",
+            "quote": "un ponche caliente de tejocote, caña y guayaba, que huele a todo el barrio",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Tamales de mole",
+            "quote": "se hacen tamales de mole negro",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Noche de Rábanos",
+            "quote": "el 23 es la Noche de Rábanos en el Zócalo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Buñuelos con miel de piloncillo",
+            "quote": "se comen los buñuelos con miel de piloncillo y, cuando se acaba la miel, se pide un deseo y se rompe el plato contra el suelo",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 2,
+            "topic": "Santo Domingo",
+            "quote": "llega al templo de Santo Domingo, con todo el dorado por dentro",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Calendas",
+            "quote": "pasan las calendas con sus monos de tela y la banda, y se oye hasta acá",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Her workday",
+            "quote": "Me levanto a las cinco, todavía oscuro, para prender el fogón y poner la gallina a hervir.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mole negro con pollo",
+            "quote": "Los domingos, el mole negro con pollo, sin duda.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mole negro preparation",
+            "quote": "Primero tateno los chiles en el comal, hasta que se ponen bien negros, y las semillas también",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mole negro preparation",
+            "quote": "Todo eso lo llevo al molino de la esquina y luego le echo chocolate de metate y hoja de aguacate.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mass at La Soledad",
+            "quote": "La gente sale de la misa en La Soledad y llega con hambre",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Posadas with tamales and ponche",
+            "quote": "En diciembre andamos con las posadas, y en todas hay tamales de mole y ponche de frutas con tejocote, guayaba y caña.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Noche de Rábanos",
+            "quote": "El 23 es la Noche de Rábanos en el Zócalo, y la gente hace fila desde la tarde para ver las figuras talladas.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Buñuelos con miel de piloncillo",
+            "quote": "de postre, buñuelos con miel de piloncillo",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Cerro del Fortín",
+            "quote": "aquí arriba está el Cerro del Fortín, con el Auditorio de la Guelaguetza",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Santo Domingo",
+            "quote": "bajando por Calle Pino Suárez llega al centro, a Santo Domingo, que en diciembre se llena de luces y de gente con sus farolitos",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Her workday and Central de Abasto",
+            "quote": "Mi día empieza a las cuatro y media. Prendo la leña, y los sábados voy temprano a la Central de Abasto por los chiles y el pollo.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Her mother taught her to grind on the metate",
+            "quote": "Mi mamá me enseñó a moler en metate",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "words": 62.904761904761905
+  },
+  {
+    "arm": "live",
+    "who": "Doña Tere Jiménez",
+    "read": {
+      "visits": 3,
+      "items": 6,
+      "particularOwn": 5.333333333333334,
+      "referenceShare": 0,
+      "repeats": 11,
+      "stable": 5.666666666666667,
+      "noise": 0,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "mole negro",
+            "quote": "lo que más piden es el mole negro, bien calientito. Tengo la cazuela de barro aquí en la estufa",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "mole preparation",
+            "quote": "Tostamos los chiles mulatos y chilhuacles, la canela, el ajonjolí, y molemos todo con su buen chocolate de metate.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "ponche with tejocotes",
+            "quote": "su ponche caliente con tejocotes y caña",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "buñuelos with piloncillo honey",
+            "quote": "los buñuelos con miel de piloncillo",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Templo de Santo Domingo",
+            "quote": "caminar hasta el Templo de Santo Domingo, que está cerquita y siempre se pone muy bonito",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "morning routine at the fogón",
+            "quote": "Me encanta prender el fogón y que el olor a leña y chocolate despierte a la calle Reforma.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "mole negro",
+            "quote": "El mole negro, sin duda. Es la receta de mi mamá",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "mole preparation",
+            "quote": "Tostamos bien los chiles, los de aquí, y molemos todo con sus especias, ajonjolí y un toque de chocolate.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "ponche with tejocotes",
+            "quote": "toca el ponche con tejocotes y caña, bien calientito",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "buñuelos with piloncillo honey",
+            "quote": "ya empezamos a preparar los buñuelos con miel de piloncillo",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "the Llano park and Iglesia de los Pobres",
+            "quote": "llega al Llano, por la iglesia de los Pobres. Ahorita se pone muy alegre, con los neveros vendiendo sorbetes",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "morning routine at the fogón",
+            "quote": "Empiezo desde antes que salga el sol, prendiendo el comal y picando la verdura para el guisado del día.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "mole negro",
+            "quote": "El mole negro es el mero mero, la receta es de mi abuela",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "mole preparation",
+            "quote": "tostamos los chiles, los de semilla y las especias, con su pedacito de chocolate. Todo se muele en el molino de aquí de la vuelta",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "ponche with tejocotes",
+            "quote": "En diciembre es tiempo de comer tejocotes en ponche con caña y piloncillo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "buñuelos with piloncillo honey",
+            "quote": "o unos buñuelos bien crujientes",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "the Llano park and Iglesia de los Pobres",
+            "quote": "puede caminar tranquilamente hacia el Llano. A esta hora la gente sale a pasear, los niños andan en bici",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "morning routine at the fogón",
+            "quote": "Empezar el día con el olor a café de olla y el humo del comal. Ir al mercado a escoger los ingredientes frescos es lo mío",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Mole negro",
+            "quote": "lo que más piden es el mole negro, bien calientito. Tengo la cazuela de barro aquí en la estufa",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Mole negro preparation",
+            "quote": "Tostamos los chiles mulatos y chilhuacles, la canela, el ajonjolí, y molemos todo con su buen chocolate de metate.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ponche with tejocotes",
+            "quote": "su ponche caliente con tejocotes y caña, o los buñuelos con miel de piloncillo.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Buñuelos with piloncillo",
+            "quote": "los buñuelos con miel de piloncillo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Templo de Santo Domingo",
+            "quote": "Ahorita con el fresco de diciembre se antoja mucho caminar hasta el Templo de Santo Domingo, que está cerquita",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Morning work at the fogón",
+            "quote": "Me encanta prender el fogón y que el olor a leña y chocolate despierte a la calle Reforma.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Mole negro",
+            "quote": "El mole negro, sin duda. Es la receta de mi mamá y la gente de aquí de Reforma viene directo por él",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Mole negro preparation",
+            "quote": "Tostamos bien los chiles, los de aquí, y molemos todo con sus especias, ajonjolí y un toque de chocolate. Es puro brazo en el metate",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Ponche with tejocotes",
+            "quote": "Ahorita, en diciembre, toca el ponche con tejocotes y caña, bien calientito",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Buñuelos with piloncillo",
+            "quote": "ya empezamos a preparar los buñuelos con miel de piloncillo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "El Llano park",
+            "quote": "Caminando unas cuadras llega al Llano, por la iglesia de los Pobres.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Morning work at the fogón",
+            "quote": "Empiezo desde antes que salga el sol, prendiendo el comal y picando la verdura para el guisado del día.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mole negro",
+            "quote": "El mole negro es el mero mero, la receta es de mi abuela y a la gente de aquí de la Reforma le encanta.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Mole negro preparation",
+            "quote": "tostamos los chiles, los de semilla y las especias, con su pedacito de chocolate. Todo se muele en el molino de aquí de la vuelta",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Ponche with tejocotes",
+            "quote": "En diciembre es tiempo de comer tejocotes en ponche con caña y piloncillo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Buñuelos with piloncillo",
+            "quote": "o unos buñuelos bien crujientes",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "El Llano park",
+            "quote": "puede caminar tranquilamente hacia el Llano. A esta hora la gente sale a pasear, los niños andan en bici",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Morning work at the fogón",
+            "quote": "Ir al mercado a escoger los ingredientes frescos es lo mío, porque aquí en la fonda todo se hace desde cero.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "words": 41.57142857142857
+  },
+  {
+    "arm": "claude-prod",
+    "who": "Don Efrén Arreola",
+    "read": {
+      "visits": 3,
+      "items": 5.5,
+      "particularOwn": 4.833333333333334,
+      "referenceShare": 0.0625,
+      "repeats": 9,
+      "stable": 5.333333333333333,
+      "noise": 0.3333333333333333,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Birote salado",
+            "quote": "Lo que más sale es el birote, sobre todo los domingos, para las tortas ahogadas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Tortas ahogadas",
+            "quote": "sobre todo los domingos, para las tortas ahogadas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Christmas posadas treats",
+            "quote": "En diciembre son las posadas: ponche de tejocote y caña bien caliente, y buñuelos con miel de piloncillo.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "Roscas de Reyes",
+            "quote": "Aquí ya estamos apartando las roscas de Reyes.",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Baker's night work and wood oven",
+            "quote": "me levanto a las tres de la madrugada, amaso a mano y prendo el horno de leña. Los birotes los meto uno por uno con la pala larga",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Birote salado",
+            "quote": "Aquí lo que más sale es el birote salado, el de las tortas ahogadas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Tortas ahogadas",
+            "quote": "el birote salado, el de las tortas ahogadas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Birote dough process",
+            "quote": "Empezamos de madrugada, a las tres, con harina, agua, sal y un poco de masa vieja de ayer. Amasamos, lo dejamos reposar, y antes del horno le hago un corte arriba con la navaja.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Templo Expiatorio",
+            "quote": "a unas cuadras, está el Templo Expiatorio. Vaya cuando cae el sol, porque los vitrales se encienden",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Baker's night work and wood oven",
+            "quote": "Mi trabajo empieza a las tres de la mañana, con el horno de ladrillo. Con la pala larga meto y saco las charolas, y sé que el birote ya está cuando la costra truena.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Birote salado",
+            "quote": "Lo que más sale es el birote salado, sobre todo los domingos, para las tortas ahogadas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Tortas ahogadas",
+            "quote": "sobre todo los domingos, para las tortas ahogadas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Birote dough process",
+            "quote": "lleva harina, agua, sal y levadura, nada más. La masa reposa toda la noche, y a las cuatro de la mañana la corto en piezas y le hago el tajo con la navaja.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Christmas posadas treats",
+            "quote": "En diciembre, con las posadas, se come tamal y ponche caliente con tejocote y caña",
+            "kind": "custom",
+            "particular": false,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Roscas de Reyes",
+            "quote": "Aquí ya me están encargando las roscas de Reyes, y el horno no descansa. Ahorita tengo una recién hecha con higo y con cereza.",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Baker's night work and wood oven",
+            "quote": "Empiezo a las dos de la mañana, cuando la avenida Chapultepec todavía está dormida. Prendo el horno y con la pala larga voy metiendo las charolas de birote.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Birote salado",
+            "quote": "Lo que más sale es el birote, sobre todo los domingos, para las tortas ahogadas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Tortas ahogadas",
+            "quote": "sobre todo los domingos, para las tortas ahogadas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Posadas food: ponche and buñuelos",
+            "quote": "En diciembre son las posadas: ponche de tejocote y caña bien caliente, y buñuelos con miel de piloncillo.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Roscas de Reyes",
+            "quote": "Aquí ya estamos apartando las roscas de Reyes.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Baker's night shift and wood oven",
+            "quote": "me levanto a las tres de la madrugada, amaso a mano y prendo el horno de leña. Los birotes los meto uno por uno con la pala larga",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Birote salado",
+            "quote": "Aquí lo que más sale es el birote salado, el de las tortas ahogadas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Tortas ahogadas",
+            "quote": "el birote salado, el de las tortas ahogadas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Birote dough process",
+            "quote": "Empezamos de madrugada, a las tres, con harina, agua, sal y un poco de masa vieja de ayer. Amasamos, lo dejamos reposar, y antes del horno le hago un corte arriba con la navaja.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Templo Expiatorio",
+            "quote": "Aquí cerquita, a unas cuadras, está el Templo Expiatorio. Vaya cuando cae el sol, porque los vitrales se encienden",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Baker's night shift and wood oven",
+            "quote": "Mi trabajo empieza a las tres de la mañana, con el horno de ladrillo. Con la pala larga meto y saco las charolas",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Posadas rush for birote",
+            "quote": "En diciembre, con las posadas, no paro: todos quieren birote para sus tortas ahogadas.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Birote salado",
+            "quote": "Lo que más sale es el birote salado, sobre todo los domingos, para las tortas ahogadas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Tortas ahogadas",
+            "quote": "el birote salado, sobre todo los domingos, para las tortas ahogadas",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Birote dough process",
+            "quote": "lleva harina, agua, sal y levadura, nada más. La masa reposa toda la noche, y a las cuatro de la mañana la corto en piezas y le hago el tajo con la navaja.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Posadas food: ponche and buñuelos",
+            "quote": "En diciembre, con las posadas, se come tamal y ponche caliente con tejocote y caña",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Roscas de Reyes",
+            "quote": "Aquí ya me están encargando las roscas de Reyes, y el horno no descansa. Ahorita tengo una recién hecha con higo y con cereza.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Baker's night shift and wood oven",
+            "quote": "Empiezo a las dos de la mañana, cuando la avenida Chapultepec todavía está dormida. Prendo el horno y con la pala larga voy metiendo las charolas de birote.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "words": 33.57142857142857
+  },
+  {
+    "arm": "claude-same",
+    "who": "Don Efrén Arreola",
+    "read": {
+      "visits": 3,
+      "items": 9.333333333333332,
+      "particularOwn": 7.833333333333334,
+      "referenceShare": 0.018518518518518517,
+      "repeats": 13,
+      "stable": 9,
+      "noise": 0.6666666666666666,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "birote salado",
+            "quote": "Lo que más sale es el birote salado, sobre todo en domingo.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "tortas ahogadas",
+            "quote": "Las familias vienen por docenas para las tortas ahogadas, porque solo con esta corteza dura aguanta la salsa sin deshacerse.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "conchas",
+            "quote": "Las conchas de vainilla y de chocolate le siguen.",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "birote dough and scoring",
+            "quote": "el birote lleva solo harina, agua, sal y levadura, pero la masa se amasa anoche y reposa hasta la madrugada",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "birote dough and scoring",
+            "quote": "Antes de meterlos a la pala del horno les hago un corte a lo largo con la navaja, y ese corte es lo que se abre y le da la corteza tan dura.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "baker's 3 a.m. start",
+            "quote": "Yo me levanto a las tres para darles forma.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Nochebuena bacalao a la vizcaína",
+            "quote": "Desde el 22 la gente hace fila desde las seis de la mañana por birotes para el bacalao a la vizcaína, porque con la miga se limpia el plato de la salsa.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Templo Expiatorio",
+            "quote": "váyase caminando por López Cotilla hasta el Templo Expiatorio, a unas cuantas cuadras. Es de piedra clara, con sus torres puntiagudas, y su reloj tiene unas figuras de apóstoles que salen a dar la hora.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Chapultepec closed to cars on Sundays",
+            "quote": "Y como hoy es domingo, cierran Chapultepec a los co",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "wooden baker's peel",
+            "quote": "A las cinco ya van entrando con la pala, que es larga, de madera, y me la heredó mi papá.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "birote salado",
+            "quote": "Lo que más sale es el birote salado, el de la costra dura y la migajón suave, que aguanta la salsa de la torta ahogada sin deshacerse.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "tortas ahogadas",
+            "quote": "Hoy domingo se van rápido para las tortas ahogadas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "birote dough and scoring",
+            "quote": "Empiezo de noche, a las diez, con harina, agua, sal y levadura. La masa reposa hasta las tres de la mañana, y entonces formo cada birote con las manos.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "birote dough and scoring",
+            "quote": "Antes de meterlo, le hago un corte a lo largo con la navaja, y por ahí se abre y le sale esa costra que truena.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "brick oven",
+            "quote": "Lo meto con la pala al horno de ladrillo, y a las cinco ya salen los primeros.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "ponche and tamales at posadas",
+            "quote": "En diciembre, con las posadas, se come ponche caliente de tejocote y caña, y tamales.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Nochebuena pierna de cerdo",
+            "quote": "La gente viene el 24 por birotes para la pierna de cerdo, y el 25 por la mañana vuelven por más para el recalentado",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "wooden baker's peel",
+            "quote": "Lo que más me gusta es la pala, es de madera, con el mango largo y ya negra de tantos años.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "December baking marathon",
+            "quote": "En diciembre casi no duermo: el 23 en la noche empiezo desde las ocho y no paro hasta el 24 al mediodía, y el horno no se apaga ni un rato.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "birote salado",
+            "quote": "Lo que más sale es el birote salado, el de la torta ahogada. Los domingos la gente viene por él desde temprano, con la corteza bien tostada que aguanta la salsa.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "conchas",
+            "quote": "también vuelan las conchas para el chocolate de la merienda",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "birote dough and scoring",
+            "quote": "El birote lleva harina, agua, sal y levadura, nada más. La masa reposa toda la noche, y yo me levanto a las tres de la mañana para formarla. Luego le hago un corte a lo largo con la navaja y la meto al horno con la pala.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "steam for the crust",
+            "quote": "El vapor al principio es lo que le da esa corteza que truena.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "ponche and tamales at posadas",
+            "quote": "En diciembre, con las posadas, se toma el ponche de tejocote y caña, y ahí van las conchas al lado.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Nochebuena pierna de cerdo",
+            "quote": "Para la Nochebuena la gente hace pierna de cerdo adobada, y el día 25 con las sobras arma tortas en birote, porque la corteza aguanta el jugo.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Templo Expiatorio",
+            "quote": "a unas cuadras está el Templo Expiatorio, con sus vitrales y su torre. Los domingos hay misa y la gente se queda en la plaza platicando.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chapultepec closed to cars on Sundays",
+            "quote": "Camine por Chapultepec, que tiene sombra y muchos árboles, y de regreso pase por el Parque Revolución.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "brick oven",
+            "quote": "A las tres prendo el horno de ladrillo, que tarda casi una hora en agarrar el calor parejo.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Don Chuy",
+            "quote": "Don Chuy, el de la fonda de la esquina, siempre llega por sus seis birotes para las tortas ahogadas.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "birote salado",
+            "quote": "Lo que más sale es el birote salado, sobre todo en domingo.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "tortas ahogadas",
+            "quote": "Las familias vienen por docenas para las tortas ahogadas, porque solo con esta corteza dura aguanta la salsa sin deshacerse.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "conchas",
+            "quote": "Las conchas de vainilla y de chocolate le siguen.",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "birote dough and scoring",
+            "quote": "Antes de meterlos a la pala del horno les hago un corte a lo largo con la navaja, y ese corte es lo que se abre y le da la corteza tan dura.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "night baking schedule",
+            "quote": "la masa se amasa anoche y reposa hasta la madrugada. Yo me levanto a las tres para darles forma.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Christmas Eve bacalao a la vizcaína",
+            "quote": "Desde el 22 la gente hace fila desde las seis de la mañana por birotes para el bacalao a la vizcaína, porque con la miga se limpia el plato de la salsa.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Templo Expiatorio",
+            "quote": "Es de piedra clara, con sus torres puntiagudas, y su reloj tiene unas figuras de apóstoles que salen a dar la hora.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 1,
+            "topic": "wooden baking peel",
+            "quote": "A las cinco ya van entrando con la pala, que es larga, de madera, y me la heredó mi papá.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "birote salado",
+            "quote": "Lo que más sale es el birote salado, el de la costra dura y la migajón suave, que aguanta la salsa de la torta ahogada sin deshacerse.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "tortas ahogadas",
+            "quote": "Hoy domingo se van rápido para las tortas ahogadas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "night baking schedule",
+            "quote": "Empiezo de noche, a las diez, con harina, agua, sal y levadura. La masa reposa hasta las tres de la mañana, y entonces formo cada birote con las manos.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "birote dough and scoring",
+            "quote": "Antes de meterlo, le hago un corte a lo largo con la navaja, y por ahí se abre y le sale esa costra que truena.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "brick oven",
+            "quote": "Lo meto con la pala al horno de ladrillo, y a las cinco ya salen los primeros.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "posadas ponche",
+            "quote": "En diciembre, con las posadas, se come ponche caliente de tejocote y caña, y tamales.",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Christmas Eve pork leg and recalentado",
+            "quote": "La gente viene el 24 por birotes para la pierna de cerdo, y el 25 por la mañana vuelven por más para el recalentado",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "wooden baking peel",
+            "quote": "Lo que más me gusta es la pala, es de madera, con el mango largo y ya negra de tantos años.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "December baker's workload",
+            "quote": "el 23 en la noche empiezo desde las ocho y no paro hasta el 24 al mediodía, y el horno no se apaga ni un rato.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "birote salado",
+            "quote": "Lo que más sale es el birote salado, el de la torta ahogada.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "conchas",
+            "quote": "también vuelan las conchas para el chocolate de la merienda",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "birote dough and scoring",
+            "quote": "Luego le hago un corte a lo largo con la navaja y la meto al horno con la pala. El vapor al principio es lo que le da esa corteza que truena.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "night baking schedule",
+            "quote": "La masa reposa toda la noche, y yo me levanto a las tres de la mañana para formarla.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "posadas ponche",
+            "quote": "En diciembre, con las posadas, se toma el ponche de tejocote y caña",
+            "kind": "custom",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Christmas Eve pork leg and recalentado",
+            "quote": "Para la Nochebuena la gente hace pierna de cerdo adobada, y el día 25 con las sobras arma tortas en birote, porque la corteza aguanta el jugo.",
+            "kind": "custom",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Templo Expiatorio",
+            "quote": "a unas cuadras está el Templo Expiatorio, con sus vitrales y su torre.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Chapultepec avenue and Parque Revolución",
+            "quote": "Camine por Chapultepec, que tiene sombra y muchos árboles, y de regreso pase por el Parque Revolución.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "brick oven",
+            "quote": "A las tres prendo el horno de ladrillo, que tarda casi una hora en agarrar el calor parejo.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Don Chuy's fonda",
+            "quote": "Don Chuy, el de la fonda de la esquina, siempre llega por sus seis birotes para las tortas ahogadas.",
+            "kind": "person",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "words": 53.476190476190474
+  },
+  {
+    "arm": "live",
+    "who": "Don Efrén Arreola",
+    "read": {
+      "visits": 3,
+      "items": 7.166666666666667,
+      "particularOwn": 6.333333333333334,
+      "referenceShare": 0.04777777777777778,
+      "repeats": 10,
+      "stable": 5.666666666666667,
+      "noise": 2.3333333333333335,
+      "readings": [
+        [
+          {
+            "visit": 1,
+            "topic": "Conchas",
+            "quote": "las conchas de vainilla y de chocolate, o el birote salado",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Birote bread making",
+            "quote": "alimentamos la masa madre para el birote, amasamos con calma y dejamos que repose antes de entrar al horno de piedra",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Ponche de frutas",
+            "quote": "preparamos mucho ponche de frutas con tejocotes, caña y piloncillo, bien calientito",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Templo Expiatorio",
+            "quote": "está el Templo Expiatorio. A esta hora el barrio está tranquilo y la piedra labrada se ve muy bonita",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Baker's early morning work",
+            "quote": "Lo que más me gusta es el silencio de la madrugada, antes de que despierte la ciudad.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Conchas",
+            "quote": "Las conchas y los birotes son los que mandan aquí.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Birote bread making",
+            "quote": "Es pura masa madre, harina, agua y sal. El secreto está en la fermentación lenta y en nuestro horno de piedra.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Ponche de frutas",
+            "quote": "un buen ponche de frutas con tejocotes y caña, o un champurrado bien caliente",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Buñuelos",
+            "quote": "los buñuelos crujientes bañados en miel de piloncillo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Templo Expiatorio",
+            "quote": "Es una joya de piedra, muy alta, y su reloj con los doce apóstoles siempre llama la atención de la gente.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Baker's early morning work",
+            "quote": "aquí el día empieza mucho antes de que salga el sol. Mientras la colonia duerme, yo ya estoy aquí con las manos en la masa",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Conchas",
+            "quote": "Lo que más sale ahorita son las conchas, bien calientitas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Concha making",
+            "quote": "amasamos con calma, dejamos reposar, y luego les ponemos encima esa pasta de azúcar que les da su figura",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Ponche de frutas",
+            "quote": "el ponche caliente con tejocotes y caña",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Buñuelos",
+            "quote": "unos buñuelos bien crujientes",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Orejas de hojaldre",
+            "quote": "pan dulce, como estas orejas de hojaldre",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Templo Expiatorio",
+            "quote": "Es una joya neogótica impresionante, hecha de cantera negra.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Baker's craft of shaping dough",
+            "quote": "ya siento el punto exacto de la masa solo con tocarla. Ver cómo crece y se dora en el horno de piedra",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ],
+        [
+          {
+            "visit": 1,
+            "topic": "Conchas",
+            "quote": "las conchas de vainilla y de chocolate",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Birote salado",
+            "quote": "o el birote salado",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Birote sourdough starter and stone oven",
+            "quote": "alimentamos la masa madre para el birote, amasamos con calma y dejamos que repose antes de entrar al horno de piedra",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Concha sugar crust",
+            "quote": "cuidar bien la levadura y poner la costra de azúcar con cuidado",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "December fruit ponche",
+            "quote": "ponche de frutas con tejocotes, caña y piloncillo, bien calientito",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Tamales",
+            "quote": "se antoja acompañarlo con un buen pan o unos tamales",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Templo Expiatorio",
+            "quote": "está el Templo Expiatorio. A esta hora el barrio está tranquilo y la piedra labrada se ve muy bonita",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 1,
+            "topic": "Baker's early-morning work",
+            "quote": "el silencio de la madrugada, antes de que despierte la ciudad. Solo se escucha el fuego del horno y el movimiento de la pala de madera",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Conchas",
+            "quote": "Las conchas y los birotes son los que mandan aquí.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Birote salado",
+            "quote": "El birote salado recién salido, bien crujiente, no le puede faltar a nadie para el lonche.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Birote sourdough starter and stone oven",
+            "quote": "Es pura masa madre, harina, agua y sal. El secreto está en la fermentación lenta y en nuestro horno de piedra.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "December fruit ponche",
+            "quote": "un buen ponche de frutas con tejocotes y caña",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Champurrado",
+            "quote": "o un champurrado bien caliente",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Buñuelos with piloncillo syrup",
+            "quote": "los buñuelos crujientes bañados en miel de piloncillo",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Templo Expiatorio",
+            "quote": "vas a dar con el Templo Expiatorio. Es una joya de piedra, muy alta, y su reloj con los doce apóstoles siempre llama la atención de la gente.",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Baker's early-morning work",
+            "quote": "el día empieza mucho antes de que salga el sol. Mientras la colonia duerme, yo ya estoy aquí con las manos en la masa y el calor del horno.",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 2,
+            "topic": "Reading the dough and fire",
+            "quote": "uno aprende a escuchar el punto de la masa y el fuego",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Conchas",
+            "quote": "Lo que más sale ahorita son las conchas, bien calientitas.",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Concha sugar crust",
+            "quote": "les ponemos encima esa pasta de azúcar que les da su figura. El secreto está en que la costrita quede crujiente",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "December fruit ponche",
+            "quote": "el ponche caliente con tejocotes y caña",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Buñuelos with piloncillo syrup",
+            "quote": "unos buñuelos bien crujientes",
+            "kind": "food",
+            "particular": false,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Orejas de hojaldre",
+            "quote": "estas orejas de hojaldre, para chopearlas mientras el ponche sigue humeando",
+            "kind": "food",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Templo Expiatorio",
+            "quote": "llegas al Templo Expiatorio. Es una joya neogótica impresionante, hecha de cantera negra.",
+            "kind": "place",
+            "particular": true,
+            "voice": "reference"
+          },
+          {
+            "visit": 3,
+            "topic": "Templo Expiatorio clock with apostles",
+            "quote": "me gusta mucho quedarme un momento viendo el reloj, que tiene sus figuras de los apóstoles en movimiento",
+            "kind": "place",
+            "particular": true,
+            "voice": "own"
+          },
+          {
+            "visit": 3,
+            "topic": "Shaping bread by hand",
+            "quote": "ya siento el punto exacto de la masa solo con tocarla. Ver cómo crece y se dora en el horno de piedra",
+            "kind": "craft",
+            "particular": true,
+            "voice": "own"
+          }
+        ]
+      ]
+    },
+    "words": 44.333333333333336
+  }
+]

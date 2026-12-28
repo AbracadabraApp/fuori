@@ -1,0 +1,141 @@
+<title>Voces de México</title>
+/*STYLE*/
+<main>
+  <h1>¿Suena a México?</h1>
+  <p>Estamos probando voces de computadora para un juego donde se aprende español de México. En el juego, una persona que atiende un puesto en un mercado de Oaxaca platica con quien está aprendiendo.</p>
+  <p>La prueba tiene <strong>dos partes</strong> y tarda unos 10 minutos. No hay respuestas correctas: nos interesa su oído. Ninguna voz es una persona grabada.</p>
+
+  <noscript><p class="noscript">Esta página necesita JavaScript para reproducir el audio y guardar sus respuestas.</p></noscript>
+
+  <h2 class="part">Parte 1: ¿Suenan mexicanas?</h2>
+  <p>Escuche cinco voces. Cada una dice las mismas tres frases, como si atendiera un puesto de mercado. Para cada voz, díganos si suena mexicana y qué tal le parece.</p>
+  <div id="voices"></div>
+
+  <h2 class="part">Parte 2: ¿Cuál suena mejor?</h2>
+  <p>Cinco frases nuevas. Para cada frase hay dos grabaciones, A y B. Califique cada una y diga cuál prefiere.</p>
+  <div id="rounds"></div>
+
+  <div class="card">
+    <h2>Para terminar</h2>
+    <fieldset style="margin:0">
+      <legend>¿Algo más que quiera decirnos? (opcional)</legend>
+      <textarea id="overall"></textarea>
+    </fieldset>
+    <div class="row">
+      <button id="copy">Copiar mis respuestas</button>
+    </div>
+    <p id="status" class="muted" role="status" aria-live="polite" style="margin-top:12px"></p>
+    <p class="muted">Cuando termine, pegue el texto copiado en un mensaje y mándelo a la persona que le compartió esta página. Sus respuestas se guardan en este aparato mientras las contesta.</p>
+    <details id="raw" hidden><summary>Si no se copió, copie este texto a mano</summary><pre id="rawtext"></pre></details>
+  </div>
+</main>
+
+<script>
+const DATA = /*DATA*/null;
+const state = { voices: DATA.part1.voices.map(() => ({})), rounds: DATA.part2.map(() => ({})), overall: '' };
+try {
+  const s = JSON.parse(localStorage.getItem('mx-listening-2part-1') || 'null');
+  if (s && s.voices && s.voices.length === state.voices.length && s.rounds && s.rounds.length === state.rounds.length) Object.assign(state, s);
+} catch (e) {}
+const save = () => { try { localStorage.setItem('mx-listening-2part-1', JSON.stringify(state)); } catch (e) {} };
+
+function radios(name, values, current, onPick) {
+  const wrap = document.createElement('div'); wrap.className = 'opts';
+  values.forEach((v) => {
+    const l = document.createElement('label');
+    const inp = Object.assign(document.createElement('input'), { type: 'radio', name, value: v, checked: String(current) === String(v) });
+    inp.addEventListener('change', () => { onPick(v); save(); });
+    const s = document.createElement('span'); s.textContent = v;
+    l.append(inp, s); wrap.append(l);
+  });
+  return wrap;
+}
+function field(legendText, control, endLabels) {
+  const f = document.createElement('fieldset');
+  const lg = document.createElement('legend'); lg.textContent = legendText; f.append(lg);
+  f.append(control);
+  if (endLabels) {
+    const row = document.createElement('div'); row.className = 'scale'; row.style.cssText = 'justify-content:space-between;margin-top:6px';
+    for (const [n, t] of [[1, endLabels[0]], [5, endLabels[1]]]) {
+      const s = document.createElement('span'); s.className = 'end'; s.textContent = n + ' = ' + t; row.append(s);
+    }
+    f.append(row);
+  }
+  return f;
+}
+function player(src, label) {
+  const a = document.createElement('audio'); a.controls = true; a.preload = 'none'; a.src = src;
+  a.setAttribute('aria-label', label);
+  a.addEventListener('play', () => document.querySelectorAll('audio').forEach((o) => { if (o !== a) o.pause(); }));
+  return a;
+}
+
+// Part 1
+DATA.part1.voices.forEach((id, vi) => {
+  const v = state.voices[vi];
+  const card = document.createElement('section'); card.className = 'card';
+  const h = document.createElement('h2'); h.textContent = 'Voz ' + (vi + 1); card.append(h);
+  DATA.part1.lines.forEach((text, li) => {
+    const c = document.createElement('div'); c.className = 'clip';
+    const t = document.createElement('p'); t.className = 'txt'; t.textContent = '“' + text + '”';
+    c.append(player(DATA.part1.clips[vi][li], 'Voz ' + (vi + 1) + ', frase ' + (li + 1)), t); card.append(c);
+  });
+  card.append(field('¿Suena mexicana?', radios(`v${vi}-mexican`, ['Sí', 'No'], v.mexican, (x) => { v.mexican = x; })));
+  card.append(field('¿Qué tal le parece esta voz?', radios(`v${vi}-rating`, [1, 2, 3, 4, 5], v.rating, (x) => { v.rating = Number(x); }), ['Mala', 'Muy buena']));
+  document.getElementById('voices').append(card);
+});
+
+// Part 2
+DATA.part2.forEach((round, ri) => {
+  const r = state.rounds[ri];
+  const card = document.createElement('section'); card.className = 'card';
+  const h = document.createElement('h2'); h.textContent = 'Frase ' + (ri + 1) + ' de ' + DATA.part2.length; card.append(h);
+  const q = document.createElement('p'); q.className = 'txt muted'; q.textContent = '“' + round.text + '”'; card.append(q);
+  ['A', 'B'].forEach((side, si) => {
+    const c = document.createElement('div'); c.className = 'clip';
+    const lab = document.createElement('p'); lab.style.fontWeight = '600'; lab.textContent = 'Grabación ' + side;
+    c.append(lab, player(round.clips[si], 'Frase ' + (ri + 1) + ', grabación ' + side));
+    card.append(c);
+    card.append(field('¿Qué tal le parece la grabación ' + side + '?', radios(`r${ri}-rating${side}`, [1, 2, 3, 4, 5], r['rating' + side], (x) => { r['rating' + side] = Number(x); }), ['Mala', 'Muy buena']));
+  });
+  card.append(field('¿Cuál prefiere?', radios(`r${ri}-prefer`, ['A', 'B', 'Igual'], r.prefer, (x) => { r.prefer = x; })));
+  document.getElementById('rounds').append(card);
+});
+
+const overall = document.getElementById('overall'); overall.value = state.overall || '';
+overall.addEventListener('input', () => { state.overall = overall.value; save(); });
+
+function result() {
+  return {
+    test: 'mx-voices-2part-2026-12-24', answeredAt: new Date().toISOString(), overall: state.overall,
+    part1: {
+      voices: DATA.part1.voices.map((id, i) => ({ label: 'Voz ' + (i + 1), voice: id, ...state.voices[i] })),
+    },
+    part2: DATA.part2.map((round, i) => {
+      const r = state.rounds[i];
+      const engineOf = (s) => (s === 'A' ? round.engines[0] : s === 'B' ? round.engines[1] : s || null);
+      return { phrase: i + 1, text: round.text, A: round.engines[0], B: round.engines[1], ratingA: r.ratingA, ratingB: r.ratingB, preferred: r.prefer || null, preferredEngine: engineOf(r.prefer) };
+    }),
+  };
+}
+function missing() {
+  const m = [];
+  state.voices.forEach((v, i) => { if (!(v.mexican && v.rating)) m.push('voz ' + (i + 1)); });
+  state.rounds.forEach((r, i) => { if (!(r.ratingA && r.ratingB && r.prefer)) m.push('frase ' + (i + 1)); });
+  return m;
+}
+const status = document.getElementById('status');
+function note(msg, ok) { status.textContent = msg; status.className = ok ? 'done' : 'muted'; }
+document.getElementById('copy').addEventListener('click', async () => {
+  const text = JSON.stringify(result(), null, 2);
+  const m = missing();
+  try {
+    await navigator.clipboard.writeText(text);
+    note(m.length ? 'Copiado. Le falta: ' + m.join(', ') + '. Puede volver a copiar cuando termine.' : '¡Copiado! Gracias. Péguelo en un mensaje y mándelo.', !m.length);
+  } catch (e) {
+    const raw = document.getElementById('raw'); raw.hidden = false; raw.open = true;
+    document.getElementById('rawtext').textContent = text;
+    note('No se pudo copiar solo. Copie el texto de abajo a mano.', false);
+  }
+});
+</script>
