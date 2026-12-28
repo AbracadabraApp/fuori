@@ -37,8 +37,6 @@ public final class LiveVisit {
     private var scheduled = 0
     /// Bumped when playback is cut off (the learner spoke over her), so buffers from before it are not counted
     private var generation = 0
-    private var micStarted = false
-    private var task: URLSessionWebSocketTask?
     /// What the app has seen, for the Debug panel's line: Live's events and what came of her audio (Beginner 0 is untested by ear)
     public private(set) var status = "starting"
     private var chunksIn = 0
@@ -158,7 +156,6 @@ public final class LiveVisit {
         guard gen == generation else { return }
         scheduled = max(0, scheduled - 1)
         chunksPlayed += 1
-        startMicIfReady()
         endIfDone()
     }
 
@@ -169,14 +166,6 @@ public final class LiveVisit {
         scheduled = 0
         player.stop()
         note("she was cut off")
-    }
-
-    /// The microphone opens once she has finished her first turn (hands-free as in the app's other visits)
-    private func startMicIfReady() {
-        guard !micStarted, turnDone, scheduled == 0, chunksIn > 0, let task else { return }
-        micStarted = true
-        startMic(task: task)
-        note("microphone open")
     }
 
     private func endIfDone() {
@@ -232,9 +221,10 @@ public final class LiveVisit {
         if json["setupComplete"] == nil { note("message") }
         if json["setupComplete"] != nil {
             phase = .talking
-            self.task = task
             note("connected, first message sent")
             send(["realtimeInput": ["text": firstTurn]])
+            // The microphone is open from the start: Live decides when each of us is speaking
+            startMic(task: task)
             return
         }
         if let content = json["serverContent"] as? [String: Any] {
@@ -249,7 +239,6 @@ public final class LiveVisit {
             if (content["turnComplete"] as? Bool) == true {
                 turnDone = true
                 note("her turn complete")
-                startMicIfReady()
                 endIfDone()
             }
         }
