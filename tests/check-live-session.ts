@@ -1,0 +1,21 @@
+// The Live session's setup (lib/live-session.ts): what the minted token locks in. No call to Gemini.
+import { visits } from '@/content';
+import { characterForVisit } from '@/lib/characters/for-visit';
+import { liveSetup, END_VISIT } from '@/lib/live-session';
+
+const failures: string[] = [];
+const v = visits[0];
+const c = characterForVisit(v.city.id, v.place.id);
+if (!c) failures.push('no character for the first visit');
+else {
+  const s = liveSetup(c, 0);
+  const voice = s.generationConfig.speechConfig.voiceConfig.prebuiltVoiceConfig.voiceName;
+  if (!voice) failures.push('no voice');
+  if (liveSetup(c, 0).generationConfig.speechConfig.voiceConfig.prebuiltVoiceConfig.voiceName !== voice) failures.push('a character should keep one voice');
+  if (!s.systemInstruction.parts[0].text.includes(c.name)) failures.push('the prompt does not name the character');
+  if (!s.tools[0].functionDeclarations.some((f) => f.name === END_VISIT.name)) failures.push('end_visit is not declared');
+  if (!s.outputAudioTranscription) failures.push('the character\'s words are not transcribed');
+  if (JSON.stringify(s).includes(process.env.GEMINI_API_KEY ?? '\u0000never')) failures.push('the key is in the setup');
+}
+if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
+console.log('live session setup ok');

@@ -6,7 +6,7 @@ import { language } from './language';
 import { cities as allCities } from './cities';
 import { showcase, homeCities } from './showcase';
 import { magda, magdaStudio } from './characters/magda';
-import { voices, elevenLabsVoiceFor, browserVoiceFor, learnerVoice } from './voices';
+import { voices, elevenLabsVoiceFor, browserVoiceFor, learnerVoice, liveVoiceFor } from './voices';
 import { onboarding } from './onboarding';
 import type { CityPantry } from '@/lib/types';
 
@@ -52,6 +52,7 @@ export const pack = {
   onboarding,
   voices,
   elevenLabsVoiceFor,
+  liveVoiceFor,
   learnerVoice,
   browserVoiceFor,
 };

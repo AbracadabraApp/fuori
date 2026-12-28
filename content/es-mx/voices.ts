@@ -134,3 +134,11 @@ export function browserVoiceFor(
   if (!matching.length) return { voice: ordered[0], matchesGender: false };
   return { voice: matching[hash(characterId ?? '') % matching.length], matchesGender: true };
 }
+
+/** Gemini Live's Mexican Spanish voices, from the 2026-12 Live tests (docs/open-beginner-live.md): which suit which character is unheard,
+ *  so a character gets one by the same stable hash as the hosted voice, until Josh casts them. */
+const liveVoices = ['es-419-tutor-3', 'es-419-concierge-7', 'es-419-assistant-6', 'es-419-concierge-8'];
+
+export function liveVoiceFor(characterId?: string): string {
+  return liveVoices[hash(characterId ?? '') % liveVoices.length];
+}

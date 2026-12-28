@@ -118,3 +118,8 @@ export function browserVoiceFor(
   if (!matching.length) return { voice: italian[0], matchesGender: false };
   return { voice: matching[hash(characterId ?? '') % matching.length], matchesGender: true };
 }
+
+/** No Gemini Live voices are chosen for Italy yet: the open Beginner on Live is Mexico only (Beginner 0, 2026-12-28) */
+export function liveVoiceFor(_characterId?: string): string | undefined {
+  return undefined;
+}

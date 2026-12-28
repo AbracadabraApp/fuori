@@ -4,7 +4,7 @@
  */
 import { language } from './language';
 import { cities } from './cities';
-import { voices, elevenLabsVoiceFor, browserVoiceFor, learnerVoice } from './voices';
+import { voices, elevenLabsVoiceFor, browserVoiceFor, learnerVoice, liveVoiceFor } from './voices';
 import { onboarding } from './onboarding';
 import { magda, magdaStudio } from './characters/magda';
 
@@ -32,6 +32,7 @@ export const pack = {
   onboarding,
   voices,
   elevenLabsVoiceFor,
+  liveVoiceFor,
   learnerVoice,
   browserVoiceFor,
 };
