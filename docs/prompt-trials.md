@@ -40,6 +40,12 @@ Experiment prompts live inside `tests/experiments/*.mts` and are listed below wh
 
 Measures are only comparable within one block (same judge, replay set and history window). The block says what it was measured on.
 
+### Open Beginner on Live: three lines for a voice model (`open-live.md` 2026-12-28g, Mexico; `lib/live-prompt.ts`)
+Product development for Beginner 0 (Josh, 2026-12-28: build plan; "yes" to the three solutions).
+- **Tried:** the open prompt (open.md 2026-12-28e, Level 0, no JSON format) spoken by Gemini Live with three lines swapped: how the character hears the learner (by voice, not speech-to-text), a wind-down that starts when the visit has run its course and calls `end_visit`, and a goodbye line that calls `end_visit` and invites an early leaver back.
+- **What a run showed:** none yet on a model. `npm run test:live-prompt` builds the prompt for all 146 Mexico characters with no reply format, none of the three old lines and `end_visit` named twice. Earlier Live runs (open-beginner-live.md) used the app's wind-down and Close notes sent as text, `end_visit` fired on the right turn in 4 of 6 visits; this version has no notes from the app.
+- **Decides whether it stays:** Josh's first phone visit.
+
 ### Beginner word chips (`scaffolding.md` → Reply: chips, 2026-12-07a, both countries; behind the hidden switch)
 - **Tried:** the Beginner reply also lists up to two words of the line (as written, dictionary form, English in the line's person and tense), picked by the model with no word list, for the app to pop as the voice reaches them (docs/ideas.md → Word chips for Beginner).
 - **What a run showed:** one opener per character, no thresholds: four Italian (Del Cambio, Piazza Maggiore, Pantheon, Castel dell'Ovo) and two Mexican (Parque México, La Espiga de Oro) all returned two chips from the phrases the character had marked, as nouns with articles or infinitives (*sistemando* → *sistemare*), a few plain adjectives (*caldo*, *calientito*). Read, not judged. Whether they land at the learner's level is for Josh's play.
