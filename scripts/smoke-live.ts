@@ -136,7 +136,7 @@ async function appApi(cityId: string, placeId: string, characterId: string, said
   // "I'd cut the intro as it is now and just start as before in the charracters conversation"); no answer panel.
   // Changed 2026-11-14 with Josh's yes: it still expected the intro and failed every release since the cut
   const kinds = (o.parts ?? []).map((p) => p.kind);
-  !(o.intro?.length) && kinds.length === 2 && kinds.every((k) => k === 'answer') && o.stage === null && o.line?.length > 0 && o.promptVersion?.startsWith('beginner-2-')
+  !(o.intro?.length) && kinds.length === 2 && kinds.every((k) => k === 'answer') && o.stage === null && o.line?.length > 0 && (o.promptVersion?.startsWith('beginner-2-') || o.promptVersion?.startsWith('app-tree-'))
     ? pass(`v1 turn: the Beginner opens on a line and 2 answers, no intro (${o.promptVersion})`)
     : fail('v1 turn Beginner opening', JSON.stringify({ intro: o.intro?.length, parts: o.parts, stage: o.stage, promptVersion: o.promptVersion }).slice(0, 300));
   // The old Beginner is gone (2026-11-15): the header an older app's Old/New switch still sends changes nothing
