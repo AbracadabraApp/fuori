@@ -17,7 +17,7 @@ export const END_VISIT = { name: 'end_visit', description: 'Call this when the c
 
 /** The setup the token locks in: the character's prompt, voice, the transcript of what they say, and end_visit */
 export function liveSetup(character: CharacterSheet, level = 0) {
-  const voice = liveVoiceFor(character.id, character.gender);
+  const voice = liveVoiceFor(character.id, character.gender, character.age);
   if (!voice) throw new Error('No Live voice for this country');
   return {
     model: LIVE_MODEL,

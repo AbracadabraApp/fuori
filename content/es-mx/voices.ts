@@ -135,15 +135,26 @@ export function browserVoiceFor(
   return { voice: matching[hash(characterId ?? '') % matching.length], matchesGender: true };
 }
 
-/** Gemini Live's Mexican Spanish voices by gender (ids and genders from tests/experiments/model-compare/gemini-voices-mexico.json). The five the
- *  2026-12 listening test heard: Josh's listener found the female assistant-2 best; casting by character is not done, so a character gets one of
- *  its gender's voices by the same stable hash as the hosted voice. */
-const liveVoices: Record<Gender, string[]> = {
-  f: ['es-419-assistant-2', 'es-419-assistant-6', 'es-419-tutor-3'],
-  m: ['es-419-concierge-2', 'es-419-concierge-7'],
+/** Gemini Live's Mexican Spanish voices by gender and age (ids and genders from tests/experiments/model-compare/gemini-voices-mexico.json).
+ *  2026-12-29 (Josh: "add the voices. Try to map age and gender"): the five the 2026-12 listening test heard (assistant-2, assistant-6,
+ *  tutor-3, concierge-2, concierge-7) plus concierge-8, heard there too, and nine whose samples were generated but not yet listened to
+ *  (assistant-1, advisor-4, advisor-6, advisor-7, concierge-5, assistant-9, tutor-2, tutor-4, tutor-5). Gender is Google's. Age is a model's
+ *  estimate from two samples of each (gemini-3.5-flash-lite hearing the clips): none sounded old, so old characters take the middle voices;
+ *  a voice it put in both groups is in both pools. Josh's ear overrules the ages. A character gets one voice by the same stable hash as the
+ *  hosted voice. */
+type LiveAgeGroup = 'young' | 'middle';
+const liveVoices: Record<Gender, Record<LiveAgeGroup, string[]>> = {
+  f: {
+    young: ['es-419-advisor-7', 'es-419-advisor-6', 'es-419-assistant-1', 'es-419-assistant-2'],
+    middle: ['es-419-assistant-6', 'es-419-advisor-4', 'es-419-concierge-5', 'es-419-tutor-3', 'es-419-assistant-2'],
+  },
+  m: {
+    young: ['es-419-assistant-9', 'es-419-concierge-8', 'es-419-tutor-5'],
+    middle: ['es-419-concierge-2', 'es-419-concierge-7', 'es-419-tutor-2', 'es-419-tutor-4', 'es-419-concierge-8'],
+  },
 };
 
-export function liveVoiceFor(characterId?: string, gender?: Gender): string {
-  const pool = liveVoices[gender ?? 'f'];
+export function liveVoiceFor(characterId?: string, gender?: Gender, age?: number): string {
+  const pool = liveVoices[gender ?? 'f'][ageGroup(age) === 'young' ? 'young' : 'middle'];
   return pool[hash(characterId ?? '') % pool.length];
 }
