@@ -21,6 +21,10 @@ public final class LiveVisit {
     public let city: City
     public let place: Place
     public let character: Character
+    /// The language's speech code, for the cards' spoken lines
+    public let speechLanguage: String
+    /// Names the visit to the server, for its cards
+    public let visitId = UUID().uuidString.lowercased()
 
     private let api: APIClient
     private var socket: URLSessionWebSocketTask?
@@ -49,7 +53,8 @@ public final class LiveVisit {
     private var audioInfo = ""
     private var configObserver: NSObjectProtocol?
 
-    public init(city: City, place: Place, character: Character, api: APIClient) {
+    public init(city: City, place: Place, character: Character, speechLanguage: String, api: APIClient) {
+        self.speechLanguage = speechLanguage
         self.city = city
         self.place = place
         self.character = character
@@ -81,17 +86,50 @@ public final class LiveVisit {
         sendTranscript()
     }
 
-    /// The transcript goes to the server's log so it can be read (Josh, 2026-12-28); a failure is printed, not hidden
+    /// The transcript goes to the server's log so it can be read (Josh, 2026-12-28), and, when she ended the visit, starts its cards there
+    /// (2026-12-29); a failure is printed, not hidden
+    private var transcriptSent: Task<Bool, Never>?
+
     private func sendTranscript() {
         guard !transcript.isEmpty else { return }
         let lines = transcript.map { (who: $0.who == .character ? "character" : "learner", text: $0.text) }
-        let (api, cityId, placeId) = (api, city.id, place.id)
+        let (api, visitId, cityId, placeId) = (api, visitId, city.id, place.id)
         let (endedBy, seconds) = (endRequested ? "end_visit" : "left", Date().timeIntervalSince(startedAt))
-        Task {
-            do { try await api.sendLiveTranscript(cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines) }
-            catch { print("Live: transcript not sent: \(error)") }
+        transcriptSent = Task {
+            do { try await api.sendLiveTranscript(visitId: visitId, cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines); return true }
+            catch { print("Live: transcript not sent: \(error)"); return false }
         }
     }
+
+    /// She ended the visit and the learner had spoken: the server is writing the cards
+    public var wantsCards: Bool { endRequested && transcript.contains { $0.who == .learner } }
+
+    /// The Beginner card, then the review card, once the server has written them (it never waits, so they're asked for until they come:
+    /// the Beginner card up to 30 seconds, then the review, written at the same time, up to 10 more); a review with nothing in it is
+    /// left out. Empty when none came.
+    public func cards() async -> [APIClient.LearnCard] {
+        guard let task = transcriptSent, await task.value else { return [] }
+        let (api, id) = (api, visitId)
+        var out: [APIClient.LearnCard] = []
+        if let card = await Self.wait(seconds: 30, { try await api.learnCard(conversationId: id, review: false) }, accept: { !$0.isReview }) { out.append(card) }
+        // With review=1 the server gives the review when it's ready and the Beginner card until then, so only the review counts
+        if let card = await Self.wait(seconds: 10, { try await api.learnCard(conversationId: id, review: true) }, accept: { $0.isReview }),
+           !(card.worked ?? []).isEmpty || !(card.work ?? []).isEmpty { out.append(card) }
+        return out
+    }
+
+    private static func wait(seconds: Int, _ ask: () async throws -> APIClient.LearnCard?, accept: (APIClient.LearnCard) -> Bool) async -> APIClient.LearnCard? {
+        let deadline = ContinuousClock.now + .seconds(seconds)
+        while ContinuousClock.now < deadline {
+            if let card = try? await ask(), accept(card) { return card }
+            try? await Task.sleep(for: .seconds(1))
+        }
+        return nil
+    }
+
+    public func cardClosed() { Task { try? await api.learnCardClosed(conversationId: visitId) } }
+
+    public func corrections() async -> APIClient.ReviewCorrections? { try? await api.learnReviewCorrections(conversationId: visitId) }
 
     public func backgrounded() { leave() }
 

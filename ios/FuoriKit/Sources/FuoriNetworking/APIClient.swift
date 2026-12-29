@@ -425,11 +425,11 @@ public actor APIClient {
     }
 
     /// POST /v1/live/transcript: a Live visit's transcript, sent when it ends; the server writes one line to its log (Beginner 0, 2026-12-28)
-    public func sendLiveTranscript(cityId: String, placeId: String, endedBy: String, seconds: Double, lines: [(who: String, text: String)]) async throws {
+    public func sendLiveTranscript(visitId: String, cityId: String, placeId: String, endedBy: String, seconds: Double, lines: [(who: String, text: String)]) async throws {
         struct Line: Encodable { let who: String; let text: String }
-        struct Body: Encodable { let cityId: String; let placeId: String; let endedBy: String; let seconds: Double; let lines: [Line] }
+        struct Body: Encodable { let visitId: String; let cityId: String; let placeId: String; let endedBy: String; let seconds: Double; let lines: [Line] }
         struct Reply: Decodable { let ok: Bool }
-        let body = Body(cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines.map { Line(who: $0.who, text: $0.text) })
+        let body = Body(visitId: visitId, cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines.map { Line(who: $0.who, text: $0.text) })
         let _: Reply = try await send(post("v1/live/transcript", json: body), signedIn: true)
     }
 
@@ -528,9 +528,12 @@ public actor APIClient {
 
     /// GET /v1/learn/card?conversation=…: the card for this visit if it's ready, nil when there's none
     /// (the server never waits on it)
-    public func learnCard(conversationId: String) async throws -> LearnCard? {
+    /// `review: false` asks for the Beginner card only (a Live visit asks for both, one after the other)
+    public func learnCard(conversationId: String, review: Bool = true) async throws -> LearnCard? {
         // review=1: this build can draw the review card (older builds get none at Intermediate and Advanced)
-        let data = try await sendData(request("v1/learn/card", query: [URLQueryItem(name: "conversation", value: conversationId), URLQueryItem(name: "review", value: "1")]), signedIn: true)
+        var items = [URLQueryItem(name: "conversation", value: conversationId)]
+        if review { items.append(URLQueryItem(name: "review", value: "1")) }
+        let data = try await sendData(request("v1/learn/card", query: items), signedIn: true)
         return data.isEmpty ? nil : try JSONDecoder().decode(LearnCard.self, from: data)
     }
 

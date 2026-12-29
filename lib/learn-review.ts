@@ -249,23 +249,28 @@ export function startReview(p: {
   cityId: string;
   transcript: Turn[];
   done: boolean;
+  /** A Live visit (Beginner 0, 2026-12-29): started once, at the visit's end, whatever the learner's level or the count of lines */
+  live?: boolean;
   onError: (err: unknown) => void;
 }): boolean {
   if (pending.has(p.conversationId) || !existsSync(join(process.cwd(), 'content', pack.id, 'prompts', 'learn-review.md'))) return false;
   const lines = learnerLines(p.transcript).length;
-  if (!reviewMoment(lines, p.done)) return false;
+  if (!p.live && !reviewMoment(lines, p.done)) return false;
   const now = Date.now();
   for (const [k, v] of pending) if (now - v.at > KEEP_MS) pending.delete(k);
   const scene: Scene = { character: p.character, cityName: cities.find((c) => c.id === p.cityId)?.name ?? p.cityId, level: null, transcript: p.transcript };
   const written = (async () => {
-    const r = await query<{ level: Level | null }>('SELECT level FROM learners WHERE id = $1', [p.learnerId]);
-    scene.level = r.rows[0]?.level ?? null;
-    // Beginners get the learn card (lib/learn-card-writer.ts): no review for them
-    if (!getsReview(scene.level)) {
+    if (p.live) scene.level = 'beginner';
+    else {
+      const r = await query<{ level: Level | null }>('SELECT level FROM learners WHERE id = $1', [p.learnerId]);
+      scene.level = r.rows[0]?.level ?? null;
+    }
+    // Beginners get the learn card (lib/learn-card-writer.ts): no review for them (a Live visit gets both)
+    if (!p.live && !getsReview(scene.level)) {
       pending.delete(p.conversationId);
       return null;
     }
-    if (await levelUpComing(p.learnerId, scene.level)) {
+    if (!p.live && (await levelUpComing(p.learnerId, scene.level))) {
       logOutcome(p.conversationId, 'level-up');
       return null;
     }

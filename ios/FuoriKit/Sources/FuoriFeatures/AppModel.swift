@@ -469,8 +469,8 @@ public final class AppModel {
     var asksLive: Bool { UserDefaults.standard.string(forKey: APIClient.engineKey) == APIClient.liveEngine }
 
     func liveVisit(city: City, place: Place, character: Character) -> LiveVisit? {
-        guard let api else { return nil }
-        return LiveVisit(city: city, place: place, character: character, api: api)
+        guard let api, let content else { return nil }
+        return LiveVisit(city: city, place: place, character: character, speechLanguage: content.language.speechLang, api: api)
     }
 
     func conversation(city: City, place: Place, character: Character) -> ConversationModel? {

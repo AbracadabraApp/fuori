@@ -1,6 +1,7 @@
 import SwiftUI
 import FuoriCore
 import FuoriDesign
+import FuoriNetworking
 
 /// Beginner 0's screen (Josh, 2026-12-28, the mock-up): the standard navigation bar, the paper band with the name, the portrait to the
 /// bottom edge and the one green mic circle over it. No printed line, no answers, no Debug panel. Opening it starts the visit; leaving it
@@ -10,6 +11,11 @@ struct LiveVisitView: View {
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.dismiss) private var dismiss
     @AppStorage(SettingsKey.debug) private var debug = false
+    /// After her goodbye: the cards the server writes from the visit, shown one after the other over the portrait, then back to the place
+    @State private var waitingForCards = false
+    @State private var queue: [APIClient.LearnCard] = []
+    @State private var shown: APIClient.LearnCard?
+    @State private var cardHeight: CGFloat = 320
     @ScaledMetric(relativeTo: .title2) private var circleSize: CGFloat = 68
 
     init(model: LiveVisit) {
@@ -38,6 +44,13 @@ struct LiveVisitView: View {
                             .padding(12)
                             .background(Tokens.Colors.card, in: RoundedRectangle(cornerRadius: 14))
                     }
+                    if waitingForCards {
+                        Text("Writing your card…")
+                            .font(.callout)
+                            .foregroundStyle(Tokens.Colors.ink)
+                            .padding(12)
+                            .background(Tokens.Colors.card, in: RoundedRectangle(cornerRadius: 14))
+                    }
                     circle
                 }
                 .padding(.horizontal, Tokens.Space.gutter)
@@ -56,10 +69,38 @@ struct LiveVisitView: View {
         .onChange(of: scenePhase) { _, phase in
             if phase == .background { model.backgrounded() }
         }
-        // The character ended the visit (end_visit): back to the place
+        // The character ended the visit (end_visit): her cards if the learner said something, then back to the place
         .onChange(of: model.phase) { _, phase in
-            if phase == .finished { dismiss() }
+            guard phase == .finished else { return }
+            if model.wantsCards { Task { await showCards() } } else { dismiss() }
         }
+        .sheet(item: $shown, onDismiss: {
+            model.cardClosed()
+            showNext()
+        }) { card in
+            Group {
+                if card.isReview {
+                    ReviewCardSheet(card: card, speechLanguage: model.speechLanguage, height: $cardHeight) { await model.corrections() }
+                } else {
+                    LearnCardSheet(card: card, speechLanguage: model.speechLanguage, height: $cardHeight)
+                }
+            }
+            .presentationDetents([.height(cardHeight)])
+            .presentationCornerRadius(22)
+            .presentationDragIndicator(.visible)
+        }
+    }
+
+    private func showCards() async {
+        waitingForCards = true
+        queue = await model.cards()
+        waitingForCards = false
+        showNext()
+    }
+
+    /// The next card, or back to the place when there are no more
+    private func showNext() {
+        if queue.isEmpty { dismiss() } else { shown = queue.removeFirst() }
     }
 
     private var circle: some View {
