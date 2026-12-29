@@ -135,26 +135,66 @@ export function browserVoiceFor(
   return { voice: matching[hash(characterId ?? '') % matching.length], matchesGender: true };
 }
 
-/** Gemini Live's Mexican Spanish voices by gender and age (ids and genders from tests/experiments/model-compare/gemini-voices-mexico.json).
- *  2026-12-29 (Josh: "add the voices. Try to map age and gender"): the five the 2026-12 listening test heard (assistant-2, assistant-6,
- *  tutor-3, concierge-2, concierge-7) plus concierge-8, heard there too, and nine whose samples were generated but not yet listened to
- *  (assistant-1, advisor-4, advisor-6, advisor-7, concierge-5, assistant-9, tutor-2, tutor-4, tutor-5). Gender is Google's. Age is a model's
- *  estimate from two samples of each (gemini-3.5-flash-lite hearing the clips): none sounded old, so old characters take the middle voices;
- *  a voice it put in both groups is in both pools. Josh's ear overrules the ages. A character gets one voice by the same stable hash as the
- *  hosted voice. */
-type LiveAgeGroup = 'young' | 'middle';
-const liveVoices: Record<Gender, Record<LiveAgeGroup, string[]>> = {
-  f: {
-    young: ['es-419-advisor-7', 'es-419-advisor-6', 'es-419-assistant-1', 'es-419-assistant-2'],
-    middle: ['es-419-assistant-6', 'es-419-advisor-4', 'es-419-concierge-5', 'es-419-tutor-3', 'es-419-assistant-2'],
-  },
-  m: {
-    young: ['es-419-assistant-9', 'es-419-concierge-8', 'es-419-tutor-5'],
-    middle: ['es-419-concierge-2', 'es-419-concierge-7', 'es-419-tutor-2', 'es-419-tutor-4', 'es-419-concierge-8'],
-  },
+/** Gemini Live's Mexican Spanish voices (ids and genders from tests/experiments/model-compare/gemini-voices-mexico.json), as Josh marked them on
+ *  the listening page, 2026-12-29: each said a taco-cart line and a professor-or-priest line, and he picked Yes casual, Yes formal or No for it.
+ *  `fits` is what he said it suits. Left out: advisor-4 (no pick), csagent-9 (No), csagent-8 (neutral, formal only; characters have a gender).
+ *  `age` is a model's estimate from two clips of each (gemini-3.5-flash-lite hearing them; Josh's ear overrules): y under 35, m middle-aged,
+ *  b it said both. None sounded old, so characters 60 and over take middle-aged voices. */
+type Fit = 'casual' | 'formal' | 'both';
+type VoiceAge = 'y' | 'm' | 'b';
+const liveVoices: Record<Gender, { id: string; fits: Fit; age: VoiceAge }[]> = {
+  f: [
+    { id: 'es-419-advisor-6', fits: 'formal', age: 'b' },
+    { id: 'es-419-advisor-7', fits: 'both', age: 'y' },
+    { id: 'es-419-assistant-1', fits: 'formal', age: 'b' },
+    { id: 'es-419-assistant-2', fits: 'formal', age: 'b' },
+    { id: 'es-419-assistant-6', fits: 'formal', age: 'm' },
+    { id: 'es-419-commercial-6', fits: 'formal', age: 'y' },
+    { id: 'es-419-commercial-8', fits: 'both', age: 'y' },
+    { id: 'es-419-commercial-9', fits: 'both', age: 'b' },
+    { id: 'es-419-concierge-5', fits: 'both', age: 'm' },
+    { id: 'es-419-csagent-7', fits: 'both', age: 'y' },
+    { id: 'es-419-podcaster-2', fits: 'both', age: 'b' },
+    { id: 'es-419-training-7', fits: 'formal', age: 'b' },
+    { id: 'es-419-training-8', fits: 'both', age: 'm' },
+    { id: 'es-419-tutor-3', fits: 'formal', age: 'm' },
+  ],
+  m: [
+    { id: 'es-419-assistant-9', fits: 'both', age: 'y' },
+    { id: 'es-419-commercial-1', fits: 'both', age: 'm' },
+    { id: 'es-419-commercial-11', fits: 'formal', age: 'b' },
+    { id: 'es-419-commercial-12', fits: 'both', age: 'm' },
+    { id: 'es-419-commercial-4', fits: 'both', age: 'b' },
+    { id: 'es-419-concierge-2', fits: 'both', age: 'm' },
+    { id: 'es-419-concierge-7', fits: 'formal', age: 'm' },
+    { id: 'es-419-concierge-8', fits: 'both', age: 'b' },
+    { id: 'es-419-csagent-4', fits: 'casual', age: 'b' },
+    { id: 'es-419-podcaster-1', fits: 'casual', age: 'b' },
+    { id: 'es-419-podcaster-3', fits: 'both', age: 'b' },
+    { id: 'es-419-podcaster-4', fits: 'casual', age: 'b' },
+    { id: 'es-419-training-10', fits: 'both', age: 'b' },
+    { id: 'es-419-tutor-2', fits: 'both', age: 'm' },
+    { id: 'es-419-tutor-4', fits: 'both', age: 'm' },
+    { id: 'es-419-tutor-5', fits: 'formal', age: 'y' },
+  ],
 };
 
-export function liveVoiceFor(characterId?: string, gender?: Gender, age?: number): string {
-  const pool = liveVoices[gender ?? 'f'][ageGroup(age) === 'young' ? 'young' : 'middle'];
-  return pool[hash(characterId ?? '') % pool.length];
+/** Roles that talk like a professor, priest or guide rather than a market stall (Josh's two registers, 2026-12-29: "professor or priest vs. taco cart");
+ *  everyone else is casual. Read from the 146 roles in the Mexico cities. */
+const formalRoles = new Set([
+  'sacristán', 'sacristana', 'catequista', 'encargada de la capilla', 'voluntaria de la basílica', 'voluntaria y guía de la iglesia',
+  'maestra de historia', 'maestra de maya', 'maestro jubilado', 'profesora de pintura', 'historiadora', 'arqueóloga', 'bibliotecaria',
+  'custodio de la zona arqueológica', 'guía del jardín', 'arquitecto restaurador', 'bióloga', 'farmacéutica', 'enfermera', 'mayordomo', 'poeta',
+]);
+
+/** A character's Live voice: of their gender, one that suits how they talk (formal roles or casual), and their age when there's a choice; the
+ *  same one every visit (a stable hash). */
+export function liveVoiceFor(characterId?: string, gender?: Gender, age?: number, role?: string): string {
+  const all = liveVoices[gender ?? 'f'];
+  const formal = role !== undefined && formalRoles.has(role.toLowerCase());
+  const fits = all.filter((v) => v.fits === 'both' || v.fits === (formal ? 'formal' : 'casual'));
+  const young = ageGroup(age) === 'young';
+  const aged = fits.filter((v) => v.age === 'b' || v.age === (young ? 'y' : 'm'));
+  const pool = aged.length ? aged : fits;
+  return pool[hash(characterId ?? '') % pool.length].id;
 }

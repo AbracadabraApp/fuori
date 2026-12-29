@@ -37,7 +37,7 @@ export async function POST(request: Request) {
         learnerId,
         characterId: character?.id,
         character: character?.name,
-        voice: character ? liveVoiceFor(character.id, character.gender, character.age) : undefined,
+        voice: character ? liveVoiceFor(character.id, character.gender, character.age, character.role) : undefined,
         placeId: body.data.placeId,
         endedBy: body.data.endedBy,
         seconds: Math.round(body.data.seconds),
