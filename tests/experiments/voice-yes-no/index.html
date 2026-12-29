@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voice yes/no</title>
+<style>
+:root{--bg:#f6f1e7;--ink:#2b2622;--card:#fffdf8;--line:#ddd3c0;--yes:#2f6b3a;--formal:#2d4f7c;--no:#9a3b2a}
+body{font:16px/1.4 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--ink);margin:0;padding:16px;max-width:760px;margin:auto}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:28px 0 8px}
+p.note{margin:4px 0 12px;color:#5b5247}
+.row{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0}
+.row.casual{border-left:6px solid var(--yes)}.row.formal{border-left:6px solid var(--formal)}.row.no{border-left:6px solid var(--no);opacity:.6}
+.name{font-weight:600}.tag{font-size:12px;color:#7a6f60;margin-left:6px}
+.clips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.clips label{font-size:12px;color:#5b5247;display:block}audio{height:34px;max-width:100%}
+button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 12px;margin-right:6px;cursor:pointer}
+button.on.c{background:var(--yes);color:#fff}button.on.f{background:var(--formal);color:#fff}button.on.n{background:var(--no);color:#fff}
+#bar{position:sticky;bottom:0;background:var(--bg);padding:10px 0}
+</style></head><body>
+<h1>Voice yes/no</h1>
+<p class="note">Each voice says a taco-cart line, then a professor-or-priest line. Pick one: <b>Yes, casual</b> (taco cart, market), <b>Yes, formal</b> (professor, priest) or <b>No</b>. A voice can be both by tapping both. Your picks stay in this browser; <b>Copy my picks</b> at the bottom gives them to paste back.</p>
+<div id="list"></div>
+<div id="bar"><button id="copy">Copy my picks</button><span id="count"></span></div>
+<script>
+const VOICES=[{"id": "es-419-advisor-4", "gender": "female", "inGame": true}, {"id": "es-419-advisor-6", "gender": "female", "inGame": true}, {"id": "es-419-advisor-7", "gender": "female", "inGame": true}, {"id": "es-419-assistant-1", "gender": "female", "inGame": true}, {"id": "es-419-assistant-2", "gender": "female", "inGame": true}, {"id": "es-419-assistant-6", "gender": "female", "inGame": true}, {"id": "es-419-assistant-9", "gender": "male", "inGame": true}, {"id": "es-419-commercial-1", "gender": "male", "inGame": false}, {"id": "es-419-commercial-11", "gender": "male", "inGame": false}, {"id": "es-419-commercial-12", "gender": "male", "inGame": false}, {"id": "es-419-commercial-4", "gender": "male", "inGame": false}, {"id": "es-419-commercial-6", "gender": "female", "inGame": false}, {"id": "es-419-commercial-8", "gender": "female", "inGame": false}, {"id": "es-419-commercial-9", "gender": "female", "inGame": false}, {"id": "es-419-concierge-2", "gender": "male", "inGame": true}, {"id": "es-419-concierge-5", "gender": "female", "inGame": true}, {"id": "es-419-concierge-7", "gender": "male", "inGame": true}, {"id": "es-419-concierge-8", "gender": "male", "inGame": true}, {"id": "es-419-csagent-4", "gender": "male", "inGame": false}, {"id": "es-419-csagent-7", "gender": "female", "inGame": false}, {"id": "es-419-csagent-8", "gender": "neutral", "inGame": false}, {"id": "es-419-csagent-9", "gender": "male", "inGame": false}, {"id": "es-419-podcaster-1", "gender": "male", "inGame": false}, {"id": "es-419-podcaster-2", "gender": "female", "inGame": false}, {"id": "es-419-podcaster-3", "gender": "male", "inGame": false}, {"id": "es-419-podcaster-4", "gender": "male", "inGame": false}, {"id": "es-419-training-10", "gender": "male", "inGame": false}, {"id": "es-419-training-7", "gender": "female", "inGame": false}, {"id": "es-419-training-8", "gender": "female", "inGame": false}, {"id": "es-419-tutor-2", "gender": "male", "inGame": true}, {"id": "es-419-tutor-3", "gender": "female", "inGame": true}, {"id": "es-419-tutor-4", "gender": "male", "inGame": true}, {"id": "es-419-tutor-5", "gender": "male", "inGame": true}];
+let picks={};try{picks=JSON.parse(localStorage.getItem('voice-yes-no')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('voice-yes-no',JSON.stringify(picks))}catch(e){}};
+const list=document.getElementById('list');
+function render(){list.innerHTML='';
+ for(const g of ['female','male','neutral']){
+  const vs=VOICES.filter(v=>v.gender===g);if(!vs.length)continue;
+  const h=document.createElement('h2');h.textContent=g[0].toUpperCase()+g.slice(1)+' ('+vs.length+')';list.appendChild(h);
+  for(const v of vs){
+   const p=picks[v.id]||[];const d=document.createElement('div');
+   d.className='row '+(p.includes('no')?'no':p.includes('formal')?'formal':p.includes('casual')?'casual':'');
+   d.innerHTML='<span class="name">'+v.id.replace('es-419-','')+'</span><span class="tag">'+(v.inGame?'in the game now':'not used yet')+'</span>'+
+    '<div class="clips"><div><label>taco cart</label><audio controls preload="none" src="audio/'+v.id+'-casual.wav"></audio></div><div><label>professor / priest</label><audio controls preload="none" src="audio/'+v.id+'-formal.wav"></audio></div></div>';
+   for(const [k,label,cls] of [['casual','Yes, casual','c'],['formal','Yes, formal','f'],['no','No','n']]){
+    const b=document.createElement('button');b.textContent=label;if(p.includes(k))b.className='on '+cls;
+    b.onclick=()=>{let q=(picks[v.id]||[]).slice();
+     if(k==='no')q=q.includes('no')?[]:['no'];else{q=q.filter(x=>x!=='no');q=q.includes(k)?q.filter(x=>x!==k):q.concat(k)}
+     picks[v.id]=q;save();const y=scrollY;render();scrollTo(0,y)};
+    d.appendChild(b)}
+   list.appendChild(d)}}
+ document.getElementById('count').textContent=' '+Object.values(picks).filter(a=>a.length).length+' of '+VOICES.length+' picked';}
+document.getElementById('copy').onclick=async()=>{
+ const out=VOICES.map(v=>v.id.replace('es-419-','')+' ('+v.gender+'): '+((picks[v.id]||[]).join(' + ')||'-')).join('\n');
+ try{await navigator.clipboard.writeText(out);document.getElementById('count').textContent=' copied'}catch(e){prompt('Copy this:',out)}};
+render();
+</script></body></html>
