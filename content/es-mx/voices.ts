@@ -179,20 +179,21 @@ const liveVoices: Record<Gender, { id: string; fits: Fit; age: VoiceAge }[]> = {
   ],
 };
 
-/** Roles that talk like a professor, priest or guide rather than a market stall (Josh's two registers, 2026-12-29: "professor or priest vs. taco cart");
- *  everyone else is casual. Read from the 146 roles in the Mexico cities. */
+/** Roles that talk like a professor, priest or guide rather than a market stall (Josh's two registers, 2026-12-29: "professor or priest vs. taco cart").
+ *  Josh: "formal could apply to anyone who might have high school education", so a formal voice suits everyone; the list only keeps the three
+ *  casual-only voices off these roles. Read from the 146 roles in the Mexico cities. */
 const formalRoles = new Set([
   'sacristán', 'sacristana', 'catequista', 'encargada de la capilla', 'voluntaria de la basílica', 'voluntaria y guía de la iglesia',
   'maestra de historia', 'maestra de maya', 'maestro jubilado', 'profesora de pintura', 'historiadora', 'arqueóloga', 'bibliotecaria',
   'custodio de la zona arqueológica', 'guía del jardín', 'arquitecto restaurador', 'bióloga', 'farmacéutica', 'enfermera', 'mayordomo', 'poeta',
 ]);
 
-/** A character's Live voice: of their gender, one that suits how they talk (formal roles or casual), and their age when there's a choice; the
- *  same one every visit (a stable hash). */
+/** A character's Live voice: of their gender, any but a casual-only voice for a formal role, and their age when there's a choice; the same one
+ *  every visit (a stable hash). */
 export function liveVoiceFor(characterId?: string, gender?: Gender, age?: number, role?: string): string {
   const all = liveVoices[gender ?? 'f'];
   const formal = role !== undefined && formalRoles.has(role.toLowerCase());
-  const fits = all.filter((v) => v.fits === 'both' || v.fits === (formal ? 'formal' : 'casual'));
+  const fits = all.filter((v) => !(formal && v.fits === 'casual'));
   const young = ageGroup(age) === 'young';
   const aged = fits.filter((v) => v.age === 'b' || v.age === (young ? 'y' : 'm'));
   const pool = aged.length ? aged : fits;
