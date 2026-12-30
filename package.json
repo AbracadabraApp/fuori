@@ -15,6 +15,7 @@
     "test:replay": "tsx --env-file-if-exists=.env.local tests/conversations/replay.ts",
     "test:prompt": "tsx tests/check-prompt.ts",
     "test:live-prompt": "tsx tests/check-live-prompt.ts",
+    "test:live-memory": "tsx tests/check-live-memory.ts",
     "test:live-session": "tsx tests/check-live-session.ts",
     "test:live-prompt": "tsx tests/check-live-prompt.ts",
     "test:chips": "tsx tests/check-chips.ts",

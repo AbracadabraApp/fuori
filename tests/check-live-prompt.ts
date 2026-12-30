@@ -19,6 +19,9 @@ for (const city of cities) {
     if ((s.match(/call end_visit/g) ?? []).length !== 2) failures.push(`${c.name}: end_visit should be named in the wind-down and the goodbye`);
     if (!s.includes('only two short sentences')) failures.push(`${c.name}: the length line is missing`);
     if (/\{\w+\}/.test(s)) failures.push(`${c.name}: unfilled placeholder ${s.match(/\{\w+\}/)?.[0]}`);
+    if (!s.includes("You're meeting them for the first time")) failures.push(`${c.name}: no first-meeting line without memory`);
+    const met = liveSystemPrompt(c, 0, { visits: 2, lastVisit: new Date(Date.now() - 2 * 864e5), notes: ['ordered al pastor'] });
+    if (!met.includes('You remember: ordered al pastor')) failures.push(`${c.name}: the character's memory isn't in the prompt`);
   }
 }
 if (!n) failures.push('no characters checked');

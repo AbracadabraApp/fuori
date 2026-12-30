@@ -10,6 +10,7 @@ import { liveVoiceFor } from '@/content';
 import { apiError, apiJson, withLearner } from '@/lib/api';
 import { characterForVisit } from '@/lib/characters/for-visit';
 import { mintLiveToken } from '@/lib/live-session';
+import { loadCharacterMemory } from '@/lib/memory';
 import { allow } from '@/lib/rate-limit';
 import { logServerError } from '@/lib/server-log';
 
@@ -25,7 +26,7 @@ export async function POST(request: Request) {
     const character = characterForVisit(body.data.cityId, body.data.placeId);
     if (!character) return apiError('not_found', 'No one is there');
     try {
-      const live = await mintLiveToken(character, 0);
+      const live = await mintLiveToken(character, 0, await loadCharacterMemory(learnerId, character.id));
       return apiJson({ ...live, characterId: character.id });
     } catch (e) {
       logServerError(request, 'v1 live', e);

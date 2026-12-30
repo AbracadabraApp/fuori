@@ -3,15 +3,22 @@
  *
  * Beginner 0 (Josh, 2026-12-28): the phone sends a Live visit's transcript when the visit ends, so it can be read. Nothing is stored in the
  * database and nothing is built from it: one `live-visit` JSON line in the server log (`railway logs --service Afuera`), with the voice
- * the character had. No memory is kept. When the character ended the visit (`end_visit`) and the learner said something, the Beginner card and the
+ * the character had. The visit is also saved as a conversation and written into the character's memory, as after any visit (2026-12-29: Josh,
+ * "should we save transcripts as we always have?"; memory and its follow-ups, Magda's study file and the score, run after the answer; not the
+ * conversation record, which moves the path). When the character ended the visit (`end_visit`) and the learner said something, the Beginner card and the
  * review card are started on the transcript, under `visitId` (2026-12-29: "both review & beginner"); the app asks for them at
  * GET /v1/learn/card?conversation=<visitId>, with and without review=1, as it does after any visit.
  */
+import { after } from 'next/server';
 import { z } from 'zod';
 import { liveVoiceFor } from '@/content';
 import { apiError, apiJson, withLearner } from '@/lib/api';
 import { characterForVisit } from '@/lib/characters/for-visit';
 import { startLearnCard } from '@/lib/learn-card-writer';
+import { addConversationTurn, startConversation } from '@/lib/memory';
+import { readPromptFile } from '@/lib/prompts/template';
+import { rememberConversation } from '@/lib/remember';
+import { markConversationEnded } from '@/lib/recording';
 import { startReview } from '@/lib/learn-review';
 import { logServerError } from '@/lib/server-log';
 import type { Turn } from '@/lib/types';
@@ -51,6 +58,13 @@ export async function POST(request: Request) {
       const common = { conversationId: body.data.visitId, learnerId, character, cityId: body.data.cityId, transcript, live: true, onError: (err: unknown) => logServerError(request, 'v1 live transcript card', err) };
       startLearnCard({ ...common, placeId: body.data.placeId });
       startReview({ ...common, done: true });
+    }
+    if (character && transcript.some((t) => t.who === 'learner')) {
+      const at = new Date().toISOString();
+      const conversationId = await startConversation(learnerId, character.id, body.data.placeId, body.data.cityId, `open-live-${readPromptFile('open-live.md').version}`);
+      for (const t of transcript) await addConversationTurn(conversationId, learnerId, { who: t.who, text: t.transcript, at });
+      await markConversationEnded(conversationId, learnerId);
+      after(() => rememberConversation(conversationId, learnerId));
     }
     return apiJson({ ok: true });
   });
