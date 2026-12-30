@@ -9,7 +9,7 @@ A Level 0 Beginner conversation as open dialogue: one call per turn, no tree, no
 Josh's steers it follows (his words where exact):
 - "lets start from production prompt" (borrow from 13 only what's chosen); models do better or equal with less control; Fuori "heavily patched with code and rules".
 - Old problems coming back (where-are-you-from, samey shop talk, quiz questions) are information about the prompt, not a failure of the model: remove the cause before adding a rule.
-- Level 0 teaches culture and no language, by design ("This was a goal"). Level 0 spoken dialogue is "mostly english"; a Spanish transcript only "if using for subtitles or other".
+- Level 0 teaches culture and no language, by design ("This was a goal"). **Update 2026-12-29 (Josh):** "The goal of Fuori is learning language through culture. Teaching happens in context", and places that say characters can't speak the language "we should fix"; see `docs/pedagogy.md`. Level 0's prompt line is not changed yet. Level 0 spoken dialogue is "mostly english"; a Spanish transcript only "if using for subtitles or other".
 - Model first, not code scaffolding; scaffolding (glosses, answers, help, chips) kept out of the level text.
 - "the glosses is ready to test".
 - No run without showing the prompts first. The test-designer review process is retired.

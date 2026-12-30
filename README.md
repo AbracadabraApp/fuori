@@ -7,7 +7,7 @@
 **M2 live** (Magda, memory, study file, visit stamps); M3 (polish and language levels) is next. The game is the native iPhone app in `ios/` (one app for both countries); the website is switched off (`proxy.ts` answers only `/v1`, `/api/admin` and `/healthz`). Two server deployments from one codebase on Railway, both from the `live` branch (`npm run release` moves it to `main`): **Fuori** (Italy, 20 cities) and **Afuera** (Mexico, 14 cities), chosen by the `COUNTRY` variable.
 
 - **Play:** cities → places → a spoken conversation. Whisper on Groq hears you, Claude plays the character (`{ line, en }`), ElevenLabs speaks (the phone's own voice as fallback). Settings: your level, show the language's words, show English, allow dialect.
-- **Memory:** characters remember you across visits. When a conversation ends, one call writes the character's notes and the learning notes, which feed Magda's study file. Magda teaches only in Learn's lessons, never in a city (Josh, 2026-11-07).
+- **Memory:** characters remember you across visits. When a conversation ends, one call writes the character's notes and the learning notes, which feed Magda's study file. Explicit lessons are Magda's, in Learn, never in a city (Josh, 2026-11-07); every character teaches in role, in context (Josh, 2026-12-29).
 - **Stations:** a departures board and ticket take you to another city.
 - **Checks:** `npm run test:*` (quick checks), `npm run test:replay` (Josh's real lines replayed through the current prompt), `npm run smoke:live` (a scripted learner on the live servers; `COUNTRY=es-mx` for Mexico).
 - `prototype/index.html` is the original single-page demo (one "day", four scenes) that runs as a claude.ai artifact. Kept as reference.
