@@ -5,14 +5,18 @@ import { cities } from '@/content';
 import { characterForPlace } from '@/lib/characters/for-place';
 import { mintLiveToken } from '@/lib/live-session';
 
+// node args: [note text] [which character, by index in the city's places that have one]
 const city = cities.find((c) => c.id === 'cdmx') ?? cities[0];
-const place = city.places.find((p) => characterForPlace(city, p))!;
+const withPerson = city.places.filter((p) => characterForPlace(city, p));
+const place = withPerson[Number(process.argv[3] ?? 0)];
 const person = characterForPlace(city, place)!;
 const live = await mintLiveToken(person, 0);
 const ws = new WebSocket(`wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token=${live.token}`);
 const log = (s: string) => console.log(s);
 let text = '', turn = 0, sentNote = false;
-const NOTE = "I'll have a taco, thanks.\n\n(Note from the app: the visit is almost over. Wrap it up now with a short, warm goodbye and invite them back for a specific reason.)";
+const note = process.argv[2] ?? 'the visit is almost over. Wrap it up now with a short, warm goodbye and invite them back for a specific reason.';
+const NOTE = `I'll have a taco, thanks.\n\n(Note from the app: ${note})`;
+const AFTER = ['Okay, sure.'];
 const done = new Promise<void>((resolve) => {
   const t = setTimeout(() => { log('TIMEOUT'); ws.close(); resolve(); }, 60_000);
   ws.addEventListener('open', () => { ws.send(JSON.stringify({ setup: { model: live.model } })); log(`character: ${person.name}`); });
@@ -28,6 +32,7 @@ const done = new Promise<void>((resolve) => {
     if (sc?.turnComplete) {
       turn++; log(`TURN ${turn}: ${text.trim()}`); text = '';
       if (!sentNote) { sentNote = true; log('sending learner line + app note as text'); ws.send(JSON.stringify({ realtimeInput: { text: NOTE } })); }
+      else if (AFTER.length) { const said = AFTER.shift()!; log(`sending: ${said}`); ws.send(JSON.stringify({ realtimeInput: { text: said } })); }
       else { ws.close(); clearTimeout(t); resolve(); }
     }
     if (m.error || m.goAway) log(`SERVER: ${JSON.stringify(m).slice(0, 300)}`);
