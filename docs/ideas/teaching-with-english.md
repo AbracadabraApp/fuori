@@ -1,6 +1,6 @@
 # Teaching with English: patterns from the syllabus
 
-2026-10-27 · Josh asked to review the syllabus and pull out the best examples, generalised, for how characters use English to teach (Beginner level dialogue, [beginner-scaffolding.md](beginner-scaffolding.md) → goal 5b: English used to teach, not instead of teaching). Source: the `culture`, `grammar` (explain, trap) and `common_errors` fields of the A1 units in `content/it/syllabus.json` and `content/es-mx/syllabus.json`. Ideas for the prompt and the measure (12c); nothing built from this yet.
+2026-10-27 · Josh asked to review the syllabus and pull out the best examples, generalised, for how characters use English to teach (Beginner level dialogue, [beginner-scaffolding.md](../beginner-scaffolding.md) → goal 5b: English used to teach, not instead of teaching). Source: the `culture`, `grammar` (explain, trap) and `common_errors` fields of the A1 units in `content/it/syllabus.json` and `content/es-mx/syllabus.json`. Ideas for the prompt and the measure (12c); nothing built from this yet.
 
 ## The shape
 
@@ -49,5 +49,5 @@ What it isn't: English that does the language's job ("Here's your sparkling wate
 
 - **In the Beginner prompt:** the shape above as the rule for English ("one sentence that gives the why, the when or the trap, then the phrase"), with the seven patterns as kinds of things worth saying in English. Measured against goal 12c (each English stretch teaching or not).
 - **In each place's `here` line or a premade place note** (roadmap → Beginner level dialogue → premade place notes): the syllabus's `culture` field already holds checked customs for the bar, the market, the pharmacy, the station, the taquería. A place can carry one or two of them, so the character's English is true and leads into a phrase.
-- **In Learn lessons** ([teach-plan.md](teach-plan.md) → Lessons and missions): the same patterns are the "notice" step; patterns 3 and 4 are what a lesson's notice line is.
+- **In Learn lessons** ([teach-plan.md](../teach-plan.md) → Lessons and missions): the same patterns are the "notice" step; patterns 3 and 4 are what a lesson's notice line is.
 - **For the judge (12c):** an English stretch that fits one of the seven patterns and is followed by the phrase is teaching; one that doesn't lead to any of the language isn't.

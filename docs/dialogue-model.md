@@ -118,14 +118,14 @@ Sorted by subject 2026-11-12 (the entries unedited; a line in italics says where
   question, except the goodbye; a Beginner can't start talk unprompted, and a
   turn with nothing to answer is a dead end. From S4 up a question isn't
   required (open talk can be a statement; a character who steps away comes
-  back, docs/dialogue-ideas.md).
+  back, docs/ideas/dialogue-ideas.md).
   *Superseded in part (2026-11-12): the stages are gone; the Beginner's steps end each turn on a question except "questions to ask" (the learner asks) and the goodbye; see "A conversation is bids". That exception stands: see "Questions to ask" above.*
 - **Moving up is offered and chosen** (Josh, 2026-11-11: "a simple offer after N conversations; doesn't have to be success based and is user chosen"; "lets use the level up pages as designed").
 - **Everyone starts at Beginner** (Josh, 2026-11-05: "for now everyone starts
   at beginner"), at S1; Settings → level changes it (Beginner, Intermediate,
   Advanced). Built 2026-11-05: the welcome's button starts everyone at S1
   (lib/welcome.ts → finishWelcome). Faster assessment
-  later: docs/ideas.md → Assessing level faster.
+  later: docs/ideas/ideas.md → Assessing level faster.
   *Since 2026-11-12: at step 1 of the new Beginner.*
 
 ### English and the screen
@@ -214,7 +214,7 @@ What Beginner level dialogue is for. The trial prompt is written against these, 
    - **Setting up the learner's turn:** what they're about to be asked, so they can answer in Italian.
    - **Help when they're lost or ask.**
 
-   Patterns and the best examples from the syllabus: [teaching-with-english.md](teaching-with-english.md).
+   Patterns and the best examples from the syllabus: [teaching-with-english.md](ideas/teaching-with-english.md).
 
    English that lowers it: saying in English what the beginner could have taken in Italian with a gloss (the order, the price, "here you are"); narration and chat that leads to no Italian; repeating in English what was just said in Italian.
 6. **Language a beginner can follow:** short, common words, present tense; the aim is 90% of words at the learner's level.

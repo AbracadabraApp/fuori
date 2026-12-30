@@ -96,7 +96,7 @@ Mexican mural painting style: flat fresco look, simplified forms, strong rhythmi
 
 Earlier estimate (2026-10-11, 5 × 5), kept for history:
 
-An estimate of what it would take to prototype a Mexican Spanish version: **5 cities, 5 places each**. Written 2026-10-11 from a read of the code; nothing built. Revisit once the Italian version is fun to play (see [Ideas → Other languages](ideas.md#other-languages)).
+An estimate of what it would take to prototype a Mexican Spanish version: **5 cities, 5 places each**. Written 2026-10-11 from a read of the code; nothing built. Revisit once the Italian version is fun to play (see [Ideas → Other languages](ideas/ideas.md#other-languages)).
 
 **Short answer:** about two focused days. Italian leaks into the code in about a dozen small, mechanical places; the rest is content, images and voices.
 

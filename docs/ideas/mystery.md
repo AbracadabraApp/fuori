@@ -1,6 +1,6 @@
 # Mystery notes
 
-2026-10-30 · Josh and Claude, in conversation · Ideas, not decided. Builds on [adventures.md](adventures.md) → A mystery to solve.
+2026-10-30 · Josh and Claude, in conversation · Ideas, not decided. Builds on [adventures.md](../adventures.md) → A mystery to solve.
 
 ## Two modes (Josh)
 

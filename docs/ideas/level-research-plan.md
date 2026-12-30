@@ -12,7 +12,7 @@ Match the language of the material to the language of the learner, and move the 
 - The syllabus: 69 units A1–C1 with frames, and a word list (`syllabus-words.csv`).
 - Measures: "lines a beginner can follow" (`lib/level.ts`; baseline 10–25%, goal 90%), the question-kind count, the learner level check (`lib/learner-level.ts`, built but off).
 - Test harnesses: `test:conversations`, simulated learners, the kept recordings (`replay:recordings`).
-- Earlier research: [language-app-levels.md](research/language-app-levels.md), [llm-language-learning.md](research/llm-language-learning.md); every prompt tried, in [prompt-trials.md](prompt-trials.md).
+- Earlier research: [language-app-levels.md](../research/language-app-levels.md), [llm-language-learning.md](../research/llm-language-learning.md); every prompt tried, in [prompt-trials.md](../prompt-trials.md).
 
 ## A working hypothesis to test, not assume
 

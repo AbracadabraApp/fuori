@@ -21,7 +21,7 @@ Read them in order:
 1. [Vision](docs/01-vision.md): who it's for, the learner persona, principles
 2. [Game design](docs/02-game-design.md): the open world, daily suggestions, people, changing scenery, Magda, levelling up, interface
 3. [Cities and people](docs/03-journey.md): city pantries, seed characters, suggested route
-4. Dialogue: [how it works today](docs/dialogue-now.md) (checked against the code), [what's decided](docs/dialogue-model.md), [the plan](docs/dialogue-plan.md), [terms and bids](docs/dialogue-structure-reference.md), [faults with examples](docs/dialogue-ideas.md). The October designs ([conversation engine](docs/archive/04-conversation-engine.md), [M1 conversation model](docs/archive/M1-CONVERSATION-MODEL.md)) are archived
+4. Dialogue: [how it works today](docs/dialogue-now.md) (checked against the code), [what's decided](docs/dialogue-model.md), [the plan](docs/dialogue-plan.md), [terms and bids](docs/dialogue-structure-reference.md), [faults with examples](docs/ideas/dialogue-ideas.md). The October designs ([conversation engine](docs/archive/04-conversation-engine.md), [M1 conversation model](docs/archive/M1-CONVERSATION-MODEL.md)) are archived
 5. [Architecture](docs/05-architecture.md): server stack, voice, data model, API use
 6. [Roadmap](docs/06-roadmap.md): milestones, starting with M1
 7. [Visuals](docs/07-visuals.md): portrait style, moods, SVG avatars, photos
@@ -29,7 +29,7 @@ Read them in order:
 9. [Data model](docs/09-data-model.md): TypeScript interfaces for all content and learner data
 10. [Testing](docs/10-testing.md): testing strategy, conversation tests, validation protocols
 
-Undecided ideas are parked in [docs/ideas.md](docs/ideas.md).
+Undecided ideas are parked in [docs/ideas/ideas.md](docs/ideas/ideas.md).
 
 ## Debugging on the phone
 

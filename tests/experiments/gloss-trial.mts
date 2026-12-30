@@ -1,4 +1,4 @@
-// The gloss trial (docs/ideas.md → Glossing new words in her bubble): Intermediate 13 with a gloss list, played on the walk's places by a
+// The gloss trial (docs/ideas/ideas.md → Glossing new words in her bubble): Intermediate 13 with a gloss list, played on the walk's places by a
 // simulated learner, counted by code, lines printed with their glosses for reading. Product development, not a card: a direction.
 // Plays intermediate-13.md (the Glosses block is in it) straight through runTurn, as take-turn does for an upper visit.
 //   npx tsx --env-file=.env.local tests/experiments/gloss-trial.mts [places=8] [turns=8]

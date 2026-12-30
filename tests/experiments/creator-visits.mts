@@ -12,7 +12,7 @@ import { GAME, CAST } from './creator-game.mjs';
 
 const dir = process.argv[2];
 const values = { country: language.card.country, language: language.name };
-// The designer's prompt is the whole system (docs/creator-designer.md): the creator loop's game facts went in front of
+// The designer's prompt is the whole system (docs/ideas/creator-designer.md): the creator loop's game facts went in front of
 // the genius's instructions; the designer was taught the game and writes the visit model's instructions himself
 const own = readFileSync(join(dir, 'instructions.txt'), 'utf8');
 const system = withDialogueRules(fill(process.env.DESIGNER ? own : `${GAME}\n\n${own}`, values));

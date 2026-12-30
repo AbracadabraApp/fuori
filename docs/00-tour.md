@@ -79,7 +79,7 @@ Postgres, through `lib/db.ts` (`DATABASE_URL`). The schema has three sources: th
 - **How dialogue works:** `docs/dialogue-now.md` says it is checked against the code, **but it is partly behind**: it was last rechecked 2026-11-17 and describes production as the main engine and App Tree as a hidden switch. Since 2026-12-10 Tree 13 is the default. Read it for the Beginner steps, endings and idioms (still accurate as far as I checked), and read `lib/app-tree.ts` and `docs/app-tree-plan.md` for what plays now. Decisions are in `dialogue-model.md`.
 - **State machines:** `docs/state-machines.md`. Read before changing a level, step, conversation lifecycle or screen state; update it in the same commit.
 - **Newest handoff:** `docs/handoff-2026-12-11.md` (what was done, what's unreleased, what to check). Newer work is in `git log` and the end of `progress.md`.
-- **Bugs:** `docs/bugs.md` (B-numbers). Ideas: `docs/ideas.md`, `docs/dialogue-ideas.md`.
+- **Bugs:** `docs/bugs.md` (B-numbers). Ideas: `docs/ideas/ideas.md`, `docs/ideas/dialogue-ideas.md`.
 - **History, not truth:** `docs/archive/`, and `progress.md` (a 3,000-line session log; read the tail, search the rest). "Live" means `git log origin/live` and `/healthz`, not `progress.md`.
 - **Prompts:** `docs/prompt-trials.md` lists what has been tried. Check it before writing a new prompt.
 

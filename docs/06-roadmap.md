@@ -2,7 +2,7 @@
 
 Each milestone ends with something playable on your phone. There is no separate validation phase: the first real test is talking to a character in the app.
 
-This file is the one place for **what's in each milestone** and **what to do next**. Parked ideas live in [Ideas](ideas.md); questions waiting on a decision live in [Open design questions](archive/open-design-questions.md); what happened each session lives in `progress.md`.
+This file is the one place for **what's in each milestone** and **what to do next**. Parked ideas live in [Ideas](ideas/ideas.md); questions waiting on a decision live in [Open design questions](archive/open-design-questions.md); what happened each session lives in `progress.md`.
 
 ## Now
 
@@ -12,7 +12,7 @@ The open to-do list (reorganized 2026-11-08; made specific the same night at Jos
 Clear next step, known how, small; several only wait on Josh's word.
 - [ ] **Release the replies written ahead and play them** (1c87680, built and tested 2026-11-08; released with the 2026-11-08 release, live since): a Beginner's answers said back are answered in ~0.1 s instead of ~2.5 s (local end-to-end, Italy). Next: Josh plays a Beginner conversation and says answers back. Done when: Josh hears the quick replies; `draft-used` / `draft-wasted` in the logs show the share used and the extra calls.
 - [ ] **Josh: play the build on the phone** (bb0b6e6, installed 2026-11-08): the screen never locks mid-conversation; an open space in the first three place cards; a new order the next day, unvisited first. Done when: Josh says it works or names what doesn't.
-- [x] **Claude: log tonight's findings in `docs/dialogue-ideas.md`** (done 2026-11-08, e72b5f49; the two top 10s moved to [play-readings.md](play-readings.md) on 2026-11-14): the Intermediate top 10 (6 of the Beginner problems don't appear there), the kind deep dive, and the place types over time, from the agent reports of 2026-11-08. Done when: committed, with examples quoted from the conversations.
+- [x] **Claude: log tonight's findings in `docs/ideas/dialogue-ideas.md`** (done 2026-11-08, e72b5f49; the two top 10s moved to [play-readings.md](archive/play-readings.md) on 2026-11-14): the Intermediate top 10 (6 of the Beginner problems don't appear there), the kind deep dive, and the place types over time, from the agent reports of 2026-11-08. Done when: committed, with examples quoted from the conversations.
 - [ ] **More dialect as you level up** (the setting in Settings is greyed out). Next: Josh decides whether it's wanted now. Done when: decided.
 
 ### Fairly confident
@@ -43,7 +43,7 @@ Doable, but the outcome depends on a test, a decision or a plan not yet made.
   Done when: a visit has a beginning, a middle and an end that depend on the learner (Josh's ear), a second visit continues rather than restarts, and the step moves.
 - [ ] **The after-conversation page** ([after-conversation.md](after-conversation.md); canvas https://claude.ai/artifact/J8E48kaJyscahyhGebkH8t): the level-up page (Mexico and Italy mocked up, no level numbers, leaving goes to the place list) and the Learn page as its second kind; the Learn-link ideas (leave card, lesson chip, place tip, a fix brought back next visit; progress.md 2026-11-10). The level-up page has since been built on its own (B42, live 2026-11-16); the sheet after a visit was mocked up five times with Josh on 2026-11-15, his pick pending (progress.md). Next: Josh's decisions on the open questions in the doc. Done when: one is chosen to build.
 - [ ] **Country culture on plain pages** (Josh, 2026-11-11; ideas then; since built in part for the station: the board, the ticket sheet over the painted trip map (def792f, live 2026-11-11), Mexico's trip map, and a sound and timer on the ticket-and-map page (2026-11-16)): the station's city list as a departures board with character, a travel interstitial while you go between cities (weather, scenery, several fun ones), and an old-time map that connects the dots of your journey. Not on crowded pages like Settings. Next: one quick mockup each, when Josh wants. Done when: Josh picks or drops each.
-- [ ] **Learning videos and children's shows** (parked in [ideas.md](ideas.md)). Next: nothing until Josh brings it back.
+- [ ] **Learning videos and children's shows** (parked in [ideas.md](ideas/ideas.md)). Next: nothing until Josh brings it back.
 - [ ] **Josh and Sophia play the path.** Next: play as usual. Done when: two weeks of words spoken per week in `format=records` show whether learners move up.
 
 ### Done 2026-11-08 (night)
@@ -96,7 +96,7 @@ Until 2026-11-08 this was the one to-do list, by feature area (reorganized 2026-
 
 **Before testers outside the family** (the list is Stage 2 under Release, below): App Attest; a daily usage budget per learner that survives deploys (today's caps live in the server's memory and reset on every deploy); the image domain; a privacy policy naming Groq, Anthropic and ElevenLabs; the App Privacy label; tester notes. The tester questions need updating first: the wait is now ~2 s, not ~4 s; the Beginner level exists; it's hands-free, not "tap again when you're done". Then Stage 3, the App Store, and the web sunset.
 
-- **N6**, rewritten 2026-11-02 (Josh: "rewrite N6 to meet relevant goals and fold in the proposed leveling work"; plan to share: [n6-release-plan.md](n6-release-plan.md); order proposed by Claude, Josh to confirm). Main goal: every learner at the right level, the level moving as they improve (the leveling model, [research/leveling/07-model.md](research/leveling/07-model.md)); measured by words spoken per conversation (Josh).
+- **N6**, rewritten 2026-11-02 (Josh: "rewrite N6 to meet relevant goals and fold in the proposed leveling work"; plan to share: [n6-release-plan.md](archive/n6-release-plan.md); order proposed by Claude, Josh to confirm). Main goal: every learner at the right level, the level moving as they improve (the leveling model, [research/leveling/07-model.md](research/leveling/07-model.md)); measured by words spoken per conversation (Josh).
   1. ~~**TestFlight build 9**: the scan's app fixes, visit stamps, the Missions placeholder.~~ Uploaded 2026-11-02 (c3d3916; Josh: "go"). Still to check on a phone: the stamps at the largest text size, with VoiceOver, over real pictures.
   2. ~~**A record of each conversation**: step played, words spoken (in the language, own words), help asks; one table, numbers only; words spoken per player per week in the admin.~~ Live 2026-11-02 (7ac9c66; Josh: "go"): `conversation_records`, written when a conversation ends; `/api/admin/conversations?format=records`. Silence isn't in it (the server doesn't see it).
   3. **The leveling model v0 in the app** (server only). Merges the old items 1 (a level for new players), 5 (English fading) and 8 (the level framework). Josh: "go" (2026-11-02).
@@ -512,8 +512,8 @@ Kept for the record; what's next is [Now](#now) above. Item 13 moved there. How 
 - Richer character memories, character life updates, better reasons to return (was M2.1): cut by Josh, 2026-10-15.
 - Email sign-in (was M4): Josh decided no sign-in ([12-native-app.md](12-native-app.md) decision 3).
 - Hosted voices for every character (2026-10-14): ~$7,500 for 686 voices; the 8-voice pool works.
-- Moved to [ideas.md](ideas.md) (2026-10-14): interactive transcript; voice notes and messages from characters.
+- Moved to [ideas.md](ideas/ideas.md) (2026-10-14): interactive transcript; voice notes and messages from characters.
 
 ## Later
 
-See [Ideas](ideas.md): reading moments at real landmarks, food culture conversations, animated clips for the core cast, other languages (a costed estimate for Mexico: [Mexico version](mexico-version.md)).
+See [Ideas](ideas/ideas.md): reading moments at real landmarks, food culture conversations, animated clips for the core cast, other languages (a costed estimate for Mexico: [Mexico version](mexico-version.md)).

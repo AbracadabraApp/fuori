@@ -1,4 +1,4 @@
-// The replay set (docs/dialogue-ideas.md → The examples become a replay set):
+// The replay set (docs/ideas/dialogue-ideas.md → The examples become a replay set):
 // real moments from play, replayed with the code as it stands, so a change to
 // dialogue is measured on the same cases before it ships. Each case runs the
 // turn N times; a judge reads what the voice says (lineFromParts) and counts

@@ -250,7 +250,7 @@ Rule of thumb: adopt what makes Fuori feel like a native iPhone app without pull
 - **Later (after N4), opt-in only.** [Notifications][notifications], [Managing notifications][managing-notifications]
 - **Appropriate:**
   - A **reminder the learner asks for**: Magda says "ci vediamo giovedì" and offers "Remind me", or Settings has "Remind me to practise at 19:00". The learner sets it; it's not us nagging.
-  - **News from the world, if the parked "messages" idea returns** (`docs/ideas.md`): "Rita: *Giulia mi ha chiesto di te*". Today `ideas.md` records it as passed (2026-10-14, "in-app only, no push"), so **Don't** for now.
+  - **News from the world, if the parked "messages" idea returns** (`docs/ideas/ideas.md`): "Rita: *Giulia mi ha chiesto di te*". Today `ideas.md` records it as passed (2026-10-14, "in-app only, no push"), so **Don't** for now.
 - **Permission timing:** never at launch or in onboarding. Ask right after the learner taps "Remind me" (the request then explains itself).
 - **Content:** a short title in English for context, the line in the target language with a few words of English if the learner is a beginner; no app name (the system shows the icon); a generic text for hidden previews ("A message from Rita"). No personal details from the study file.
 - **Frequency and level:** at most one a day, none on a day they've already played; interruption level Passive or Active, **never Time Sensitive**; no badge counts.

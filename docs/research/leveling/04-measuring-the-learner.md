@@ -1,6 +1,6 @@
 # Measuring the learner's level from what they say
 
-2026-11-02 · Research for [level-research-plan.md](../../level-research-plan.md), topic 4 · Scope: Beginner (A1–A2) → Intermediate (B1). Read with [00-what-we-know.md](00-what-we-know.md).
+2026-11-02 · Research for [level-research-plan.md](../../ideas/level-research-plan.md), topic 4 · Scope: Beginner (A1–A2) → Intermediate (B1). Read with [00-what-we-know.md](00-what-we-know.md).
 
 **The question.** Fuori hears every learner turn. From that, how do we tell cheaply and reliably that a Beginner is ready for Intermediate? What we have per turn: Whisper's text (`whisper-large-v3-turbo` on Groq, `verbose_json`, so segment timings and confidence come back too), recording length, silence, the language Whisper detected, whether the learner asked for help or English, and, on the Beginner path, the answers the character offered to say back.
 

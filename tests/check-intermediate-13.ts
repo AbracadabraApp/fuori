@@ -54,7 +54,7 @@ const tt = readFileSync('lib/conversation/take-turn.ts', 'utf8');
 check(/upperPromptFile\(p\.treePrompt\)/.test(tt) && /p\.engine === 'tree' && shaped && setup === null && !beginner/.test(tt), 'take-turn plays it only for an ordinary Intermediate or Advanced turn on the tree picker');
 check(/\.\.\.\(upperFile \? \{ promptFile: upperFile \} : \{\}\)/.test(tt) && /if \(upperFile\) treePlayed = true/.test(tt), 'the file goes to the turn and the switch reports tree');
 
-// Glosses (docs/ideas.md → Glossing new words in her bubble): the prompt asks for them, the reply format lists them, the turn asks for
+// Glosses (docs/ideas/ideas.md → Glossing new words in her bubble): the prompt asks for them, the reply format lists them, the turn asks for
 // them only on an upper visit, and the saved turn keeps them
 check(/In "glosses", list each word or phrase/.test(sys) && /Your line has no English in it and no brackets/.test(sys), 'the Glosses block is in the file');
 check(/"glosses": \[/.test(sys), 'the reply format lists glosses');

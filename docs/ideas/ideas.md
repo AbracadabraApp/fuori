@@ -4,7 +4,7 @@ Ideas worth keeping that are **not part of the current plan**. Nothing here is s
 
 Ideas about how conversations go (when the learner speaks, characters stepping away, corrections, voices) are in [Dialogue ideas](dialogue-ideas.md).
 
-**Adopted on 2026-10-09** and moved into the numbered docs: the open-ended world, Magda the tutor, dialect that grows with level, generated characters, and the Instagram-style interface (see [Game design](02-game-design.md)). Real photos for places and food are in [Visuals](07-visuals.md).
+**Adopted on 2026-10-09** and moved into the numbered docs: the open-ended world, Magda the tutor, dialect that grows with level, generated characters, and the Instagram-style interface (see [Game design](../02-game-design.md)). Real photos for places and food are in [Visuals](../07-visuals.md).
 
 ## Word chips for Beginner (Josh, 2026-12-07: "highlight words as spoken ... or feature glossed words"; "pop and fade")
 
@@ -81,7 +81,7 @@ Stay in the same day until you succeed, or choose to move on.
 - Visible progress: loop 1 vs loop 3 of the same conversation.
 
 **The tension**
-- If the day resets, characters forget you, which works against "people remember you" (see [Vision](01-vision.md)).
+- If the day resets, characters forget you, which works against "people remember you" (see [Vision](../01-vision.md)).
 - Forced loops risk boredom and quitting.
 
 **A possible shape**
@@ -150,11 +150,11 @@ Log friction moments (silence or abandoned scenes, "Come si dice?" presses, `con
 
 Use the same engine for Spanish, French and so on.
 
-- **The code is the easy part.** Scenes, characters, memory, the diario, corrections and the simulated learner are language-neutral. The language-specific bits (Whisper code, voices, level rules, prompt examples, UI words) are kept in a per-language config from the start; see "Keeping other languages possible" in [Architecture](05-architecture.md).
+- **The code is the easy part.** Scenes, characters, memory, the diario, corrections and the simulated learner are language-neutral. The language-specific bits (Whisper code, voices, level rules, prompt examples, UI words) are kept in a per-language config from the start; see "Keeping other languages possible" in [Architecture](../05-architecture.md).
 - **The content is the real cost.** Each language needs its own route, cast, customs, portraits and voices, roughly the work of building Roma again per city. Claude can draft much of it; someone who knows the culture should shape it.
 - **Other AI models** are possible but not worth abstracting now, since the plan relies on Claude features like structured outputs and prompt caching. Keeping all model calls in `lib/claude.ts` keeps a swap to one file.
 
-- **Mexico:** a costed estimate for a 5-city prototype is in [Mexico version](mexico-version.md) (2026-10-11).
+- **Mexico:** a costed estimate for a 5-city prototype is in [Mexico version](../mexico-version.md) (2026-10-11).
 
 Revisit once the Italian version is fun to play.
 
@@ -176,7 +176,7 @@ Museums, churches and landmarks you pass while travelling become reading moments
 - **Why:** it adds reading, which the game otherwise lacks, and the facts give conversations something to talk about ("Hai visto i mosaici?").
 - **Risk:** facts must be right; keep to well-known places and check generated texts once before they ship.
 - **Real photos:** cultural sites and dishes can use actual photographs instead of illustrations. People stay illustrated; real places and food are shown like photos you took or postcards you picked up, which also suits a travel journal.
-  - (Adopted in [Visuals](07-visuals.md).) Sources: Wikimedia Commons (huge coverage of Italian churches, museums and landmarks; mostly CC BY / CC BY-SA, so attribution is required), Unsplash and Pexels (free to use, attribution appreciated).
+  - (Adopted in [Visuals](../07-visuals.md).) Sources: Wikimedia Commons (huge coverage of Italian churches, museums and landmarks; mostly CC BY / CC BY-SA, so attribution is required), Unsplash and Pexels (free to use, attribution appreciated).
   - Download and store the images with the app rather than linking to the source sites, and record source URL, author and licence next to each one in the content files. Show a small credit line under each photo.
 
 ## Food culture conversations
@@ -357,7 +357,7 @@ Italians send voice messages constantly. In a voice-first app, a 20-second voice
 
 ### Magda (M2)
 
-The teacher at the school for foreigners in each city, with the learner profile behind her lessons. See [Game design → Magda](02-game-design.md#magda-at-the-school). (Whether she also messages between visits is open.)
+The teacher at the school for foreigners in each city, with the learner profile behind her lessons. See [Game design → Magda](../02-game-design.md#magda-at-the-school). (Whether she also messages between visits is open.)
 
 ### Guardrails
 
@@ -376,7 +376,7 @@ The teacher at the school for foreigners in each city, with the learner profile 
 ## Other ideas from the conversation so far
 
 - **Pronunciation scoring**: deliberately out of scope for now.
-- **Characters who reappear in later cities** (Davide visits Bologna): partly in [The journey](03-journey.md); worth expanding into a thread that runs through the whole season.
+- **Characters who reappear in later cities** (Davide visits Bologna): partly in [The journey](../03-journey.md); worth expanding into a thread that runs through the whole season.
 
 ---
 
@@ -431,7 +431,7 @@ Josh, thinking aloud. Feedback in the session; notes here so they aren't lost.
 
 ## Level, speaking and review (discussion 2026-10-11)
 
-The stance (immersion; characters above your level are fine; teaching in character is fine) is now in [Vision → Level](01-vision.md#level). Saving conversations and the review log are in [Roadmap → M1](06-roadmap.md#m1-navigate-cities-and-hold-a-conversation-thats-remembered); decisions waiting on Josh are in [Open design questions → 11](archive/open-design-questions.md#11-level-and-speaking-2026-10-11). Parked here:
+The stance (immersion; characters above your level are fine; teaching in character is fine) is now in [Vision → Level](../01-vision.md#level). Saving conversations and the review log are in [Roadmap → M1](../06-roadmap.md#m1-navigate-cities-and-hold-a-conversation-thats-remembered); decisions waiting on Josh are in [Open design questions → 11](../archive/open-design-questions.md#11-level-and-speaking-2026-10-11). Parked here:
 
 - **A learner level that travels with you.** Not for making every character speak to it. Starts from what the learner says, updates from how they speak; used by the review log to judge what was likely new, maybe lightly by characters. (M2 in the roadmap.)
 - **Character-judged success.** Did the exchange work? Concrete questions, not a 1–10 score, because characters are generous. Success says you're getting by; review items are what stretch you. (M2.)
@@ -442,7 +442,7 @@ The stance (immersion; characters above your level are fine; teaching in charact
 ## Beginner help: school, children, street helper (Josh, 2026-10-12)
 
 Prompted by "help more beginner level people". Rule behind all three: **everyone teaches, nobody lectures** (see Vision, principle 7).
-- **A school for foreigners** in each city, where Magda teaches (Josh, 2026-10-13): one-on-one, what you ask for or what she suggests from the learner profile. A short class, then "go try it at the bar next door"; maybe classmates who are other learners (an AI German student, a Brazilian au pair) speaking simple, imperfect Italian. Class → street → class. (See [Game design → Magda](02-game-design.md#magda-at-the-school).)
+- **A school for foreigners** in each city, where Magda teaches (Josh, 2026-10-13): one-on-one, what you ask for or what she suggests from the learner profile. A short class, then "go try it at the bar next door"; maybe classmates who are other learners (an AI German student, a Brazilian au pair) speaking simple, imperfect Italian. Class → street → class. (See [Game design → Magda](../02-game-design.md#magda-at-the-school).)
 - **Children** speak in short, simple, repeated sentences and don't judge: good A1 practice. Always in family settings with a parent or grandparent in the scene (the baker's daughter doing homework behind the counter, a kid with his nonna at the park). Topics stay a child's: school, pets, football, gelato. Firm prompt guardrails and a judge check that every child conversation stays age-appropriate.
 - **A street helper** (a neighbour on a bench): step aside, ask in English "how do I ask for the bill?", hear the line, go back and try it. The "help me say it" idea with a face. Likely first to build: fixes the freeze-and-quit moment, works in every city, needs no new place.
 - Other beginner ideas from the same brainstorm: tap the subtitle to replay slower; tap a word for its meaning; English that fades with visits; characters who notice confusion (by silence and length, not phrases); 2–3 tappable reply hints at A1; beginner-friendly places first in the feed; a tiny goal per visit; short A1 visits; a 60-second recap; a warm-up of 3 likely phrases before entering.
@@ -454,7 +454,7 @@ Prompted by "help more beginner level people". Rule behind all three: **everyone
 - **Quizlet second, text only:** Quizlet has no public API, so the most Fuori can offer is a copyable list in the format Quizlet's import accepts (term, tab, meaning per line). No audio or context.
 - **Gemini / NotebookLM** have flashcards but no API to push cards into.
 - **First, the content:** the export is only as good as the review log's picks, which are still debug-only and unchecked. Make those trustworthy before building the export.
-- **Demo planned for M2:** [study-export-demo.md](study-export-demo.md).
+- **Demo planned for M2:** [study-export-demo.md](../study-export-demo.md).
 - **Result (Josh, 2026-10-14):** a transcripts-only Markdown file in Gemini Notebook works; the Anki and Quizlet exports above are dropped. Don't build review features that repeat what the notebook does.
 - **Low-priority idea: flashcards with Magda.** The only study feature Josh might include: a simple flashcard review of words the people the learner met actually said, at the school. Not planned.
 - **Low-priority idea: point learners to Gemini Notebook (Josh, 2026-10-14).** Tell a learner who wants more review that they can use it, with a way to get their study export (today it's admin-only). Not planned.

@@ -172,7 +172,7 @@ public actor APIClient {
         public init(text: String, word: String, en: String) { self.text = text; self.word = word; self.en = en }
     }
 
-    /// A word or phrase of the line as written in it, with its English (docs/ideas.md → Glossing new words in her bubble)
+    /// A word or phrase of the line as written in it, with its English (docs/ideas/ideas.md → Glossing new words in her bubble)
     public struct Gloss: Codable, Sendable, Equatable, Hashable {
         public let text: String
         public let en: String

@@ -69,7 +69,7 @@ export const turnOutputWithAnswersJsonSchema = {
 };
 
 /** The words and phrases a printed line brings that the learner couldn't get from English or from earlier in the visit,
- *  each as written in the line with a short English that follows its form (docs/ideas.md → Glossing new words in her bubble;
+ *  each as written in the line with a short English that follows its form (docs/ideas/ideas.md → Glossing new words in her bubble;
  *  Josh, 2026-12-03: inline, meaning only). Empty is fine. Used for Intermediate 13's reply, behind the App Tree switch. */
 export const glossesField = {
   type: 'array',
@@ -85,7 +85,7 @@ export const glossesField = {
   },
 };
 
-/** Beginner word chips (hidden switch; docs/ideas.md → Word chips): up to two words of the line worth catching, each as
+/** Beginner word chips (hidden switch; docs/ideas/ideas.md → Word chips): up to two words of the line worth catching, each as
  *  written in the line, in its dictionary form, with a short English following the line's person and tense. Empty is fine. */
 export const chipsField = {
   type: 'array',

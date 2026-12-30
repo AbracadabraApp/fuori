@@ -1,4 +1,4 @@
-// The creator as designer (docs/creator-designer.md; Josh, 2026-11-30): what he's taught about the game, and nothing
+// The creator as designer (docs/ideas/creator-designer.md; Josh, 2026-11-30): what he's taught about the game, and nothing
 // else. Josh: "Let the creator build the best game"; "He gets output (how is he doing) not input rules, bugs, etc";
 // "We may need to teach him basics about the game (language & culture, spoken, turns) visit unique places in cities";
 // "I'd explain memory, here header, maybe traits"; "I don't think he needs anything else but he should ask questions";

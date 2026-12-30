@@ -36,7 +36,7 @@ Each look script checks that the sentence it replaces is still in the prompt and
 
 ### Where the results are
 
-- **Written up, in git:** `docs/turn-notes-and-characters.md` (the whole day in order: the goal, the four layers, every look with its counts and example lines, and where it stands). `docs/prompt-trials.md` → "N1 (2026-11-16)" for the one card. `docs/character-inventory-mexico.md` for the sort of Mexico's 165 characters. `progress.md` → "2026-11-16 (Mac mini, with Josh)".
+- **Written up, in git:** `docs/ideas/turn-notes-and-characters.md` (the whole day in order: the goal, the four layers, every look with its counts and example lines, and where it stands). `docs/prompt-trials.md` → "N1 (2026-11-16)" for the one card. `docs/archive/character-inventory-mexico.md` for the sort of Mexico's 165 characters. `progress.md` → "2026-11-16 (Mac mini, with Josh)".
 - **Raw output of card N1:** `tests/experiments/out/n1-es-mx-real-2026-11-162231.json` and the pilot beside it, in `~/fuori-levelup` on the Mac mini (gitignored).
 - **Raw output of the looks, and the saved visits they used:** `/private/tmp/claude-501/-Users-joshpetersen-fuori/22750e41-5fd4-4dd7-94c2-9d2430e9efdc/scratchpad/today/` on the Mac mini. It is a session scratch folder and may be cleared. It holds learners' own lines (`convs.json`, `recent.json`, `moments.json`, `bid-look.txt`, `mx-text.txt` and others): private, never to go in git or anywhere public. The visits can be fetched again from the admin API (`GET /api/admin/conversations?since=&until=&limit=`, key `ADMIN_KEY` passed with `node --env-file=…`, never read from the file); `fetch3.mjs` and `recent.mjs` there show how.
 

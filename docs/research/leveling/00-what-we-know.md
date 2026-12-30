@@ -1,6 +1,6 @@
 # Leveling: what we already know
 
-2026-11-02 · Phase 0 of [level-research-plan.md](../../level-research-plan.md) · Scope: Beginner → Intermediate. Read from the repo only; where a claim is inferred rather than stated, it says so.
+2026-11-02 · Phase 0 of [level-research-plan.md](../../ideas/level-research-plan.md) · Scope: Beginner → Intermediate. Read from the repo only; where a claim is inferred rather than stated, it says so.
 
 ## 1. Current system, as built
 

@@ -1,4 +1,4 @@
-// D1 (docs/dialogue-plan.md; docs/learner-loop.md → bids for returns; Josh, 2026-11-14: "characters should make
+// D1 (docs/dialogue-plan.md; docs/ideas/learner-loop.md → bids for returns; Josh, 2026-11-14: "characters should make
 // strong bids for returns - that is a goal"): does the goodbye carry an invitation from the character's world for
 // next time, while staying a goodbye (done, no question)? Replays the learner's last line (their goodbye) of saved
 // visits: Italy's through the Intermediate call, Mexico's Beginner visits through the step-1 call, N takes each.

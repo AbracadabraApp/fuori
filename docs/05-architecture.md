@@ -72,7 +72,7 @@ Hand-written content (city pantries, Magda, level rules, prompts, idioms) lives 
 Learner data, starting with character memory in M1, lives in **Railway Postgres**, not on the phone. Reasons (written for the web app):
 
 - **Safari erases site storage** (localStorage, IndexedDB) after about 7 days without a visit unless the site is added to the home screen. Characters would forget you after a short trip.
-- **The server needs it.** Messages from characters (see `docs/ideas.md`) require the server to know who you've met and what you talked about.
+- **The server needs it.** Messages from characters (see `docs/ideas/ideas.md`) require the server to know who you've met and what you talked about.
 - **It can be inspected.** Tests, debugging and both Claude sessions can see what a character remembers and why.
 - **No migration later.** Starting on the phone would mean building storage twice and moving data between them.
 
@@ -127,7 +127,7 @@ Fuori started Italian-only; four cheap rules kept a second language from being a
 
 **Related rule: don't build on predicting what people will say.** No phrase lists or keyword filters for what learners or characters say (or what Whisper invents); prefer signals that work in any language, such as recording length, silence, or a judge call that reads the whole conversation.
 
-Not building: a language picker or translated UI. See [Ideas](ideas.md#other-languages).
+Not building: a language picker or translated UI. See [Ideas](ideas/ideas.md#other-languages).
 
 ## Costs
 

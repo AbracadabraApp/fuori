@@ -1,6 +1,6 @@
 # Readings of play
 
-What real conversations show, good and bad, read from saved visits. One place for them (Josh, 2026-11-14, yes to merging): the best visits taken apart (started 2026-11-14 from `docs/learner-loop.md`, as great-conversations.md), and the two top-10 readings of problems with why Beginner reads flat (moved from `docs/dialogue-ideas.md`, written 2026-11-08). Ideas stay in dialogue-ideas.md, bugs in bugs.md.
+What real conversations show, good and bad, read from saved visits. One place for them (Josh, 2026-11-14, yes to merging): the best visits taken apart (started 2026-11-14 from `docs/ideas/learner-loop.md`, as great-conversations.md), and the two top-10 readings of problems with why Beginner reads flat (moved from `docs/ideas/dialogue-ideas.md`, written 2026-11-08). Ideas stay in dialogue-ideas.md, bugs in bugs.md.
 
 # The best visits
 

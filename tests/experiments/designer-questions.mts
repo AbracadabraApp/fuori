@@ -1,4 +1,4 @@
-// The designer's questions (docs/creator-designer.md → His questions): taught the game and nothing else, he asks what
+// The designer's questions (docs/ideas/creator-designer.md → His questions): taught the game and nothing else, he asks what
 // he needs to know before he writes his rules. Claude drafts answers; Josh approves (Josh: "2").
 //   npx tsx --env-file=.env.local tests/experiments/designer-questions.mts <folder>
 import { writeFileSync, mkdirSync } from 'node:fs';

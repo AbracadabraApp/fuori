@@ -1,6 +1,6 @@
 import Foundation
 
-/// Where each gloss of a line goes: right after its word (Josh, 2026-12-03, docs/ideas.md → Glossing new words in her
+/// Where each gloss of a line goes: right after its word (Josh, 2026-12-03, docs/ideas/ideas.md → Glossing new words in her
 /// bubble: inline, typed with the word, the voice saying only the language). Pure, so tests can feed it real lines.
 public enum GlossRuns {
     public struct Insertion: Equatable, Sendable {

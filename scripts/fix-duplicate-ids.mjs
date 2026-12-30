@@ -10,7 +10,7 @@
  *   node scripts/fix-duplicate-ids.mjs --write      # apply renames to city files
  *   railway run node scripts/fix-duplicate-ids.mjs --db  # fix database (after --write)
  *
- * See docs/duplicate-ids-fix.md for the full plan.
+ * See docs/archive/duplicate-ids-fix.md for the full plan.
  */
 
 import { readFileSync, writeFileSync, readdirSync } from 'fs';

@@ -9,7 +9,7 @@ Rewritten 2026-11-02 at Josh's request ("rewrite N6 to meet relevant goals and f
   - **Visit stamps:** built 2026-10-30, not yet on a phone; they ship with build 9.
   - **Transcription measured** on the 31 kept recordings: no model switch.
   - **A reason to be there** for all 61 of Mexico's shown characters (1c35809).
-  - **The first leveling measurements** ([research/leveling/07-model.md](research/leveling/07-model.md)).
+  - **The first leveling measurements** ([research/leveling/07-model.md](../research/leveling/07-model.md)).
 - **Dropped:**
   - **The goodbye rule:** Josh, 2026-10-30, "a lot of code for not a clear problem". Lessons keep their own turn-count end.
   - **The level question as buttons:** placement becomes a conversation inside the leveling model, item 3.
@@ -31,7 +31,7 @@ Learning comes first (CLAUDE.md: "It's a language-learning game, not a language-
 
 ## What the leveling measurements found (2026-11-02, Italy)
 
-Each setting was changed on its own and played with the same 10 people. Each result is the share of words a newcomer can follow, counting the English they hear ([07-model.md](research/leveling/07-model.md)):
+Each setting was changed on its own and played with the same 10 people. Each result is the share of words a newcomer can follow, counting the English they hear ([07-model.md](../research/leveling/07-model.md)):
 
 - **The English echo** is the one Beginner setting that changes how much is followable: turning it off costs about 30 points.
 - **The talk instructions for stages 2 and 3 do nothing.** The Beginner prompt's own rules win.
@@ -58,14 +58,14 @@ The biggest step is from 3 to 4, where the echo goes. "Mostly the language, echo
 | 1 | **TestFlight build 9:** the scan's app fixes (Flashcards, the recorder, the voice, Learn pausing the conversation), visit stamps, and the Missions placeholder. The family is playing bugs that are already fixed. | All | "Go" |
 | 2 | **A record of each conversation:** the step it played at, plus counts. The counts are words spoken, how many in the language, how many in the learner's own words, help asks (one word or the whole line), and silences. It's one table, numbers only, no words or audio. Moving up and supports coming back need it, and it's what the model will learn from. Words spoken, a line per player per week, shows in the admin. | Level | Yes to the database change |
 | 3 | **The leveling model, version 0, in the app** (server only: it ships with a deploy, not a build). Details below. | Level | Yes to replacing today's Beginner level |
-| 4 | **The lesson shape** ([teach-plan.md](teach-plan.md)): Magda teaches on the conversation screen, a practice dialogue is the assignment, then her review. The biggest teaching gain left. | Teaching | Approve the screen design |
+| 4 | **The lesson shape** ([teach-plan.md](../teach-plan.md)): Magda teaches on the conversation screen, a practice dialogue is the assignment, then her review. The biggest teaching gain left. | Teaching | Approve the screen design |
 | 5 | **A shorter end-of-turn wait** for Intermediate and Advanced; Beginners keep 2.5 s. The transcription measure is done, so this is only the tuning. | Speed | The wait, before it ships |
 | 5b | **Faster replies:** prompt caching (0.1–0.3 s, no change to what she says); finding the 0.4 s Beginner turns lost since 10-26 (2.3 s Italy, 2.1 s Mexico today); preparing her reply during the silence (up to ~1 s). Added 2026-11-02, not started. | Speed | A go for preparing the reply during the silence |
 | 6 | **Parity with the web:** stations and ticket, the city picker. | World | Stations' design; what's wrong with the picker |
-| 7 | **Adventures** ([adventures.md](adventures.md)): places where something happens, people with something to show, a mystery across days and places. | World | Your ideas, still forming |
+| 7 | **Adventures** ([adventures.md](../adventures.md)): places where something happens, people with something to show, a mystery across days and places. | World | Your ideas, still forming |
 | 8 | **Missions**, once they're defined; the placeholder ships in build 9. The card maker waits on them. | Teaching | What missions are for |
 | 9 | **The conversation library and the turn-timings log:** words, audio and timings kept beyond the family's recordings. | Speed | A privacy decision; each further learner, one at a time |
-| 10 | **The full A1 flashcard decks** ([flashcards.md](flashcards.md)): the 60-card pilots (picturable nouns from the first A1 units) grown to the A1 words that can be pictured, about 400–500 a country (the syllabus has 520 A1 nouns for Italy, 410 for Mexico). Claude writes the card list, Josh reviews it, then pictures, voices and a contact sheet for Josh, and the upload. Content and R2 only: it ships with a deploy, not a build. About $25 for both countries. More words in play is what the feed was missing (Josh's Mexico session: "5 is not a feed"). Added 2026-11-04. | Teaching | A go; whether verbs get scene cards; keep or cut the pilot's flagged words (signorina, aula, mensa, pagina) |
+| 10 | **The full A1 flashcard decks** ([flashcards.md](../flashcards.md)): the 60-card pilots (picturable nouns from the first A1 units) grown to the A1 words that can be pictured, about 400–500 a country (the syllabus has 520 A1 nouns for Italy, 410 for Mexico). Claude writes the card list, Josh reviews it, then pictures, voices and a contact sheet for Josh, and the upload. Content and R2 only: it ships with a deploy, not a build. About $25 for both countries. More words in play is what the feed was missing (Josh's Mexico session: "5 is not a feed"). Added 2026-11-04. | Teaching | A go; whether verbs get scene cards; keep or cut the pilot's flagged words (signorina, aula, mensa, pagina) |
 
 Items 1–3 can run at the same time: build 9 is the app, items 2 and 3 are the server.
 
@@ -87,7 +87,7 @@ Not in version 0: the speaking judge, which the step into Intermediate may want 
 
 ## Before anyone outside the family
 
-Not part of N6 unless Josh moves it in ([06-roadmap.md](06-roadmap.md) → Release, Stage 2):
+Not part of N6 unless Josh moves it in ([06-roadmap.md](../06-roadmap.md) → Release, Stage 2):
 - App Attest;
 - a daily usage budget per learner that survives deploys;
 - an image domain;

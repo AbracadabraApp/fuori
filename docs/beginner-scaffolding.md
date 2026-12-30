@@ -221,6 +221,6 @@ Fixed scripts per character, the same for every learner, in one neighbourhood (T
 
 A second voice was to say your reply after each tap. Moving up: at 15 turns on a step, ask at the end of the conversation whether you're ready for less help; from 15 to 30 a "Less help" button; at 30 move up automatically, with Settings to step back; never down on its own. None of steps 2–5 or the moves were built.
 
-**19 October: three "levels", partly kept.** 1. Character teaching (she teaches the line you need, in role, with taps at the start of each conversation that run out), 2. practising conversation, no taps, 3. today's game. Kept: the taps per conversation that run out (stage A's schedule). Dropped: character teaching as a separate step ([proposal-level1-teaching.md](proposal-level1-teaching.md), not chosen 2026-10-20); calling these levels (2026-10-21). Still open: no translation line (above).
+**19 October: three "levels", partly kept.** 1. Character teaching (she teaches the line you need, in role, with taps at the start of each conversation that run out), 2. practising conversation, no taps, 3. today's game. Kept: the taps per conversation that run out (stage A's schedule). Dropped: character teaching as a separate step ([proposal-level1-teaching.md](ideas/proposal-level1-teaching.md), not chosen 2026-10-20); calling these levels (2026-10-21). Still open: no translation line (above).
 
 **18–19 October: the first build,** behind a hidden test switch with a step picker (1–3) on the phone. Replaced on 2026-10-21 by the server deciding, with no switch.

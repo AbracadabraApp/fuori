@@ -37,7 +37,7 @@ The Learn page, opened from the book next to Settings:
 - **Measure before changing.** Every prompt change is tested against a baseline (`tests/experiments/`, `npm run test:conversations`) and recorded in `docs/prompt-trials.md`, kept or dropped. Each prompt has a version and a changelog.
 - **No phrase lists or keyword filters**: signals that work in any language, or a judge call.
 - **Done means used**: run end to end (`npm run smoke:live` in both countries), deploy confirmed, and on Josh's phone for anything with audio.
-- **Ideas wait for decisions**: `docs/ideas.md` and `docs/dialogue-ideas.md` (problems seen in play, collected with examples before any fix).
+- **Ideas wait for decisions**: `docs/ideas/ideas.md` and `docs/ideas/dialogue-ideas.md` (problems seen in play, collected with examples before any fix).
 
 ## Ruled out, so don't propose them
 

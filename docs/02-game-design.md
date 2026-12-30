@@ -143,4 +143,4 @@ Instagram-like and phone-first. Original mockups: [Fuori mockups](https://claude
 
 ## Out of scope for now
 
-Pronunciation scoring, multiplayer, other languages. See [Ideas](ideas.md) for parked ideas.
+Pronunciation scoring, multiplayer, other languages. See [Ideas](ideas/ideas.md) for parked ideas.

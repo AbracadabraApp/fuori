@@ -1,4 +1,4 @@
-// One round of the designer (docs/creator-designer.md): taught the game and the approved answers to his questions, he
+// One round of the designer (docs/ideas/creator-designer.md): taught the game and the approved answers to his questions, he
 // writes his rules (the game's design, for himself) and then his prompt from them. From round 2 he also has his own
 // earlier rules, prompt and visits, from the round he's continuing (chosen by score out of his sight; never why), and is
 // asked only whether each is an engaging conversation (Josh, 2026-11-30: "I'd let him go. Maybe just have him read and ask

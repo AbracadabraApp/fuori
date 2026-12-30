@@ -37,13 +37,13 @@ what's open. Read it before any work on levels, steps, length or how hard the la
 
 ## What was tried (most in October and November, for production)
 
-- `docs/level-research-plan.md` (11-02): the problem in Josh's words, the plan, three questions for him.
+- `docs/ideas/level-research-plan.md` (11-02): the problem in Josh's words, the plan, three questions for him.
 - `docs/research/leveling/` 00–07: what we know (00, with a table of everything tried and why it worked or not),
   learning science (01), other products (02), controlling generation (03), measuring the learner (04), designs (05),
   the first run (06), the model Josh accepted on 11-02 (07: one number per learner, settings that put followable words
   at 90–95%). Prototype: `tests/experiments/leveling/` (ladder, dials, simulated learners).
 - `docs/research/language-app-levels.md`: how other apps handle level ("Tell the character, then measure it").
-- `docs/proposal-level1-teaching.md` (10-19): characters teach their lines at level 1; proposed, not built.
+- `docs/ideas/proposal-level1-teaching.md` (10-19): characters teach their lines at level 1; proposed, not built.
 - Prompt history: `content/<country>/prompts/levels.md`, `leveling.md`, and `docs/prompt-trials.md`.
 - Notable result (00 §3): a rewrite pass for beginner lines, 10-16: "Simpler, but lost persona, place, teaching; +1–3 s";
   "Better with whole conversation in view". Today's App Tree editor is that idea with the whole visit in view.
@@ -82,7 +82,7 @@ October CEFR-named judge, plus one call a line for tense and address. Scratch sc
 - Production's figure is helped by the English mixed into its step-1 lines, which the judges count as known.
 - Josh, 2026-12-07: "As the app has developed it's become clear it is tough for beginners and may have too little
   teaching for new Learners." Ideas raised, none decided: describe the listener to the writer instead of a level
-  number; grade a written tree and send it back once with its hard words; a scripted level 0 (`docs/ideas.md`).
+  number; grade a written tree and send it back once with its hard words; a scripted level 0 (`docs/ideas/ideas.md`).
 
 ## Open
 

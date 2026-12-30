@@ -134,7 +134,7 @@ Limits: he studied couples, not strangers and not language learners. Everything 
 
 - **Two moves a turn.** A character's turn accepts what the learner just offered, then makes a bid. Nunzio's best exchange: Josh, "Mia nonno lavora in una giardina in San Francisco" (a bid: something shared); Nunzio, "Ma guarda! Allora suo nonno fa il mio stesso mestiere" (accepts), "Che tipo di giardino cura, lo sa?" (bids, on Josh's subject).
 - **It covers both speakers.** § 13.4 says the table's missing piece is the pairs across speakers; bid and accept are that pair.
-- **The failures get plain names:** no accept (the character carries on with its own subject: the "asks and carries on as if answered" fault in [dialogue-ideas.md](dialogue-ideas.md)); no bid (a dead end); a bid that only allows an accept (either-or, the ping-pong); a bid that costs too much to answer.
+- **The failures get plain names:** no accept (the character carries on with its own subject: the "asks and carries on as if answered" fault in [dialogue-ideas.md](ideas/dialogue-ideas.md)); no bid (a dead end); a bid that only allows an accept (either-or, the ping-pong); a bid that costs too much to answer.
 - **A statement can be a bid.** "Lo mangiavo da ragazzo anche io" has no question mark and invites a response. The issue is whether a turn leaves something to accept, not whether it ends on a question.
 - **A good bid above Beginner leaves room for the learner's own bid.** "Vede le radici che scendono dai rami?" got Josh's own bid back (walking in the gardens, his name); "Nel suo paese ci sono giardini come questo?" got his grandfather; "Lei è di passaggio a Palermo?" got a polite line and nothing of his own.
 - **Josh's point is Gottman's, not a second one** (Josh's correction, 2026-11-12, to the line that stood here calling variety "Josh's hunch and untested"): "Mine is the same as his. I just spelled out that a bad bid is not likely to be accepted, like talking to Dora to answer I like her backpack. Gottman says it's based on how it's met. Claude just hasn't researched what type of bid gets what type of pickup." So the question is which kinds of bid get taken up, and how; variety matters only because some kinds get a better pickup than others.
@@ -246,7 +246,7 @@ A test for a pair, proposed and not adopted: both bubbles are things a person mi
 - The learner practises asking.
 - The categories below then describe what a turn is about, whether it comes as a comment or a question. A guess or a favour still needs a question, so questions stay, on fewer turns.
 
-Earlier forms of the same idea: Josh, 2026-11-04, "when the conversation is open ended like Lorenzo - no questions is fine" (`docs/dialogue-ideas.md`); "a statement can be a bid" in the bids model (`docs/dialogue-structure-reference.md` § 1a); "Left open" in the bid menu. Those allow a turn without a question; this makes it the usual turn.
+Earlier forms of the same idea: Josh, 2026-11-04, "when the conversation is open ended like Lorenzo - no questions is fine" (`docs/ideas/dialogue-ideas.md`); "a statement can be a bid" in the bids model (`docs/dialogue-structure-reference.md` § 1a); "Left open" in the bid menu. Those allow a turn without a question; this makes it the usual turn.
 
 ### The last sentence, and the two bubbles (Josh, 2026-11-14)
 
@@ -312,7 +312,7 @@ The category is separate from these, and any category can take any value of them
 
 Narration: "¿Quiere ver la mina?" is a Preferences question that moves the scene; "¿Qué cree que hay detrás de esa puerta?" is a Play question that moves it; "¿Oye eso? Venga." is a Senses one. The five visits were narrow on all three at once: Preferences, yes or no, and moving on by offering to show something.
 
-"Next time" and Thread were added 2026-11-14 from the session on `docs/learner-loop.md` and `docs/play-readings.md` (Josh: "do it"):
+"Next time" and Thread were added 2026-11-14 from the session on `docs/ideas/learner-loop.md` and `docs/archive/play-readings.md` (Josh: "do it"):
 
 - **Next time** is a bid for a return (Josh: "characters should make strrong bids for returns - that is a goal"): "¿Quiere que mañana le enseñe la bocamina de cerca?" (Isidro, d335b204). Help and Play make natural ones: "Come back and tell me who was right."
 - **Thread** is what separated Josh's two best visits (Beatrice 09dd40cd, Nunzio 52ae014d) from the rest, more than the category: "Le piace leggere?" is plain Preferences, but every question after it went one step deeper into Josh's last answer (reading, history, Machiavelli, the Discourses), and then joined it to her world ("Siena was a republic… Vuole visitare il Palazzo Pubblico?"). More categories answer B24 (repetitive); Thread answers flat.
@@ -411,7 +411,7 @@ A guess or a bet has a right answer, and the character's next line gives it, whi
 
 ### What already exists under other names
 
-From `docs/dialogue-structure-reference.md` (terms, bid menu), `docs/bids.md`, `docs/dialogue-ideas.md` and `docs/mix.md`.
+From `docs/dialogue-structure-reference.md` (terms, bid menu), `docs/bids.md`, `docs/ideas/dialogue-ideas.md` and `docs/mix.md`.
 
 | Here | Already there | How they relate |
 |---|---|---|

@@ -13,7 +13,7 @@ struct Subtitles: View {
     /// Typewriter: characters of `line` spoken so far; nil when it's all out
     let shown: Int?
     let english: String?
-    /// Intermediate 13: short English glosses, drawn after their words as the voice reaches them (docs/ideas.md → Glossing new words in her bubble)
+    /// Intermediate 13: short English glosses, drawn after their words as the voice reaches them (docs/ideas/ideas.md → Glossing new words in her bubble)
     var glosses: [APIClient.Gloss] = []
     let note: String?
     /// The Beginner hint under the character's first line ("Answer in Italian or English")

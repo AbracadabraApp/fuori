@@ -1,4 +1,4 @@
-// The bubble set (docs/dialogue-plan.md D25-D33; docs/questions-and-bubbles.md): what the two answers offered are.
+// The bubble set (docs/dialogue-plan.md D25-D33; docs/archive/questions-and-bubbles.md): what the two answers offered are.
 // Replays saved Beginner visits through the step-1 call, one take at each of the learner's lines, and a judge sorts
 // each pair: yes/no (one says yes, the other no), filler (a stock compliment or "I like it a lot" with nothing of the
 // place), a reason given, an answer that asks back, a description of something there, a gap needing a word in the

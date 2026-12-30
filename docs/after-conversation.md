@@ -80,7 +80,7 @@ The cloud session turned ideas 4–6 into three test plans (L1 the lesson pick, 
 - **A new city:** after enough conversations, the ticket seller's line becomes a page ("Veracruz is five hours away").
 - **A film:** the place ties to a film in the reel (Ulúa → a film of the port; the café → Roma), with a play button.
 - **A lesson continued:** after a trial lesson with Magda, the lesson's review page, then back to the city (Josh's original "trial lesson review").
-- **A video at your level:** a graded learner video or a children's show in the language, from the learning-videos idea (docs/ideas.md → Learning videos and children's shows).
+- **A video at your level:** a graded learner video or a children's show in the language, from the learning-videos idea (docs/ideas/ideas.md → Learning videos and children's shows).
 - Claude's pick of these: your best line, and a thread to pull next time (praise you can hear, and a reason to come back to the same person).
 
 ## Lessons after a conversation (Josh and the laptop session, 2026-11-10, night)

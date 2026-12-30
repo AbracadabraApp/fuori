@@ -10,7 +10,7 @@
 - **English on every turn defines Beginner**; no English is Intermediate. English is scaffolding.
 - **Spoken, not read.** It's not a reading game: the character's English is heard; nothing extra goes on screen.
 - **The character speaks as themselves**, never as a narrator (no "the owner is sitting by the door…" in their own voice).
-- **Mechanics before dialogue:** this plan sets structure; what characters say goes to `docs/dialogue-ideas.md`.
+- **Mechanics before dialogue:** this plan sets structure; what characters say goes to `docs/ideas/dialogue-ideas.md`.
 
 ## The scaffolding (as in production; leave as is)
 
@@ -161,7 +161,7 @@ The discussion of 2026-11-08/09, kept as it was written; where it disagrees with
 
 "I'd lean on scaffolding. Think of beginner as roleplay lessons not conversation. English makes beginners comfortable." Then: "Yes but needs stage directions." Earlier the same night: "Making beginner more deterministic (but varied) seems better", and of adaptive support and the stage changes: "too complicated, too optimistic".
 
-**Mechanics before dialogue** (Josh, 2026-11-08: "I'd focus on mechanics more than dialogue"): the plan works on the structure (the lesson's shape, answers, English, stage directions, how a visit ends, what counts); what characters say goes to `docs/dialogue-ideas.md` and waits.
+**Mechanics before dialogue** (Josh, 2026-11-08: "I'd focus on mechanics more than dialogue"): the plan works on the structure (the lesson's shape, answers, English, stage directions, how a visit ends, what counts); what characters say goes to `docs/ideas/dialogue-ideas.md` and waits.
 
 **A Beginner visit is a short roleplay lesson with a real person in a real place.**
 - **English carries the learner:** the character sets the scene, explains, and tells them what to say, warmly, like a friend who lives there.

@@ -82,7 +82,7 @@ COUNTRY=es-mx npm run images -- --type place --city tijuana,monterrey,mazatlan,z
 COUNTRY=es-mx npm run images -- --type portrait --city tijuana,monterrey,mazatlan,zacatecas
 ```
 
-Look at the 40 portraits for caricature and posing (docs/portraits-caricature.md) and the 40 places for forbidding or empty scenes (San Cristóbal's lesson); redo by id with `--force`.
+Look at the 40 portraits for caricature and posing (docs/archive/portraits-caricature.md) and the 40 places for forbidding or empty scenes (San Cristóbal's lesson); redo by id with `--force`.
 
 **6. The map into the app**
 - The chosen map → `public/images/es-mx/travel/map.jpg`. Each building → `public/images/es-mx/travel/building-<city id>.jpg`, its paper turned pure white and cropped close, as Italy's were.

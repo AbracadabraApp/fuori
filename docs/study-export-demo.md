@@ -1,6 +1,6 @@
 # Study export demo (M2 experiment)
 
-Written 2026-10-13 from a discussion with Josh. **A demo to see what we get, not a commitment to finish or ship.** These are extra tools for learners who want them, not part of the core game. Background and the decision behind it: [Ideas → Study export, not study tools](ideas.md#study-export-not-study-tools-josh-2026-10-13).
+Written 2026-10-13 from a discussion with Josh. **A demo to see what we get, not a commitment to finish or ship.** These are extra tools for learners who want them, not part of the core game. Background and the decision behind it: [Ideas → Study export, not study tools](ideas/ideas.md#study-export-not-study-tools-josh-2026-10-13).
 
 ## The question
 
@@ -49,7 +49,7 @@ With a week or two of real conversations:
 
 **Done when:** Josh has tried the pack in Gemini Notebook and decided keep, change or drop.
 
-**Result (Josh, 2026-10-14): keep.** The notebook works with version 1, transcripts only. Version 2 is not needed, and it would be silly to build anything in Fuori that does a similar review. The one study feature that might come later is simple flashcards with Magda (low priority; see [Ideas](ideas.md#study-export-not-study-tools-josh-2026-10-13)).
+**Result (Josh, 2026-10-14): keep.** The notebook works with version 1, transcripts only. Version 2 is not needed, and it would be silly to build anything in Fuori that does a similar review. The one study feature that might come later is simple flashcards with Magda (low priority; see [Ideas](ideas/ideas.md#study-export-not-study-tools-josh-2026-10-13)).
 
 ## Not in the demo
 
