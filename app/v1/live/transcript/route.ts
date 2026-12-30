@@ -1,11 +1,11 @@
 /**
  * POST /v1/live/transcript { visitId, cityId, placeId, endedBy, seconds, lines: [{ who, text }] } → { ok: true }
  *
- * Beginner 0 (Josh, 2026-12-28): the phone sends a Live visit's transcript when the visit ends, so it can be read. Nothing is stored in the
- * database and nothing is built from it: one `live-visit` JSON line in the server log (`railway logs --service Afuera`), with the voice
+ * Beginner 0 (Josh, 2026-12-28): the phone sends a Live visit's transcript when the visit ends, so it can be read: one `live-visit` JSON
+ * line in the server log (`railway logs --service Afuera`), with the voice
  * the character had. The visit is also saved as a conversation and written into the character's memory, as after any visit (2026-12-29: Josh,
- * "should we save transcripts as we always have?"; memory and its follow-ups, Magda's study file and the score, run after the answer; not the
- * conversation record, which moves the path). When the character ended the visit (`end_visit`) and the learner said something, the Beginner card and the
+ * "should we save transcripts as we always have?"; memory and its follow-ups, Magda's study file and the score, run after the answer, with the
+ * conversation record, as the end route does). When the character ended the visit (`end_visit`) and the learner said something, the Beginner card and the
  * review card are started on the transcript, under `visitId` (2026-12-29: "both review & beginner"); the app asks for them at
  * GET /v1/learn/card?conversation=<visitId>, with and without review=1, as it does after any visit.
  */
@@ -17,6 +17,7 @@ import { characterForVisit } from '@/lib/characters/for-visit';
 import { startLearnCard } from '@/lib/learn-card-writer';
 import { addConversationTurn, startConversation } from '@/lib/memory';
 import { readPromptFile } from '@/lib/prompts/template';
+import { recordConversation } from '@/lib/conversation-record';
 import { rememberConversation } from '@/lib/remember';
 import { markConversationEnded } from '@/lib/recording';
 import { startReview } from '@/lib/learn-review';
@@ -65,6 +66,7 @@ export async function POST(request: Request) {
       for (const t of transcript) await addConversationTurn(conversationId, learnerId, { who: t.who, text: t.transcript, at });
       await markConversationEnded(conversationId, learnerId);
       after(() => rememberConversation(conversationId, learnerId));
+      after(() => recordConversation(conversationId, learnerId).catch((err) => logServerError(request, 'v1 live transcript record', err)));
     }
     return apiJson({ ok: true });
   });
