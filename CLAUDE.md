@@ -18,6 +18,8 @@ The Fuori and Afuera apps: a native SwiftUI iPhone app in `ios/` (iOS 26, bundle
 ## Code map
 - Country switch: `COUNTRY` (`it` or `es-mx`) is read in `content/index.ts` and baked into `NEXT_PUBLIC_COUNTRY` at build time, so changing country requires a rebuild. Code imports `@/content`, never `content/it/…` or `content/es-mx/…`.
 - `proxy.ts` returns 404 for the old website: only `/v1`, `/api/admin`, `/healthz`, `/privacy` and `/support` answer. The old web UI in `app/` is unused.
+- After a visit: memory (`lib/remember.ts`), a numbers-only record (`lib/conversation-record.ts`), a Learn card or review (`lib/learn-card-writer.ts`, `lib/learn-review.ts`) and the level-up check (`lib/level-up.ts`). The end route and `app/v1/live/transcript/route.ts` run the same steps.
+- A Live visit's Gemini token locks the prompt, voice and `end_visit` at mint time (`/v1/live`); changing any of them needs a new token.
 - Docs: `docs/state-machines.md` before and when changing a state machine. `README.md`, `tests/README.md`, and some of `docs/` are partly stale; `docs/archive/` and `progress.md` are history.
 
 ## Conventions
@@ -46,6 +48,8 @@ The Fuori and Afuera apps: a native SwiftUI iPhone app in `ios/` (iOS 26, bundle
 
 ## Working preferences
 - Start a session with `git pull --rebase origin main`. Other sessions work in this repo concurrently: use a separate worktree (`git worktree add ../fuori-<topic> -b <topic>`), and never stash, clean, reset, or overwrite files you didn't create.
+- Remove your worktree when the topic ends, after committing and pushing. Its git-ignored files (images, test outputs) are deleted with it, so copy anything you need first and check the copied count before deleting.
+- Josh's todo list is at the top of `progress.md`; keep it current and show it when he asks.
 - Ask Josh before removing any existing functionality, including tests and recorded data.
 - Ask Josh before any production or deploy action: `npm run release`, pushing to `live`, production migrations, Railway changes, TestFlight uploads, or installing on his iPhone (a yes each time). Running `smoke:live` before calling work done is part of done (below), not a release. Releases happen only alongside a new phone or TestFlight build, or when Josh says "release".
 - Run the relevant tests, in both countries where applicable, and the type check before calling work done. Add a test for each bug fix, and don't weaken existing tests to pass. Say what was actually run; if it wasn't run end to end, mark it "not verified".
