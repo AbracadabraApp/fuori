@@ -1,6 +1,6 @@
 /**
  * Language data for Italian. Code reads language-specific words from here
- * (see "Keeping other languages possible" in docs/05-architecture.md).
+ * (CLAUDE.md → Conventions: nothing language- or country-specific in code).
  */
 export const language = {
   code: 'it',

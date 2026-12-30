@@ -365,7 +365,7 @@ interface TurnOutput {
 
 ## Storage Strategy
 
-Decided 2026-10-10: learner data lives in **Railway Postgres from M1**, not localStorage. Why: Safari erases site storage after ~7 days without a visit, the server needs memory for messages, and a database can be inspected. See [Architecture → Where learner data lives](05-architecture.md#where-learner-data-lives-decided-2026-10-10).
+Decided 2026-10-10: learner data lives in **Railway Postgres from M1**, not localStorage. Why: Safari erases site storage after ~7 days without a visit, the server needs memory for messages, and a database can be inspected.
 
 ### What's built
 

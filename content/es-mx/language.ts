@@ -1,6 +1,6 @@
 /**
  * Language data for Mexican Spanish. Code reads language-specific words from
- * here (see "Keeping other languages possible" in docs/05-architecture.md).
+ * here (CLAUDE.md → Conventions: nothing language- or country-specific in code).
  */
 export const language = {
   code: 'es',

@@ -131,7 +131,7 @@ An estimate of what it would take to prototype a Mexican Spanish version: **5 ci
 
 - **Clone** (copy the repo, find-and-replace): fastest on day one, about a day. But every fix lands twice (voice fallback, error handling, memory, the database), and the apps drift apart within weeks.
 - **Generalize** (language packs, one codebase): about half a day more up front, then every improvement benefits both.
-- **Chosen:** one codebase, two Railway services, each with a `COUNTRY` setting (`it`, `es-mx`). Separate URLs and apps to the user, shared code underneath. This is what [Architecture → Keeping other languages possible](05-architecture.md) already intends.
+- **Chosen:** one codebase, two Railway services, each with a `COUNTRY` setting (`it`, `es-mx`). Separate URLs and apps to the user, shared code underneath. This is what the rule against language- or country-specific code (`CLAUDE.md` → Conventions) already intends.
 
 ## Risks beyond the code
 
