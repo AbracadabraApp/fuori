@@ -25,7 +25,7 @@ The Fuori and Afuera apps: a native SwiftUI iPhone app in `ios/` (iOS 26, bundle
 ## Conventions
 - Nothing language- or country-specific in `app/`, `lib/` or prompt templates: language and country names, locale codes and bare `'it'`/`'es'`/`'es-mx'` strings fail `test:language`. Language names, speech codes, voices, UI words and prompt examples live in `content/<country>/language.ts`; prompts use `{language}`. Swift is scanned too, and every screen is checked in both countries.
 - Use `cities` or `visits` from `@/content`, not `allCities`, which includes hidden content.
-- Prompts are markdown in `content/<country>/prompts/`. When changing one, bump its `version` and add an entry to `content/<country>/prompts/changelog/`; check the other country's equivalent. `test:prompt` enforces this. Read `docs/prompt-trials.md` before writing a new prompt and log trials there.
+- Prompts are markdown in `content/<country>/prompts/`. When changing one, bump its `version` and add an entry to `content/<country>/prompts/changelog/`; check the other country's equivalent. `test:prompt` enforces this.
 - All Claude calls go through `lib/claude.ts`; model IDs live only there (`test:models`); every call must log usage (`test:claude-usage-log`).
 - API routes use `withLearner`, `apiJson`, and `apiError` from `lib/api.ts`. Shipped error codes are permanent: add new ones, never rename. Keep helpers framework-neutral (standard `Request`/`Response`).
 - Don't hide failures in fire-and-forget `.catch()`; call server code directly, not over HTTP to this app. No placeholder TODOs, demo IDs, or localhost URLs in shipped code.
@@ -54,4 +54,4 @@ The Fuori and Afuera apps: a native SwiftUI iPhone app in `ios/` (iOS 26, bundle
 - Done means used: run it end to end the way a learner would, and test the connection, not just the parts (the place finds its character, ending a conversation stores what it should, the screen calls a route that exists). Before reusing a column, field, id or file, search for what already uses it.
 - End a session by committing and pushing to `main` (from a worktree: `git push origin <branch>:main`, then `git pull --rebase origin main` in `~/fuori`) and update `progress.md`. Never leave work unpushed overnight. Before changing a shared file (`docs/prompt-trials.md`, `progress.md`, a prompt file), tell the other laptop session (ListAgents, SendMessage). Don't wait on a deploy you didn't release.
 - Write commit messages that say what changed, why, and what prompted it. Never commit secrets, `.env*` files, or tokens.
-- Bugs go in `docs/bugs.md` (reference the B-number in the fix); ideas in `docs/ideas/ideas.md`. Update `progress.md` at the end of each session: done, decisions, open issues, next steps.
+- Bugs go in `docs/bugs.md` (reference the B-number in the fix). Update `progress.md` at the end of each session: done, open issues, next steps.
