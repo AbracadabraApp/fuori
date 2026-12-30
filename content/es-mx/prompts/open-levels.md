@@ -1,6 +1,6 @@
 # Open levels: what the learner can follow, and how the character helps
 
-version: 2026-12-28e
+version: 2026-12-30a
 
 Five levels, each in two lines, both picked by the one level number (the app's switch `x-fuori-engine: open:<level>`; lib/app-tree.ts → openLevelText). `{level}` goes into open.md's learner paragraph and says what the learner follows in the language and what is new to them about the place, as a fact about them. `{scaffolding}` follows it and says how the character helps. Each level stands alone: no line refers to another level (Josh, 2026-12-28: yes). The screen (subtitles, chips, answers, help) is not in either line; code decides it per level (Josh: content and display are separate, 2026-11-07).
 
@@ -9,7 +9,7 @@ The wording is Claude's draft from Josh's steers ("5 bullets with 10-15 words de
 ## Level 0: learner
 
 ```
-They don't speak any {language}, and they know nothing about this place yet.
+They're interested in {language} but don't speak any yet, and they know nothing about this place yet.
 ```
 
 ## Level 0: scaffolding
@@ -21,7 +21,7 @@ Talk to them in English; dishes and places keep their {language} names.
 ## Level 1: learner
 
 ```
-They know a few {language} words and what this place is famous for; how people live here is new to them.
+They know some {language} phrases for basic situations and want to learn more; they know what this place is famous for, and how people live here is new to them.
 ```
 
 ## Level 1: scaffolding
@@ -33,7 +33,7 @@ Talk mostly in English. When a moment calls for it, give them one whole {languag
 ## Level 2: learner
 
 ```
-They follow short {language} phrases and know how people live here; why they live that way is new to them.
+They have been speaking some {language} and want to follow more and join in more; they know how people live here, and why they live that way is new to them.
 ```
 
 ## Level 2: scaffolding

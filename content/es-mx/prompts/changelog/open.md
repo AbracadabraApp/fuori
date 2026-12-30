@@ -1,5 +1,8 @@
 # open.md and open-levels.md changelog
 
+### 2026-12-30a (open-levels.md)
+Changed: the learner lines of Levels 0, 1 and 2 now say what the person knows and wants, as Josh described three learners on 2026-12-30: Level 0 "interested in learning Spanish but doesn't speak yet", Level 1 "knows some phrases for basic situations but is interested in learning more", Level 2 "has been speaking some Spanish and wants to improve their listening and participation". The culture half of each line is unchanged. The scaffolding lines and Levels 3 and 4 are unchanged. Why: Josh's idea is that the model introduces Spanish according to the learner, so the learner lines should describe the learner. The wording is Claude's, from his descriptions; Josh edits. Not run: no Live or Claude test of the new lines yet. (The file's `version` read 2026-12-28e though the 2026-12-28f entry below changed it; this bump brings it back in step.)
+
 ### 2026-12-28f (open-levels.md)
 Changed: the level lines say {language} where they said Spanish, filled from the language pack when the level is read (`openLevelText`). Why: `npm run test:language` (nothing language-specific outside content/; CLAUDE.md) flagged the word in a prompt block. The words the character reads are the same.
 
