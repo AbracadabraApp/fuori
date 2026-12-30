@@ -22,7 +22,7 @@ The Fuori and Afuera apps: a native SwiftUI iPhone app in `ios/` (iOS 26, bundle
 - Beginner files: `lib/app-tree.ts` (default), `lib/beginner-2.ts` (older engine), `lib/beginner.ts` (welcome and lessons only). Open Beginner Live sessions use Gemini Live through `lib/live-session.ts` and `/v1/live` (`docs/open-beginner-live.md`).
 - Other `lib/`: `replies.ts` (reply buttons), `draft-turns.ts`, `dialogue/ending.ts`, `recording.ts`, `remember.ts` and `memory.ts` (after a conversation), `level*.ts` and `quality.ts`, `learn*.ts`, `lesson*.ts` and `tutor.ts` (Learn and Magda). `instrumentation.ts` saves idle conversations.
 - `content/<country>/`: language words, cities, characters, voices, levels, lessons, and prompt markdown. `ios/FuoriKit` holds the app logic and UI (`FuoriCore`, `FuoriNetworking`, `FuoriAudio`, `FuoriDesign`, `FuoriFeatures`); `ios/Fuori/` is the thin app target. The app reads words, cities, and defaults from `/v1/content`.
-- Docs: `docs/product.md` for what we're building now, `docs/glossary.md` for terms, `docs/dialogue-model.md` for dialogue decisions, `docs/state-machines.md` before and when changing a state machine. `README.md`, `tests/README.md`, and some of `docs/` are partly stale; `docs/archive/` and `progress.md` are history.
+- Docs: `docs/product.md` for what we're building now, `docs/glossary.md` for terms, `docs/state-machines.md` before and when changing a state machine. `README.md`, `tests/README.md`, and some of `docs/` are partly stale; `docs/archive/` and `progress.md` are history.
 
 ## Conventions
 - No keyword filters or phrase lists predicting what learners or characters will say; prefer signals that work in any language (recording length, silence, a judge call).
