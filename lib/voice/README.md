@@ -174,8 +174,6 @@ case 'openai':
 
 ## Design Principles
 
-Following the architecture doc (05-architecture.md):
-
 1. **Language-agnostic:** Providers work with any language, not just Italian
 2. **Pluggable:** Easy to swap providers via environment variable
 3. **Server-side:** API keys never exposed to browser

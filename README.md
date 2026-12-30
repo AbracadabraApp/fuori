@@ -22,12 +22,11 @@ Read them in order:
 2. [Game design](docs/02-game-design.md): the open world, daily suggestions, people, changing scenery, Magda, levelling up, interface
 3. [Cities and people](docs/03-journey.md): city pantries, seed characters, suggested route
 4. Dialogue: [how it works today](docs/dialogue-now.md) (checked against the code), [what's decided](docs/dialogue-model.md), [the plan](docs/dialogue-plan.md), [terms and bids](docs/dialogue-structure-reference.md), [faults with examples](docs/ideas/dialogue-ideas.md). The October designs ([conversation engine](docs/archive/04-conversation-engine.md), [M1 conversation model](docs/archive/M1-CONVERSATION-MODEL.md)) are archived
-5. [Architecture](docs/05-architecture.md): server stack, voice, data model, API use
-6. [Roadmap](docs/06-roadmap.md): milestones, starting with M1
-7. [Visuals](docs/07-visuals.md): portrait style, moods, SVG avatars, photos
-8. [Language services](docs/08-language-services.md): speech-to-text (Whisper on Groq), voices, models, costs
-9. [Data model](docs/09-data-model.md): TypeScript interfaces for all content and learner data
-10. [Testing](docs/10-testing.md): testing strategy, conversation tests, validation protocols
+5. [Roadmap](docs/06-roadmap.md): milestones, starting with M1
+6. [Visuals](docs/07-visuals.md): portrait style, moods, SVG avatars, photos
+7. [Language services](docs/08-language-services.md): speech-to-text (Whisper on Groq), voices, models, costs
+8. [Data model](docs/09-data-model.md): TypeScript interfaces for all content and learner data
+9. [Testing](docs/10-testing.md): testing strategy, conversation tests, validation protocols
 
 Undecided ideas are parked in [docs/ideas/ideas.md](docs/ideas/ideas.md).
 

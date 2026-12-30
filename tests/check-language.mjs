@@ -1,7 +1,7 @@
 // Fails if language-specific text is hard-coded in app/ or lib/ instead of coming
 // from content/<lang>/language.ts, or if a prompt template names the language
 // instead of using {language}. Same idea as test:models for model IDs.
-// Rule: CLAUDE.md and docs/05-architecture.md → "Keeping other languages possible".
+// Rule: CLAUDE.md → Conventions.
 // Prompted by the Whisper hint ("Trascrizione in italiano…") that slipped into
 // /api/transcribe and was echoed into learners' lines (2026-10-12).
 //
