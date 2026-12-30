@@ -28,6 +28,7 @@ Whether a learner starts at Level 0 or Step 1 is not decided.
 - **Moving up:** the learner's own choice, no fixed bar. Across Beginner's rungs, how much Spanish the learner hears and says grows.
 - **Why Level 0 starts in English:** the game began as open dialogue with minimal prompting, later called Intermediate, built for Josh's own Italian practice (a bit below intermediate). For newcomers the language was leveled with simpler vocabulary, shorter sentences, mixing and glossing, bubbles and subtitles, but it was still intermediate language restrained by code and scaffolding. Level 0 in English is "an attempt to rethink how to introduce the language rather than reduce it".
 - **Italy and Live (2026-12-30):** when Beginner 0 is established it will be taken to Italy (today it is Mexico only). Josh has "some faith" that Live will be the engine that at least gets a learner to Intermediate.
+- **Why levels didn't work before (2026-12-30):** "levels didn't work because they were code restraining the model - not the model getting learner in the prompt". The 2026-10 note that characters inferring level from the learner's words "isn't working" is not why. So telling the model about the learner is untested as a cause of failure, and it is the idea Level 0 to 2 try (`open-levels.md`).
 - **The level of language is unmeasured:** "basically unmeasured and depends on the model, prompt, context, not anything aware of CEFR."
 
 ## Open
