@@ -20,7 +20,7 @@ const SAY = ['no', 'one', 'two', 'three', 'four'];
 mkdirSync(dir, { recursive: true });
 const trees = (JSON.parse(readFileSync(file, 'utf8')) as Record<string, Tree[]>)['30c'];
 
-// EDITOR=e1: E1's culture line (docs/app-tree-edits.md; Josh: "yes - but you need to run vs. a church, artist, cafe")
+// EDITOR=e1: E1's culture line (docs/archive/app-tree-edits.md; Josh: "yes - but you need to run vs. a church, artist, cafe")
 // v3 (Josh, 2026-12-01): more power to the editor ("save culturre, avoid questions to answer with a single word"),
 // fewer directions in order ("a lot and a bit jumbled"), his question line ("questions keep the conversation going - ask
 // about what you know - don't ask about the learner or their likes or preferences"), the level as App Tree's ¶2 says it

@@ -21,7 +21,7 @@ what's open. Read it before any work on levels, steps, length or how hard the la
 - **How hard the language is: the model decides from the step number** (Josh, 2026-11-28: tell it it's a learning app,
   Beginners climb six levels, and which one). App Tree's ¶2 carries that. On 2026-11-30 Josh called language by level
   undecided. It holds when the writer writes at the learner's step; writing at step 6 and cutting down
-  (`docs/app-tree-edits.md`) carries step 6's words and long sentences into steps 1 and 3.
+  (`docs/archive/app-tree-edits.md`) carries step 6's words and long sentences into steps 1 and 3.
 
 ## What exists to measure or define it
 
@@ -48,7 +48,7 @@ what's open. Read it before any work on levels, steps, length or how hard the la
 - Notable result (00 §3): a rewrite pass for beginner lines, 10-16: "Simpler, but lost persona, place, teaching; +1–3 s";
   "Better with whole conversation in view". Today's App Tree editor is that idea with the whole visit in view.
 
-## Measured 2026-12-01 (App Tree work, `docs/app-tree-edits.md`)
+## Measured 2026-12-01 (App Tree work, `docs/archive/app-tree-edits.md`)
 
 - Length by step: `tests/experiments/length-level.mts`; results `tests/experiments/results/length-*-20261201`.
   30c ran 5–6 sentences after an answer at steps 1 and 3 alike; the editor (`tests/experiments/edit-tree.mts`) brought
@@ -87,4 +87,4 @@ October CEFR-named judge, plus one call a line for tense and address. Scratch sc
 ## Open
 
 - Whether how hard the language is should become a criterion at all (Josh: it hasn't been).
-- Whether App Tree drafts at the learner's step or at step 6 (richer, harder words; `docs/app-tree-edits.md`).
+- Whether App Tree drafts at the learner's step or at step 6 (richer, harder words; `docs/archive/app-tree-edits.md`).

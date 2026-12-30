@@ -10,7 +10,7 @@ Status from the entries and the day's commits; "not checked" means nobody has lo
 Bugs moved to [bugs.md](../bugs.md) on 2026-11-13 (the entries below stay as the record): the character asks and carries on (B6), the receipt gate (B22, confirmed fixed), a character who steps away comes back (B17), "Stay within your job" (B18), a correction for something said right (B19), "Say this" adds things (B20), a voice that changes mid-line (B21), long Intermediate replies (B13). Still here as ideas:
 - Open-ended talk doesn't need a question every turn: now part of the bids model (a statement can be a bid; dialogue-structure-reference.md § 1a).
 - Managing the lesson out loud: not checked.
-- Comment or question, and what the bubbles offer (Josh, 2026-11-14): entry at the end of this file; the detail is in [questions-and-bubbles.md](../archive/questions-and-bubbles.md).
+- Comment or question, and what the bubbles offer (Josh, 2026-11-14): entry at the end of this file; the detail is in [questions-and-bubbles.md](questions-and-bubbles.md).
 
 **Fixed or overtaken**
 - "Are you new here?" in almost every opener: character.md 10q; beginner.md 12a (2026-11-12); the intro asks about what it told.
@@ -23,7 +23,7 @@ Bugs moved to [bugs.md](../bugs.md) on 2026-11-13 (the entries below stay as the
 - Corrections: not every time: dialogue.md's shared rule (2026-11-05).
 - Magda says "Almost!" to a line that wasn't the offered answer: the shared mishearing rule (2026-11-05); not checked since.
 
-**Analyses and tools, kept for reference:** the two top 10s (2026-11-08) and why Beginner conversations read flat moved to [play-readings.md](../archive/play-readings.md) on 2026-11-14; here: kind and lively places, carbonara without cream, the examples as a replay set.
+**Analyses and tools, kept for reference:** the two top 10s (2026-11-08) and why Beginner conversations read flat moved to [play-readings.md](play-readings.md) on 2026-11-14; here: kind and lively places, carbonara without cream, the examples as a replay set.
 
 ## The receipt gate: a planted procedure took over a visit (Giulia Cusimano, Bar Alba, Palermo, 2026-11-12 00:02 UTC; Intermediate 2026-11-10q)
 

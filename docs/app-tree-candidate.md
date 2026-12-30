@@ -3,7 +3,7 @@
 Josh, 2026-12-01: "Let's save that as is for a deployment candidate". 30c with tree edit's advice ("the consultant"),
 one call a visit, no editing step. Built 2026-12-01 (ad31072c) as `content/<country>/prompts/app-tree-01b.md`, played as
 Tree 3 (`x-fuori-engine: tree:01b`); not released. The experiment version is `tests/experiments/length-level.mts`
-(`CONSULTANT=1 KEEP_MORE=1 LEVEL=<n>`); the built one is checked by `tests/experiments/built-check.mts`. Evidence: `docs/app-tree-edits.md`;
+(`CONSULTANT=1 KEEP_MORE=1 LEVEL=<n>`); the built one is checked by `tests/experiments/built-check.mts`. Evidence: `docs/archive/app-tree-edits.md`;
 results `tests/experiments/results/consultant-more-20261201/`, `vs-prod-20261201/`.
 
 ## What changes from 30c, word for word

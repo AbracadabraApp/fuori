@@ -44,7 +44,7 @@ const fill1 = SAY[HI - 1];
 const versions_reply1 = () => REPLY1;
 const REPLY1 = base.replace('Speak briefly.', `After they answer, they hear your reply and then your next turn together. Your reply is one sentence that responds to what they said; a short expression before it is fine. Each turn after the first is then ${fill1} short ${HI - 1 === 1 ? 'sentence' : 'sentences'} and its question. The first turn is ${SAY[HI]} short sentences and its question.`);
 versions['reply-1'] = { system: REPLY1 };
-// L1–L5 together (docs/app-tree-edits.md; Josh, 2026-12-01: "ok - go"): L1 the line above; L2 the reply one sentence by
+// L1–L5 together (docs/archive/app-tree-edits.md; Josh, 2026-12-01: "ok - go"): L1 the line above; L2 the reply one sentence by
 // format (no "more"); L3 "then add your own" out; L4 and L5 beside the answers
 const oneReply = JSON.parse(JSON.stringify(treeSchema(TREE_TURNS - 1)));
 const trim = (o: unknown): void => {
