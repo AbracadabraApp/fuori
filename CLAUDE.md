@@ -1,6 +1,6 @@
 # Fuori
 
-Fuori is a voice-first game for learning Italy or Mexico through spoken conversations with AI characters. The primary target is the native SwiftUI iPhone app in `ios/` (iOS 26, bundle `com.joshp100.fuori`); the Next.js 16 server in `app/v1/*` and `lib/` backs it, with Postgres through `pg`. One codebase runs as two Railway services: **Fuori** (Italy) and **Afuera** (Mexico). What we're building now is `docs/product.md` (direction Josh revises; not a checklist); the words are in `docs/glossary.md`.
+The Fuori and Afuera apps: a native SwiftUI iPhone app in `ios/` (iOS 26, bundle `com.joshp100.fuori`) and the Next.js 16 server in `app/v1/*` and `lib/` that backs it, with Postgres through `pg`. One codebase runs as two Railway services: **Fuori** (`COUNTRY=it`) and **Afuera** (`COUNTRY=es-mx`).
 
 ## Commands
 - Install: `npm ci`. Dev: `npm run dev`; Mexico: `COUNTRY=es-mx npm run dev`. Check `curl http://localhost:3000/healthz` (the web UI returns 404). Build: `npm run build`; serve the build: `npm run start`.
