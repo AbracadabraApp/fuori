@@ -13,7 +13,8 @@ import FuoriNetworking
 public final class LiveVisit {
     public enum Phase: Equatable { case connecting, talking, finished, failed(String) }
     public enum Who: Sendable { case character, learner }
-    public struct Line: Equatable, Sendable { public let who: Who; public var text: String }
+    /// `at` is when the line's first words arrived, sent with it so the saved turns keep their real times (2026-12-30)
+    public struct Line: Equatable, Sendable { public let who: Who; public var text: String; public let at: Date }
 
     public private(set) var phase: Phase = .connecting
     /// What was said by both sides, as text, in order; read from the transcripts Live sends. Kept in memory, not saved
@@ -100,7 +101,7 @@ public final class LiveVisit {
 
     private func sendTranscript() {
         guard !transcript.isEmpty else { return }
-        let lines = transcript.map { (who: $0.who == .character ? "character" : "learner", text: $0.text) }
+        let lines = transcript.map { (who: $0.who == .character ? "character" : "learner", text: $0.text, at: $0.at) }
         let (api, visitId, cityId, placeId) = (api, visitId, city.id, place.id)
         let (endedBy, seconds) = (endRequested ? "end_visit" : "left", Date().timeIntervalSince(startedAt))
         transcriptSent = Task { [onSaved] in
@@ -116,7 +117,7 @@ public final class LiveVisit {
     /// turn, so the cards are ready at the goodbye (2026-12-29). Nothing else happens on it; a failure is printed
     private func sendProgress() {
         guard transcript.contains(where: { $0.who == .learner }) else { return }
-        let lines = transcript.map { (who: $0.who == .character ? "character" : "learner", text: $0.text) }
+        let lines = transcript.map { (who: $0.who == .character ? "character" : "learner", text: $0.text, at: $0.at) }
         let (api, visitId, cityId, placeId, seconds) = (api, visitId, city.id, place.id, Date().timeIntervalSince(startedAt))
         Task {
             do { try await api.sendLiveTranscript(visitId: visitId, cityId: cityId, placeId: placeId, endedBy: "left", seconds: seconds, lines: lines, during: true) }
@@ -375,7 +376,7 @@ public final class LiveVisit {
         if let last = transcript.last, last.who == who {
             transcript[transcript.count - 1].text += text
         } else {
-            transcript.append(Line(who: who, text: text))
+            transcript.append(Line(who: who, text: text, at: Date()))
         }
     }
 }

@@ -55,6 +55,6 @@ Each turn is one of: two answers, questions to ask, a comment, or no answers. An
 
 - Level 0's language line: whether Beginner 0 characters teach language in the visit, and how (the line above is the current wording, not a decision).
 - Whether Live visits count toward the level-up for Beginners. Today they don't (the count for Beginners reads only certain prompt versions); for Intermediate and Advanced they do.
-- Live per-turn times: the whole visit is saved with one timestamp.
+- Live per-turn times: each line is saved with the time its first words arrived (the phone stamps it, 2026-12-30; branch `live-turn-times`, not yet on a phone). A phone that sends no times, or a time outside the visit, gets the old single timestamp.
 - Whether the spoken wind-down note ever cuts the character off or adds a turn on a real phone.
 - `docs/dialogue-now.md` still describes App Tree as a hidden switch and the production path as the default; this page follows the code.

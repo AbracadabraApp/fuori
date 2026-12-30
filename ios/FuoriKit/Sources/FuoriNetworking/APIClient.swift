@@ -433,11 +433,14 @@ public actor APIClient {
 
     /// POST /v1/live/transcript: a Live visit's transcript. `during` after each of her turns (the server offers it to the card writers, as /v1/turn
     /// does after every turn); once, without it, when the visit ends (the server saves the visit, its memory and its record, 2026-12-29)
-    public func sendLiveTranscript(visitId: String, cityId: String, placeId: String, endedBy: String, seconds: Double, lines: [(who: String, text: String)], during: Bool = false) async throws {
-        struct Line: Encodable { let who: String; let text: String }
+    public func sendLiveTranscript(visitId: String, cityId: String, placeId: String, endedBy: String, seconds: Double, lines: [(who: String, text: String, at: Date)], during: Bool = false) async throws {
+        struct Line: Encodable { let who: String; let text: String; let at: String }
+        // Fractional seconds, so two lines in the same second keep their order
+        let stamp = ISO8601DateFormatter()
+        stamp.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
         struct Body: Encodable { let visitId: String; let cityId: String; let placeId: String; let endedBy: String; let seconds: Double; let lines: [Line]; let during: Bool? }
         struct Reply: Decodable { let ok: Bool }
-        let body = Body(visitId: visitId, cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines.map { Line(who: $0.who, text: $0.text) }, during: during ? true : nil)
+        let body = Body(visitId: visitId, cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines.map { Line(who: $0.who, text: $0.text, at: stamp.string(from: $0.at)) }, during: during ? true : nil)
         let _: Reply = try await send(post("v1/live/transcript", json: body), signedIn: true)
     }
 

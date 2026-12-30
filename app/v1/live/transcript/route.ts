@@ -1,5 +1,5 @@
 /**
- * POST /v1/live/transcript { visitId, cityId, placeId, endedBy, seconds, lines: [{ who, text }], during? } → { ok: true }
+ * POST /v1/live/transcript { visitId, cityId, placeId, endedBy, seconds, lines: [{ who, text, at? }], during? } → { ok: true }
  *
  * A Live visit's transcript (Beginner 0, 2026-12-28). It comes two ways. After each of her turns the phone posts what's been said so far
  * with `during: true`, and the server does what /v1/turn does after every turn: offers it to the card writers, which decide for themselves
@@ -14,6 +14,7 @@
 import { after } from 'next/server';
 import { z } from 'zod';
 import { liveVoiceFor } from '@/content';
+import { lineTimes } from '@/lib/live-session';
 import { apiError, apiJson, withLearner } from '@/lib/api';
 import { characterForVisit } from '@/lib/characters/for-visit';
 import { startLearnCard } from '@/lib/learn-card-writer';
@@ -32,7 +33,7 @@ const Body = z.object({
   placeId: z.string(),
   endedBy: z.enum(['end_visit', 'left']),
   seconds: z.number().min(0).max(24 * 3600),
-  lines: z.array(z.object({ who: z.enum(['character', 'learner']), text: z.string().max(4000) })).max(500),
+  lines: z.array(z.object({ who: z.enum(['character', 'learner']), text: z.string().max(4000), at: z.string().datetime({ offset: true }).optional() })).max(500),
   during: z.boolean().optional(),
 });
 
@@ -74,9 +75,9 @@ export async function POST(request: Request) {
       const conversationId = body.data.visitId;
       // A resend finds its row and doesn't save twice
       if (!(await getConversation(conversationId))) {
-        const at = new Date().toISOString();
+        const times = lineTimes(body.data.lines, new Date(), body.data.seconds);
         await startConversation(learnerId, character.id, body.data.placeId, body.data.cityId, `open-live-${readPromptFile('open-live.md').version}`, undefined, conversationId);
-        for (const t of transcript) await addConversationTurn(conversationId, learnerId, { who: t.who, text: t.transcript, at });
+        for (const [i, t] of transcript.entries()) await addConversationTurn(conversationId, learnerId, { who: t.who, text: t.transcript, at: times[i] });
         await markConversationEnded(conversationId, learnerId);
         after(() => rememberConversation(conversationId, learnerId));
         after(() => recordConversation(conversationId, learnerId).catch((err) => logServerError(request, 'v1 live transcript record', err)));

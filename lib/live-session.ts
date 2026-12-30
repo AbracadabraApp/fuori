@@ -56,3 +56,15 @@ export async function mintLiveToken(character: CharacterSheet, level = 0, memory
   if (!res.ok || !json.name) throw new Error(`Gemini token request failed (${res.status}): ${json.error?.message ?? 'no token'}`);
   return { token: json.name, model: LIVE_MODEL, expiresAt, firstTurn: LIVE_FIRST_TURN };
 }
+
+/** The time each line of a Live transcript is saved with. The phone stamps a line when its first words arrive (`at`, ISO); a time that is
+ *  missing, unreadable, from before the visit began or from the future is replaced by `now`, which is also what a phone that sends no
+ *  times (before 2026-12-30) always gets, as before. A phone's clock can be wrong, so only a visit's own span is believed. */
+export function lineTimes(lines: { at?: string }[], now: Date, seconds: number): string[] {
+  const earliest = now.getTime() - (seconds + 60) * 1000;
+  const latest = now.getTime() + 60 * 1000;
+  return lines.map((l) => {
+    const t = l.at ? Date.parse(l.at) : NaN;
+    return !isNaN(t) && t >= earliest && t <= latest ? new Date(t).toISOString() : now.toISOString();
+  });
+}
