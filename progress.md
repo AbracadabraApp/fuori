@@ -4,23 +4,20 @@
 
 Handoff for Beginner 0 on Live: `docs/handoff-2026-12-30-level-0-live.md`.
 
-1. Clarify the goal of Beginner.
 2. Scrub the docs so they say one clear thing about teaching: about 10 real ban lines remain across 8 docs, some of them prompt text (`beginner.md:78`, `open-levels.md`).
 3. Overhaul Magda.
-4. **Decide Level 0's language line** (`content/es-mx/prompts/open-levels.md`, Level 0 scaffolding; Live and the open engine only, production unchanged). Today: "Talk to them in English; dishes and places keep their {language} names." That is why Live characters teach no language. Options: (a) keep it, language starts at Level 1; (b) add "Once or twice in a visit, give them one whole {language} phrase a person would say in the moment, with what it means." Claude recommends (b): Josh's first words on 2026-12-29 were that Level 0 "teaches basics that will get used at higher levels". Could go wrong: Live reads the line literally and what is written gets said every visit, so the same phrase pattern each time. Wording is Josh's; try on a few voices first.
+4. [Beginner 0] **Decide Level 0's language line** (`content/es-mx/prompts/open-levels.md`, Level 0 scaffolding; Live and the open engine only, production unchanged). Today: "Talk to them in English; dishes and places keep their {language} names." That is why Live characters teach no language. Options: (a) keep it, language starts at Level 1; (b) add "Once or twice in a visit, give them one whole {language} phrase a person would say in the moment, with what it means." Claude recommends (b): Josh's first words on 2026-12-29 were that Level 0 "teaches basics that will get used at higher levels". Could go wrong: Live reads the line literally and what is written gets said every visit, so the same phrase pattern each time. Wording is Josh's; try on a few voices first.
 5. Mark up `docs/pedagogy.md` and its two open questions (is a phrase given in the scene in or out at Level 0; "never a test" in `open.md` against guess-the-answer questions being fine).
 6. Move step-up from 3 to 5 (`LEVEL_UP_AFTER`; changes production for everyone).
-7. **Decide whether Live visits count toward the level-up.** Today a Live visit does not count for a Beginner (the count reads only `beginner-2-` and `app-tree-` versions) and does count for Intermediate and Advanced. A Beginner who plays only Live gets no offer. Claude recommends leaving it: Beginner 0 is not a stored step and Live is an Engine setting, not the default; revisit when Beginner 0 is a real level in the ladder.
+7. [Beginner 0] **Decide whether Live visits count toward the level-up.** Today a Live visit does not count for a Beginner (the count reads only `beginner-2-` and `app-tree-` versions) and does count for Intermediate and Advanced. A Beginner who plays only Live gets no offer. Claude recommends leaving it: Beginner 0 is not a stored step and Live is an Engine setting, not the default; revisit when Beginner 0 is a real level in the ladder.
 8. Improve the dialogue: specific, explanatory, educational; prompt non-Spanish speakers for Spanish answers.
-9. How the study file and dialogue score from Live visits could improve the dialogue.
-10. Review the Claude calls after a Live visit as necessary.
+9. [Beginner 0] How the study file and dialogue score from Live visits could improve the dialogue.
+10. [Beginner 0] Review the Claude calls after a Live visit as necessary.
 11. The three stages: before, during and after the visit.
-12. Slow first load, breathy voice, avoiding the same voice as the last visit.
-13. Keep real per-turn times for Live (all turns are saved with one timestamp today).
 
-**Test on Phone** (needs Josh's yes to install, each time): more voices; memory for Level 0; the end of a visit (wind-down after her 7th turn in audio with no cut-off or extra turn, card within about 1.5 s, a level-up replacing the card, whether talking over her counts as an extra turn).
+**Test on Phone** (needs Josh's yes to install, each time). Confirmed by Josh on the phone, 2026-12-30 (build 22): more voices; memory for Level 0; the end of a visit: the wind-down after her 7th turn in audio with no cut-off or extra turn, and the card within about 1.5 s. Still not verified: a level-up replacing the card; whether talking over her counts as an extra turn.
 
-**Done:** token mid-visit text; `end_visit` follows production's exact notes in text (5/5); the removing-functionality principle; post-dialogue on Live as production; the teaching goal in CLAUDE.md, README and `docs/pedagogy.md`; CLAUDE.md cut to what can be checked; docs split into bugs, ideas, documentation and archive; `docs/product/` drafts (product, dialogue, teaching, on trial, not linked).
+**Done:** items 13 and 14, marked done by Josh 2026-12-30 ("commit 13 and 14 and mark done"), on `main` but not released and not yet on a phone: 13, each Live line saved with its real time (`e5dbd879`; app stamps it, `lineTimes`, `test:live-times`); 14, the Engine picker is Tree 13 (default), Production, "Claude, Level 0", "Claude, Level 1" and "Live, Beginner 0" (`0f9b276f`; the Xcode app build was not run); item 12, closed by Josh 2026-12-30: slow first load not reproduced, breathy voice resolved, varied voices done; the goal of Beginner, settled by Josh 2026-12-30 (`docs/product/beginner.md`; item 1, numbers kept); token mid-visit text; `end_visit` follows production's exact notes in text (5/5); the removing-functionality principle; post-dialogue on Live as production; the teaching goal in CLAUDE.md, README and `docs/pedagogy.md`; CLAUDE.md cut to what can be checked; docs split into bugs, ideas, documentation and archive; `docs/product/` drafts (product, dialogue, teaching, on trial, not linked).
 
 ## 2026-12-30 (laptop): CLAUDE.md cut to what can be checked; product direction moved to docs/product.md
 
