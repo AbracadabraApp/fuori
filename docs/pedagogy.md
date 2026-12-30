@@ -8,6 +8,12 @@ Started 2026-12-29. **A draft for Josh to mark up, not decided.** Entries marked
 
 "We have to clarify good and bad pedagogy. The goals is not to avoid teaching but to make it be experiential satisfying - not a series of drills or quizzes."
 
+## The rule, in one sentence
+
+Teaching is the point and outranks speed, garbled-speech handling, character traits and liveliness (Josh, 2026-10-19); a change is judged by how it feels in play, because nobody learns from a conversation they leave (Josh, 2026-11-11); and the teaching itself must be experiential and in context, never a series of drills or quizzes (Josh, 2026-12-29).
+
+Wording is Claude's, put together from Josh's three statements and the reconciliation already in the 2026-11-11 memory note ("doesn't cancel learning-first… the judge of a change is how it feels in play"). It settles the 2026-10-19 ("teaching wins") against 2026-11-11 ("feel right more than teach best") conflict: the first says what the game is for and what it outranks, the second says how a change is judged. Josh edits.
+
 So the question is never teaching or not. It is good teaching (experiential, satisfying, inside the scene) against bad (a series of drills or quizzes). Judge a teaching move by whether it happens in the scene, not by whether it teaches.
 
 ## Good: experiential and satisfying
