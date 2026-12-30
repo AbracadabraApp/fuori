@@ -334,6 +334,17 @@ Josh, 2026-12-02, debug panel, Jorge 1dd9f930 turn 5 (Step 1, Tree 11): "Speech 
 **Status: fixed on main, not released** (Josh, 2026-12-02: "can you swap to a known character voice"; then "1"): Mexico's hear-button voice is Alejandro, a character voice (below 300 Hz −3.8 dB, above 4 kHz −20.5: like Jorge's). The characters who have that voice now read their own answer bubbles, which Josh accepted for now; a second voice for them needs the app to tell the server who is being visited (next build). test:learner-voice allows up to five characters to share it. Italy unchanged. Closes when a release carries it and the button no longer sounds thin to him.
 **Pool swap, released 2026-12-03 (live 8d4220c, smoke OK in both countries) (Josh, 2026-12-03: "Go"):** after rating 13 candidates on the candidate page, the seven he rated Strong and Clean went into Mexico's pool (Diego, Lalo, Carlos Mestre, Chris, Nacho, Ximena, Paloma) in place of Alejandro, Beto Viral, Azu and Samuel Rosales; their 26 characters moved to the new voices. Jorge (rattles) and Rayito's rating weren't part of the go and are unchanged. ElevenLabs' metadata doesn't tell the weak voices from the strong ones: all 34 pool voices and candidates are professional clones, fine-tuned for the app's model, with no recording-quality value set.
 
+## Kept: what play says works
+
+Not bugs; recorded so a fix doesn't undo them.
+- **Characters in character with the short here lines** (Josh, 2026-11-23, after playing Mexico: "people are very in character with short here lines"). The header-only change (d99fab09): the person's here line out of every conversation's prompt, the header only.
+- **The dialogue is improving** (Josh, 2026-11-13, after play).
+- **Today's eight visits** (Josh, 2026-11-16, Mazatlán, Guadalajara, Tlaquepaque, steps 1 and 2): "The dialogue of todays 8 sessions were mostly very good. Notice was an issue. Names repeated. Some open UI questions on level 2" (the issues: B2, B41, B42 and dialogue-ideas.md → Hearing more of the language).
+- **Step 1's mixed sentence with a verb or an adjective as the Spanish piece** (Josh, 2026-11-16: "This is actually nice on the ear - like practical vocab pointer"): "It's Es el corazón, the heart of old Mazatlán", "Yes, it's very bonito, pretty", "The children juegan, play there". Don't fix these from how they read on the page.
+- **A Beginner character asked for more English adapts.** Josh, 2026-11-13: "Some character adapted to use more English." Ofelia, asked "¿hablo più inglés?", answered "Sure, mi reina, I'll use more English" and did (71dc1d3b); Carmen, told "that was a lot of Spanish with no English", said "I'll go slower" (09978a29).
+
+## Closed
+
 ### B84. A character recovering from a garbled line sounds like a teacher managing the lesson
 *Moved from the dialogue record on 2026-12-30; not checked against today's game.*
 Lupita, the sacristan in Tlaquepaque (Beginner 2, cluster 1), after the learner's garbled line ("El rey es latino"): "Sorry, Joshua, I didn't quite catch that. Maybe the words got mixed up. No problem! Let me ask something easy about the church." Josh: "unnatural speech… It sounds like a teacher managing the lesson rather than a local." The other case, "Here are two things you could ask me:", came from Beginner 2's setup line and was rewritten in role (scaffolding.md 2026-11-10g; Josh's model: "Are you wondering about the church? about my job? about the city?"). This one is the character's own recovery from a garbled line: dialogue layer, noted, not fixed.
@@ -347,16 +358,8 @@ Reading Don Anselmo's background (`here`, content/es-mx/cities/mazatlan.ts) whil
 - Nothing changed in any background.
 - The whole morning's notes (the four layers, how notice got here, the ideas dropped and open, thicker characters) are in [turn-notes-and-characters.md](ideas/turn-notes-and-characters.md).
 
-## Kept: what play says works
+**Closed 2026-12-30 (Josh: "Both fixed")**, B84 and B85 together; not counted or replayed.
 
-Not bugs; recorded so a fix doesn't undo them.
-- **Characters in character with the short here lines** (Josh, 2026-11-23, after playing Mexico: "people are very in character with short here lines"). The header-only change (d99fab09): the person's here line out of every conversation's prompt, the header only.
-- **The dialogue is improving** (Josh, 2026-11-13, after play).
-- **Today's eight visits** (Josh, 2026-11-16, Mazatlán, Guadalajara, Tlaquepaque, steps 1 and 2): "The dialogue of todays 8 sessions were mostly very good. Notice was an issue. Names repeated. Some open UI questions on level 2" (the issues: B2, B41, B42 and dialogue-ideas.md → Hearing more of the language).
-- **Step 1's mixed sentence with a verb or an adjective as the Spanish piece** (Josh, 2026-11-16: "This is actually nice on the ear - like practical vocab pointer"): "It's Es el corazón, the heart of old Mazatlán", "Yes, it's very bonito, pretty", "The children juegan, play there". Don't fix these from how they read on the page.
-- **A Beginner character asked for more English adapts.** Josh, 2026-11-13: "Some character adapted to use more English." Ofelia, asked "¿hablo più inglés?", answered "Sure, mi reina, I'll use more English" and did (71dc1d3b); Carmen, told "that was a lot of Spanish with no English", said "I'll go slower" (09978a29).
-
-## Closed
 
 
 ### B82. Intermediate 13 is too hard

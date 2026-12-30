@@ -1,6 +1,6 @@
 # Dialogue problems seen in play, 2026-11 (record)
 
-Moved from `dialogue-ideas.md` on 2026-12-30, entries unchanged. Open ones are in [bugs.md](../bugs.md) (B84, B85 added the same day, not checked against today's game); the rest are fixed or overtaken. Nothing here is a rule.
+Moved from `dialogue-ideas.md` on 2026-12-30, entries unchanged. Open ones are in [bugs.md](../bugs.md) (B84 and B85 were added the same day and closed ("Both fixed", Josh)); the rest are fixed or overtaken. Nothing here is a rule.
 
 ## Index: open and fixed (sorted 2026-11-12)
 
