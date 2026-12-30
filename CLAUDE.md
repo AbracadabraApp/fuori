@@ -21,7 +21,7 @@ Voice-first Italian learning game. **The goal is to learn the country, Italy or 
 - Don't build on predicting what learners or characters will say: no phrase lists or keyword filters; prefer signals that work in any language (recording length, silence, a judge call).
 
 ## Commands
-- Server: `npm run dev` (Next.js; the web UI is off, only `/v1`, `/api/admin`, `/healthz` answer), `npx tsc --noEmit`, `npm run lint`. `AGENTS.md`: this Next.js differs from what you know; read `node_modules/next/dist/docs/` before touching Next APIs.
+- Server: `npm run dev` (Next.js; the web UI is off, only `/v1`, `/api/admin`, `/healthz` answer), `npx next typegen && npx tsc --noEmit` (`tsc` needs the types Next generates, such as `LayoutProps`: a fresh clone or worktree fails on them until `typegen` has run), `npm run lint`. `AGENTS.md`: this Next.js differs from what you know; read `node_modules/next/dist/docs/` before touching Next APIs.
 - Tests are one script per check, named `npm run test:<name>` (`package.json` lists them); there is no single runner. Run one with `npm run test:memory`; the ones that call Claude load `.env.local` (`test:conversations`, `test:level`, `test:learner-level`). Country-aware checks run twice: `COUNTRY=es-mx npm run test:<name>`. `npm run test:language` (nothing language-specific in code) and `test:prompt` (changelog/version) are the ones most often tripped.
 - Live check: `npm run smoke:live` (`COUNTRY=es-mx` for Mexico); release: `npm run release`.
 - iPhone: `cd ios && make build | test | archive | upload` (`make project` generates the Xcode project from `project.yml`). Package tests in `ios/FuoriKit`.
@@ -35,9 +35,9 @@ Voice-first Italian learning game. **The goal is to learn the country, Italy or 
 - `ios/` holds the SwiftUI app (`FuoriKit` package for logic, UI over it); it fetches words, cities and defaults from `/v1/content`. State machines are mapped in `docs/state-machines.md`.
 
 ## Testing
-- Run `npx tsc --noEmit` after editing TypeScript or content files. Never claim a task is done until type checking passes.
+- Run `npx next typegen && npx tsc --noEmit` after editing TypeScript or content files. Never claim a task is done until type checking passes.
 - Check the dev server compiles without errors before showing work.
-- For UI changes, verify the page loads correctly with `curl http://localhost:3000` or browser check.
+- For server changes, check that the dev server compiles and that `curl http://localhost:3000/healthz` answers (the web UI is off). For a screen, see iPhone app → Testing a screen.
 - Don't modify or weaken existing tests to make them pass without approval.
 - When fixing bugs, add a test that would have caught it.
 - **Testing prompts and dialogue: count for direction, Josh's play decides** (Josh, 2026-11-16: "this is just a trial run for direction -- not a scientific test"; "all of the cited results were measurable directionally ad hoc"). The record (docs/prompt-testing.md → What the record shows): of 41 carded experiments, 6 changed what ships, and each of those was a large effect on a frequent problem that a quick count showed (where are you from 37 → 9 of 189 conversations; a planted line 15/15 → 0/15; "Mire" 72% → 33%). Where a card and his ear disagreed, his ear was right. So: when play shows a problem, count how often it happens on real or replayed turns; try the change; count again on a small run, both versions side by side, no thresholds or verdicts; then Josh plays. Counts by code over model judges; a judge only where nothing else can see it, reported, never deciding. An effect too small to see in a small run is for his ear, not a bigger test.

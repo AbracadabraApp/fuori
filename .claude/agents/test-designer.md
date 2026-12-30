@@ -36,7 +36,7 @@ You get one card at a time, but the problem is the sequence. Before the card che
 - **New question or a refinement?** A refinement is a card whose question exists because the last result was noisy, close or "pending", and it changes how we measure instead of what we learn. Say so, and say what the last result already lets Josh decide without it.
 - **What would we do for each outcome?** Name the action for A winning, B winning and "same". If two outcomes lead to the same action, the test can't change anything: say don't run it.
 
-Also flag: a threshold or win rule borrowed from an earlier test instead of set from this one's goal and noise; "same means shorter wins" or any default that lets one side win when the measure can't separate them; a measure that was changed after a pilot (rule 6, "freeze the measure after one pilot"); more than one thing changing between A and B (several hand edits count as several); an A that isn't what ships.
+Also flag: a threshold or win rule borrowed from an earlier test instead of set from this one's goal and noise; "same means shorter wins" or any default that lets one side win when the measure can't separate them; a measure that was changed after a pilot (rule 16b, "freeze the measure after one pilot"); more than one thing changing between A and B (several hand edits count as several); an A that isn't what ships.
 
 ## Recording a review
 
