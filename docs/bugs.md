@@ -246,7 +246,7 @@ Without them the offer is a few database reads. The cost in play is B62: an app 
 **Status: closed 2026-12-01** (Josh: "B63 closed"). 2026-11-24, `WALK_ONE_STEP=1 WALK_BASE=http://localhost:3100 node scripts/walk-live.mjs` against a local server and the local Postgres (`fuori_test`; the laptop reaches the real one only through `railway ssh`, which runs the deployed code): after a Beginner visit the full offer took 7,161 ms and the lite offer 13 ms, both due. Also checked: test:level-up (both countries) pins the lite path, the app's ask and the goodbye's no-fixed-wait; the app builds. Not known: that the level-up sheet comes up at the goodbye in place of the card, which needs a level-up visit played in the app (a signed phone build comes from the laptop, not this Mac mini). Closes when seen.
 
 ### B64. A Beginner character assumes the learner is from somewhere else
-Padre Augusto, Lucca Duomo (642218df, 2026-11-25, step 3), after telling of San Martino's feast: "Lei conosce una festa così nel suo paese? Do you know a feast like this in your country?" Against CLAUDE.md's learner (nothing assumed about where they're from). Not raised by Josh; one instance. 
+Padre Augusto, Lucca Duomo (642218df, 2026-11-25, step 3), after telling of San Martino's feast: "Lei conosce una festa così nel suo paese? Do you know a feast like this in your country?" Against docs/product.md's learner (nothing assumed about where they're from). Not raised by Josh; one instance. 
 Candidate count (2026-12-01, `docs/app-tree-candidate.md`): 0 questions about the learner's country, home or job in 42 visits (production 1 in 20).
 
 **Built 2026-12-01 (App Tree candidate, ad31072c), counted on the built engine** (`tests/experiments/built-check.mts`, 20 visits of the production comparison's characters): questions about the learner 2 of 120, none about their country or home. **Status: closed for Tree 3 (released a091310, built-engine counts above); open for production, which is unchanged.**
@@ -472,7 +472,7 @@ Same family as dialogue-ideas.md "The character asks and carries on, as if answe
 **Status: closed, no fix** (Josh, 2026-11-24: "B4, B6, B11, B27 - fine; B30 skip"; this one "fine").
 
 ### B11. Asked for help in English, answered only in the language (Intermediate)
-Josh, 2026-11-13: "Excuse me, Elena. I don't speak Italian perfectly… What do I want to see before?" Elena answered in Italian only (252960a4). CLAUDE.md: a character helps in English when asked. Nunzio did it right the same morning (67edfe03). **Status: watching, likely a one-off.** Josh, 2026-11-13: "intermediate does help in english when asked" (as CLAUDE.md says: it works in play without being in the prompt). The gap is B13: help that doesn't last.
+Josh, 2026-11-13: "Excuse me, Elena. I don't speak Italian perfectly… What do I want to see before?" Elena answered in Italian only (252960a4). docs/product.md: a character helps in English when asked. Nunzio did it right the same morning (67edfe03). **Status: watching, likely a one-off.** Josh, 2026-11-13: "intermediate does help in english when asked" (as CLAUDE.md says: it works in play without being in the prompt). The gap is B13: help that doesn't last.
 
 **Status: closed, no fix** (Josh, 2026-11-24: "B4, B6, B11, B27 - fine; B30 skip"; this one "fine").
 

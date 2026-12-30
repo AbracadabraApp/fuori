@@ -191,7 +191,7 @@ Stored in:
 
 ## Language validation for Italian
 
-Language quality is judged by Josh's play: counts on real or replayed turns show direction, his ear decides (CLAUDE.md → Testing, 2026-11-16). The tools for counting:
+Language quality is judged by Josh's play: counts on real or replayed turns show direction, his ear decides (docs/product.md → How Josh and Claude judge a product change, 2026-11-16). The tools for counting:
 
 1. **Level rules** (`content/it/levels/`: `a1.ts`, `a1plus.ts`, `a2.ts`, `a2plus.ts`, `b1.ts`), built once from CEFR descriptors, a frequency word list and typical grammar coverage. No code reads them today.
 2. **Replay and simulated learners:** `npm run test:replay` (Josh's real lines against a prompt, scored by the same scorer as live conversations, `lib/quality.ts`) and `npm run test:conversations` (scripted learners against the real turn code). Both read side by side for direction, never as a gate.

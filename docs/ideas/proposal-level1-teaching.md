@@ -16,7 +16,7 @@ At level 1 only, the character teaches the line the learner has to answer, out l
 
 In one turn she gives three things: the Italian question, what it means, and the frame to answer with. They're said aloud by a person instead of shown as captions.
 
-This changes one rule. Today a character uses English only when the learner asks (CLAUDE.md: "English nobody asked for is the thing to avoid"). At level 1 she would offer it without being asked, on the key line only. It still fits "everyone teaches, always in role": a real barista with a newcomer who has no Italian does exactly this.
+This changes one rule. Today a character uses English only when the learner asks (docs/product.md: "English nobody asked for is the thing to avoid"). At level 1 she would offer it without being asked, on the key line only. It still fits "everyone teaches, always in role": a real barista with a newcomer who has no Italian does exactly this.
 
 ## Sample dialogue
 

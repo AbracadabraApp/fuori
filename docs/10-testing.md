@@ -2,7 +2,7 @@
 
 ## How testing works now (2026-11-16)
 
-CLAUDE.md → Testing is the rule; this page follows it. **Count for direction, Josh's play decides** (Josh, 2026-11-16: "this is just a trial run for direction -- not a scientific test"; "all of the cited results were measurable directionally ad hoc").
+docs/product.md → How Josh and Claude judge a product change is the rule; this page follows it. **Count for direction, Josh's play decides** (Josh, 2026-11-16: "this is just a trial run for direction -- not a scientific test"; "all of the cited results were measurable directionally ad hoc").
 
 - When play shows a problem, count how often it happens on real or replayed turns; try the change; count again on a small run, both versions side by side, **no thresholds or verdicts**; then Josh plays.
 - Counts by code over model judges. A judge only where nothing else can see it, reported, never deciding.

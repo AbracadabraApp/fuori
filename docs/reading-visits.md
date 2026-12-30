@@ -4,7 +4,7 @@ How written visits (App Tree trials, `tests/experiments/fair-cast.mts`) are read
 gets. Josh, 2026-12-02: "most important is the retell/wince test"; "i wonder if youve been reading output and not user
 paths"; "finalize your tree output reading test framework to recreate user experience -- build around retell/wince --
 but incorporate the specifics of what makes you retell/wince so you can be specific when needed". A reading gives
-direction; it changes nothing in production by itself (CLAUDE.md → Testing).
+direction; it changes nothing in production by itself (docs/product.md → How Josh and Claude judge a product change).
 
 ## What went wrong before
 

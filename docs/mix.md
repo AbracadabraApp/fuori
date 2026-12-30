@@ -131,7 +131,7 @@ History to know: Beginner step 1 used a parts reply until 2026-11-10q and was mo
 **Outside design input (an AI answer Josh passed on), against Fuori:**
 - *Fits:* the language for what carries meaning or culture (idioms, set phrases, the local thing), English for the rest; a short conversational gloss, not a dictionary one; switches at phrase boundaries; density as a dial; staged generation (plan, insert, gloss), which is the structure proposed above; a check after generation that every piece has its gloss (`unsupported-runs.mts` is that check, run offline).
 - *Different here:* it's written for a bilingual voice talking to an English speaker; Fuori's learner is learning, so what goes in the language should also be what they can catch and say back, and grow with the level (the diglot weave's point).
-- *Open (Josh's call):* a bank of local phrases per city with glosses (its "idiom memory") would be pantry content, which CLAUDE.md allows; few-shot examples against "keep the prompt short".
+- *Open (Josh's call):* a bank of local phrases per city with glosses (its "idiom memory") would be pantry content, which docs/product.md allows; few-shot examples against "keep the prompt short".
 
 ## Idioms (Josh, 2026-11-13)
 

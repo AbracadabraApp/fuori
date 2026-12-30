@@ -79,7 +79,7 @@ Every script in `package.json` (2026-11-17), by name; each runs one file in `tes
 
 ## Open decisions (Josh's)
 
-1. ~~Does layer 3 come back as the check on a kept prompt change?~~ Settled by CLAUDE.md → Testing (2026-11-16): counts on real or replayed turns, read side by side for direction, then Josh plays; no gate.
+1. ~~Does layer 3 come back as the check on a kept prompt change?~~ Settled by docs/product.md → How Josh and Claude judge a product change (2026-11-16): counts on real or replayed turns, read side by side for direction, then Josh plays; no gate.
 2. Which docs are the source of truth: this map for what exists, `docs/prompt-testing.md` for layer 4, `docs/10-testing.md` trimmed to layers 1–3?
 3. Whether the rule 17 learning guard and the rule 20 moments-from-play go into force.
 4. How learning gets measured, since no layer does.

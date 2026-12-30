@@ -62,7 +62,7 @@ Josh asked for "ideas on better integration of the book that appears in conversa
 4. **The book feeds the next visit:** one fix or word from today worked naturally into tomorrow's conversation, never as "last time you got it wrong": spaced practice inside the game, from the notes characters already keep (changes character.md's relationship line, filled by lib/prompts/build-turn-prompt.ts).
 5. **A tip about the place:** good-to-know drawn from the place's history and culture when the talk touched it (Ulúa in 1914, the Caste War, de las Casas), by giving the Learn writer the place and the character's here line.
 6. **Mapping the conversation to lessons (Josh: "What about highlighting incomplete learn lessons related to the conversation"):** the Learn writer also gets your unfinished lessons at your level and picks at most one the conversation shows you need (tú where usted belonged → "Polite or friendly you"), or none. A judgement of the conversation, not a word match. Shown in the Learn sheet under the corrections ("Practise this: …"), on the leave page as its one call to action, and as a dot on that lesson in the Learn area.
-- Noticed: Mexico's lesson examples label the learner `role: "newcomer"`, against CLAUDE.md's learner rule; worth renaming (e.g. "learner").
+- Noticed: Mexico's lesson examples label the learner `role: "newcomer"`, against docs/product.md's learner rule; worth renaming (e.g. "learner").
 
 ## How to take these forward: Josh on testing
 

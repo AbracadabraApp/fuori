@@ -45,7 +45,7 @@ So the question is never teaching or not. It is good teaching (experiential, sat
 
 ## Places that said characters can't teach, or can't use the language (the fix list, 2026-12-29)
 
-- `CLAUDE.md:10`: the clause stays and now says teaching is not what it avoids. Done.
+- `docs/product.md` (was `CLAUDE.md:10`): the clause stays and now says teaching is not what it avoids. Done.
 - `README.md:10`: Magda's lessons are explicit lessons; every character teaches in role. Done.
 - `content/*/prompts/beginner.md:78` forbids a character to "explain how people talk"; the file reaches only the welcome and lessons. Not changed (a prompt: version, changelog, Josh's wording).
 - `content/es-mx/prompts/open-levels.md:12` and `:18`, Level 0: "They don't speak any {language}" and "Talk to them in English; dishes and places keep their {language} names." This is in the Live prompt now and is why Live characters teach no language. Not changed (a prompt).

@@ -364,7 +364,7 @@ Sight ("¿Lo ve?") is the only sense in play today (B2).
 | Someone you've mentioned | ¿Qué le llevo a su hija, el rojo o el verde? | El rojo. / El verde. |
 | Belief | Dicen que aquí espantan. ¿Usted cree? | Sí, creo. / No, no creo. |
 
-"Someone you've mentioned" uses only what the learner has told the character (CLAUDE.md: characters know only what the learner has told them).
+"Someone you've mentioned" uses only what the learner has told the character (docs/product.md: characters know only what the learner has told them).
 
 A Biography question works best at Beginner when its answer is a name, a place or a number, since those are the only gaps learners filled (above): "¿De dónde es usted?" / "Soy de …" rather than "¿En qué trabaja?" / "Trabajo en …".
 

@@ -24,6 +24,8 @@ Voice-first Italian learning game. **The goal is to learn the country, Italy or 
 
 ## The conversation screen
 
+- No AI notes in the game: explanations only in onboarding and Settings → About Fuori. (Carried over from the iPhone app section of `CLAUDE.md`, which the 2026-12-30 cut had dropped; the date it was decided isn't recorded there.)
+
 - Conversation screen: standard navigation bar, then the approved paper name band, then the portrait. The character's bubble types out in step with the voice, and its English shows only once the character has finished speaking. The exception is the intro's subtitles, which show the English of each sentence as it's said (Josh, 2026-11-12). The character speaks by himself, then the mic opens by itself (hands-free for everyone, Josh, 2026-10-26: "hands free on 5s") and silence sends the turn, about 2.5 s (a tap sends early); with nothing said for 5 s the mic closes and it's still the learner's turn, a tap away. No Hands-free setting (hidden 2026-10-23). The bottom bar is one circle in two colours: green for you (mic, then your wave), terracotta for her (sending, then her wave) and the Learn link on the right; no Pause or Resume (Josh, 2026-10-22: "complexity before anyone asks for it"; `docs/bottom-bar.md`). Safeguards: calls, Siri, AirPods out and backgrounding return the learner to their turn and the mic never reopens without a tap; tap-to-talk when VoiceOver is on (no "more time to answer" setting: Josh, 2026-10-16, it would confuse; tap to talk has no timer).
 
 ## How Josh and Claude judge a product change
