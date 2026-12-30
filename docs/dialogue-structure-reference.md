@@ -275,7 +275,7 @@ No Slot, Gloss, Say-back or Echo. The prompt prescribes no order inside a turn a
 
 **The quiet default is the design, not a first version** (the other session's refinement, agreed). The director speaks only at moments code can see and stays silent otherwise: an instruction on every turn breeds repetition (Beginner 1's history), and Nunzio's conversation got its shape, Rest turns included, from habit. At Intermediate the note is empty unless a moment fires. At Beginner cluster 1 the note already speaks every turn with the answer setup, so "quiet" there means the answers only, no shape; the repetition risk is a Beginner risk.
 
-**The first table.** Each moment is detected with a signal that works in any language (CLAUDE.md: recording length, silence, punctuation, a judge or the reply's own flag; no phrase lists).
+**The first table.** Each moment is detected with a signal that works in any language (recording length, silence, punctuation, a judge or the reply's own flag; no phrase lists).
 
 | Moment | Signal | Shape |
 |---|---|---|

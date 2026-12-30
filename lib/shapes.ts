@@ -5,7 +5,7 @@
  * signal fires. The quiet default is the design: on every other turn there is no note, and the character
  * writes the turn by habit (Nunzio's Take, one new thing, sometimes an Ask, and his Rest turns).
  *
- * Signals work in any language (CLAUDE.md): punctuation, counts, what was offered; no phrase lists.
+ * Signals work in any language: punctuation, counts, what was offered; no phrase lists.
  * Rows are added one at a time, each after Josh has played it. Beginner 1 never gets a shape.
  */
 import { fill, readPromptFile } from '@/lib/prompts/template';

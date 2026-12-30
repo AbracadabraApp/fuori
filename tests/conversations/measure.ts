@@ -120,7 +120,7 @@ const SALE = { type: 'object', properties: { sale: { type: 'array', items: { typ
 /**
  * One reader (Claude) says, for each of the character's lines, whether it is about the sale: an order, a price, a
  * payment, or offering something to buy. A judgment (flagged on the card), counted per conversation. The count is
- * judge-based on purpose: no keyword list (CLAUDE.md: no phrase lists or keyword filters).
+ * judge-based on purpose: no keyword list.
  */
 export async function saleLines(visits: Visits, who: string): Promise<number> {
   // Each of the character's lines with the learner's line before it, so "sí, ahorita" or a learner who asks to buy is judged in context
