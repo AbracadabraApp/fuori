@@ -239,33 +239,24 @@ struct SettingsSheet: View {
                             .textSelection(.enabled)
                         // The step of scaffolding (docs/glossary.md → Level up); 1 leaves it to the learner's stored step
                         Stepper("Step \(beginnerStep)", value: $beginnerStep, in: 1...6)
-                        // App Tree (docs/app-tree-plan.md): a Beginner's visits from production or the trial engine's
-                        // current prompt or a kept one, to play side by side
+                        // The engines to play side by side (Josh, 2026-12-30: "keep only production, tree 13, and rename Open Level 0 & 1",
+                        // "and live, beginner 0"). Trees 1, 2, 3 and 6 are gone from the picker; the server still plays them by header
                         Picker("Engine", selection: $engine) {
                             // Nothing chosen plays Tree 13, everyone's default (Josh, 2026-12-10); production stays a choice
                             Text("Tree 13 (default)").tag("")
                             Text("Production").tag(APIClient.productionEngine)
-                            // Numbered in the order made (Josh, 2026-12-01: "How about tree 1-3"): 1 is 30a, 2 is App Tree (30c),
-                            // 3 the candidate (docs/app-tree-candidate.md; app-tree-01b.md)
-                            Text("Tree 1").tag("tree:30a")
-                            Text("Tree 2").tag("tree")
-                            Text("Tree 3").tag("tree:01b")
-                            // Tree 6: Tree 3 with three lines added (content/<country>/prompts/app-tree-6.md)
-                            Text("Tree 6").tag("tree:6")
-                            // The open Beginner: one call a turn, no tree, no tapped answers; Level 0 is English with Spanish names for
-                            // dishes and places, Level 1 mostly English with the odd whole phrase
+                            // The open Beginner played by Claude: one call a turn, no tree, no tapped answers; Level 0 is English with
+                            // Spanish names for dishes and places, Level 1 mostly English with the odd whole phrase
                             // (content/<country>/prompts/open.md, open-levels.md)
-                            Text("Open, Level 0").tag("open:0")
-                            Text("Open, Level 1").tag("open:1")
+                            Text("Claude, Level 0").tag("open:0")
+                            Text("Claude, Level 1").tag("open:1")
                             // Beginner 0: the open Beginner spoken by Gemini Live, by voice, with no printed line (docs: Beginner 0 build plan)
                             Text("Live, Beginner 0").tag("live")
-                            // Tree 13: Tree 11 with no quiz (app-tree-13.md). Tree 11's row is gone (Josh, 2026-12-02: "11 is
-                            // unplayable with question types"; "wire up 13; remove 11")
                         }
                         // Word chips: a Beginner's level words pop over the portrait as they're said (test switch, Josh, 2026-12-07)
                         Toggle("Word chips (Beginner)", isOn: $wordChips)
-                        // A phone left on Tree 11 goes to Tree 13, so the picker never shows a choice it doesn't list
-                        .onAppear { if engine == "tree:11" || engine == "tree:13" { engine = "" } }
+                        // A phone left on a tree the picker no longer lists goes to Tree 13, so the picker never shows a choice it doesn't list
+                        .onAppear { if engine == "tree" || engine.hasPrefix("tree:") { engine = "" } }
                         // Back to the country choice, as on first launch (applied once the sheet has closed)
                         Button("Restart onboarding") {
                             model.pendingRestart = true
