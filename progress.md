@@ -2,6 +2,8 @@
 
 ## Todo (kept current; Josh's list, 2026-12-30)
 
+Handoff for Beginner 0 on Live: `docs/handoff-2026-12-30-level-0-live.md`.
+
 1. Clarify the goal of Beginner.
 2. Scrub the docs so they say one clear thing about teaching: about 10 real ban lines remain across 8 docs, some of them prompt text (`beginner.md:78`, `open-levels.md`).
 3. Overhaul Magda.
