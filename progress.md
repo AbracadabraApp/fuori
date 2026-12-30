@@ -1,5 +1,13 @@
 # Fuori Development Progress
 
+## 2026-12-30 (laptop): CLAUDE.md cut to what can be checked; product direction moved to docs/product.md
+
+- **Josh's rule:** "I might say it only goes in Claude.md if it's deterministic and not open to misunderstanding"; "Product development is not the job of the codebase. Product development creates the codebase." Josh uploaded a 62-line CLAUDE.md as the skeleton; used it, with our checkable lines it lacked added back.
+- **Done:** `CLAUDE.md` 26.1 KB to 12.2 KB. `docs/product.md` (new) holds, word for word, every line that fails the test: the goal and teaching lines, the world, the learner, characters and Magda, the conversation screen, and the five lines on how Josh and Claude judge a product change (counts and play, proposals start with play, decisions settled, cards). Before-copy kept outside the repo; `git show` of the previous commit has it.
+- **Changed from the upload:** dropped the volatile counts (102 tests, 115 lint errors) and the list of every test name; dropped "ask before adding dependencies" and "small, focused changes" (not Josh's rules); `smoke:live` is part of done, not a release action (the upload said to ask first).
+- **Status moved here from CLAUDE.md, as of 2026-12-30:** `test:language` fails on an old fixture in `ios/FuoriKit/Tests/FuoriCoreTests/ContentTests.swift:120`; `test:pack` fails on `it/roma-nuova/cinema-pigneto` (a shown place with nobody to talk to). Both predate this change.
+- **Not done:** docs sort and scrub (`docs/thinking/`, the ~75 teaching lines); the stale pointers in `docs/` to `CLAUDE.md` sections; Beginner 0 is not in `docs/product.md` yet.
+
 ## 2026-12-28 (laptop): the open Beginner dialogue on Gemini Live, a branch not merged
 
 - **Josh's direction:** a Beginner on Live, in parallel to what exists, started from the production prompt with less control: the model decides, the prompt describes the situation and the learner. Level 0 teaches culture and no language by design; its spoken dialogue is mostly English. Old problems coming back are information about the prompt, to remove at the cause, not a verdict on the model.
