@@ -23,7 +23,6 @@ The Fuori and Afuera apps: a native SwiftUI iPhone app in `ios/` (iOS 26, bundle
 - Docs: `docs/state-machines.md` before and when changing a state machine. `README.md`, `tests/README.md`, and some of `docs/` are partly stale; `docs/archive/` and `progress.md` are history.
 
 ## Conventions
-- No keyword filters or phrase lists predicting what learners or characters will say; prefer signals that work in any language (recording length, silence, a judge call).
 - Nothing language- or country-specific in `app/`, `lib/` or prompt templates: language and country names, locale codes and bare `'it'`/`'es'`/`'es-mx'` strings fail `test:language`. Language names, speech codes, voices, UI words and prompt examples live in `content/<country>/language.ts`; prompts use `{language}`. Swift is scanned too, and every screen is checked in both countries.
 - Use `cities` or `visits` from `@/content`, not `allCities`, which includes hidden content.
 - Prompts are markdown in `content/<country>/prompts/`. When changing one, bump its `version` and add an entry to `content/<country>/prompts/changelog/`; check the other country's equivalent. `test:prompt` enforces this. Read `docs/prompt-trials.md` before writing a new prompt and log trials there.
