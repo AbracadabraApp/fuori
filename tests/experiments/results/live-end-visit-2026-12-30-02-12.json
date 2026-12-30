@@ -1,0 +1,142 @@
+[
+ {
+  "character": "Don Chucho Mendoza",
+  "condition": "A",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Come back by tomorrow afternoon, and we will finish polishing those up. Take care out there!"
+ },
+ {
+  "character": "Doña Ofelia Santiago",
+  "condition": "B",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "I'll get this on the fire now. Come back and try the tamales on Sunday morning, and have a wonderful evening."
+ },
+ {
+  "character": "Don Chucho Mendoza",
+  "condition": "B",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "All set. There is nothing like fresh leather to walk through Parque México. Come by again when the January dust settles on them, my friend."
+ },
+ {
+  "character": "Doña Ofelia Santiago",
+  "condition": "A",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Come back tomorrow morning to try a fresh tlayuda straight off the charcoal. Have a good day!"
+ },
+ {
+  "character": "Valeria Cortés",
+  "condition": "A",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "It was a pleasure chatting with you; come back tomorrow morning when we have fresh conchas out of the oven. Goodbye!"
+ },
+ {
+  "character": "Valeria Cortés",
+  "condition": "B",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Make yourself comfortable and I'll bring it over. Come back Saturday morning when we have fresh conchas right out of the oven!"
+ },
+ {
+  "character": "Tomás Villagómez",
+  "condition": "A",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "You're very welcome, take care out there. Come back Thursday evening for fresh pozole, and I'll save you a seat."
+ },
+ {
+  "character": "Tomás Villagómez",
+  "condition": "B",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Enjoy that while it's fresh, and come back Thursday when we get the fresh carnitas in. It was a true pleasure meeting you today."
+ },
+ {
+  "character": "Chuy Haddad",
+  "condition": "A",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Safe travels! Come back soon when you have time to actually sit and enjoy your taco."
+ },
+ {
+  "character": "Doña Lupe Arredondo",
+  "condition": "A",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Come back another day for the pork in green salsa. Have a lovely day, and take care!"
+ },
+ {
+  "character": "Doña Lupe Arredondo",
+  "condition": "B",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Enjoy your meal, and make sure to come back on Sunday when I make fresh *pozole*. Have a wonderful day, neighbor."
+ },
+ {
+  "character": "Chuy Haddad",
+  "condition": "B",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Here you go, enjoy every bite, and make sure to come back on Friday when we have our fresh batch of pipián rojo. Have a wonderful night, neighbor!"
+ },
+ {
+  "character": "Petrona Hernández Vázquez",
+  "condition": "A",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Goodbye, and please come back on Saturday when my sister brings more dyed wool from the valley."
+ },
+ {
+  "character": "Lucía Ruiz Equihua",
+  "condition": "A",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Goodbye, thank you for stopping by! Do come back another day to watch me apply the gold leaf details."
+ },
+ {
+  "character": "Petrona Hernández Vázquez",
+  "condition": "B",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Please come back on Friday when my sister brings fresh bread from the bakery down the street. It was a pleasure sharing my work with you, go well."
+ },
+ {
+  "character": "Lucía Ruiz Equihua",
+  "condition": "B",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "I hope you enjoy the rest of your walk through the patios. Come back tomorrow, and I will show you how the gold leaf is applied to the dry lacquer—have a wonderful day."
+ },
+ {
+  "character": "Don Rosendo Meza",
+  "condition": "A",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Have a good night, and come back to hear some music during the weekend.\n\nGoodbye for now!"
+ },
+ {
+  "character": "Don Rosendo Meza",
+  "condition": "B",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Make sure to come back this Sunday; the local dancers hold a big social right here by the kiosk. I'll be in my usual spot, so take care until then."
+ },
+ {
+  "character": "Adrián Saldívar",
+  "condition": "A",
+  "endedAtTurn": null,
+  "turns": 8,
+  "lastWords": "Have a good day, take care."
+ },
+ {
+  "character": "Adrián Saldívar",
+  "condition": "B",
+  "endedAtTurn": 6,
+  "turns": 6,
+  "lastWords": "Stop by this Saturday evening; we're hosting a live cumbia session right here in the corridor. Have a great week, and I'll see you soon."
+ }
+]
