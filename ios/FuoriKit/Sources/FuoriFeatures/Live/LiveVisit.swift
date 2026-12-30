@@ -53,7 +53,14 @@ public final class LiveVisit {
     private var audioInfo = ""
     private var configObserver: NSObjectProtocol?
 
-    public init(city: City, place: Place, character: Character, speechLanguage: String, api: APIClient) {
+    /// Called once the server has the visit saved, to ask it for a level up as after any visit
+    private let onSaved: (@MainActor (String) -> Void)?
+    /// The visit's ending, from the server: production's notes and count. Her turns so far (the opener is the first)
+    private var ending: APIClient.LiveSession.Ending?
+    private var herTurns = 0
+
+    public init(city: City, place: Place, character: Character, speechLanguage: String, api: APIClient, onSaved: (@MainActor (String) -> Void)? = nil) {
+        self.onSaved = onSaved
         self.speechLanguage = speechLanguage
         self.city = city
         self.place = place
@@ -71,6 +78,7 @@ public final class LiveVisit {
         }
         do {
             let live = try await api.liveSession(cityId: city.id, placeId: place.id)
+            ending = live.ending
             try configureAudio()
             try open(live)
         } catch {
@@ -95,36 +103,55 @@ public final class LiveVisit {
         let lines = transcript.map { (who: $0.who == .character ? "character" : "learner", text: $0.text) }
         let (api, visitId, cityId, placeId) = (api, visitId, city.id, place.id)
         let (endedBy, seconds) = (endRequested ? "end_visit" : "left", Date().timeIntervalSince(startedAt))
-        transcriptSent = Task {
-            do { try await api.sendLiveTranscript(visitId: visitId, cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines); return true }
-            catch { print("Live: transcript not sent: \(error)"); return false }
+        transcriptSent = Task { [onSaved] in
+            do {
+                try await api.sendLiveTranscript(visitId: visitId, cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines)
+                onSaved?(visitId)
+                return true
+            } catch { print("Live: transcript not sent: \(error)"); return false }
+        }
+    }
+
+    /// After each of her turns, what's been said so far goes to the server, which offers it to the card writers as /v1/turn does after every
+    /// turn, so the cards are ready at the goodbye (2026-12-29). Nothing else happens on it; a failure is printed
+    private func sendProgress() {
+        guard transcript.contains(where: { $0.who == .learner }) else { return }
+        let lines = transcript.map { (who: $0.who == .character ? "character" : "learner", text: $0.text) }
+        let (api, visitId, cityId, placeId, seconds) = (api, visitId, city.id, place.id, Date().timeIntervalSince(startedAt))
+        Task {
+            do { try await api.sendLiveTranscript(visitId: visitId, cityId: cityId, placeId: placeId, endedBy: "left", seconds: seconds, lines: lines, during: true) }
+            catch { print("Live: progress not sent: \(error)") }
+        }
+    }
+
+    /// Production's ending notes, after her 7th turn (Wind down) and the next (Close): put into her context without starting a turn, so
+    /// her answer to the learner's next reply carries it (tested 2026-12-29: sent as text she ends unasked, sent while the learner speaks it
+    /// cuts her reply off). If she hasn't ended the visit by the turn that answers the Close, the app ends it, as production's server does
+    private func afterHerTurn() {
+        herTurns += 1
+        sendProgress()
+        guard let ending, !endRequested else { return }
+        if herTurns == ending.windDownAfter {
+            send(["clientContent": ["turns": [["role": "user", "parts": [["text": ending.windDown]]]], "turnComplete": false]])
+        } else if herTurns == ending.windDownAfter + 1 {
+            send(["clientContent": ["turns": [["role": "user", "parts": [["text": ending.close]]]], "turnComplete": false]])
+        } else if herTurns >= ending.windDownAfter + 2 {
+            endRequested = true
+            note("the app ended the visit")
         }
     }
 
     /// She ended the visit and the learner had spoken: the server is writing the cards
     public var wantsCards: Bool { endRequested && transcript.contains { $0.who == .learner } }
 
-    /// The Beginner card, then the review card, once the server has written them (it never waits, so they're asked for until they come:
-    /// the Beginner card up to 30 seconds, then the review, written at the same time, up to 10 more); a review with nothing in it is
-    /// left out. Empty when none came.
-    public func cards() async -> [APIClient.LearnCard] {
-        guard let task = transcriptSent, await task.value else { return [] }
-        let (api, id) = (api, visitId)
-        var out: [APIClient.LearnCard] = []
-        if let card = await Self.wait(seconds: 30, { try await api.learnCard(conversationId: id, review: false) }, accept: { !$0.isReview }) { out.append(card) }
-        // With review=1 the server gives the review when it's ready and the Beginner card until then, so only the review counts
-        if let card = await Self.wait(seconds: 10, { try await api.learnCard(conversationId: id, review: true) }, accept: { $0.isReview }),
-           !(card.worked ?? []).isEmpty || !(card.work ?? []).isEmpty { out.append(card) }
-        return out
-    }
-
-    private static func wait(seconds: Int, _ ask: () async throws -> APIClient.LearnCard?, accept: (APIClient.LearnCard) -> Bool) async -> APIClient.LearnCard? {
-        let deadline = ContinuousClock.now + .seconds(seconds)
-        while ContinuousClock.now < deadline {
-            if let card = try? await ask(), accept(card) { return card }
-            try? await Task.sleep(for: .seconds(1))
+    /// The card for this visit if the server has one ready (it never waits), as after any visit: the learn card for a Beginner, the review for
+    /// Intermediate and Advanced. nil on any failure; no card is no loss
+    public func card() async -> APIClient.LearnCard? {
+        guard let task = transcriptSent, await task.value else { return nil }
+        do { return try await api.learnCard(conversationId: visitId) } catch {
+            print("Live: card not fetched: \(error)")
+            return nil
         }
-        return nil
     }
 
     public func cardClosed() { Task { try? await api.learnCardClosed(conversationId: visitId) } }
@@ -326,6 +353,7 @@ public final class LiveVisit {
             if (content["turnComplete"] as? Bool) == true {
                 turnDone = true
                 note("her turn complete")
+                afterHerTurn()
                 endIfDone()
             }
         }

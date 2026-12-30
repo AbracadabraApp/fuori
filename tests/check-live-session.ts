@@ -1,7 +1,7 @@
 // The Live session's setup (lib/live-session.ts): what the minted token locks in. No call to Gemini.
 import { visits, liveVoiceFor } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
-import { liveSetup, END_VISIT } from '@/lib/live-session';
+import { liveSetup, liveEnding, END_VISIT } from '@/lib/live-session';
 
 if (!liveVoiceFor('x', 'f')) {
   console.log('live session: skipped, this country has no Live voices yet');
@@ -22,5 +22,10 @@ else {
   if (!s.outputAudioTranscription) failures.push('the character\'s words are not transcribed');
   if (JSON.stringify(s).includes(process.env.GEMINI_API_KEY ?? '\u0000never')) failures.push('the key is in the setup');
 }
+// The ending is production's: its Beginner count and the exact words of dialogue.md's Wind down and Close (2026-12-29)
+const e = liveEnding();
+if (e.windDownAfter !== 7) failures.push(`the wind-down should come after her 7th turn, not ${e.windDownAfter}`);
+if (!/almost done/.test(e.windDown) || !/specific reason/.test(e.windDown)) failures.push('the wind-down note is not production\'s');
+if (!/say goodbye and stop/.test(e.close)) failures.push('the close note is not production\'s');
 if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
 console.log('live session setup ok');

@@ -110,9 +110,11 @@ export async function startConversation(
   cityId: string,
   promptVersion: string,
   /** What the character remembered when it started; used for the rest of the conversation */
-  memoryAtStart?: CharacterMemory
+  memoryAtStart?: CharacterMemory,
+  /** A Live visit names itself (the phone's visit id), so its cards, its level up and its row share one id */
+  id?: string
 ): Promise<string> {
-  const conversationId = randomUUID();
+  const conversationId = id ?? randomUUID();
 
   await query(
     `INSERT INTO conversations

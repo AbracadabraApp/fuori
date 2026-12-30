@@ -470,7 +470,21 @@ public final class AppModel {
 
     func liveVisit(city: City, place: Place, character: Character) -> LiveVisit? {
         guard let api, let content else { return nil }
-        return LiveVisit(city: city, place: place, character: character, speechLanguage: content.language.speechLang, api: api)
+        return LiveVisit(city: city, place: place, character: character, speechLanguage: content.language.speechLang, api: api) { [weak self] id in
+            self?.askLevelUp(conversationId: id)
+        }
+    }
+
+    /// The level up for a saved Live visit, asked for as after any visit (`save`): shown at the goodbye when it's due. A failure is reported
+    private func askLevelUp(conversationId id: String) {
+        guard let api else { return }
+        Task {
+            do {
+                if let due = try await api.levelUp(conversationId: id) { levelUp = due }
+            } catch {
+                report(error, step: "level-up", context: ["conversationId": id], using: api)
+            }
+        }
     }
 
     func conversation(city: City, place: Place, character: Character) -> ConversationModel? {

@@ -227,32 +227,30 @@ export function startLearnCard(p: {
   cityId: string;
   placeId: string;
   transcript: Turn[];
-  /** A Live visit (Beginner 0, 2026-12-29): started once, at the visit's end, as a Beginner's, whatever the learner's level or the count of lines */
-  live?: boolean;
   onError: (err: unknown) => void;
 }): boolean {
   if (pending.has(p.conversationId) || !existsSync(join(process.cwd(), 'content', pack.id, 'prompts', 'learn-card.md'))) return false;
   // The character's lines before this reply: the transcript ends on it
   const before = p.transcript.filter((t) => t.who === 'npc').length - 1;
   // The earliest start of any level; the learner's level is checked below
-  if (!p.live && before < startAt('beginner')) return false;
+  if (before < startAt('beginner')) return false;
   const now = Date.now();
   for (const [k, v] of pending) if (now - v.at > KEEP_MS) pending.delete(k);
   const outcome = (async (): Promise<Outcome> => {
-    const r = p.live ? null : await query<{ level: Level | null }>('SELECT level FROM learners WHERE id = $1', [p.learnerId]);
-    const level: Level | null = p.live ? 'beginner' : r?.rows[0]?.level ?? null;
+    const r = await query<{ level: Level | null }>('SELECT level FROM learners WHERE id = $1', [p.learnerId]);
+    const level = r.rows[0]?.level ?? null;
     // Intermediate and Advanced get the review card instead (lib/learn-review.ts)
-    if (!p.live && getsReview(level)) {
+    if (getsReview(level)) {
       logOutcome(p.conversationId, 'review');
       return null;
     }
     // Not this level's moment yet (Intermediate and Advanced wind down later): let a later turn start it (B56: it used to
     // start at Beginner's count, find it too early for an Intermediate learner and never start again)
-    if (!p.live && before < startAt(level)) {
+    if (before < startAt(level)) {
       pending.delete(p.conversationId);
       return null;
     }
-    if (!p.live && (await levelUpComing(p.learnerId, level))) {
+    if (await levelUpComing(p.learnerId, level)) {
       logOutcome(p.conversationId, 'level-up');
       return null;
     }

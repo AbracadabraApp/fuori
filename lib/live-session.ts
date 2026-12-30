@@ -4,6 +4,8 @@
 import type { CharacterSheet } from '@/lib/types';
 import { liveSystemPrompt } from '@/lib/live-prompt';
 import type { RememberedLearner } from '@/lib/prompts/build-turn-prompt';
+import { ENDING_AT } from '@/lib/dialogue/ending';
+import { readPromptFile } from '@/lib/prompts/template';
 import { liveVoiceFor } from '@/content';
 
 export const LIVE_MODEL = process.env.GEMINI_LIVE_MODEL || 'models/gemini-live-1';
@@ -17,6 +19,16 @@ const LIVE_FOR_MS = 30 * 60_000;
 export const END_VISIT = { name: 'end_visit', description: 'Call this when the conversation is over.' };
 
 /** The setup the token locks in: the character's prompt, voice, the transcript of what they say, and end_visit */
+/**
+ * The visit's ending (2026-12-29, Josh: "go with 7"): production's own notes (dialogue.md, Wind down and Close) and its Beginner count
+ * (lib/dialogue/ending.ts). The token locks the prompt, so the phone sends each note into her context after her `windDownAfter`th turn
+ * (her first turn is the opener, so the next is her answer to the learner's 7th reply) and after the one following it.
+ */
+export function liveEnding() {
+  const dialogue = readPromptFile('dialogue.md');
+  return { windDownAfter: ENDING_AT.beginner.windDown, windDown: dialogue.block('Wind down'), close: dialogue.block('Close') };
+}
+
 export function liveSetup(character: CharacterSheet, level = 0, memory?: RememberedLearner) {
   const voice = liveVoiceFor(character.id, character.gender, character.age, character.role);
   if (!voice) throw new Error('No Live voice for this country');

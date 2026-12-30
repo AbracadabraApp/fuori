@@ -416,6 +416,13 @@ public actor APIClient {
         public let expiresAt: String
         public let firstTurn: String
         public let characterId: String
+        /// The visit's ending (2026-12-29): production's Wind down and Close notes and its count; nil from servers before it
+        public let ending: Ending?
+        public struct Ending: Decodable, Sendable {
+            public let windDownAfter: Int
+            public let windDown: String
+            public let close: String
+        }
     }
 
     /// POST /v1/live: the token for a Live visit with the character at this place. The Gemini key stays on the server
@@ -424,12 +431,13 @@ public actor APIClient {
         return try await send(post("v1/live", json: Body(cityId: cityId, placeId: placeId)), signedIn: true)
     }
 
-    /// POST /v1/live/transcript: a Live visit's transcript, sent when it ends; the server writes one line to its log (Beginner 0, 2026-12-28)
-    public func sendLiveTranscript(visitId: String, cityId: String, placeId: String, endedBy: String, seconds: Double, lines: [(who: String, text: String)]) async throws {
+    /// POST /v1/live/transcript: a Live visit's transcript. `during` after each of her turns (the server offers it to the card writers, as /v1/turn
+    /// does after every turn); once, without it, when the visit ends (the server saves the visit, its memory and its record, 2026-12-29)
+    public func sendLiveTranscript(visitId: String, cityId: String, placeId: String, endedBy: String, seconds: Double, lines: [(who: String, text: String)], during: Bool = false) async throws {
         struct Line: Encodable { let who: String; let text: String }
-        struct Body: Encodable { let visitId: String; let cityId: String; let placeId: String; let endedBy: String; let seconds: Double; let lines: [Line] }
+        struct Body: Encodable { let visitId: String; let cityId: String; let placeId: String; let endedBy: String; let seconds: Double; let lines: [Line]; let during: Bool? }
         struct Reply: Decodable { let ok: Bool }
-        let body = Body(visitId: visitId, cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines.map { Line(who: $0.who, text: $0.text) })
+        let body = Body(visitId: visitId, cityId: cityId, placeId: placeId, endedBy: endedBy, seconds: seconds, lines: lines.map { Line(who: $0.who, text: $0.text) }, during: during ? true : nil)
         let _: Reply = try await send(post("v1/live/transcript", json: body), signedIn: true)
     }
 

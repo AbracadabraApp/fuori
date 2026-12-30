@@ -10,11 +10,11 @@ struct LiveVisitView: View {
     @State private var model: LiveVisit
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.dismiss) private var dismiss
+    @Environment(AppModel.self) private var appModel
     @AppStorage(SettingsKey.debug) private var debug = false
-    /// After her goodbye: the cards the server writes from the visit, shown one after the other over the portrait, then back to the place
-    @State private var waitingForCards = false
-    @State private var queue: [APIClient.LearnCard] = []
-    @State private var shown: APIClient.LearnCard?
+    /// After her goodbye, as after any visit: the card if the server has one ready, or the level up when one is due, else back to the place
+    @State private var card: APIClient.LearnCard?
+    @State private var showingLevelUp = false
     @State private var cardHeight: CGFloat = 320
     @ScaledMetric(relativeTo: .title2) private var circleSize: CGFloat = 68
 
@@ -44,13 +44,6 @@ struct LiveVisitView: View {
                             .padding(12)
                             .background(Tokens.Colors.card, in: RoundedRectangle(cornerRadius: 14))
                     }
-                    if waitingForCards {
-                        Text("Writing your card…")
-                            .font(.callout)
-                            .foregroundStyle(Tokens.Colors.ink)
-                            .padding(12)
-                            .background(Tokens.Colors.card, in: RoundedRectangle(cornerRadius: 14))
-                    }
                     circle
                 }
                 .padding(.horizontal, Tokens.Space.gutter)
@@ -69,14 +62,15 @@ struct LiveVisitView: View {
         .onChange(of: scenePhase) { _, phase in
             if phase == .background { model.backgrounded() }
         }
-        // The character ended the visit (end_visit): her cards if the learner said something, then back to the place
+        // The character ended the visit (end_visit): the card or the level up if one is ready, as at any goodbye, else back to the place
         .onChange(of: model.phase) { _, phase in
             guard phase == .finished else { return }
-            if model.wantsCards { Task { await showCards() } } else { dismiss() }
+            if model.wantsCards { Task { await showAtGoodbye() } } else { dismiss() }
         }
-        .sheet(item: $shown, onDismiss: {
+        // Every way out of the card goes back to the place list
+        .sheet(item: $card, onDismiss: {
             model.cardClosed()
-            showNext()
+            dismiss()
         }) { card in
             Group {
                 if card.isReview {
@@ -89,18 +83,46 @@ struct LiveVisitView: View {
             .presentationCornerRadius(22)
             .presentationDragIndicator(.visible)
         }
+        // The level up, when one is due, instead of a card (the server writes no card then); the answer or a slide down goes back to the place
+        .sheet(isPresented: $showingLevelUp, onDismiss: { dismiss() }) {
+            if let due = appModel.levelUp, let content = appModel.content {
+                let asker = content.character(due.offer.asker?.id) ?? content.character(due.offer.character.id)
+                LevelUpView(offer: due.offer, words: due.words, askerName: asker?.name ?? due.offer.asker?.name ?? due.offer.character.name, portrait: asker?.portrait) { yes in
+                    await appModel.answerLevelUp(yes: yes)
+                    showingLevelUp = false
+                }
+            }
+        }
     }
 
-    private func showCards() async {
-        waitingForCards = true
-        queue = await model.cards()
-        waitingForCards = false
-        showNext()
-    }
-
-    /// The next card, or back to the place when there are no more
-    private func showNext() {
-        if queue.isEmpty { dismiss() } else { shown = queue.removeFirst() }
+    /// As PersonView does at a goodbye: whichever is ready first, the card or the level up, and no longer than 1.5 s once the visit is saved;
+    /// the cards were written while she said goodbye (a post after each of her turns)
+    private func showAtGoodbye() async {
+        enum Ready { case card(APIClient.LearnCard), levelUp, nothing }
+        let ready: Ready = await withTaskGroup(of: Ready.self) { group in
+            group.addTask { await model.card().map(Ready.card) ?? .nothing }
+            group.addTask {
+                let deadline = ContinuousClock.now + .seconds(1.5)
+                while ContinuousClock.now < deadline {
+                    if await appModel.levelUp != nil { return .levelUp }
+                    try? await Task.sleep(for: .milliseconds(100))
+                }
+                return .nothing
+            }
+            var first: Ready = .nothing
+            for await r in group {
+                if case .nothing = r { continue }
+                first = r
+                group.cancelAll()
+                break
+            }
+            return first
+        }
+        switch ready {
+        case .card(let c): card = c
+        case .levelUp: showingLevelUp = true
+        case .nothing: dismiss()
+        }
     }
 
     private var circle: some View {

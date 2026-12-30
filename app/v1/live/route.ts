@@ -9,7 +9,7 @@ import { z } from 'zod';
 import { liveVoiceFor } from '@/content';
 import { apiError, apiJson, withLearner } from '@/lib/api';
 import { characterForVisit } from '@/lib/characters/for-visit';
-import { mintLiveToken } from '@/lib/live-session';
+import { liveEnding, mintLiveToken } from '@/lib/live-session';
 import { loadCharacterMemory } from '@/lib/memory';
 import { allow } from '@/lib/rate-limit';
 import { logServerError } from '@/lib/server-log';
@@ -27,7 +27,7 @@ export async function POST(request: Request) {
     if (!character) return apiError('not_found', 'No one is there');
     try {
       const live = await mintLiveToken(character, 0, await loadCharacterMemory(learnerId, character.id));
-      return apiJson({ ...live, characterId: character.id });
+      return apiJson({ ...live, characterId: character.id, ending: liveEnding() });
     } catch (e) {
       logServerError(request, 'v1 live', e);
       return apiError('upstream_unavailable', 'Live is not available right now');
