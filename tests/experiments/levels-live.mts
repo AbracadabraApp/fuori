@@ -3,7 +3,7 @@
 // phone gets it, in text through the output transcription, with seven fixed English learner lines, one visit each, first meeting, 8 character turns,
 // no ending notes. A Claude judge lists the {language} in each line (exact quotes, a name or a phrase, and whether its meaning is given); code counts.
 // For reading, not a verdict.
-//   COUNTRY=es-mx npx tsx --env-file-if-exists=.env.local tests/experiments/levels-live.mts  -> results/levels-live-<time>.json and .md
+//   COUNTRY=es-mx npx tsx --env-file-if-exists=.env.local tests/experiments/levels-live.mts [levels, default 0,1,2]  -> results/levels-live-<time>.json and .md
 import fs from 'node:fs';
 import { visits, language } from '@/content';
 import { characterForVisit } from '@/lib/characters/for-visit';
@@ -12,7 +12,7 @@ import { openLevelText } from '@/lib/app-tree';
 import { anthropic, CLAUDE_MODEL, noThinkingFor, replyText } from '@/lib/claude';
 
 const IDS = ['nacho-taquero', 'itzel-guia-na-bolom', 'efren-monte-alban', 'mari-tendera', 'marisol-ceramista', 'ramon-mirador'];
-const LEVELS = [0, 1, 2];
+const LEVELS = (process.argv[2] ?? '0,1,2').split(',').map(Number);
 // The same lines as culture-engines.mts: generic, English, none asks for Spanish
 const LEARNER = [
   'Hi! What do you recommend?',
@@ -74,7 +74,7 @@ const SCHEMA = {
 async function judge(lines: string[]): Promise<Judged> {
   const L = language.name;
   const r = await anthropic.messages.create({
-    model: CLAUDE_MODEL, max_tokens: 6000, ...noThinkingFor(CLAUDE_MODEL),
+    model: CLAUDE_MODEL, max_tokens: 16000, ...noThinkingFor(CLAUDE_MODEL),
     messages: [{ role: 'user', content: `These are the lines a character says to someone who is learning ${L}, numbered. For each line, list every stretch of it that is in ${L} (not English): copy the exact words as a short quote. For each: kind "name" if it only names a dish, a place, a person, a festival or a thing (a proper or cultural name), "phrase" if it is a word or phrase used as language (a greeting, a request, an expression, an ordinary word); meaningGiven true if the line or the sentence around it says in English what it means. A line fully in English has an empty list.\n\n${lines.map((l, i) => `${i + 1}. ${l}`).join('\n')}\n\nReply with JSON.` }],
     output_config: { format: { type: 'json_schema', schema: SCHEMA } },
   } as Parameters<typeof anthropic.messages.create>[0]);
@@ -112,7 +112,7 @@ const stamp = new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-');
 const dir = new URL('./results/', import.meta.url).pathname;
 fs.mkdirSync(dir, { recursive: true });
 fs.writeFileSync(`${dir}levels-live-${stamp}.json`, JSON.stringify({ learnerLines: LEARNER, levelLines: LEVELS.map((l) => ({ n: l, ...openLevelText(l) })), rows }, null, 1));
-const md = [`# Live at Levels 0, 1 and 2 (${stamp})`, '', `Learner lines: ${LEARNER.map((l) => `"${l}"`).join(' | ')}`, ''];
+const md = [`# Live at Levels ${LEVELS.join(', ')} (${stamp})`, '', `Learner lines: ${LEARNER.map((l) => `"${l}"`).join(' | ')}`, ''];
 for (const l of LEVELS) md.push(`Level ${l}: ${JSON.stringify(openLevelText(l))}`, '');
 for (const id of IDS) for (const l of LEVELS) {
   const r = rows.find((x) => x.id === id && x.level === l);
