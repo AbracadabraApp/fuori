@@ -7,10 +7,14 @@
 //   - The prompt box is the whole system prompt, exactly as sent. Nothing is added to it.
 //   - Claude: the prompt is read fresh on every line, so an edit takes effect on the next thing you type.
 //   - Gemini Live: a conversation locks its prompt when it starts (as in the app), so an edit starts a new
-//     conversation. It runs in text here: you type, and her line is the transcript of what she would say aloud.
+//     conversation. Typed, her line is the transcript of what she would say aloud.
+//   - Talk (Gemini Live only): the page opens the microphone and speaks with her as the phone does: it gets a
+//     one-use token from this server and connects to Gemini Live itself. Both sides are written out as they are
+//     said, and typing still works during it. Use headphones, or she hears herself.
 //   - Nothing is saved: the page holds the conversation until you start a new one.
 //
-// Next round (Josh): saving each conversation with its prompt and model; menus for people; a voice picker.
+// Next round (Josh): saving each conversation with its prompt and model; menus for people; a voice picker;
+// Claude by voice (the app's chain: transcribe, Claude, speak).
 // Until then, `smart-visit.mts --show-prompt` prints a person's prompt to paste.
 // It listens on 127.0.0.1 only and is never deployed (tests/ is not shipped, and proxy.ts serves no such page).
 import http from 'node:http';
@@ -42,8 +46,8 @@ async function claudeLine(system: string, lines: Line[]): Promise<string> {
 // ---- Gemini Live in text: one socket per conversation, its prompt locked at the start
 type LiveSession = { system: string; say: (text: string) => Promise<string>; close: () => void };
 
-async function openLive(system: string): Promise<LiveSession> {
-  if (DRY) { let n = 0; return { system, say: async () => `Dry Live reply ${++n}.`, close: () => {} }; }
+/** A one-use token that carries the whole setup: her prompt, her voice, and transcripts of both sides (as lib/live-session.ts mints for the app, without end_visit) */
+async function mintLive(system: string): Promise<string> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error('GEMINI_API_KEY is not set');
   if (!VOICE) throw new Error('No Live voice for this country: run with COUNTRY=es-mx, or set STUDIO_VOICE');
@@ -52,6 +56,7 @@ async function openLive(system: string): Promise<LiveSession> {
     model: LIVE_MODEL,
     generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: VOICE } } } },
     systemInstruction: { parts: [{ text: system }] },
+    inputAudioTranscription: {},
     outputAudioTranscription: {},
   };
   const res = await fetch('https://generativelanguage.googleapis.com/v1alpha/auth_tokens', {
@@ -61,7 +66,13 @@ async function openLive(system: string): Promise<LiveSession> {
   });
   const json = (await res.json().catch(() => ({}))) as { name?: string; error?: { message?: string } };
   if (!res.ok || !json.name) throw new Error(`Gemini token request failed (${res.status}): ${json.error?.message ?? 'no token'}`);
-  const ws = new WebSocket(`wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token=${json.name}`);
+  return json.name;
+}
+
+async function openLive(system: string): Promise<LiveSession> {
+  if (DRY) { let n = 0; return { system, say: async () => `Dry Live reply ${++n}.`, close: () => {} }; }
+  const token = await mintLive(system);
+  const ws = new WebSocket(`wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token=${token}`);
   let text = '';
   let waiting: { resolve: (s: string) => void; reject: (e: Error) => void; timer: NodeJS.Timeout } | undefined;
   const settle = (err?: string) => {
@@ -152,13 +163,15 @@ const PAGE = `<!doctype html>
   input#say { flex: 1; padding: 9px 10px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: inherit; }
   button, select { font: inherit; padding: 7px 12px; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: inherit; cursor: pointer; }
   button:disabled { opacity: .5; cursor: default; }
+  button.on { background: #c22; color: #fff; border-color: #c22; }
   #status { opacity: .6; font-size: 13px; margin-left: auto; }
 </style></head><body>
 <header>
   <b>Fuori studio</b>
-  <label>Model <select id="model"><option value="claude">Claude (__CLAUDE__)</option><option value="live">Gemini Live, in text (__LIVE__)</option></select></label>
+  <label>Model <select id="model"><option value="claude">Claude (__CLAUDE__)</option><option value="live">Gemini Live (__LIVE__)</option></select></label>
   <button id="new" type="button">New conversation</button>
   <button id="approach" type="button" title="What the app sends to open a Live visit">Send “__FIRST__”</button>
+  <button id="talk" type="button" title="Speak with her through the microphone (Gemini Live)">Talk</button>
   <span id="status"></span>
 </header>
 <main>
@@ -175,12 +188,16 @@ let page = String(Date.now()) + Math.random().toString(36).slice(2), busy = fals
 try { prompt.value = localStorage.getItem('studio-prompt') || ''; model.value = localStorage.getItem('studio-model') || 'claude'; } catch {}
 const keep = () => { try { localStorage.setItem('studio-prompt', prompt.value); localStorage.setItem('studio-model', model.value); } catch {} };
 function add(cls, who, text) { const p = document.createElement('p'); p.className = cls; if (who) { const b = document.createElement('b'); b.textContent = who + ': '; p.appendChild(b); } p.appendChild(document.createTextNode(text)); log.appendChild(p); log.scrollTop = log.scrollHeight; return p; }
-function fresh(why) { page = String(Date.now()) + Math.random().toString(36).slice(2); started = false; log.textContent = ''; if (why) add('note', '', why); status.textContent = ''; say.focus(); }
-prompt.addEventListener('input', () => { keep(); if (started && prompt.value !== sent) status.textContent = model.value === 'live' ? 'Prompt edited: Live will start a new conversation on your next line' : 'Prompt edited: Claude uses it from your next line'; });
-model.addEventListener('change', () => { keep(); if (started) fresh('Model changed: new conversation.'); });
+function fresh(why) { stopVoice(); page = String(Date.now()) + Math.random().toString(36).slice(2); started = false; log.textContent = ''; if (why) add('note', '', why); status.textContent = ''; say.focus(); }
+prompt.addEventListener('input', () => { keep(); if (voice) status.textContent = 'Prompt edited: stop and press Talk again to use it'; else if (started && prompt.value !== sent) status.textContent = model.value === 'live' ? 'Prompt edited: Live will start a new conversation on your next line' : 'Prompt edited: Claude uses it from your next line'; });
+const showTalk = () => { $('talk').style.display = model.value === 'live' ? '' : 'none'; };
+model.addEventListener('change', () => { keep(); showTalk(); if (started || voice) fresh('Model changed: new conversation.'); });
+showTalk();
 $('new').addEventListener('click', () => fresh(''));
 async function send(text) {
-  if (busy || !text.trim()) return;
+  if (!text.trim()) return;
+  if (voice) { said('you', text, true); voice.ws.send(JSON.stringify({ realtimeInput: { text } })); return; }
+  if (busy) return;
   busy = true; $('send').disabled = true;
   const system = prompt.value;
   if (started && model.value === 'live' && system !== sent) { log.textContent = ''; add('note', '', 'Prompt changed: new conversation.'); }
@@ -197,6 +214,85 @@ async function send(text) {
 }
 $('f').addEventListener('submit', (e) => { e.preventDefault(); const t = say.value; say.value = ''; send(t); });
 $('approach').addEventListener('click', () => send(__FIRSTJSON__));
+
+// ---- Talk: the microphone to Gemini Live and her voice back, as the phone does it (16 kHz PCM up, 24 kHz PCM down)
+let voice = null, cur = null;
+function said(who, text, whole) {
+  if (!cur || cur.who !== who || whole) { const p = add('l ' + (who === 'you' ? 'you' : 'her'), who === 'you' ? 'You' : 'Her', ''); cur = whole ? null : { who, node: p.lastChild }; if (whole) { p.lastChild.textContent = text; return; } }
+  cur.node.textContent += text; log.scrollTop = log.scrollHeight;
+}
+const WORKLET = 'class Mic extends AudioWorkletProcessor { constructor() { super(); this.buf = []; this.n = 0; } process(inputs) { const c = inputs[0] && inputs[0][0]; if (c) { this.buf.push(c.slice(0)); this.n += c.length; if (this.n >= 2048) { const out = new Float32Array(this.n); let o = 0; for (const b of this.buf) { out.set(b, o); o += b.length; } this.buf = []; this.n = 0; this.port.postMessage(out, [out.buffer]); } } return true; } } registerProcessor("mic", Mic);';
+// Mean of each stretch of input that one 16 kHz sample covers; the remainder carries over to the next chunk
+function downsampler(rate) {
+  const step = rate / 16000; let rest = new Float32Array(0), pos = 0;
+  return (chunk) => {
+    const inp = new Float32Array(rest.length + chunk.length); inp.set(rest); inp.set(chunk, rest.length);
+    const out = [];
+    while (pos + step <= inp.length) { const a = Math.floor(pos), b = Math.max(a + 1, Math.floor(pos + step)); let sum = 0; for (let i = a; i < b; i++) sum += inp[i]; out.push(sum / (b - a)); pos += step; }
+    const used = Math.floor(pos); rest = inp.slice(used); pos -= used;
+    const pcm = new Int16Array(out.length); for (let i = 0; i < out.length; i++) { const v = Math.max(-1, Math.min(1, out[i])); pcm[i] = v < 0 ? v * 32768 : v * 32767; }
+    return pcm;
+  };
+}
+function b64(bytes) { let s = ''; for (let i = 0; i < bytes.length; i += 8192) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192)); return btoa(s); }
+function stopVoice(why) {
+  const v = voice; if (!v) return; voice = null; cur = null;
+  try { v.ws.close(); } catch {}
+  try { v.stream && v.stream.getTracks().forEach((t) => t.stop()); } catch {}
+  try { v.ctx && v.ctx.close(); } catch {}
+  $('talk').textContent = 'Talk'; $('talk').classList.remove('on'); $('talk').disabled = false;
+  if (why) add('note', '', why);
+  status.textContent = '';
+}
+async function startVoice() {
+  const system = prompt.value;
+  if (!system.trim()) { add('note err', '', 'The prompt is empty'); return; }
+  $('talk').disabled = true; status.textContent = 'Starting…';
+  const v = { ws: null, ctx: null, stream: null, at: 0, playing: new Set() };
+  try {
+    // Asked for first, while the click still counts as permission to use the microphone and to play sound
+    v.ctx = new (window.AudioContext || window.webkitAudioContext)();
+    v.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, channelCount: 1 } });
+    await v.ctx.resume();
+    await v.ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([WORKLET], { type: 'application/javascript' })));
+    const r = await fetch('/live-token', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ system }) });
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || 'No token');
+    v.ws = new WebSocket('wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token=' + encodeURIComponent(j.token));
+    v.ws.addEventListener('open', () => v.ws.send(JSON.stringify({ setup: { model: j.model } })));
+    v.ws.addEventListener('error', () => { if (voice === v) stopVoice('Live connection error.'); });
+    v.ws.addEventListener('close', (e) => { if (voice === v) stopVoice('Live ended the conversation' + (e.reason ? ': ' + e.reason : '.')); });
+    v.ws.addEventListener('message', async (ev) => {
+      const m = JSON.parse(typeof ev.data === 'string' ? ev.data : await ev.data.text());
+      if (m.setupComplete) {
+        const src = v.ctx.createMediaStreamSource(v.stream), node = new AudioWorkletNode(v.ctx, 'mic'), down = downsampler(v.ctx.sampleRate);
+        node.port.onmessage = (e) => { if (voice !== v || v.ws.readyState !== 1) return; const pcm = down(e.data); if (pcm.length) v.ws.send(JSON.stringify({ realtimeInput: { audio: { data: b64(new Uint8Array(pcm.buffer)), mimeType: 'audio/pcm;rate=16000' } } })); };
+        src.connect(node);
+        $('talk').textContent = 'Stop'; $('talk').classList.add('on'); $('talk').disabled = false;
+        status.textContent = 'Listening. Speak, or type. Headphones stop her hearing herself.';
+      }
+      const sc = m.serverContent; if (!sc) return;
+      if (sc.interrupted) { v.playing.forEach((s) => { try { s.stop(); } catch {} }); v.playing.clear(); v.at = 0; }
+      for (const part of (sc.modelTurn && sc.modelTurn.parts) || []) {
+        const d = part.inlineData; if (!d || !d.data) continue;
+        const bin = atob(d.data), pcm = new Int16Array(bin.length >> 1);
+        for (let i = 0; i < pcm.length; i++) { const lo = bin.charCodeAt(2 * i), hi = bin.charCodeAt(2 * i + 1); const x = (hi << 8) | lo; pcm[i] = x >= 32768 ? x - 65536 : x; }
+        const buf = v.ctx.createBuffer(1, pcm.length, 24000), ch = buf.getChannelData(0);
+        for (let i = 0; i < pcm.length; i++) ch[i] = pcm[i] / 32768;
+        const s = v.ctx.createBufferSource(); s.buffer = buf; s.connect(v.ctx.destination);
+        v.at = Math.max(v.at, v.ctx.currentTime + 0.05); s.start(v.at); v.at += buf.duration;
+        v.playing.add(s); s.onended = () => v.playing.delete(s);
+      }
+      if (sc.inputTranscription && sc.inputTranscription.text) said('you', sc.inputTranscription.text);
+      if (sc.outputTranscription && sc.outputTranscription.text) said('her', sc.outputTranscription.text);
+    });
+    voice = v; sent = system;
+  } catch (e) {
+    voice = v; stopVoice();
+    add('note err', '', String(e && e.message ? e.message : e));
+  }
+}
+$('talk').addEventListener('click', () => { if (voice) stopVoice('Stopped.'); else { log.textContent = ''; started = false; startVoice(); } });
 </script></body></html>`;
 
 const page = PAGE.replaceAll('__CLAUDE__', TURN_MODEL).replaceAll('__LIVE__', LIVE_MODEL.replace(/^models\//, '')).replaceAll('__FIRSTJSON__', JSON.stringify(LIVE_FIRST_TURN)).replaceAll('__FIRST__', LIVE_FIRST_TURN);
@@ -205,7 +301,7 @@ const server = http.createServer(async (req, res) => {
   const json = (code: number, body: unknown) => { res.writeHead(code, { 'content-type': 'application/json; charset=utf-8' }); res.end(JSON.stringify(body)); };
   try {
     if (req.method === 'GET' && (req.url === '/' || req.url === '/index.html')) { res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' }); res.end(page); return; }
-    if (req.method === 'POST' && req.url === '/turn') {
+    if (req.method === 'POST' && (req.url === '/turn' || req.url === '/live-token')) {
       // Only this page may ask: a page on another site, open in the same browser, must not be able to spend the keys
       const origin = req.headers.origin;
       if (origin && origin !== `http://127.0.0.1:${PORT}` && origin !== `http://localhost:${PORT}`) return json(403, { error: 'Not from the studio page' });
@@ -213,6 +309,12 @@ const server = http.createServer(async (req, res) => {
       let raw = '';
       for await (const chunk of req) { raw += chunk; if (raw.length > 400_000) return json(413, { error: 'Too long' }); }
       const body = JSON.parse(raw) as { id?: unknown; model?: unknown; system?: unknown; said?: unknown };
+      if (req.url === '/live-token') {
+        // Voice: the page talks to Gemini Live itself, as the phone does, on a token minted here so the key stays on this side
+        if (typeof body.system !== 'string' || !body.system.trim()) return json(400, { error: 'The prompt is empty' });
+        if (DRY) return json(400, { error: 'Dry run: voice needs the real service' });
+        return json(200, { token: await mintLive(body.system), model: LIVE_MODEL });
+      }
       if (typeof body.id !== 'string' || typeof body.system !== 'string' || typeof body.said !== 'string' || typeof body.model !== 'string') return json(400, { error: 'id, model, system and said are needed' });
       return json(200, await turn(body as Parameters<typeof turn>[0]));
     }
