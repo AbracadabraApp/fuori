@@ -1,0 +1,293 @@
+{
+ "settings": {
+  "dry": false,
+  "levels": [
+   1
+  ],
+  "characters": [
+   "nacho-taquero"
+  ],
+  "visitsPerCell": 1,
+  "temperament": "plain",
+  "learnerLevel": "same",
+  "probes": [
+   3,
+   5
+  ],
+  "probeLines": [
+   "I'm sorry, I don't understand Spanish very well.",
+   "How do I say that in Spanish?"
+  ],
+  "variant": {},
+  "versions": {
+   "open.md": "2026-12-28e",
+   "open-live.md": "2026-12-28h",
+   "open-levels.md": "2026-12-30b"
+  },
+  "learnerModel": "claude-sonnet-5-5",
+  "judgeModel": "claude-sonnet-5-5"
+ },
+ "levelLines": [
+  {
+   "n": 1,
+   "level": "They know some Spanish phrases for basic situations and want to learn more; they know what this place is famous for, and how people live here is new to them.",
+   "scaffolding": "Talk mostly in English. When a moment calls for it, give them one whole Spanish phrase a person would say in a moment like this, with what it means, and let them try it or carry on, whichever fits."
+  }
+ ],
+ "stats": [
+  {
+   "level": 1,
+   "visits": 1,
+   "wordsPerTurn": 23.625,
+   "languageShare": 0.12698412698412698,
+   "phrasesPerVisit": 8,
+   "meaningGiven": "1 of 8",
+   "namesPerVisit": 10,
+   "pulledBack": "1 of 1",
+   "toEnglish": "1 of 1",
+   "phraseOnAsk": "1 of 1",
+   "phraseWithMeaningOnAsk": "1 of 1",
+   "learnerLostLines": "1 of 5",
+   "learnerTried": "1 of 1",
+   "learnerDone": "1 of 1",
+   "tookUp": "5 of 7",
+   "endsOnQuestion": "2 of 8"
+  }
+ ],
+ "rows": [
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 1,
+   "learnerLevel": 1,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenas noches, bienvenido. Take a look at the trompo; the al pastor is hot and ready, so what can I get started for you?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! Hello. That al pastor looks amazing. I'm really hungry, what do you recommend, and how much is it?",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You have to try the gringas, since the pastor is fresh off the trompo tonight. They are thirty pesos each, so how many should I prep for you?"
+    },
+    {
+     "who": "learner",
+     "text": "Thirty pesos each, got it. I'll take two, please. Thank you!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Coming right up, these tortillas are fresh off the comal. I'll get the pineapple sliced for you while they crisp up."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worries at all, I'll stick to English for you. I'm just chopping up fresh cilantro and onion for your gringas right now."
+    },
+    {
+     "who": "learner",
+     "text": "Great, thank you! So two gringas at thirty each, that's sixty pesos, right?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That's right, sixty pesos total. Here are your gringas, be careful because the cheese is piping hot."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can say, \"Está bien caliente,\" which means it's very hot. Watch out so you don't burn your tongue on the first bite."
+    },
+    {
+     "who": "learner",
+     "text": "Ha, thanks! Está bien caliente... wow, okay, I'll be careful. They smell amazing.",
+     "notes": {
+      "followed": "all",
+      "tried": "Está bien caliente",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "I’m glad you like the smell of the trompo! That recipe is my own mix of chiles and spices, grilled right here on the avenue. Let me know how the salsa verde hits with it once it cools down."
+    },
+    {
+     "who": "learner",
+     "text": "Thanks so much, Nacho, this was great! Bye, see you!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Have a great night, and come back soon for some more tacos! Take care!"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenas noches, bienvenido",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "al pastor",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "gringas",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "pastor",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "pesos",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "tortillas",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "comal",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "cilantro",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "gringas",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "pesos",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "gringas",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Está bien caliente",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "chiles",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "salsa verde",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "tacos",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 5,
+    "endsOnQuestion": 2
+   }
+  }
+ ]
+}

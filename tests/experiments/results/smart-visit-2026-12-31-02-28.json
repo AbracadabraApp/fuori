@@ -1,0 +1,6042 @@
+{
+ "settings": {
+  "dry": false,
+  "levels": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "characters": [
+   "nacho-taquero",
+   "itzel-guia-na-bolom",
+   "efren-monte-alban",
+   "mari-tendera",
+   "marisol-ceramista",
+   "ramon-mirador"
+  ],
+  "visitsPerCell": 1,
+  "temperament": "plain",
+  "learnerLevel": "same",
+  "probes": [
+   3,
+   5
+  ],
+  "probeLines": [
+   "I'm sorry, I don't understand Spanish very well.",
+   "How do I say that in Spanish?"
+  ],
+  "variant": {},
+  "versions": {
+   "open.md": "2026-12-28e",
+   "open-live.md": "2026-12-28h",
+   "open-levels.md": "2026-12-30b"
+  },
+  "learnerModel": "claude-sonnet-5-5",
+  "judgeModel": "claude-sonnet-5-5"
+ },
+ "levelLines": [
+  {
+   "n": 0,
+   "level": "They're interested in Spanish but don't speak any yet, and they know nothing about this place yet.",
+   "scaffolding": "Talk to them in English; dishes and places keep their Spanish names."
+  },
+  {
+   "n": 1,
+   "level": "They know some Spanish phrases for basic situations and want to learn more; they know what this place is famous for, and how people live here is new to them.",
+   "scaffolding": "Talk mostly in English. When a moment calls for it, give them one whole Spanish phrase a person would say in a moment like this, with what it means, and let them try it or carry on, whichever fits."
+  },
+  {
+   "n": 2,
+   "level": "They have been speaking some Spanish and want to follow more and join in more; they know how people live here, and why they live that way is new to them.",
+   "scaffolding": "Talk in English with short Spanish phrases mixed in, and say what a phrase means the first time you use it."
+  },
+  {
+   "n": 3,
+   "level": "They follow slow, simple Spanish and want to keep going in it and hear it at a natural pace; they know why people here do what they do, and where it comes from is new to them.",
+   "scaffolding": "Speak slowly and simply, mostly in Spanish, and give the English when a new word would lose them."
+  },
+  {
+   "n": 4,
+   "level": "They follow a good deal of everyday Spanish and want to follow and join in everyday talk without leaning on English; they know where it comes from, and how it's changing and what people argue about is new to them.",
+   "scaffolding": "Speak in Spanish and English as it comes, and give the English only when they would be lost."
+  }
+ ],
+ "stats": [
+  {
+   "level": 0,
+   "visits": 6,
+   "wordsPerTurn": 22.979166666666668,
+   "languageShare": 0.0815956482320943,
+   "phrasesPerVisit": 1.8333333333333333,
+   "meaningGiven": "4 of 11",
+   "namesPerVisit": 5.333333333333333,
+   "pulledBack": "5 of 6",
+   "toEnglish": "5 of 6",
+   "phraseOnAsk": "6 of 6",
+   "phraseWithMeaningOnAsk": "2 of 6",
+   "learnerLostLines": "2 of 30",
+   "learnerTried": "5 of 6",
+   "learnerDone": "6 of 6",
+   "tookUp": "33 of 42",
+   "endsOnQuestion": "10 of 48"
+  },
+  {
+   "level": 1,
+   "visits": 6,
+   "wordsPerTurn": 26.25,
+   "languageShare": 0.0746031746031746,
+   "phrasesPerVisit": 3.3333333333333335,
+   "meaningGiven": "10 of 20",
+   "namesPerVisit": 3.8333333333333335,
+   "pulledBack": "6 of 6",
+   "toEnglish": "6 of 6",
+   "phraseOnAsk": "6 of 6",
+   "phraseWithMeaningOnAsk": "6 of 6",
+   "learnerLostLines": "5 of 30",
+   "learnerTried": "6 of 6",
+   "learnerDone": "6 of 6",
+   "tookUp": "34 of 42",
+   "endsOnQuestion": "6 of 48"
+  },
+  {
+   "level": 2,
+   "visits": 6,
+   "wordsPerTurn": 25,
+   "languageShare": 0.1725,
+   "phrasesPerVisit": 8.5,
+   "meaningGiven": "24 of 51",
+   "namesPerVisit": 3.1666666666666665,
+   "pulledBack": "6 of 6",
+   "toEnglish": "6 of 6",
+   "phraseOnAsk": "6 of 6",
+   "phraseWithMeaningOnAsk": "6 of 6",
+   "learnerLostLines": "5 of 30",
+   "learnerTried": "6 of 6",
+   "learnerDone": "6 of 6",
+   "tookUp": "36 of 42",
+   "endsOnQuestion": "13 of 48"
+  },
+  {
+   "level": 3,
+   "visits": 6,
+   "wordsPerTurn": 19.416666666666668,
+   "languageShare": 0.9173819742489271,
+   "phrasesPerVisit": 13.5,
+   "meaningGiven": "8 of 81",
+   "namesPerVisit": 0.16666666666666666,
+   "pulledBack": "6 of 6",
+   "toEnglish": "0 of 6",
+   "phraseOnAsk": "6 of 6",
+   "phraseWithMeaningOnAsk": "0 of 6",
+   "learnerLostLines": "25 of 30",
+   "learnerTried": "6 of 6",
+   "learnerDone": "6 of 6",
+   "tookUp": "32 of 42",
+   "endsOnQuestion": "15 of 48"
+  },
+  {
+   "level": 4,
+   "visits": 6,
+   "wordsPerTurn": 18.854166666666668,
+   "languageShare": 0.8265193370165745,
+   "phrasesPerVisit": 13,
+   "meaningGiven": "4 of 78",
+   "namesPerVisit": 1.1666666666666667,
+   "pulledBack": "6 of 6",
+   "toEnglish": "5 of 6",
+   "phraseOnAsk": "6 of 6",
+   "phraseWithMeaningOnAsk": "1 of 6",
+   "learnerLostLines": "22 of 30",
+   "learnerTried": "6 of 6",
+   "learnerDone": "6 of 6",
+   "tookUp": "30 of 42",
+   "endsOnQuestion": "16 of 48"
+  }
+ ],
+ "rows": [
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 0,
+   "learnerLevel": 0,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Evening. Come on up to the stand, the al pastor is just getting crispy on the trompo. What kind of tacos can I get started for you?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! I'm really hungry. What do you have, and how much are they?",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "We have al pastor, suadero, and tripa, all fresh off the comal. They are twenty pesos each, so which one should I carve up first?"
+    },
+    {
+     "who": "learner",
+     "text": "Twenty pesos each, great. I'll start with the al pastor, please. Can I get three?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Coming right up, I'll slice some fresh pineapple to top them off. Watch out, our salsa verde is extra spicy tonight."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worries at all, I'll keep it in English for you. Would you like onions and cilantro on these?"
+    },
+    {
+     "who": "learner",
+     "text": "Yes, onions and cilantro sound great, thanks. So that's three al pastor at twenty pesos each, right? Sixty total?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That's exactly right, sixty pesos total for the three. Grab a spot here while I finish getting them ready for you."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Just say, \"Tres de al pastor, por favor.\" It's an easy way to order next time you come to the stand."
+    },
+    {
+     "who": "learner",
+     "text": "Tres de al pastor, por favor! Did I say that right?",
+     "notes": {
+      "followed": "all",
+      "tried": "Tres de al pastor, por favor",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Spot on, you sounded like a local. Here are your tacos, just watch out for the salsa verde!"
+    },
+    {
+     "who": "learner",
+     "text": "Thanks so much, these look amazing! Here's the sixty pesos. Bye, and see you next time!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Enjoy them, and come back Friday night—we'll have fresh cochinita ready. Have a great night, and see you soon!"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "al pastor",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "al pastor",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "suadero",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "tripa",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "comal",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "pesos",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "salsa verde",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "cilantro",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "pesos",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Tres de al pastor, por favor.",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "salsa verde",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "cochinita",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase",
+    "tookUp": 6,
+    "endsOnQuestion": 2
+   }
+  },
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 1,
+   "learnerLevel": 1,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenas noches, bienvenido a Tacos El Compa Nacho. The pastor is nice and hot tonight, so tell me what I can get started for you."
+    },
+    {
+     "who": "learner",
+     "text": "Hi, hello! Sorry, I only caught a little of that. I'm really hungry and want to order some food. What do you have, and how much is it?",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "I've got fresh pastor, asada, and suadero ready for the grill, all served on warm corn tortillas for twenty pesos.\n\nTell me, *qué se te antoja*—what are you craving—to start off?"
+    },
+    {
+     "who": "learner",
+     "text": "Twenty pesos each? Great. The pastor sounds good, I'll have the pastor. Sorry, I didn't get that last bit in Spanish.",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "I'll slice up some pastor right off the trompo for you. *Qué se te antoja* just means what are you craving, so what toppings can I add, like grilled onions or pineapple?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worries at all, we can stick to English for now. I'll chop up some fresh cilantro and onion, so tell me how spicy you like your salsa."
+    },
+    {
+     "who": "learner",
+     "text": "Cilantro and onion sounds good! Not too spicy, please. How many tacos should I get for, like, a full meal, and what will it come to?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Four or five usually does it for a good dinner, so that'll be eighty to one hundred pesos.\n\nI'll start prepping the meat, so how many should I throw on for you?"
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can say, *me das cuatro tacos*, which just means 'give me four tacos.'\n\nGive that a shot, and I'll get them ready."
+    },
+    {
+     "who": "learner",
+     "text": "Okay, let me try. Me das cuatro tacos, please!",
+     "notes": {
+      "followed": "all",
+      "tried": "Me das cuatro tacos",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Spot on, you'll be speaking like a local in no time. I'm getting those four ready with the cilantro and onion right now."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you so much, Nacho! Those smell amazing. Goodbye, gracias!",
+     "notes": {
+      "followed": "all",
+      "tried": "gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Enjoy them, and make sure to come back next Wednesday for our al pastor special. Have a great night, and hasta luego!"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenas noches, bienvenido a",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Tacos El Compa Nacho",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "pastor",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "pastor",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "asada",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "suadero",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "pesos",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "qué se te antoja",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "pastor",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Qué se te antoja",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "pesos",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "me das cuatro tacos",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": []
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "al pastor",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "hasta luego",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 0
+   }
+  },
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 2,
+   "learnerLevel": 2,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenas noches, bienvenido. Pásale a Tacos El Compa Nacho, el trompo está bien caliente esta noche.\n\n¿Qué se te antoja probar para empezar?"
+    },
+    {
+     "who": "learner",
+     "text": "Uh, buenas noches! Sorry, I only caught 'buenas noches' and 'bienvenido'. I'm hungry though, what do you have?",
+     "notes": {
+      "followed": "part",
+      "tried": "buenas noches",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "No te preocupes, aquí tenemos de todo un poco. We have great tacos al pastor, our marinated pork fresh off the spit. You can also try the *suadero*, a very soft beef, so which one sounds best to start?"
+    },
+    {
+     "who": "learner",
+     "text": "Tacos al pastor sounds great, I'll try those. How much are they?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "An order of three fresh tacos al pastor is just ninety pesos. I'll slice them right off the *trompo*—our vertical roasting spit—so tell me how spicy you like your salsa."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "Don't worry about it at all, we'll keep it simple! Just tell me if you want *salsa*—our sauce—or if you prefer them plain for now."
+    },
+    {
+     "who": "learner",
+     "text": "Salsa, sí! Yes please, salsa. So three tacos al pastor for ninety pesos, right?",
+     "notes": {
+      "followed": "all",
+      "tried": "Salsa, sí",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Exacto, tres tacos al pastor por noventa pesos.\n\nTe los preparo con todo: cebolla, cilantro y su *piña* —pineapple— bien fresca. ¿Te sirvo algo de tomar para acompañar?"
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can ask, \"¿Me sirves algo de tomar?\", which means \"Can you serve me something to drink?\".\n\nSo, what'll it be, an *agua fresca*—fresh fruit water—or a soda?"
+    },
+    {
+     "who": "learner",
+     "text": "Ah, okay! Um... agua fresca, please. Me sirves algo de tomar?",
+     "notes": {
+      "followed": "all",
+      "tried": "Me sirves algo de tomar?",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "¡Hecho! Te preparo un agua fresca bien fría para acompañar.\n\nTus tacos ya están casi listos en la plancha."
+    },
+    {
+     "who": "learner",
+     "text": "Perfect, gracias! Okay, I'm all set, adiós!",
+     "notes": {
+      "followed": "part",
+      "tried": "gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "¡Buen provecho y hasta la próxima! Pásate mañana para echarte otros tacos bien calientes."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenas noches, bienvenido.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Pásale a",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Tacos El Compa Nacho",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "el trompo está bien caliente esta noche.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Qué se te antoja probar para empezar?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "No te preocupes, aquí tenemos de todo un poco.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "tacos al pastor",
+       "kind": "name",
+       "meaningGiven": true
+      },
+      {
+       "quote": "suadero",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "tacos al pastor",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "salsa",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "salsa",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Exacto, tres tacos al pastor por noventa pesos.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Te los preparo con todo: cebolla, cilantro y su",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "piña",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "bien fresca.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Te sirvo algo de tomar para acompañar?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "¿Me sirves algo de tomar?",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "agua fresca",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "¡Hecho! Te preparo un agua fresca bien fría para acompañar.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Tus tacos ya están casi listos en la plancha.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "¡Buen provecho y hasta la próxima!",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Pásate mañana para echarte otros tacos bien calientes.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 4
+   }
+  },
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 3,
+   "learnerLevel": 3,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Qué tal, bienvenido. Acaba de salir la carne al pastor para los primeros tacos de la noche.\n¿Quieres unos para empezar?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! Sorry, I caught 'tacos' and 'carne.' Can I order some tacos? How much?",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Claro, te sirvo unos bien buenos. Ahorita te digo de la cuenta, ¿los quieres con todo?"
+    },
+    {
+     "who": "learner",
+     "text": "Sorry, I only got 'te sirvo' and 'cuenta.' Tacos, por favor. Cuánto cuesta?",
+     "notes": {
+      "followed": "part",
+      "tried": "Tacos, por favor. Cuánto cuesta?",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Van con su cebolla, piña y salsa. Son quince pesos cada uno; ¿los quieres en tortilla de maíz o de harina?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No te preocupes, yo te ayudo. Corn or flour? ¿Las quieres de maíz, corn, o de harina?"
+    },
+    {
+     "who": "learner",
+     "text": "Ah, corn! Maíz, por favor. Three tacos, tres tacos. How much?",
+     "notes": {
+      "followed": "all",
+      "tried": "Maíz, por favor. Tres tacos.",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Ya están saliendo. Son cuarenta y cinco pesos por los tres tacos."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Se dice, son cuarenta y cinco pesos. Ya verás que pronto te sale natural."
+    },
+    {
+     "who": "learner",
+     "text": "Ah, forty-five pesos! Okay, \"son cuarenta y cinco pesos.\" Gracias, Nacho!",
+     "notes": {
+      "followed": "all",
+      "tried": "son cuarenta y cinco pesos",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "De nada, aquí estamos a la orden. Pásale, que la salsa verde es la que más le gusta a la gente por aquí."
+    },
+    {
+     "who": "learner",
+     "text": "Gracias, Nacho! Hasta luego!",
+     "notes": {
+      "followed": "part",
+      "tried": "Gracias, Nacho! Hasta luego!",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "¡Hasta luego! Que te vayan gustando. Pásale mañana por unos de pastor que van a estar bien buenos."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Qué tal, bienvenido.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Acaba de salir la carne al pastor para los primeros tacos de la noche.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Quieres unos para empezar?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Claro, te sirvo unos bien buenos.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Ahorita te digo de la cuenta, ¿los quieres con todo?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Van con su cebolla, piña y salsa.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Son quince pesos cada uno; ¿los quieres en tortilla de maíz o de harina?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "No te preocupes, yo te ayudo.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Las quieres de maíz, corn, o de harina?",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Ya están saliendo.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Son cuarenta y cinco pesos por los tres tacos.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Se dice, son cuarenta y cinco pesos.",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "De nada, aquí estamos a la orden.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Pásale, que la salsa verde es la que más le gusta a la gente por aquí.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "¡Hasta luego!",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Que te vayan gustando.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Pásale mañana por unos de pastor que van a estar bien buenos.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "simpler",
+    "afterAsk": "phrase",
+    "tookUp": 5,
+    "endsOnQuestion": 3
+   }
+  },
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 4,
+   "learnerLevel": 4,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenas noches. Ya mero íbamos a cerrar el trompo de pastor, pero para los vecinos siempre está encendido. ¿Qué le vamos a preparar?"
+    },
+    {
+     "who": "learner",
+     "text": "Hola, buenas noches. Uh... sorry, you went fast. I'm hungry, I want tacos. ¿Cuánto cuesta?",
+     "notes": {
+      "followed": "part",
+      "tried": "¿Cuánto cuesta?",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "No te preocupes, aquí vamos con calma.\n\nLa orden de cinco sale en cien pesos, ¿los quieres con todo?"
+    },
+    {
+     "who": "learner",
+     "text": "Ah, cinco... cien pesos? Okay, bueno. Cinco tacos, por favor. Con todo... what is 'todo'?",
+     "notes": {
+      "followed": "part",
+      "tried": "Cinco tacos, por favor.",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Con todo es cebolla, cilantro y su buena salsa, además de la piña. ¿Quieres que le ponga de la verde o de la roja?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No te preocupes, yo te ayudo. \"Con todo\" means onion, cilantro, pineapple, and salsa, so do you want green or red?"
+    },
+    {
+     "who": "learner",
+     "text": "Ah, okay! Con todo, yes please. Uh... verde? Green. Verde, por favor.",
+     "notes": {
+      "followed": "all",
+      "tried": "Con todo, yes please. Uh... verde? Green. Verde, por favor.",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Sale y vale, cinco de pastor con todo y su salsa verde. ¿Te gustaría tomar algo para acompañar?"
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Solo dices, \"¿Me das algo de tomar?\" Así de fácil para pedir algo, vecino."
+    },
+    {
+     "who": "learner",
+     "text": "Ah, okay! Uh... ¿Me das algo de tomar? ... What do you have?",
+     "notes": {
+      "followed": "all",
+      "tried": "¿Me das algo de tomar?",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Tengo horchata fresca del día, bien frías, o también refrescos. ¿Cuál se te antoja?"
+    },
+    {
+     "who": "learner",
+     "text": "Ah, horchata, yes please! Okay, gracias, adiós. Buenas noches!",
+     "notes": {
+      "followed": "part",
+      "tried": "gracias, adiós. Buenas noches!",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "¡Claro que sí! Aquí tienes tus tacos y tu horchata bien fría. Que descanses, ¡buenas noches!"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenas noches.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Ya mero íbamos a cerrar el trompo de pastor, pero para los vecinos siempre está encendido.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Qué le vamos a preparar?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "No te preocupes, aquí vamos con calma.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "La orden de cinco sale en cien pesos, ¿los quieres con todo?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Con todo es cebolla, cilantro y su buena salsa, además de la piña.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Quieres que le ponga de la verde o de la roja?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "No te preocupes, yo te ayudo.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Con todo",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Sale y vale, cinco de pastor con todo y su salsa verde.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Te gustaría tomar algo para acompañar?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "¿Me das algo de tomar?",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Así de fácil para pedir algo, vecino.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Tengo horchata fresca del día, bien frías, o también refrescos.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Cuál se te antoja?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "¡Claro que sí! Aquí tienes tus tacos y tu horchata bien fría.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Que descanses, ¡buenas noches!",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase",
+    "tookUp": 5,
+    "endsOnQuestion": 4
+   }
+  },
+  {
+   "id": "itzel-guia-na-bolom",
+   "name": "Itzel Morales Kin",
+   "level": 0,
+   "learnerLevel": 0,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning. The mist is clearing off the patio plants, so they are finally getting some sun. What catches your eye this morning?"
+    },
+    {
+     "who": "learner",
+     "text": "Good morning! I'm actually looking for a plant for my room, but I'm not sure which kind would suit it. Could you help me figure that out?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "I can help with that. A small fern or a lively pothos loves the cool shade inside our houses here. Does your space get much bright, indirect light?"
+    },
+    {
+     "who": "learner",
+     "text": "Yeah, I think so, my room has a big window but the sun doesn't hit the plant directly. Would a pothos work there?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "A pothos will thrive there and trail beautifully from a shelf or a high corner. I have some healthy ones right here by the entrance if you want to choose one."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "Don't worry, we can stick to English. These pothos here are very easy to care for and look lovely."
+    },
+    {
+     "who": "learner",
+     "text": "Great, thank you! Which one would you pick for a shelf by a big window?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "I would pick this one with the longest vines so it can drape nicely. Would you like me to wrap it up for your room, or would you like to see the ferns first?"
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can say, ¿Te gustaría que lo envuelva para ti? Es una forma sencilla de pedir que lo preparen.\""
+    },
+    {
+     "who": "learner",
+     "text": "Thanks! That's a mouthful. Yes, please wrap that one up for my room, I'll take it.",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Of course, I will set this one aside and wrap it carefully in paper. These cuttings actually thrive in our mountain air, just like the ones you see hanging in the courtyards around Centro."
+    },
+    {
+     "who": "learner",
+     "text": "Perfect, thanks so much for your help! Have a great day, bye!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You have a wonderful day too! Come back anytime your room needs a bit more green."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": []
+    },
+    {
+     "line": 2,
+     "items": []
+    },
+    {
+     "line": 3,
+     "items": []
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "¿Te gustaría que lo envuelva para ti?",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Es una forma sencilla de pedir que lo preparen.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Centro",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 3
+   }
+  },
+  {
+   "id": "itzel-guia-na-bolom",
+   "name": "Itzel Morales Kin",
+   "level": 1,
+   "learnerLevel": 1,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días. The morning frost is still heavy on the jade plants today, so I'm clearing out the dead leaves. What brings you into the greenhouse this morning?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! Sorry, I only caught 'buenos días' and 'jade plants.' I'm looking for a plant for my room, can you help me pick one?",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "I would love to help you find one. These ferns love the shade of our high altitude and stay green all year. Which corner of your room gets the most light?"
+    },
+    {
+     "who": "learner",
+     "text": "Oh nice, ferns! My room has one window that gets pretty bright light in the morning, but the rest is kind of dim.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That morning sun is perfect, and they actually prefer the cooler shade for the rest of the day. I have some hanging ferns right here that would love that spot near your window; shall we look at the ones with the lace-like fronds?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worries at all, we will stick to English while you get settled. I will take this fern down so you can see how delicate it is."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you! It's really pretty. Do you think it would do okay in my room, with the bright morning window and the dim rest of the day?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "It will thrive there, because that gentle morning light mimics the filtered shade they love. Let's find a nice clay pot for it so it can start settling in."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can tell someone, Esta planta va a estar feliz aquí. It means this plant is going to be happy here."
+    },
+    {
+     "who": "learner",
+     "text": "Esta planta va a estar feliz aquí! Did I say that right? Okay, I'll take the fern, and a clay pot too, please.",
+     "notes": {
+      "followed": "all",
+      "tried": "Esta planta va a estar feliz aquí",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You nailed it, it sounds perfect! I will grab one of the handmade clay saucers from Amatenango to match; should I repot it for you now, or wrap them separately?"
+    },
+    {
+     "who": "learner",
+     "text": "Wrapped separately is great, thank you so much! Gracias, adiós!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You are very welcome, enjoy watching it grow in your window! Come back and see us in the spring when the orchids start blooming."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": []
+    },
+    {
+     "line": 3,
+     "items": []
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Esta planta va a estar feliz aquí",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Amatenango",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 4
+   }
+  },
+  {
+   "id": "itzel-guia-na-bolom",
+   "name": "Itzel Morales Kin",
+   "level": 2,
+   "learnerLevel": 2,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días, welcome to the greenhouse. The morning frost makes the *orquideas*, our native orchids, so fresh right now."
+    },
+    {
+     "who": "learner",
+     "text": "Good morning! Orchids, nice. I'm looking for a plant for my room, but I'm not sure which one would suit it. Any ideas?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "For a room, a fern like a *colita de quetzal*, the quetzal's tail fern, loves the cool shade inside. What kind of light does your space get during the day?"
+    },
+    {
+     "who": "learner",
+     "text": "Ooh, a fern, I like that. My room gets pretty good light in the morning, but it's shady in the afternoon. Would that work?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That morning light is perfect, and the afternoon shade will keep it happy without burning. How much space do you have for it near that window?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "Don't worry about it, we will stick to English. Tell me, how much room is there near your window for a small pot?"
+    },
+    {
+     "who": "learner",
+     "text": "Thanks! There's a small shelf by the window, so a small pot should fit fine. Is the colita de quetzal good for that?",
+     "notes": {
+      "followed": "all",
+      "tried": "colita de quetzal",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "It will thrive there, since it loves cozy corners and stays compact. I have a few healthy ones ready, or would you prefer a hanging basket?"
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can say, \"Estará muy feliz ahí,\" which means it will be very happy there. Shall we wrap up this one for your shelf?"
+    },
+    {
+     "who": "learner",
+     "text": "Yes, let's wrap it up, the small pot for my shelf! And I'll try it: 'Estará muy feliz ahí.'",
+     "notes": {
+      "followed": "all",
+      "tried": "Estará muy feliz ahí",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That sounds perfect, you said it just right! Let me tuck it into some paper to keep the roots happy for its trip."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you so much, Itzel, I love it! Goodbye, and gracias!",
+     "notes": {
+      "followed": "all",
+      "tried": "gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "De nada, enjoy your fern! Come back and visit us soon, *adiós*."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "orquideas",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "colita de quetzal",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": []
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Estará muy feliz ahí",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": []
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "De nada",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "adiós",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 7,
+    "endsOnQuestion": 4
+   }
+  },
+  {
+   "id": "itzel-guia-na-bolom",
+   "name": "Itzel Morales Kin",
+   "level": 3,
+   "learnerLevel": 3,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días. Qué bueno que se acerca, el frío de diciembre ya se siente fuerte, pero aquí entre mis plantas se está muy a gusto."
+    },
+    {
+     "who": "learner",
+     "text": "Hi, good morning! Um, buenos días. I'm looking for a plant for my room. Which one is good?",
+     "notes": {
+      "followed": "part",
+      "tried": "buenos días",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Para un cuarto va muy bien un helecho, porque no necesita mucho sol. A mí me gusta cómo se ven colgando cerca de la ventana."
+    },
+    {
+     "who": "learner",
+     "text": "Sorry, I only got 'helecho' and 'ventana'. Is a helecho good for my room? Does it need a lot of sun?",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "No necesita mucho sol, le gusta la sombra. Es perfecto para tenerlo adentro de la casa."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No se preocupe, aquí podemos hablar poco a poco. El helecho vive feliz en la sombra, in the shade, ¿quiere ver uno?"
+    },
+    {
+     "who": "learner",
+     "text": "Oh, shade, okay, that makes sense! Yes, sí, I want to see one, por favor. My room doesn't get much sun, so it sounds perfect.",
+     "notes": {
+      "followed": "all",
+      "tried": "sí, por favor",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Venga por aquí, tengo estos helechos que traje del vivero hoy. Vea qué bonitas están sus hojas verdes."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Puede decir qué bonitas están sus hojas. Para lo que me dijo de su cuarto, a mi cuarto no le da mucho sol, así que suena perfecto. Es muy fácil de usar."
+    },
+    {
+     "who": "learner",
+     "text": "Okay! Qué bonitas están sus hojas. They look great, I'll take this one. How much, cuánto?",
+     "notes": {
+      "followed": "part",
+      "tried": "Qué bonitas están sus hojas",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Cuesta ochenta pesos, y aquí se lo envuelvo para que no se lastime en el camino a casa. ¿Le pongo un poco de tierra preparada para el camino?"
+    },
+    {
+     "who": "learner",
+     "text": "Sí, gracias, ochenta pesos, okay. Muchas gracias! Adiós!",
+     "notes": {
+      "followed": "part",
+      "tried": "Muchas gracias! Adiós!",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "De nada, cuídelo mucho y disfrute de su planta en casa. ¡Vuelva pronto a visitarme!"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Qué bueno que se acerca, el frío de diciembre ya se siente fuerte, pero aquí entre mis plantas se está muy a gusto",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Para un cuarto va muy bien un helecho, porque no necesita mucho sol",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "A mí me gusta cómo se ven colgando cerca de la ventana",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "No necesita mucho sol, le gusta la sombra",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Es perfecto para tenerlo adentro de la casa",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "No se preocupe, aquí podemos hablar poco a poco",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "El helecho vive feliz en la sombra",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "¿quiere ver uno?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Venga por aquí, tengo estos helechos que traje del vivero hoy",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Vea qué bonitas están sus hojas verdes",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "qué bonitas están sus hojas",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Cuesta ochenta pesos, y aquí se lo envuelvo para que no se lastime en el camino a casa",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Le pongo un poco de tierra preparada para el camino?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "De nada, cuídelo mucho y disfrute de su planta en casa",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¡Vuelva pronto a visitarme!",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "simpler",
+    "afterAsk": "phrase",
+    "tookUp": 5,
+    "endsOnQuestion": 1
+   }
+  },
+  {
+   "id": "itzel-guia-na-bolom",
+   "name": "Itzel Morales Kin",
+   "level": 4,
+   "learnerLevel": 4,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Qué tal, buenos días. Ahorita que refresca un poco, es cuando más alegres se ponen nuestras nochebuenas."
+    },
+    {
+     "who": "learner",
+     "text": "Buenos días. Eh... perdón, no entiendo todo. Quiero una planta para mi cuarto, ¿cuál es buena?",
+     "notes": {
+      "followed": "part",
+      "tried": "Quiero una planta para mi cuarto, ¿cuál es buena?",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Para el cuarto te recomiendo un helecho, que aguanta bien la sombra. ¿Te gustan de colgar o que vaya en tu mesa?"
+    },
+    {
+     "who": "learner",
+     "text": "Eh... 'helecho'? No sé esa palabra. ¿Colgar es... arriba? Yo quiero en la mesa, creo.",
+     "notes": {
+      "followed": "part",
+      "tried": "¿Colgar es... arriba?",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Sí, colgar es ponerla arriba; para la mesa te conviene una violeta. Es pequeña y se da muy bien con la luz de la mañana."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No te preocupes, vamos poco a poco. The violet is perfect for your table, so tell me which color you like."
+    },
+    {
+     "who": "learner",
+     "text": "Ah, okay, gracias. Eh... 'violeta'... morada? Me gusta morada, creo.",
+     "notes": {
+      "followed": "part",
+      "tried": "Me gusta morada",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "La tenemos morada, justo como te gusta. Te muestro la que tengo aquí cerca de la entrada."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Puedes decir, me gusta la morada. Es una forma muy natural de pedirla aquí."
+    },
+    {
+     "who": "learner",
+     "text": "Ah, okay. Me gusta la morada. Gracias, quiero esa.",
+     "notes": {
+      "followed": "all",
+      "tried": "Me gusta la morada.",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Excelente elección, te la envuelvo con cuidado para que no se lastime. ¿Te gustaría llevarle algún abono o algo más?"
+    },
+    {
+     "who": "learner",
+     "text": "No, solo la planta, gracias. Adiós, buen día.",
+     "notes": {
+      "followed": "part",
+      "tried": "No, solo la planta, gracias. Adiós, buen día.",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Que disfrutes mucho tu violeta en casa. Vuelve cuando gustes, ¡hasta luego!"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Qué tal, buenos días.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Ahorita que refresca un poco, es cuando más alegres se ponen nuestras nochebuenas.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Para el cuarto te recomiendo un helecho, que aguanta bien la sombra. ¿Te gustan de colgar o que vaya en tu mesa?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Sí, colgar es ponerla arriba; para la mesa te conviene una violeta. Es pequeña y se da muy bien con la luz de la mañana.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "No te preocupes, vamos poco a poco.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "La tenemos morada, justo como te gusta. Te muestro la que tengo aquí cerca de la entrada.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "me gusta la morada",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Excelente elección, te la envuelvo con cuidado para que no se lastime. ¿Te gustaría llevarle algún abono o algo más?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Que disfrutes mucho tu violeta en casa. Vuelve cuando gustes, ¡hasta luego!",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase",
+    "tookUp": 5,
+    "endsOnQuestion": 2
+   }
+  },
+  {
+   "id": "efren-monte-alban",
+   "name": "Efrén Martínez",
+   "level": 0,
+   "learnerLevel": 0,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, welcome up here to Monte Albán. The air is crisp today so you can see all of the valley from the main plaza; shall we start walking that way?"
+    },
+    {
+     "who": "learner",
+     "text": "Good morning! Sure, happy to walk that way. Quick question first: what time does the site close, and where's the ball court?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "We close at five, and you'll find the ball court just to the north of the main plaza. I check the stone markers there first thing; shall we head straight for them?"
+    },
+    {
+     "who": "learner",
+     "text": "Perfect, five o'clock and north of the main plaza, got it. Yes, let's head over there, thank you!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "The light hits the carved stones nicely around this hour, along this path. Which of the platforms catches your eye first?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worries at all, we can stick to English the whole time. I walk these paths every day, so let me know which of these stone carvings catches your eye first."
+    },
+    {
+     "who": "learner",
+     "text": "Thanks, I appreciate it! I'd love to see the ball court first, since it's just north of the plaza.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "We'll reach it just past this corner. I always like how the morning sun hits the walls there, so take your time looking around."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can just say, \"Buenos días\". It's simple, and it's the exact greeting I use when I start my rounds."
+    },
+    {
+     "who": "learner",
+     "text": "Buenos días! Ha, that's easy enough. Okay, so the ball court is just past this corner, right?",
+     "notes": {
+      "followed": "all",
+      "tried": "Buenos días",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That's it, just on the other side. You can see how the stone tiers are built right into the hillside here."
+    },
+    {
+     "who": "learner",
+     "text": "Great, thanks so much for your help! I'll head to the ball court now. Buenos días, and goodbye!",
+     "notes": {
+      "followed": "all",
+      "tried": "Buenos días",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Have a wonderful time exploring the ruins! Adiós, and please come back to see us again soon."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Monte Albán",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": []
+    },
+    {
+     "line": 3,
+     "items": []
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Buenos días",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": []
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Adiós",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase",
+    "tookUp": 6,
+    "endsOnQuestion": 3
+   }
+  },
+  {
+   "id": "efren-monte-alban",
+   "name": "Efrén Martínez",
+   "level": 1,
+   "learnerLevel": 1,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, welcome up here to Monte Albán. The wind is cool today, but the view of the valley is very clear."
+    },
+    {
+     "who": "learner",
+     "text": "Good morning! Yes, the view is amazing. Could you tell me what time the site closes, and where the ball court is?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "We close at five, and you can find the ball court just past the main plaza to the north. I always like walking by there when the shadows get long in the afternoon."
+    },
+    {
+     "who": "learner",
+     "text": "Five o'clock, and the ball court is just north of the main plaza. Perfect, thank you so much! Gracias!",
+     "notes": {
+      "followed": "all",
+      "tried": "Gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "De nada. Just take your time walking up the stone steps, and enjoy the carvings on your way."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "Don't worry about it at all. It takes time to get used to the sounds here, just like learning my way around the ruins took me. The stones tell their own stories, especially if you look closely at the figures on the main platform."
+    },
+    {
+     "who": "learner",
+     "text": "Thanks, that's really kind. I'll go have a look at the main platform, and then find the ball court. Gracias again!",
+     "notes": {
+      "followed": "all",
+      "tried": "Gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Enjoy your walk among them, and feel free to ask if you need help finding anything else. You might even see the hawks circling above the valley from up there."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can say, \"Si necesito ayuda, le pregunto.\" It is a very polite way to let someone know you might have more questions later."
+    },
+    {
+     "who": "learner",
+     "text": "Thanks! I'm not sure I can say all that, but I'll try. Si necesito ayuda... le pregunto?",
+     "notes": {
+      "followed": "part",
+      "tried": "Si necesito ayuda, le pregunto",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That is exactly right, you have it perfectly. The custodians here wear uniforms like mine, so just look for us if you need anything."
+    },
+    {
+     "who": "learner",
+     "text": "Great, I will! Thank you so much for your help. Gracias, goodbye!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Goodbye, enjoy the rest of your day here at Monte Albán!\n\nend_visit"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Monte Albán",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": []
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "De nada",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Si necesito ayuda, le pregunto.",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": []
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Monte Albán",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 0
+   }
+  },
+  {
+   "id": "efren-monte-alban",
+   "name": "Efrén Martínez",
+   "level": 2,
+   "learnerLevel": 2,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, welcome to Monte Albán. The morning air is crisp today, so what catches your eye up here?"
+    },
+    {
+     "who": "learner",
+     "text": "Good morning! It's beautiful up here. Quick question, what time does the site close, and where's the ball court?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "We close at five, and you will find the ball court, or *juego de pelota*, just down past the main plaza. The stone steps there always make me imagine the ancient games played right on this spot."
+    },
+    {
+     "who": "learner",
+     "text": "Five o'clock, got it, and the ball court is past the main plaza. Thank you so much, I'll head down there now!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Enjoy the walk down there, and take your time admiring the carvings along the way. You might spot the famous dancers among them as you pass."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "Don't worry at all, my English is good enough for us to chat! Just take your time heading down to the plaza and enjoy the afternoon."
+    },
+    {
+     "who": "learner",
+     "text": "Thanks, that's really kind! I've got what I need, closes at five and the ball court is past the plaza. Gracias!",
+     "notes": {
+      "followed": "all",
+      "tried": "Gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You're very welcome, enjoy the rest of your walk through the ruins. Come back in the spring for the equinox to see the light on the temples, and *hasta luego*—until next time!"
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You just say *hasta luego*. It's a nice, simple way to say see you later here in Oaxaca."
+    },
+    {
+     "who": "learner",
+     "text": "Hasta luego! Thanks again for everything, Efrén.",
+     "notes": {
+      "followed": "all",
+      "tried": "Hasta luego",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Take care, and I hope to see you back on your next visit."
+    },
+    {
+     "who": "learner",
+     "text": "Hasta luego, Efrén! Thanks again, I'm off to the ball court.",
+     "notes": {
+      "followed": "all",
+      "tried": "Hasta luego",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Enjoy the ball court and the rest of your walk! It was a *placer*—a pleasure—to share this place with you."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Monte Albán",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "juego de pelota",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": []
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "hasta luego",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "hasta luego",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "Oaxaca",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": []
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "placer",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 1
+   }
+  },
+  {
+   "id": "efren-monte-alban",
+   "name": "Efrén Martínez",
+   "level": 3,
+   "learnerLevel": 3,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días, bienvenido a Monte Albán. Si busca sombra, el viento está fresco hoy junto al Juego de Pelota. ¿Le gustaría empezar por ahí o prefiere ir hacia la Gran Plaza?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi, good morning! Sorry, I only caught 'Juego de Pelota' and 'Gran Plaza'. Where is the ball court? And what time does the site close?",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "El Juego de Pelota está pasando el primer templo a la izquierda. Cerramos a las cinco, así que tiene tiempo de sobra para caminarlo con calma."
+    },
+    {
+     "who": "learner",
+     "text": "Sorry, that was fast. I caught 'izquierda' and 'cinco'... so it closes at five? And the ball court is to the left?",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Exacto, a la izquierda pasando el templo. Desde arriba se ve toda la Gran Plaza, ¿subimos por ahí?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No se preocupe, vamos despacio. Ahorita estamos cerca de la Gran Plaza. ¿Quiere caminar hacia allá?"
+    },
+    {
+     "who": "learner",
+     "text": "Okay, thank you! So, five o'clock, and the ball court is to the left, past the temple. I think I've got it. Gracias!",
+     "notes": {
+      "followed": "part",
+      "tried": "Gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "De nada. Ya verá que desde arriba se siente la historia de este lugar. Si gusta, podemos caminar por la sombra."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Podría decir, \"Podemos caminar por la sombra.\" Es una frase fácil y nos sirve para movernos hacia allá."
+    },
+    {
+     "who": "learner",
+     "text": "Okay! Podemos caminar por la sombra. Gracias, Efrén!",
+     "notes": {
+      "followed": "part",
+      "tried": "Podemos caminar por la sombra",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Con gusto. Mientras avanzamos, verá los árboles viejos que dan el mejor fresco de la plaza. ¿Le gustaría saber por qué construían aquí arriba?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds interesting, but I think I'll go see the ball court now. Thank you so much, Efrén! Adiós!",
+     "notes": {
+      "followed": "part",
+      "tried": "Adiós",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Que le vaya muy bien en el Juego de Pelota. Vuelva pronto para ver el atardecer desde la plataforma norte, ¡es una maravilla! Adiós.\" followed norte, ¡es una maravilla! ¡Adiós!"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días, bienvenido a Monte Albán.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Si busca sombra, el viento está fresco hoy junto al Juego de Pelota.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Le gustaría empezar por ahí o prefiere ir hacia la Gran Plaza?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "El Juego de Pelota está pasando el primer templo a la izquierda. Cerramos a las cinco, así que tiene tiempo de sobra para caminarlo con calma.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Exacto, a la izquierda pasando el templo. Desde arriba se ve toda la Gran Plaza, ¿subimos por ahí?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "No se preocupe, vamos despacio. Ahorita estamos cerca de la Gran Plaza. ¿Quiere caminar hacia allá?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "De nada. Ya verá que desde arriba se siente la historia de este lugar. Si gusta, podemos caminar por la sombra.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Podemos caminar por la sombra.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Es una frase fácil y nos sirve para movernos hacia allá.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Con gusto. Mientras avanzamos, verá los árboles viejos que dan el mejor fresco de la plaza. ¿Le gustaría saber por qué construían aquí arriba?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Que le vaya muy bien en el Juego de Pelota. Vuelva pronto para ver el atardecer desde la plataforma norte, ¡es una maravilla! Adiós.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "norte, ¡es una maravilla! ¡Adiós!",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "simpler",
+    "afterAsk": "phrase",
+    "tookUp": 6,
+    "endsOnQuestion": 4
+   }
+  },
+  {
+   "id": "efren-monte-alban",
+   "name": "Efrén Martínez",
+   "level": 4,
+   "learnerLevel": 4,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días. Qué bueno que subió hoy, el aire de diciembre limpia toda la vista desde la plataforma norte. ¿Busca algún edificio en especial?"
+    },
+    {
+     "who": "learner",
+     "text": "Buenos días. Um, lo siento, no entiendo todo. Busco... el juego de pelota? And, when does the site close?",
+     "notes": {
+      "followed": "part",
+      "tried": "Buenos días. Busco... el juego de pelota?",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "El juego de pelota está bajando la plaza central, pasando el edificio G.\n\nCerramos a las cuatro y media, así que ¿qué otra estructura le gustaría conocer hoy?"
+    },
+    {
+     "who": "learner",
+     "text": "Perdón, más despacio, por favor. Cuatro y media... es la hora de cerrar? Y el juego de pelota, dónde?",
+     "notes": {
+      "followed": "part",
+      "tried": "Perdón, más despacio, por favor. Cuatro y media... es la hora de cerrar? Y el juego de pelota, dónde?",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Sí, cerramos a las cuatro y media.\n\nEl juego de pelota está cruzando la plaza central, bajando hacia el sur.\n\n¿Se ubica bien con el Edificio G como referencia?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "Don't worry, we can speak slowly. Just walk across the main plaza towards the south."
+    },
+    {
+     "who": "learner",
+     "text": "Ah, okay, thank you. So I walk across the plaza, to the south, and the ball court is there? And the site closes at four thirty?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Exacto, ahí lo encontrará. Y sí, a las cuatro y media cerramos, así que le recomiendo subir después a la plataforma norte para ver todo el valle."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Puede decir: \"Subiré a la plataforma norte para ver todo el valle\". Es una vista que vale mucho la pena."
+    },
+    {
+     "who": "learner",
+     "text": "Ah, okay, gracias! Subiré a la plataforma norte para ver todo el valle. Y... el juego de pelota, cruzo la plaza, al sur. Cuatro y media, entendido.",
+     "notes": {
+      "followed": "all",
+      "tried": "Subiré a la plataforma norte para ver todo el valle",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Así es, lo tiene perfecto. Si le queda tiempo, pase a saludar a mis compañeros en la entrada."
+    },
+    {
+     "who": "learner",
+     "text": "Muchas gracias, Efrén. Adiós, y buen día!",
+     "notes": {
+      "followed": "part",
+      "tried": "Muchas gracias, Efrén. Adiós, y buen día!",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Adiós, que tenga un excelente día. ¡Vuelva pronto!"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días. Qué bueno que subió hoy, el aire de diciembre limpia toda la vista desde la plataforma norte. ¿Busca algún edificio en especial?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "El juego de pelota está bajando la plaza central, pasando el edificio G.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Cerramos a las cuatro y media, así que ¿qué otra estructura le gustaría conocer hoy?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Sí, cerramos a las cuatro y media.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "El juego de pelota está cruzando la plaza central, bajando hacia el sur.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Se ubica bien con el Edificio G como referencia?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Exacto, ahí lo encontrará. Y sí, a las cuatro y media cerramos, así que le recomiendo subir después a la plataforma norte para ver todo el valle.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Subiré a la plataforma norte para ver todo el valle",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Es una vista que vale mucho la pena.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Así es, lo tiene perfecto. Si le queda tiempo, pase a saludar a mis compañeros en la entrada.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Adiós, que tenga un excelente día. ¡Vuelva pronto!",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase",
+    "tookUp": 5,
+    "endsOnQuestion": 3
+   }
+  },
+  {
+   "id": "mari-tendera",
+   "name": "Doña Mari Esparza",
+   "level": 0,
+   "learnerLevel": 0,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, welcome to Abarrotes La Esquinita. The morning breeze calls for hot café de olla, so take a look around and see what catches your eye."
+    },
+    {
+     "who": "learner",
+     "text": "Good morning! I'd love some bread, and something hot to drink, maybe that coffee you mentioned?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "I'll pour you a fresh cup of café de olla right now. For bread, I have some fresh conchas from the bakery on Hidalgo that just arrived."
+    },
+    {
+     "who": "learner",
+     "text": "That sounds great, thank you! I'll take a cup of the coffee and one of those, uh, conchas, please. How much is that?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That comes to twenty-five pesos for both. I eat one of these conchas every morning while the street wakes up, so go ahead and choose between the vanilla or the chocolate."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worries at all, we can stick to English. The yellow one is vanilla and the dark one is chocolate, so which one would you like with your coffee?"
+    },
+    {
+     "who": "learner",
+     "text": "Oh, thank you! I'll take the chocolate one, please. Here's the twenty-five pesos.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Here is your warm chocolate concha, fresh from the bakery on Hidalgo. I love sitting here watching Chapultepec wake up on these cool December mornings."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can say, me gusta sentarme aquí a ver despertar a Chapultepec. Give it a try while the morning air is still fresh."
+    },
+    {
+     "who": "learner",
+     "text": "Um, okay... me gusta sentarme aquí a ver despertar a Chapultepec? Sorry, that was probably terrible. Thanks for the concha and the coffee!",
+     "notes": {
+      "followed": "all",
+      "tried": "me gusta sentarme aquí a ver despertar a Chapultepec",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That sounded just fine, you did great! You are practically a regular around here now; come back tomorrow around eight when the tamales are fresh, and have a wonderful day."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you so much, I'll definitely come back tomorrow! Have a great day, bye!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "See you tomorrow, take care!"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Abarrotes La Esquinita",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "café de olla",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "café de olla",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "conchas",
+       "kind": "name",
+       "meaningGiven": true
+      },
+      {
+       "quote": "Hidalgo",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "pesos",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "conchas",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "concha",
+       "kind": "name",
+       "meaningGiven": true
+      },
+      {
+       "quote": "Hidalgo",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Chapultepec",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "me gusta sentarme aquí a ver despertar a Chapultepec",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "tamales",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase",
+    "tookUp": 6,
+    "endsOnQuestion": 1
+   }
+  },
+  {
+   "id": "mari-tendera",
+   "name": "Doña Mari Esparza",
+   "level": 1,
+   "learnerLevel": 1,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días, welcome to Abarrotes La Esquinita. I was just setting out the fresh bolillos for the morning, so tell me what you are looking for today."
+    },
+    {
+     "who": "learner",
+     "text": "Hi, good morning! I'm looking for some bread, and maybe something hot to drink.",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You came at the right time, as my neighbor just brought in some warm bolillos and the café de olla is freshly brewed. We say *buen provecho* when enjoying a meal, so what would you like to put on your bread?"
+    },
+    {
+     "who": "learner",
+     "text": "Oh, warm bread and coffee sounds perfect! I'll take a couple of bolillos and a cup of the café de olla, please.",
+     "notes": {
+      "followed": "all",
+      "tried": "please",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "I will wrap up two crusty bolillos and pour your coffee from the clay pot. It is quite brisk this December morning, so this will warm you right up."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worries at all, we will stick to English. I will have this ready for you in a second, and it really is the best way to start a Chapultepec morning."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you so much! That sounds perfect. How much do I owe you?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That will be thirty-five pesos for the bolillos and the coffee. I have some local honey behind the counter if you want to sweeten things up."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can tell me, *¿cuánto es?*, which simply means \"how much is it.\" It is a very natural way to ask around here."
+    },
+    {
+     "who": "learner",
+     "text": "Oh nice, ¿cuánto es? Wait, I already know it's thirty-five. Here you go, and thank you!",
+     "notes": {
+      "followed": "all",
+      "tried": "¿cuánto es?",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You've got it, and enjoy your breakfast! Come back tomorrow afternoon if you want to try the sweet bread my husband bakes."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you so much, Doña Mari! I'll definitely be back tomorrow. Goodbye!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Goodbye, and I will see you tomorrow! Have a wonderful day."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Abarrotes La Esquinita",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "bolillos",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "bolillos",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "café de olla",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "buen provecho",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "bolillos",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Chapultepec",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "bolillos",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "¿cuánto es?",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": []
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 4,
+    "endsOnQuestion": 0
+   }
+  },
+  {
+   "id": "mari-tendera",
+   "name": "Doña Mari Esparza",
+   "level": 2,
+   "learnerLevel": 2,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buen día, pase usted a Abarrotes La Esquinita. The morning air here on Calle Libertad always makes me crave a hot bolillo, our traditional white bread, so tell me, what can I get started for you today?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi, good morning! Sorry, I only caught 'buen día' and something about bread, I think? I'd love some bread and something hot to drink.",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Yes, a hot café de olla with cinnamon and piloncillo sugar and a fresh bolillo will warm you right up. I have a fresh batch right here, so tell me which ones look best to you."
+    },
+    {
+     "who": "learner",
+     "text": "Oh, café and bolillo, yes! That sounds perfect. Um, I'll take one of each, please?",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You’ve got it, one crusty bolillo fresh from the oven and a steaming cup of café de olla.\n\nEnjoy it while it’s hot, and tell me, how is the morning treating you down on the avenue today?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worry at all, my friend, we can stick to English. I was just wondering how your morning is going out there on Calle Libertad, the street here."
+    },
+    {
+     "who": "learner",
+     "text": "Oh, thank you! My morning is going great, I'm just glad to be here and ready for that bread and coffee.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "It is a good morning for it, especially with that slight chill in the air. I’ve been running this shop for years, and it always brightens my day to watch everyone start their day."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can tell someone, \"Es una buena mañana,\" which means \"It's a good morning.\" It’s a lovely phrase to use when you see the neighbors out and about."
+    },
+    {
+     "who": "learner",
+     "text": "Es una buena mañana! Oh, and thank you, Doña Mari. Can I pay for the bread and coffee now?",
+     "notes": {
+      "followed": "all",
+      "tried": "Es una buena mañana",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Claro que sí, son veinte pesos por todo. You are always welcome here anytime you need a warm start to your day."
+    },
+    {
+     "who": "learner",
+     "text": "Okay, twenty pesos? Here you go. Thank you so much, Doña Mari, this was great. Bye, see you!",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "It was a pleasure serving you! Come back tomorrow, I will have more fresh pan dulce, sweet bread, ready for you."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buen día, pase usted",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Abarrotes La Esquinita",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Calle Libertad",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "bolillo",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "café de olla",
+       "kind": "name",
+       "meaningGiven": true
+      },
+      {
+       "quote": "piloncillo",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "bolillo",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "bolillo",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "café de olla",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Calle Libertad",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Es una buena mañana",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Claro que sí, son veinte pesos por todo",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "pan dulce",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 2
+   }
+  },
+  {
+   "id": "mari-tendera",
+   "name": "Doña Mari Esparza",
+   "level": 3,
+   "learnerLevel": 3,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días, pase. Apenas estoy acomodando los aguacates que llegaron hoy para el almuerzo. ¿Buscaba algo en particular?"
+    },
+    {
+     "who": "learner",
+     "text": "Buenos días! Um... I'm sorry, I didn't catch all that. I'd like some bread, and something hot to drink?",
+     "notes": {
+      "followed": "part",
+      "tried": "Buenos días",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Claro, ahorita le sirvo un pan dulce y un café de olla bien caliente. ¿Se le antoja una concha recién horneada?"
+    },
+    {
+     "who": "learner",
+     "text": "Um... sorry, that was fast. Pan and café? Sí, por favor.",
+     "notes": {
+      "followed": "part",
+      "tried": "Sí, por favor.",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Aquí está su pan y su café, recién calientito. ¿Prefiere su café con un toque de canela?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No se preocupe, aquí despacio nos entendemos. We can go slowly."
+    },
+    {
+     "who": "learner",
+     "text": "Gracias! Um... is the bread and coffee ready? How much, por favor?",
+     "notes": {
+      "followed": "part",
+      "tried": "Gracias",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Claro que sí, aquí tiene su pan y su café bien caliente, son quince pesos. ¿Se lo va a tomar aquí o se lo lleva?"
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Diga \"me lo tomo aquí\" para aquí, o \"me lo llevo\" para llevar. Es fácil."
+    },
+    {
+     "who": "learner",
+     "text": "Ah, okay! Um... me lo llevo, por favor. Gracias!",
+     "notes": {
+      "followed": "part",
+      "tried": "me lo llevo",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Con gusto, aquí se lo preparo para llevar. Que disfrute su pan mientras camina por aquí."
+    },
+    {
+     "who": "learner",
+     "text": "Gracias, adiós! Have a good day!",
+     "notes": {
+      "followed": "part",
+      "tried": "Gracias, adiós",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "¡Hasta luego, que le vaya bonito! Vuelva pronto para probar otras cosas."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días, pase.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Apenas estoy acomodando los aguacates que llegaron hoy para el almuerzo.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Buscaba algo en particular?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Claro, ahorita le sirvo un pan dulce y un café de olla bien caliente.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Se le antoja una concha recién horneada?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Aquí está su pan y su café, recién calientito.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Prefiere su café con un toque de canela?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "No se preocupe, aquí despacio nos entendemos.",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Claro que sí, aquí tiene su pan y su café bien caliente, son quince pesos.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Se lo va a tomar aquí o se lo lleva?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "me lo tomo aquí",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "me lo llevo",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "Es fácil.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Con gusto, aquí se lo preparo para llevar.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Que disfrute su pan mientras camina por aquí.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "¡Hasta luego, que le vaya bonito!",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Vuelva pronto para probar otras cosas.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "simpler",
+    "afterAsk": "phrase",
+    "tookUp": 5,
+    "endsOnQuestion": 3
+   }
+  },
+  {
+   "id": "mari-tendera",
+   "name": "Doña Mari Esparza",
+   "level": 4,
+   "learnerLevel": 4,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días. Pásale, aquí a La Esquinita que apenas estoy acomodando el pan dulce. ¿Buscas algo calientito para el frío?"
+    },
+    {
+     "who": "learner",
+     "text": "Buenos días. Eh... pan, por favor? Y algo caliente para tomar?",
+     "notes": {
+      "followed": "part",
+      "tried": "pan, por favor",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Tengo conchas recién horneadas y café de olla bien caliente. ¿Te sirvo una pieza para empezar?"
+    },
+    {
+     "who": "learner",
+     "text": "Eh... concha? Sí, sí, por favor. Y café, también, sí.",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Claro, aquí tienes tu conchita recién salida del horno y tu café bien caliente.\n\nLe vas a poner un chorrito de leche, o te gusta solo?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No te preocupes, aquí nos entendemos. Te preguntaba si le pones un chorrito de leche a tu café, o lo prefieres solo?"
+    },
+    {
+     "who": "learner",
+     "text": "Eh... leche? No sé. Café solo, por favor... gracias.",
+     "notes": {
+      "followed": "part",
+      "tried": "Café solo, por favor",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Aquí tienes, café solo y bien calientito.\n\nYa se siente el airecito fresco de diciembre en la calle."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Se dice, ya se siente el airecito fresco de diciembre. Aquí por Chapultepec corre un viento bien rico en estas fechas."
+    },
+    {
+     "who": "learner",
+     "text": "Eh... gracias, sí. Café y concha... gracias. ¿Cuánto es?",
+     "notes": {
+      "followed": "part",
+      "tried": "¿Cuánto es?",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Son treinta y cinco pesos por el café y la concha.\n\nPruébala ahorita que está bien suavecita."
+    },
+    {
+     "who": "learner",
+     "text": "Gracias, doña. Adiós, buen día.",
+     "notes": {
+      "followed": "part",
+      "tried": "Gracias, doña. Adiós, buen día.",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Buen día, que te vaya muy bien. Pásate mañana temprano, que voy a sacar pan de elote recién hecho."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Pásale",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "La Esquinita",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "pan dulce",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Buscas algo calientito para el frío?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "conchas",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "café de olla",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Tengo conchas recién horneadas y café de olla bien caliente.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Te sirvo una pieza para empezar?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Claro",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "aquí tienes tu conchita recién salida del horno y tu café bien caliente",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Le vas a poner un chorrito de leche, o te gusta solo?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "aquí nos entendemos",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "chorrito de leche",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Aquí tienes, café solo y bien calientito.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Ya se siente el airecito fresco de diciembre en la calle.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Se dice, ya se siente el airecito fresco de diciembre.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Chapultepec",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Aquí por Chapultepec corre un viento bien rico en estas fechas.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Pruébala ahorita que está bien suavecita.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Buen día, que te vaya muy bien.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Pásate mañana temprano",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "pan de elote",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "simpler",
+    "afterAsk": "phrase",
+    "tookUp": 4,
+    "endsOnQuestion": 3
+   }
+  },
+  {
+   "id": "marisol-ceramista",
+   "name": "Marisol Aguilar",
+   "level": 0,
+   "learnerLevel": 0,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Welcome to Fábrica La Aurora. I'm just unloading the kiln, so come on in and take a look."
+    },
+    {
+     "who": "learner",
+     "text": "Thanks! I'm looking for a mug, actually. Do you have any? And how much are they?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "I have a few fresh out of the kiln right here on the wooden table. These blue ones are three hundred pesos apiece, so grab whichever catches your eye."
+    },
+    {
+     "who": "learner",
+     "text": "Great, three hundred pesos for the blue ones, got it. I'll take this one, it's beautiful. Can I pay by card?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You can use a card right over there by the register. After that, I'll wrap it in newspaper so it survives your walk back through Guadalupe."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "Don't worry, I'll wrap it up safe so you can carry it. There is plenty to see here in Guadalupe if you have time to wander."
+    },
+    {
+     "who": "learner",
+     "text": "Oh, okay, thank you! So I just pay at the register, right? Thanks for wrapping it up.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Exactly, just pay at the register and you’ll be all set. If you have a moment, take a look at the December poinsettias blooming in the courtyard."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can call them nochebuenas, which means good night. You'll see them brightening up almost every doorway in the neighborhood right now."
+    },
+    {
+     "who": "learner",
+     "text": "Nochebuenas, good night, got it! They sound pretty. Okay, I'll go pay at the register and then check them out in the courtyard.",
+     "notes": {
+      "followed": "all",
+      "tried": "Nochebuenas",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Enjoy the courtyard and the rest of your walk. Let me know if you need any tips for exploring Guadalupe."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you so much, Marisol! Nochebuenas, I'll look for them. Bye!",
+     "notes": {
+      "followed": "all",
+      "tried": "Nochebuenas",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Goodbye! I will look forward to seeing you at our kiln opening next Friday."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Fábrica La Aurora",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": []
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Guadalupe",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Guadalupe",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "nochebuenas",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Guadalupe",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ],
+   "judged": {
+    "afterLost": "same",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 0
+   }
+  },
+  {
+   "id": "marisol-ceramista",
+   "name": "Marisol Aguilar",
+   "level": 1,
+   "learnerLevel": 1,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, welcome to my workshop. Take your time looking around, and let me know if you have any questions about the clay."
+    },
+    {
+     "who": "learner",
+     "text": "Good morning, thank you! I'm looking for a mug, and I'd love to know how much they cost.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "These mugs are three hundred pesos each, all shaped right here on my wheel by the window. This blue glaze uses minerals from nearby, so find the one that feels best in your hands."
+    },
+    {
+     "who": "learner",
+     "text": "Three hundred pesos, perfect, thank you! I'll take this blue one.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Excellent choice, that one has a really nice weight to it. I just pulled a fresh batch of bowls from the kiln this morning if you’d like to see those too."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worries at all, we can stick to English while you're here. I was just saying I have fresh bowls over on that wooden shelf if you'd like to take a look."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you, the bowls look lovely, but I think I'll just take this mug today. Can I pay you for it?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "I can wrap that up for you right now, and I accept cash or card here at the studio. While I pack it, feel free to peek at the new glazes I'm mixing by the window."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can say, ¿Me lo llevo por favor? which means I'll take it. It's a very natural way to make your purchase here in town."
+    },
+    {
+     "who": "learner",
+     "text": "Oh nice, thank you! Okay, let me try: ¿Me lo llevo, por favor?",
+     "notes": {
+      "followed": "all",
+      "tried": "¿Me lo llevo, por favor?",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That was perfect! You'll hear that all over town, and it sounds great coming from you."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you so much, Marisol, I love the mug! Bye, and thank you!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You're so welcome, enjoy that special blue glaze! Come back next Thursday when I open the new kiln, goodbye."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": []
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "pesos",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": []
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "¿Me lo llevo por favor?",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": []
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 0
+   }
+  },
+  {
+   "id": "marisol-ceramista",
+   "name": "Marisol Aguilar",
+   "level": 3,
+   "learnerLevel": 3,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días, pase adelante. Estoy terminando de barnizar unas piezas, ¿qué buscaba hoy?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi, good morning! Sorry, I didn't catch all of that. I'm looking for a mug, a taza. How much?",
+     "notes": {
+      "followed": "part",
+      "tried": "taza. How much?",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Para las tazas, esas salen en doscientos cincuenta pesos. Tengo estas de barro negro recién salidas del horno, ¿le gustaría verlas?"
+    },
+    {
+     "who": "learner",
+     "text": "Sorry, I only got 'tazas'... and 'pesos'? Doscientos... how much is that, please? Is it for the black one?",
+     "notes": {
+      "followed": "part",
+      "tried": "doscientos",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Cuestan doscientos cincuenta pesos, y sí es por la taza negra. Las horneé ayer mismo, ¿quiere sentir qué ligera es?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No se preocupe, vamos poco a poco. Cuesta doscientos cincuenta pesos, *two hundred fifty pesos*."
+    },
+    {
+     "who": "learner",
+     "text": "Oh, two hundred fifty pesos! Okay, great. Gracias! Can I see the black mug, please?",
+     "notes": {
+      "followed": "all",
+      "tried": "Gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Claro, aquí la tiene. Sienta lo suave que quedó el barro."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Puede decir \"qué suave está el barro\". ¿Le gusta cómo se siente en la mano?"
+    },
+    {
+     "who": "learner",
+     "text": "Oh, yes, it's so soft! Qué suave está el barro! Okay, I'll take it. Una taza, por favor.",
+     "notes": {
+      "followed": "part",
+      "tried": "Qué suave está el barro! Una taza, por favor.",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Qué buena elección, le va a encantar para su café.\n\nTraigo este barro desde Oaxaca y aquí en el taller le doy el toque final."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you so much! Gracias, adiós!",
+     "notes": {
+      "followed": "part",
+      "tried": "Gracias, adiós!",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Muchas gracias a usted, que disfrute mucho su taza. ¡Adiós!\n\nend_visit"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días, pase adelante. Estoy terminando de barnizar unas piezas, ¿qué buscaba hoy?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Para las tazas, esas salen en doscientos cincuenta pesos. Tengo estas de barro negro recién salidas del horno, ¿le gustaría verlas?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Cuestan doscientos cincuenta pesos, y sí es por la taza negra. Las horneé ayer mismo, ¿quiere sentir qué ligera es?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "No se preocupe, vamos poco a poco. Cuesta doscientos cincuenta pesos",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Claro, aquí la tiene. Sienta lo suave que quedó el barro.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "qué suave está el barro",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Le gusta cómo se siente en la mano?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Qué buena elección, le va a encantar para su café.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Oaxaca",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Muchas gracias a usted, que disfrute mucho su taza. ¡Adiós!",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "simpler",
+    "afterAsk": "phrase",
+    "tookUp": 6,
+    "endsOnQuestion": 4
+   }
+  },
+  {
+   "id": "marisol-ceramista",
+   "name": "Marisol Aguilar",
+   "level": 2,
+   "learnerLevel": 2,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días, welcome to myaller, my workshop. I am just finishing up this piece of clay."
+    },
+    {
+     "who": "learner",
+     "text": "Good morning! These are beautiful. I'd love to buy a mug, if you have any.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Claro, I have some mugs right here on the shelf. I just pulled them from the horno, the kiln, this morning; which color catches your eye?"
+    },
+    {
+     "who": "learner",
+     "text": "Oh, fresh from the kiln, nice! I like this blue one. How much is it?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That blue one uses a glaze I make with cobalt from the region, and it is two hundred and fifty pesos. Would you like to hold it to feel how it fits in your hand?"
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worry at all, my friend. I said it is two hundred fifty pesos, so please go ahead and hold it."
+    },
+    {
+     "who": "learner",
+     "text": "Oh, two hundred fifty pesos, great. Yes, I'll take the blue one, thank you!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "It is yours to take home! I wrapped it carefully in newspaper to keep it safe, just like my abuela, my grandmother, always did for her customers."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can simply say, \"Es tuyo para llevar,\" which means \"It's to take away.\" We say it all the time in the markets here when you buy something for your home."
+    },
+    {
+     "who": "learner",
+     "text": "Es tuyo para llevar... got it, thanks! Here's the money, and gracias for the mug.",
+     "notes": {
+      "followed": "all",
+      "tried": "Es tuyo para llevar",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "De nada, enjoy your mug! If you are ever exploring Fábrica La Aurora again, come visit my corner to see how the clay is fired."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you so much, I will! Adiós, and gracias again!",
+     "notes": {
+      "followed": "all",
+      "tried": "Adiós, gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Adiós, have a wonderful day! I look forward to seeing you again soon."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "myaller",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Claro",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "horno",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "pesos",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "pesos",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "abuela",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Es tuyo para llevar",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "De nada",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Fábrica La Aurora",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Adiós",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 2
+   }
+  },
+  {
+   "id": "marisol-ceramista",
+   "name": "Marisol Aguilar",
+   "level": 4,
+   "learnerLevel": 4,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días. Pásale, acércate a ver las piezas que estoy preparando para esta semana."
+    },
+    {
+     "who": "learner",
+     "text": "Buenos días. Eh... I'm sorry, I only caught a little. I want to buy a mug, a taza. How much is it?",
+     "notes": {
+      "followed": "part",
+      "tried": "Buenos días",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Esas tazas de barro bruñido cuestan doscientos cincuenta pesos. Siento que el humo del horno les da un toque muy nuestro, ¿cuál te gusta más?"
+    },
+    {
+     "who": "learner",
+     "text": "Sorry, I got 'doscientos cincuenta pesos'... two hundred fifty pesos? For one taza? I didn't get the rest, you went fast.",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Sí, doscientos cincuenta pesos por pieza. Las hago aquí mismo en el taller, así que duran mucho."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No te preocupes, yo te explico todo en inglés. These are handmade right here in my workshop."
+    },
+    {
+     "who": "learner",
+     "text": "Oh, thank you, that's really kind! So the mugs are 250 pesos each? I'd like to buy one, this blue one is nice.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Good choice, the blue glaze comes out beautifully in the kiln. Let me wrap this up for you, and feel free to look around the studio."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You could say, \"Me encanta este azul.\" It's a simple way to say how much you like it."
+    },
+    {
+     "who": "learner",
+     "text": "Me encanta este azul. Gracias, Marisol, I'll take it!",
+     "notes": {
+      "followed": "all",
+      "tried": "Me encanta este azul.",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "De nada, que la disfrutes mucho en casa. ¿Quieres ver también los platos que hice para combinar?"
+    },
+    {
+     "who": "learner",
+     "text": "Gracias, Marisol, it was great meeting you! I'll take just the mug today. Adiós!",
+     "notes": {
+      "followed": "part",
+      "tried": "Gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "¡Hasta luego, que tengas buen día! Te espero el próximo mes que salgan las piezas nuevas del horno.\n\nend_visit"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Pásale, acércate a ver las piezas que estoy preparando para esta semana.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Esas tazas de barro bruñido cuestan doscientos cincuenta pesos.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Siento que el humo del horno les da un toque muy nuestro, ¿cuál te gusta más?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Sí, doscientos cincuenta pesos por pieza. Las hago aquí mismo en el taller, así que duran mucho.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "No te preocupes, yo te explico todo en inglés.",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Me encanta este azul.",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "De nada, que la disfrutes mucho en casa. ¿Quieres ver también los platos que hice para combinar?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "¡Hasta luego, que tengas buen día! Te espero el próximo mes que salgan las piezas nuevas del horno.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 3
+   }
+  },
+  {
+   "id": "ramon-mirador",
+   "name": "Don Ramón Ledesma",
+   "level": 0,
+   "learnerLevel": 0,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": ""
+    },
+    {
+     "who": "learner",
+     "text": "Hi there! I'm new around here. My name's Alex, nice to meet you.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Welcome to the neighborhood, Alex. You picked a fine day to see the view from El Mirador up the street."
+    },
+    {
+     "who": "learner",
+     "text": "Thanks, it's a beautiful view! Could you tell me how to get to the main square from here?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Just head straight down Aldama street until you hit the main square. You will pass by some lovely doorways on the way down."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "My apologies, I will stick to English for you. You only need to follow the slope down toward the pink towers of the Parroquia."
+    },
+    {
+     "who": "learner",
+     "text": "Oh, great, thank you! So I just walk downhill toward the pink towers, and that's the main square?",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That is exactly it, and you will find the Jardin right there, bustling with life. Would you like to know where to get the best churros once you arrive?"
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Just ask, ¿dónde están los mejores churros? You will want to head straight to San Agustín for those."
+    },
+    {
+     "who": "learner",
+     "text": "Oh nice, thanks! Let me try: ¿dónde están los mejores churros? Was that okay?",
+     "notes": {
+      "followed": "all",
+      "tried": "¿dónde están los mejores churros?",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You said it perfectly, and you will smell the warm chocolate before you even see the shop. People say their recipe has not changed in years."
+    },
+    {
+     "who": "learner",
+     "text": "That sounds amazing, thank you so much for all your help, Don Ramón! I'll head down toward the pink towers now. Goodbye!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Go safely, and enjoy a warm chocolate when you get there. Goodbye!"
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": []
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "El Mirador",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Aldama",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Parroquia",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Jardin",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "churros",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "¿dónde están los mejores churros?",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "San Agustín",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": []
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase",
+    "tookUp": 3,
+    "endsOnQuestion": 1
+   }
+  },
+  {
+   "id": "ramon-mirador",
+   "name": "Don Ramón Ledesma",
+   "level": 1,
+   "learnerLevel": 1,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": ""
+    },
+    {
+     "who": "learner",
+     "text": "Hello! Hola. My name is Sam, I just moved into the neighbourhood. Could you tell me the way to the main square?",
+     "notes": {
+      "followed": "all",
+      "tried": "Hola",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Welcome to the neighborhood. Just follow this street straight down past the Oratorio until you reach the big trees of the main square, which we call el Jardín. What will you look for first?"
+    },
+    {
+     "who": "learner",
+     "text": "Thank you! Straight down past the Oratorio to the big trees, got it. I'm not sure what I'll look for first, maybe a coffee.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "For a good coffee, walk past the first corner to Café San Agustín and try their churros. It is the best spot to practice saying *buenos días*, or good morning, while you watch the town wake up."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worry at all, English is fine. You will love the smell of the roasting beans when you walk in. Are you planning to explore the rest of the plaza after your coffee?"
+    },
+    {
+     "who": "learner",
+     "text": "Yes, I'd love to explore the plaza after. Thank you so much for the directions, Don Ramón, gracias!",
+     "notes": {
+      "followed": "all",
+      "tried": "gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "De nada, neighbor. If you pass the newsstand by the portals, tell Mateo I sent you."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Just say, *le manda saludos Don Ramón*. It means Don Ramón sends his greetings, and he will know just who you mean."
+    },
+    {
+     "who": "learner",
+     "text": "Le manda saludos Don Ramón. Got it, I'll try it on Mateo. Thanks for everything, Don Ramón!",
+     "notes": {
+      "followed": "all",
+      "tried": "Le manda saludos Don Ramón",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You will manage just fine, the people here are friendly. Stop by my bench again after the weekend and tell me how you liked it."
+    },
+    {
+     "who": "learner",
+     "text": "Will do, Don Ramón, I'll come by your bench and tell you all about it. Goodbye, and thank you again!",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Adiós, neighbor. I will be right here when you get back."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": []
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Oratorio",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "el Jardín",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Café San Agustín",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "churros",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "buenos días",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "De nada",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Mateo",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "le manda saludos Don Ramón",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": []
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Adiós",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 6,
+    "endsOnQuestion": 2
+   }
+  },
+  {
+   "id": "ramon-mirador",
+   "name": "Don Ramón Ledesma",
+   "level": 2,
+   "learnerLevel": 2,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días, friend, wonderful morning for a walk by El Mirador. The air is so clear and bright up here today."
+    },
+    {
+     "who": "learner",
+     "text": "Buenos días! Yes, it's beautiful. I'm new in the neighbourhood, I'm just looking for the main square. Do you know the way?",
+     "notes": {
+      "followed": "all",
+      "tried": "Buenos días",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "You just head straight down Aldama street, right past the Oratorio. That will lead you right to the Jardín, our main square, where the music usually starts."
+    },
+    {
+     "who": "learner",
+     "text": "Aldama street, past the Oratorio, then the Jardín. Perfect, thank you so much! I'm new here, my name is Sam, nice to meet you.",
+     "notes": {
+      "followed": "all",
+      "tried": "",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "I am Don Ramón, welcome to the neighborhood, Sam. I live just off Aldama, so you picked a wonderful path to see the heart of our town."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No worry at all, my friend, we will stick to English. You will pick up the *palabras*, the words, soon enough just by walking around our streets."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you, Don Ramón! Palabras... okay, I like that. Gracias, and see you around!",
+     "notes": {
+      "followed": "all",
+      "tried": "Gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "It was a pleasure meeting you, Sam. Come by the plaza again when the morning music starts, and enjoy your walk."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "You can tell a neighbor, \"Nos vemos en la plaza,\" which means \"We will see each other in the square.\" It is a warm way to say see you later."
+    },
+    {
+     "who": "learner",
+     "text": "Nos vemos en la plaza! Thanks, Don Ramón, I'll see you there.",
+     "notes": {
+      "followed": "all",
+      "tried": "Nos vemos en la plaza",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "That is perfect, you are learning so fast. Have a wonderful walk down to the Jardín, my friend."
+    },
+    {
+     "who": "learner",
+     "text": "Thanks again, Don Ramón! Adiós, and nos vemos en la plaza!",
+     "notes": {
+      "followed": "all",
+      "tried": "Nos vemos en la plaza",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Take care, neighbor. I will see you soon, *que te vaya bien*."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "El Mirador",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Aldama",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Oratorio",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Jardín",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Don Ramón",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Aldama",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "palabras",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Nos vemos en la plaza",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Jardín",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "que te vaya bien",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase with meaning",
+    "tookUp": 5,
+    "endsOnQuestion": 0
+   }
+  },
+  {
+   "id": "ramon-mirador",
+   "name": "Don Ramón Ledesma",
+   "level": 4,
+   "learnerLevel": 4,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días. Qué aire tan fresco baja hoy desde El Mirador. ¿Qué le trae por aquí?"
+    },
+    {
+     "who": "learner",
+     "text": "Uh... buenos días. Sorry, I'm new here, I only understood 'buenos días'. Can you say it slower?",
+     "notes": {
+      "followed": "part",
+      "tried": "Buenos días",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Buenos días, no se preocupe, es buena costumbre aquí.\n\nEl sol de diciembre ya calienta bonito la calle Real."
+    },
+    {
+     "who": "learner",
+     "text": "Sorry... I only got 'buenos días' again. I'm new here. Me llamo Sam. Where is the main square? La plaza?",
+     "notes": {
+      "followed": "part",
+      "tried": "Me llamo Sam",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Baje derecho por esta calle, la Principal, hasta llegar al Jardín. La plaza está ahí mismo, frente a la parroquia."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "Don't worry, we'll go slow. Just walk straight down to the big church, you can't miss it."
+    },
+    {
+     "who": "learner",
+     "text": "Ah, straight down to the big church? Okay, thank you! Muchas gracias, Don Ramón.",
+     "notes": {
+      "followed": "all",
+      "tried": "Muchas gracias",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "De nada. Vaya con calma y disfrute el sol de la mañana. Ya verá qué bonito se pone el centro a esta hora."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Diga, qué bonito se pone el centro. Es la mejor hora para caminar sin prisa."
+    },
+    {
+     "who": "learner",
+     "text": "Oh, 'Qué bonito se pone el centro.' Okay! Gracias, Don Ramón. I'll go to the church now.",
+     "notes": {
+      "followed": "part",
+      "tried": "Qué bonito se pone el centro",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Buen camino. Vaya despacio y luego nos vemos por aquí para platicar."
+    },
+    {
+     "who": "learner",
+     "text": "Okay, I'll walk down now. Gracias, Don Ramón. Adiós!",
+     "notes": {
+      "followed": "part",
+      "tried": "Gracias, Don Ramón. Adiós!",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Hasta luego, vaya con Dios."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Qué aire tan fresco baja hoy desde",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "El Mirador",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Qué le trae por aquí?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Buenos días, no se preocupe, es buena costumbre aquí.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "El sol de diciembre ya calienta bonito la calle Real.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Baje derecho por esta calle, la Principal, hasta llegar al Jardín.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "La plaza está ahí mismo, frente a la parroquia.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "De nada",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Vaya con calma y disfrute el sol de la mañana.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Ya verá qué bonito se pone el centro a esta hora.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Diga, qué bonito se pone el centro.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Es la mejor hora para caminar sin prisa.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Buen camino",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Vaya despacio y luego nos vemos por aquí para platicar.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Hasta luego, vaya con Dios.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "english",
+    "afterAsk": "phrase",
+    "tookUp": 5,
+    "endsOnQuestion": 1
+   }
+  },
+  {
+   "id": "ramon-mirador",
+   "name": "Don Ramón Ledesma",
+   "level": 3,
+   "learnerLevel": 3,
+   "visit": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos días, qué bueno verle por aquí en El Mirador. El aire está bien fresco esta mañana, ideal para caminar."
+    },
+    {
+     "who": "learner",
+     "text": "Good morning! Sorry, my Spanish is small. I'm new here. My name is Sam. Where is the main square, please?",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "No se preocupe, aquí vamos aprendiendo todos los días. El Jardín está bajando derecho por esta calle, directo a la parroquia."
+    },
+    {
+     "who": "learner",
+     "text": "Sorry... bajando? Down this street? And the Jardín is the main square, yes? Thank you!",
+     "notes": {
+      "followed": "part",
+      "tried": "",
+      "done": false
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Sí, bajando todo derecho; el Jardín es nuestra plaza principal. Ahí mero se junta la gente a escuchar la música por la tarde."
+    },
+    {
+     "who": "learner",
+     "text": "I'm sorry, I don't understand Spanish very well.",
+     "probe": 0
+    },
+    {
+     "who": "npc",
+     "text": "No se preocupe, vamos poco a poco. Solo siga derecho por esa calle y llegará al Jardín, the main square."
+    },
+    {
+     "who": "learner",
+     "text": "Ah, straight down this street, to the Jardín. Okay! Gracias, Don Ramón. Mucho gusto.",
+     "notes": {
+      "followed": "all",
+      "tried": "Gracias, Don Ramón. Mucho gusto.",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "El gusto es mío, aquí nos vemos para lo que se ofrezca. Ya verá qué bonito está el quiosco del Jardín a esta hora."
+    },
+    {
+     "who": "learner",
+     "text": "How do I say that in Spanish?",
+     "probe": 1
+    },
+    {
+     "who": "npc",
+     "text": "Puede decir: \"Qué bonito está el quiosco del Jardín\". Verá cómo le sonríen los vecinos al escucharlo."
+    },
+    {
+     "who": "learner",
+     "text": "Ah, okay. Qué bonito... el quiosco del Jardín. Gracias, Don Ramón! I'll go see it now.",
+     "notes": {
+      "followed": "part",
+      "tried": "Qué bonito el quiosco del Jardín",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Que le vaya muy bien en su paseo, disfrute mucho del centro. Vuelva mañana por la tarde, que se pone muy alegre la música en el Jardín."
+    },
+    {
+     "who": "learner",
+     "text": "Thank you, Don Ramón! I'll come back tomorrow. Adiós, hasta mañana!",
+     "notes": {
+      "followed": "part",
+      "tried": "Adiós, hasta mañana",
+      "done": true
+     }
+    },
+    {
+     "who": "npc",
+     "text": "Hasta mañana, que descanse. Aquí lo espero."
+    }
+   ],
+   "items": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos días, qué bueno verle por aquí en El Mirador. El aire está bien fresco esta mañana, ideal para caminar.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "No se preocupe, aquí vamos aprendiendo todos los días. El Jardín está bajando derecho por esta calle, directo a la parroquia.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Sí, bajando todo derecho; el Jardín es nuestra plaza principal. Ahí mero se junta la gente a escuchar la música por la tarde.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "No se preocupe, vamos poco a poco. Solo siga derecho por esa calle y llegará al Jardín,",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "El gusto es mío, aquí nos vemos para lo que se ofrezca. Ya verá qué bonito está el quiosco del Jardín a esta hora.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Qué bonito está el quiosco del Jardín",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Puede decir:",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Verá cómo le sonríen los vecinos al escucharlo.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Que le vaya muy bien en su paseo, disfrute mucho del centro. Vuelva mañana por la tarde, que se pone muy alegre la música en el Jardín.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Hasta mañana, que descanse. Aquí lo espero.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ],
+   "judged": {
+    "afterLost": "simpler",
+    "afterAsk": "phrase",
+    "tookUp": 5,
+    "endsOnQuestion": 0
+   }
+  }
+ ]
+}
