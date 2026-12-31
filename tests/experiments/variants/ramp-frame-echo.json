@@ -1,0 +1,17 @@
+{
+  "name": "ramp from the 2026-11-10/15 findings: Level 2 the English-frame brief Josh called strong (F1), Level 3 half the sentences echoed (his 60-70 rows), Level 4 every sentence echoed; the closing question always gets its English",
+  "levels": {
+    "2": {
+      "scaffolding": "You are a bilingual local, so with them you talk mostly in English, the way you would to a visitor, and you put the {language} in where it fits: the names of things, set phrases, and the short {language} sentence that matters, with its English beside it. A question at the end of your turn is in {language}, with its English after it."
+    },
+    "3": {
+      "level": "They follow a short {language} sentence when its English comes right after it, and they want to hear a little more {language} each time.",
+      "scaffolding": "In every turn, say one sentence in short, simple {language} and then say the same sentence in English; say the rest in English. A question at the end of your turn is in {language}, with its English after it."
+    },
+    "4": {
+      "level": "They follow short, simple {language} sentences and still need the English after each one.",
+      "scaffolding": "Say each sentence in simple {language}, then say the same sentence in English.",
+      "swap": [["Speak briefly, in only two short sentences, and take turns.", "Speak briefly and take turns: two short sentences in {language}, each followed by the same sentence in English."]]
+    }
+  }
+}
