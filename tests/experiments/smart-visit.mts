@@ -15,7 +15,8 @@
 //     --learner-level=same      the learner's own level, 0 to 4; default the visit's level
 //     --probes=3,5              the learner lines (counted from 1) that are the two fixed lines; "off" for none
 //     --variant=file.json       { "name": "...", "levels": { "1": { "level": "...", "scaffolding": "..." } }, "place": { "<character id>": "..." },
-//                                 "swap": [["text in the prompt", "what replaces it"]] }   ({language} is filled in; examples in variants/)
+//                                 "swap": [["text in the prompt", "what replaces it"]] }   ({language} is filled in; a level can have its own
+//                                 "swap" too; examples in variants/)
 //     --dry                     no paid calls: a canned character, learner and judges, to check the plumbing; writes to the temp folder
 //   -> results/smart-visit-<time>.json and .md (the table, then every visit with the learner's notes)
 //
@@ -26,6 +27,8 @@
 // has to get right are counted: how much {language} she uses in the two replies after the learner says they're lost, how long her phrases
 // are and how many are ones the visitor could say, and whether her {language} words are ones a newcomer knows (the app's own level judge,
 // level.md, on her phrases).
+// All five levels are Beginner levels (Josh, 2026-12-30: "level 3 should not be 'mostly in spanish' not even sure 4 should be more than 50/50
+// echo"), so the played learner at Level 4 is still a beginner, and variants/ramp-echo.json tries a ramp that tops out at an even echo.
 // For comparing prompts. It does not say whether a real person learns, and the played learner can follow more than its level allows:
 // read its "followed" notes against the transcript before trusting a number.
 import fs from 'node:fs';
@@ -51,7 +54,7 @@ const PROBES = arg('probes') === 'off' ? [] : (arg('probes') ?? '3,5').split(','
 const LEARNER_LINES = 7;
 const TURNS = LEARNER_LINES + 1;
 
-type Variant = { name?: string; levels?: Record<string, { level?: string; scaffolding?: string }>; place?: Record<string, string>; swap?: [string, string][] };
+type Variant = { name?: string; levels?: Record<string, { level?: string; scaffolding?: string; swap?: [string, string][] }>; place?: Record<string, string>; swap?: [string, string][] };
 const variant: Variant = arg('variant') ? JSON.parse(fs.readFileSync(arg('variant')!, 'utf8')) : {};
 
 // The two fixed lines, in the order of PROBES
@@ -64,7 +67,7 @@ const LEARNER_LEVELS = [
   `You speak English. In ${L} you can say hello, please, thank you and your name, and nothing else. You take in a ${L} phrase only when they say what it means.`,
   `You speak English. You recognize familiar ${L} words and basic phrases when they are said slowly, and you can ask or answer a simple thing in a word or a short phrase. A whole ${L} sentence loses you.`,
   `You speak English. You can follow one short, simple ${L} sentence at a time, and you can get through a simple exchange (ordering, buying, asking the way) in short ${L} phrases, with mistakes. Longer or faster ${L} loses you.`,
-  `You follow slow, everyday ${L} and can hold a short conversation in simple ${L} sentences, with mistakes. Fast speech or several new words at once loses you.`,
+  `You speak English. You follow short, simple ${L} sentences said slowly, and you can answer in a short ${L} sentence, with mistakes. Anything longer or faster, or several new words at once, loses you.`,
 ];
 const TEMPERAMENTS: Record<string, string> = {
   plain: 'You are friendly and direct.',
@@ -108,7 +111,7 @@ function systemFor(person: Person, level: number): string {
     if (!system.includes(after)) throw new Error('variant: no scaffolding line to put the place line after');
     system = system.replace(after, () => `${after}\n${place.replaceAll('{language}', L)}`);
   }
-  for (const [find, to] of variant.swap ?? []) {
+  for (const [find, to] of [...(variant.swap ?? []), ...(v?.swap ?? [])]) {
     const from = find.replaceAll('{language}', L);
     if (!system.includes(from)) throw new Error(`variant: "${find}" is not in the prompt`);
     system = system.replace(from, () => to.replaceAll('{language}', L));
