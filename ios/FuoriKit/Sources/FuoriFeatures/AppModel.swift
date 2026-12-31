@@ -481,6 +481,12 @@ public final class AppModel {
         return LiveVisit(city: city, place: place, character: character, speechLanguage: content.language.speechLang, api: api, studioPrompt: prompt)
     }
 
+    /// The Studio with Claude: the same prompt and person, by voice a turn at a time (recorded, transcribed, answered, spoken). Nothing is saved
+    func studioClaude(city: City, place: Place, character: Character, prompt: String) -> StudioClaude? {
+        guard let api else { return nil }
+        return StudioClaude(city: city, place: place, character: character, prompt: prompt, api: api)
+    }
+
     /// The prompt this person starts with in the Studio, from the server; nil when the app isn't signed in yet
     func studioPrompt(city: City, place: Place) async throws -> String? {
         guard let api else { return nil }

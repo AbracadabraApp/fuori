@@ -447,6 +447,30 @@ public actor APIClient {
         return try await send(post("v1/studio/live", json: Body(cityId: cityId, placeId: placeId, prompt: prompt)), signedIn: true)
     }
 
+    /// One side's line in a Studio conversation with Claude
+    public struct StudioLine: Encodable, Sendable, Equatable {
+        /// "learner" or "character"
+        public let who: String
+        public let text: String
+        public init(who: String, text: String) {
+            self.who = who
+            self.text = text
+        }
+    }
+
+    /// Claude's line in a Studio conversation, and the model that wrote it
+    public struct StudioReply: Decodable, Sendable {
+        public let text: String
+        public let model: String
+    }
+
+    /// POST /v1/studio/turn: Claude's next line as the person at this place, from this prompt and the conversation so far (which starts and
+    /// ends on the tester's line). Nothing is saved
+    public func studioTurn(cityId: String, placeId: String, prompt: String, lines: [StudioLine]) async throws -> StudioReply {
+        struct Body: Encodable { let cityId: String; let placeId: String; let prompt: String; let lines: [StudioLine] }
+        return try await send(post("v1/studio/turn", json: Body(cityId: cityId, placeId: placeId, prompt: prompt, lines: lines)), signedIn: true)
+    }
+
     /// POST /v1/live/transcript: a Live visit's transcript. `during` after each of her turns (the server offers it to the card writers, as /v1/turn
     /// does after every turn); once, without it, when the visit ends (the server saves the visit, its memory and its record, 2026-12-29)
     public func sendLiveTranscript(visitId: String, cityId: String, placeId: String, endedBy: String, seconds: Double, lines: [(who: String, text: String, at: Date)], during: Bool = false) async throws {

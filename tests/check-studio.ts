@@ -6,7 +6,7 @@ import { characterForVisit } from '@/lib/characters/for-visit';
 import { liveSetup } from '@/lib/live-session';
 import { liveSystemPrompt } from '@/lib/live-prompt';
 import { cultureSet } from '@/lib/culture';
-import { studioAllowed, studioFacts, studioPrompt } from '@/lib/studio';
+import { STUDIO_LINES_MAX, STUDIO_PROMPT_MAX, studioAllowed, studioFacts, studioPrompt } from '@/lib/studio';
 
 const failures: string[] = [];
 const check = (ok: boolean, what: string) => { if (!ok) failures.push(what); };
@@ -62,6 +62,11 @@ for (const v of visits) {
   }
 }
 check(seen > 0, 'no person was checked');
+
+// Claude's side reads the prompt as sent and a conversation that starts and ends on the tester's line; the route checks the shape before
+// any model is called (app/v1/studio/turn/route.ts). Here: the constants the phone and the route share stay sane
+check(STUDIO_LINES_MAX >= 40 && STUDIO_LINES_MAX % 2 === 0, 'a Studio conversation with Claude can run well past a visit');
+check(STUDIO_PROMPT_MAX >= 10_000, 'a whole prompt fits');
 
 if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
 console.log(`OK: the Studio allows only named learners, and ${seen} people's starting prompts have their place notes, their city's culture, the voice line and the speakable level paragraph`);

@@ -6,6 +6,7 @@
 // learner asking is named in STUDIO_LEARNERS, and the person and voice still come from the ids.
 import { allCities, language } from '@/content';
 import { dialogueWithoutFormat } from '@/lib/beginner';
+import { anthropic, logUsage, noThinkingFor, replyText, TURN_MODEL } from '@/lib/claude';
 import { cultureSet } from '@/lib/culture';
 import { buildTurnPrompt } from '@/lib/prompts/build-turn-prompt';
 import { fill, readPromptFile } from '@/lib/prompts/template';
@@ -49,4 +50,27 @@ export function studioPrompt(character: CharacterSheet, cityId: string, now?: Da
   const [first = '', ...rest] = system.split('\n\n');
   const opening = [person?.here && !first.includes(person.here) ? `${first} ${person.here}` : first, facts ? fill(studio.block('Knows'), { facts }) : ''].filter(Boolean);
   return [...opening, ...rest, studio.block('English'), fill(studio.block('Level'), { language: language.name })].join('\n\n');
+}
+
+/** One side's line in a Studio conversation with Claude, as the phone sends it */
+export interface StudioLine { who: 'learner' | 'character'; text: string }
+
+/** The most lines a Studio conversation with Claude may carry: far past a visit's length, short of an open-ended chat on our key */
+export const STUDIO_LINES_MAX = 80;
+
+/**
+ * Claude's next line as the person, from the Studio's prompt and the conversation so far (which ends on the tester's line). The prompt is
+ * the whole system prompt, sent as written; the reply is plain text to be spoken. The model is the one that plays a production turn, so
+ * the Studio compares it with Gemini Live on the same words.
+ */
+export async function studioLine(system: string, lines: StudioLine[]): Promise<string> {
+  const response = await anthropic.messages.create({
+    model: TURN_MODEL,
+    max_tokens: 600,
+    ...noThinkingFor(TURN_MODEL),
+    system,
+    messages: lines.map((l) => ({ role: l.who === 'learner' ? ('user' as const) : ('assistant' as const), content: l.text })),
+  });
+  logUsage('studio-turn', response);
+  return replyText(response).trim();
 }
