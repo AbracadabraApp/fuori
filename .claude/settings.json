@@ -30,7 +30,10 @@
       "Bash(git checkout -- *)",
       "Bash(git checkout .)",
       "Bash(git restore .)",
-      "Bash(git reset --hard*)"
+      "Bash(git reset --hard*)",
+      "Read(./docs/archive/**)",
+      "Read(./docs/ideas/**)",
+      "Read(./docs/research/**)"
     ],
     "ask": [
       "Bash(xcrun devicectl device install*)",
