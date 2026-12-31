@@ -1,0 +1,15 @@
+{
+  "name": "production's Beginner steps 1 and 2, spoken: Level 3 says sentences the way step 1's setting does (English with the phrase worth catching in the language and its English, the question echoed), Level 4 the way step 2's does (every sentence echoed). Wording from scaffolding.md, Level: sentences; settings from lib/dialogue/pieces.ts",
+  "levels": {
+    "3": {
+      "level": "They are beginners in {language}.",
+      "scaffolding": "Say two short, simple sentences a local would say, about your culture and your life here, then one question. Say the sentences in English, and in most of them say the one thing or set phrase most worth catching in {language}, followed by its English. Say the question in {language}, then say it in English.",
+      "swap": [["Speak briefly, in only two short sentences, and take turns.", "Speak briefly and take turns."]]
+    },
+    "4": {
+      "level": "They are beginners in {language}.",
+      "scaffolding": "Say two short, simple sentences a local would say, about your culture and your life here, then one question. Say each one in {language}, then say the same sentence in English.",
+      "swap": [["Speak briefly, in only two short sentences, and take turns.", "Speak briefly and take turns."]]
+    }
+  }
+}
