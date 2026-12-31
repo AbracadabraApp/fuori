@@ -11,6 +11,8 @@
 //   - Talk (Gemini Live only): the page opens the microphone and speaks with her as the phone does: it gets a
 //     one-use token from this server and connects to Gemini Live itself. Both sides are written out as they are
 //     said, and typing still works during it. Use headphones, or she hears herself.
+//   - Load lists the named prompts in tests/experiments/studio-prompts/, so a prompt has a name and Copy says which
+//     one ran (and whether it was edited after loading).
 //   - Nothing is saved: the page holds the conversation until you start a new one.
 //
 // Next round (Josh): saving each conversation with its prompt and model; menus for people; a voice picker;
@@ -18,12 +20,17 @@
 // Until then, `smart-visit.mts --show-prompt` prints a person's prompt to paste.
 // It listens on 127.0.0.1 only and is never deployed (tests/ is not shipped, and proxy.ts serves no such page).
 import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
 import { anthropic, TURN_MODEL, noThinkingFor, logUsage, replyText } from '@/lib/claude';
 import { LIVE_MODEL, LIVE_FIRST_TURN } from '@/lib/live-session';
 import { liveVoiceFor } from '@/content';
 
 const PORT = Number(process.env.STUDIO_PORT || 3200);
 const DRY = process.env.STUDIO_DRY === '1';
+/** Named prompts to load, one .txt file each (tests/experiments/studio-prompts/README.md); read each time the menu asks, so a git pull is enough */
+const PROMPTS = path.join(process.cwd(), 'tests/experiments/studio-prompts');
+const prompts = () => (fs.existsSync(PROMPTS) ? fs.readdirSync(PROMPTS) : []).filter((f) => f.endsWith('.txt')).sort((a, b) => a.localeCompare(b, undefined, { numeric: true })).map((f) => ({ name: f.replace(/\.txt$/, ''), text: fs.readFileSync(path.join(PROMPTS, f), 'utf8').trim() }));
 const VOICE = process.env.STUDIO_VOICE || liveVoiceFor('studio', 'm', 35, '');
 
 type Line = { who: 'you' | 'her'; text: string; ms?: number };
@@ -169,6 +176,8 @@ const PAGE = `<!doctype html>
 <header>
   <b>Fuori studio</b>
   <label>Model <select id="model"><option value="claude">Claude (__CLAUDE__)</option><option value="live">Gemini Live (__LIVE__)</option></select></label>
+  <select id="load" title="Named prompts from tests/experiments/studio-prompts/"><option value="">Load a prompt…</option></select>
+  <span id="named" style="font-size:13px;opacity:.7"></span>
   <button id="new" type="button">New conversation</button>
   <button id="approach" type="button" title="What the app sends to open a Live visit">Send “__FIRST__”</button>
   <button id="talk" type="button" title="Speak with her through the microphone (Gemini Live)">Talk</button>
@@ -187,13 +196,31 @@ const $ = (id) => document.getElementById(id);
 const prompt = $('prompt'), log = $('log'), say = $('say'), model = $('model'), status = $('status');
 let page = String(Date.now()) + Math.random().toString(36).slice(2), busy = false, started = false, sent = '';
 try { prompt.value = localStorage.getItem('studio-prompt') || ''; model.value = localStorage.getItem('studio-model') || 'claude'; } catch {}
-const keep = () => { try { localStorage.setItem('studio-prompt', prompt.value); localStorage.setItem('studio-model', model.value); } catch {} };
+let loaded = null;
+try { loaded = JSON.parse(localStorage.getItem('studio-loaded') || 'null'); } catch {}
+const keep = () => { try { localStorage.setItem('studio-prompt', prompt.value); localStorage.setItem('studio-model', model.value); localStorage.setItem('studio-loaded', JSON.stringify(loaded)); } catch {} };
+// Which named prompt is in the box, and whether it has been changed since it was loaded
+const nameNow = () => !loaded ? 'not from a file' : loaded.name + (prompt.value.trim() === loaded.text ? '' : ' (edited)');
+const showName = () => { $('named').textContent = loaded ? nameNow() : ''; };
+async function fillLoad() {
+  try {
+    const list = await (await fetch('/prompts')).json(), sel = $('load');
+    while (sel.options.length > 1) sel.remove(1);
+    for (const p of list) { const o = document.createElement('option'); o.value = p.name; o.textContent = p.name; o._text = p.text; sel.appendChild(o); }
+  } catch {}
+}
+$('load').addEventListener('mousedown', fillLoad); $('load').addEventListener('focus', fillLoad);
+$('load').addEventListener('change', () => {
+  const o = $('load').selectedOptions[0]; if (!o || !o.value) return;
+  prompt.value = o._text; loaded = { name: o.value, text: o._text }; $('load').value = ''; keep(); showName();
+  if (started || voice) fresh('Loaded ' + loaded.name + ': new conversation.');
+});
 function add(cls, who, text) { const p = document.createElement('p'); p.className = cls; if (who) { const b = document.createElement('b'); b.textContent = who + ': '; p.appendChild(b); } p.appendChild(document.createTextNode(text)); log.appendChild(p); log.scrollTop = log.scrollHeight; return p; }
 function fresh(why) { stopVoice(); page = String(Date.now()) + Math.random().toString(36).slice(2); started = false; log.textContent = ''; if (why) add('note', '', why); status.textContent = ''; say.focus(); }
-prompt.addEventListener('input', () => { keep(); if (voice) status.textContent = 'Prompt edited: stop and press Talk again to use it'; else if (started && prompt.value !== sent) status.textContent = model.value === 'live' ? 'Prompt edited: Live will start a new conversation on your next line' : 'Prompt edited: Claude uses it from your next line'; });
+prompt.addEventListener('input', () => { keep(); showName(); if (voice) status.textContent = 'Prompt edited: stop and press Talk again to use it'; else if (started && prompt.value !== sent) status.textContent = model.value === 'live' ? 'Prompt edited: Live will start a new conversation on your next line' : 'Prompt edited: Claude uses it from your next line'; });
 const showTalk = () => { $('talk').style.display = model.value === 'live' ? '' : 'none'; };
 model.addEventListener('change', () => { keep(); showTalk(); if (started || voice) fresh('Model changed: new conversation.'); });
-showTalk();
+showTalk(); showName(); fillLoad();
 $('new').addEventListener('click', () => fresh(''));
 async function send(text) {
   if (!text.trim()) return;
@@ -219,7 +246,7 @@ $('approach').addEventListener('click', () => send(__FIRSTJSON__));
 // Copy: the model, the prompt as it stands and what was said, as one block of plain text
 $('copy').addEventListener('click', async () => {
   const lines = Array.from(log.querySelectorAll('p.l')).map((p) => p.textContent.trim()).filter(Boolean);
-  const text = ['Model: ' + model.options[model.selectedIndex].text + (voice ? ', by voice' : ''), '', 'Prompt:', prompt.value.trim(), '', 'Conversation:', lines.join('\n\n')].join('\n');
+  const text = ['Model: ' + model.options[model.selectedIndex].text + (voice ? ', by voice' : ''), 'Prompt: ' + nameNow(), '', prompt.value.trim(), '', 'Conversation:', lines.join('\n\n')].join('\n');
   let ok = false;
   try { await navigator.clipboard.writeText(text); ok = true; } catch {
     const t = document.createElement('textarea'); t.value = text; t.style.position = 'absolute'; t.style.left = '-9999px'; document.body.appendChild(t); t.select();
@@ -314,6 +341,7 @@ const server = http.createServer(async (req, res) => {
   const json = (code: number, body: unknown) => { res.writeHead(code, { 'content-type': 'application/json; charset=utf-8' }); res.end(JSON.stringify(body)); };
   try {
     if (req.method === 'GET' && (req.url === '/' || req.url === '/index.html')) { res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' }); res.end(page); return; }
+    if (req.method === 'GET' && req.url === '/prompts') return json(200, prompts());
     if (req.method === 'POST' && (req.url === '/turn' || req.url === '/live-token')) {
       // Only this page may ask: a page on another site, open in the same browser, must not be able to spend the keys
       const origin = req.headers.origin;
