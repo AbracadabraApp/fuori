@@ -1,0 +1,8 @@
+{
+  "name": "in English you'd say: once a turn, the English for what she just said (Levels 2 to 4)",
+  "levels": {
+    "2": { "scaffolding": "Speak in short, simple {language}. Once in every turn, after your {language}, give the English for it, starting \"In English you'd say\"." },
+    "3": { "scaffolding": "Speak in simple {language}. Once in every turn, after your {language}, give the English for it, starting \"In English you'd say\"." },
+    "4": { "scaffolding": "Speak in {language}. Once in every turn, after your {language}, give the English for it, starting \"In English you'd say\"." }
+  }
+}

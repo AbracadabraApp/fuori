@@ -1,0 +1,11 @@
+{
+  "name": "echo: every sentence in the language, then the same sentence in English (Levels 2 to 4)",
+  "levels": {
+    "2": { "scaffolding": "Say each thing first in short, simple {language}, then say the same sentence in English." },
+    "3": { "scaffolding": "Say each sentence in simple {language}, then say the same sentence in English." },
+    "4": { "scaffolding": "Say each sentence in {language}, then say the same sentence in English." }
+  },
+  "swap": [
+    ["Speak briefly, in only two short sentences, and take turns.", "Speak briefly and take turns: two short sentences in {language}, each followed by the same sentence in English."]
+  ]
+}
