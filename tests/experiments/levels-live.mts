@@ -13,6 +13,8 @@ import { anthropic, CLAUDE_MODEL, noThinkingFor, replyText } from '@/lib/claude'
 
 const IDS = ['nacho-taquero', 'itzel-guia-na-bolom', 'efren-monte-alban', 'mari-tendera', 'marisol-ceramista', 'ramon-mirador'];
 const LEVELS = (process.argv[2] ?? '0,1,2').split(',').map(Number);
+// An optional tag for the condition (e.g. learner-only: the scaffolding lines blanked in open-levels.md), in the file names and the heading
+const TAG = process.argv[3] ? `-${process.argv[3]}` : '';
 // The same lines as culture-engines.mts: generic, English, none asks for Spanish
 const LEARNER = [
   'Hi! What do you recommend?',
@@ -25,7 +27,8 @@ const LEARNER = [
 ];
 const TURNS = LEARNER.length + 1;
 const all = visits.map((v) => ({ v, person: characterForVisit(v.city.id, v.place.id) })).filter((x) => x.person);
-const picked = IDS.map((id) => all.find((x) => x.person!.id === id) ?? (() => { throw new Error(`no visit for ${id}`); })());
+const ONLY = process.env.ONLY; // e.g. ONLY=mari-tendera to run one character
+const picked = IDS.filter((id) => !ONLY || ONLY.split(',').includes(id)).map((id) => all.find((x) => x.person!.id === id) ?? (() => { throw new Error(`no visit for ${id}`); })());
 
 type Person = NonNullable<(typeof all)[number]['person']>;
 type Turn = { who: 'npc' | 'learner'; text: string };
@@ -40,7 +43,7 @@ async function liveVisit(person: Person, level: number): Promise<Turn[]> {
     const t = setTimeout(() => finish(`timeout at turn ${n}`), 150_000);
     ws.addEventListener('open', () => ws.send(JSON.stringify({ setup: { model: live.model } })));
     ws.addEventListener('error', () => finish('socket error'));
-    ws.addEventListener('close', () => { if (n < TURNS) finish(`closed early at turn ${n}`); });
+    ws.addEventListener('close', (e) => { if (n < TURNS) finish(`closed early at turn ${n}: ${(e as CloseEvent).code} ${(e as CloseEvent).reason}`); });
     ws.addEventListener('message', async (ev) => {
       const m = JSON.parse(ev.data instanceof Blob ? await ev.data.text() : String(ev.data));
       if (m.setupComplete) ws.send(JSON.stringify({ realtimeInput: { text: live.firstTurn } }));
@@ -111,18 +114,18 @@ const stat = (level: number) => {
 const stamp = new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-');
 const dir = new URL('./results/', import.meta.url).pathname;
 fs.mkdirSync(dir, { recursive: true });
-fs.writeFileSync(`${dir}levels-live-${stamp}.json`, JSON.stringify({ learnerLines: LEARNER, levelLines: LEVELS.map((l) => ({ n: l, ...openLevelText(l) })), rows }, null, 1));
-const md = [`# Live at Levels ${LEVELS.join(', ')} (${stamp})`, '', `Learner lines: ${LEARNER.map((l) => `"${l}"`).join(' | ')}`, ''];
+fs.writeFileSync(`${dir}levels-live${TAG}-${stamp}.json`, JSON.stringify({ learnerLines: LEARNER, levelLines: LEVELS.map((l) => ({ n: l, ...openLevelText(l) })), rows }, null, 1));
+const md = [`# Live at Levels ${LEVELS.join(', ')}${TAG} (${stamp})`, '', `Learner lines: ${LEARNER.map((l) => `"${l}"`).join(' | ')}`, ''];
 for (const l of LEVELS) md.push(`Level ${l}: ${JSON.stringify(openLevelText(l))}`, '');
 for (const id of IDS) for (const l of LEVELS) {
   const r = rows.find((x) => x.id === id && x.level === l);
   if (!r) continue;
   md.push(`## ${r.name}, Level ${l}`, '', r.error ? `ERROR ${r.error}` : r.turns.map((t) => `**${t.who === 'npc' ? 'Character' : 'Learner'}:** ${t.text}`).join('\n\n'), '');
 }
-fs.writeFileSync(`${dir}levels-live-${stamp}.md`, md.join('\n'));
+fs.writeFileSync(`${dir}levels-live${TAG}-${stamp}.md`, md.join('\n'));
 console.log(`\nvisits that ran: ${rows.filter((r) => !r.error).length} of ${jobs.length}`);
 for (const l of LEVELS) {
   const s = stat(l);
   console.log(`Level ${l}: ${s.visits} visits, ${s.turns} turns, ${s.wordsPerTurn.toFixed(1)} words/turn, Spanish ${(s.spanishShare * 100).toFixed(1)}% of words, phrases/visit ${s.phrasesPerVisit.toFixed(1)} (in ${s.phraseTurns} turns, meaning given ${s.phraseMeaningGiven}/${s.phraseCount}), names/visit ${s.namesPerVisit.toFixed(1)}`);
 }
-console.log(`${dir}levels-live-${stamp}.md`);
+console.log(`${dir}levels-live${TAG}-${stamp}.md`);

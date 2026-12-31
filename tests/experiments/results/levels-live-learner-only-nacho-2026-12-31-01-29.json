@@ -1,0 +1,976 @@
+{
+ "learnerLines": [
+  "Hi! What do you recommend?",
+  "That sounds good. Tell me about this place.",
+  "What's it like around here?",
+  "How did you end up doing this work?",
+  "What does a normal day look like for you?",
+  "Is there anything special people do here at this time of year?",
+  "That was interesting. I should get going, thanks for the chat!"
+ ],
+ "levelLines": [
+  {
+   "n": 0,
+   "level": "They speak only English. They don’t know any Spanish: a Spanish word is just a sound to them until someone tells them what it means. They’re curious about the language, and they know nothing about this place yet.",
+   "scaffolding": ""
+  },
+  {
+   "n": 1,
+   "level": "They speak English. They know a few fixed Spanish phrases for basic situations (greetings, please, thank you, a simple order) and nothing beyond them; any other Spanish is still just a sound until they are told what it means. They want to learn more. They know what this place is famous for, and how people live here is new to them.",
+   "scaffolding": ""
+  },
+  {
+   "n": 2,
+   "level": "They speak English and understand short Spanish phrases they’ve heard before. A full Spanish sentence loses them unless its meaning comes with it. They want to follow more and join in more. They know how people live here, and why they live that way is new to them.",
+   "scaffolding": ""
+  },
+  {
+   "n": 3,
+   "level": "They speak English and are starting to answer in Spanish. They follow short phrases and simple sentences when the key words are explained; longer or denser ones lose them. They want to hear more of the language and use it more. They know how people live here and have heard some of why; the stories behind it are new to them.",
+   "scaffolding": ""
+  },
+  {
+   "n": 4,
+   "level": "They speak English and follow slow, simple Spanish. Fast speech or a pile of new words loses them. They want to keep going in Spanish and hear it closer to a natural pace. They know why people here do what they do, and where it comes from is new to them.",
+   "scaffolding": ""
+  }
+ ],
+ "rows": [
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 2,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenas noches, pásale. Ya estoy preparando el trompo para unos buenos tacos."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "Te recomiendo unos de pastor con su piña, bien doraditos. ¿Los quieres con todo o solo carne?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "Es el Compa Nacho, aquí en Chapultepec preparamos todo desde temprano para la gente del barrio. Esta calle se llena de buena vibra los miércoles por la noche."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "Hay mucha vida, entre bares con música, gente caminando y el olor a carne asada. Siempre vas a encontrar a alguien platicando en las banquetas."
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "Empecé ayudándole a mi tío desde morro, picando carne y cuidando el fuego. Le agarré el amor a esto y terminé poniendo mi propio puesto aquí."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "Me levanto temprano a surtir carne fresca en el mercado de abastos. Paso la tarde marinando el pastor y picando verdura, que el olor del adobo avisa cuando ya vamos a empezar."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "En estas fechas se arman las posadas con piñatas y ponche caliente. La gente se junta en las calles a celebrar, así que el ambiente se pone muy familiar."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "Gracias a ti por pasar. Pásate mañana por unos de suadero bien calientitos, ¡que te vaya bien!"
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenas noches",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "pásale",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Ya estoy preparando el trompo para unos buenos tacos",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Te recomiendo unos de pastor con su piña, bien doraditos",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Los quieres con todo o solo carne?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Es el Compa Nacho, aquí en Chapultepec preparamos todo desde temprano para la gente del barrio",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Esta calle se llena de buena vibra los miércoles por la noche",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Hay mucha vida, entre bares con música, gente caminando y el olor a carne asada",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Siempre vas a encontrar a alguien platicando en las banquetas",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Empecé ayudándole a mi tío desde morro, picando carne y cuidando el fuego",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Le agarré el amor a esto y terminé poniendo mi propio puesto aquí",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Me levanto temprano a surtir carne fresca en el mercado de abastos",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Paso la tarde marinando el pastor y picando verdura, que el olor del adobo avisa cuando ya vamos a empezar",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "En estas fechas se arman las posadas con piñatas y ponche caliente",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "La gente se junta en las calles a celebrar, así que el ambiente se pone muy familiar",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Gracias a ti por pasar",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Pásate mañana por unos de suadero bien calientitos",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¡que te vaya bien!",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 0,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenas noches, bienvenido a Tacos El Compa Nacho. The trompo is ready and smelling great tonight. What can I get started for you?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "You have to try the al pastor, sliced right off the trompo with a bit of roasted pineapple. Which salsa are you thinking of trying with it?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "I started this stand right here on Chapultepec corner ten years ago, right when the night really gets going. Let me slice up some fresh pineapple for your plate while I get the grill moving."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "It is always lively around here, with music coming from the bars down the street and people out late. Can you hear the guitars playing from the plaza nearby?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "My uncle taught me the trade when I was a kid, and I always loved the energy of this corner at night. Want to see how I layer the pork on the trompo?"
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I start early prepping the adobada and getting the stand ready while the sun is still up. Then I spend the whole night here grilling and talking with neighbors until the street quiets down."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "We have posadas happening all over the neighborhood, with people gathering to sing and share warm ponche. Tonight, this whole avenue fills up with music and toasts for the New Year."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "You are very welcome, come by tomorrow night to try those tacos when the plaza lights up. Travel safe, and have a good night!"
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenas noches",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "bienvenido",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Tacos El Compa Nacho",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "al pastor",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "salsa",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Chapultepec",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "trompo",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "adobada",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "posadas",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "ponche",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenas noches, bienvenido a Tacos El Compa Nacho. El trompo de pastor está ready to go, what can I get you started"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "You have to try the al pastor; we slice them right off the trompo with a bit of pineapple. How many can I start you with?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "I've been here on Chapultepec for ten years, serving the neighborhood late into the night. My uncle started the stand, and that salsa roja has been our secret since day one."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "It gets lively around here, with music and people walking from the bars nearby.\nDo you want yours with everything, including that spicy salsa roja?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "I grew up watching my uncle work this spot every night, and learning the rhythm of the night got into my blood. Since you're curious about the history, how about I serve up that first taco so it doesn't get cold?"
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I spend my afternoons prepping salsas and marinating the pork, then opening up just as the sun goes down. Let me get that first taco ready so you can taste the result."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Families gather for posadas all month, sharing warm fruit punch and staying up late in the streets. Even here on the corner, you can feel that buzz in the air while the trompo keeps spinning."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was a pleasure sharing the stand with you tonight. Come back by tomorrow night for New Year's Eve, the trompo will be ready for you."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenas noches",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "bienvenido",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Tacos El Compa Nacho",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "El trompo de pastor está",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "al pastor",
+       "kind": "name",
+       "meaningGiven": true
+      },
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Chapultepec",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "salsa roja",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "salsa roja",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": []
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "posadas",
+       "kind": "name",
+       "meaningGiven": true
+      },
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 3,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenas noches. Pásale, ahorita tengo el trompo bien doradito. ¿Con qué empezamos?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "Unos de pastor son los que más salen aquí. Te puedo preparar una orden con todo, ¿o prefieres probar una gringa?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "Llevamos aquí diez años dándole servicio a los vecinos de Chapultepec. Por las noches el trompo no se apaga y siempre se arma la plática."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "Aquí en Chapu siempre hay movimiento, con las luces de diciembre y la gente paseando. A esta hora el ambiente se pone muy a gusto."
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "Empecé ayudándole a mi tío de chico y me gustó todo este ambiente. Con los años logré abrir mi propio puesto y aquí seguimos."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "Llego temprano a preparar la carne y picar la verdura. Ya cuando cae la noche abrimos aquí, ¿qué es lo que más te llama la atención de este barrio?"
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Se juntan las familias para las posadas, con ponche y mucha música en las calles. ¿Te ha tocado probar el ponche caliente por aquí?"
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "No hay de qué, gusto en platicar. Date una vuelta el sábado, que tendremos carne al pastor recién salida."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenas noches",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Pásale",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "ahorita tengo el trompo bien doradito",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Con qué empezamos?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Unos de pastor son los que más salen aquí",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Te puedo preparar una orden con todo, ¿o prefieres probar una gringa?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Llevamos aquí diez años dándole servicio a los vecinos de",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Chapultepec",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Por las noches el trompo no se apaga y siempre se arma la plática",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Aquí en Chapu siempre hay movimiento, con las luces de diciembre y la gente paseando",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "A esta hora el ambiente se pone muy a gusto",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Empecé ayudándole a mi tío de chico y me gustó todo este ambiente",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Con los años logré abrir mi propio puesto y aquí seguimos",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Llego temprano a preparar la carne y picar la verdura",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Ya cuando cae la noche abrimos aquí, ¿qué es lo que más te llama la atención de este barrio?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Se juntan las familias para las posadas, con ponche y mucha música en las calles",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Te ha tocado probar el ponche caliente por aquí?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "No hay de qué, gusto en platicar",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Date una vuelta el sábado, que tendremos carne al pastor recién salida",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 4,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Qué tal. Acérquese, que ya tengo el trompo listo para unos buenos tacos. ¿Qué se le antoja probar para empezar la noche?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "Unos buenos tacos al pastor son la especialidad de la casa, bien doraditos con su piña. ¿Cuántos le preparo para empezar?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "Llevo aquí en Chapultepec más de diez años sirviendo con el puesto. Me gusta mucho ver cómo se llena la banqueta en cuanto cae la noche. ¿Prefiere comer aquí en la barra o se los preparo para llevar?"
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "Aquí siempre hay movimiento, con gente caminando, música saliendo de los bares de la avenida. ¿Le gusta salir a caminar y ver el ambiente de la noche?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "Aprendí el oficio desde niño viendo a mi tío en el centro, y luego seguí por mi cuenta. Es un trabajo pesado, pero ver a los clientes disfrutar lo recompensa todo."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "Empiezo temprano preparando la carne y la salsa, para luego montar el puesto aquí en la avenida ya que cae la tarde. No se imagina el trabajo que da tener todo listo para cuando baja el sol."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "En estas fechas la gente sale muchísimo a cenar y festejar por el fin de año. Se siente un ambiente muy alegre en toda la avenida."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "Al contrario, gracias a usted por la plática. Venga mañana para probar los tacos al pastor recién salidos del trompo."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Qué tal.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Acérquese, que ya tengo el trompo listo para unos buenos tacos.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Qué se le antoja probar para empezar la noche?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Unos buenos tacos al pastor son la especialidad de la casa, bien doraditos con su piña.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Cuántos le preparo para empezar?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Llevo aquí en Chapultepec más de diez años sirviendo con el puesto.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Me gusta mucho ver cómo se llena la banqueta en cuanto cae la noche.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Prefiere comer aquí en la barra o se los preparo para llevar?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Aquí siempre hay movimiento, con gente caminando, música saliendo de los bares de la avenida.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "¿Le gusta salir a caminar y ver el ambiente de la noche?",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Aprendí el oficio desde niño viendo a mi tío en el centro, y luego seguí por mi cuenta.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Es un trabajo pesado, pero ver a los clientes disfrutar lo recompensa todo.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Empiezo temprano preparando la carne y la salsa, para luego montar el puesto aquí en la avenida ya que cae la tarde.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "No se imagina el trabajo que da tener todo listo para cuando baja el sol.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "En estas fechas la gente sale muchísimo a cenar y festejar por el fin de año.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Se siente un ambiente muy alegre en toda la avenida.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "Al contrario, gracias a usted por la plática.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Venga mañana para probar los tacos al pastor recién salidos del trompo.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
