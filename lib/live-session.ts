@@ -29,20 +29,21 @@ export function liveEnding() {
   return { windDownAfter: ENDING_AT.beginner.windDown, windDown: dialogue.block('Wind down'), close: dialogue.block('Close') };
 }
 
-export function liveSetup(character: CharacterSheet, level = 0, memory?: RememberedLearner) {
+/** `system`: the whole prompt to lock in instead of the one built for this character (the Studio's, lib/studio.ts) */
+export function liveSetup(character: CharacterSheet, level = 0, memory?: RememberedLearner, system?: string) {
   const voice = liveVoiceFor(character.id, character.gender, character.age, character.role);
   if (!voice) throw new Error('No Live voice for this country');
   return {
     model: LIVE_MODEL,
     generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } },
-    systemInstruction: { parts: [{ text: liveSystemPrompt(character, level, memory) }] },
+    systemInstruction: { parts: [{ text: system ?? liveSystemPrompt(character, level, memory) }] },
     inputAudioTranscription: {},
     outputAudioTranscription: {},
     tools: [{ functionDeclarations: [END_VISIT] }],
   };
 }
 
-export async function mintLiveToken(character: CharacterSheet, level = 0, memory?: RememberedLearner): Promise<{ token: string; model: string; expiresAt: string; firstTurn: string }> {
+export async function mintLiveToken(character: CharacterSheet, level = 0, memory?: RememberedLearner, system?: string): Promise<{ token: string; model: string; expiresAt: string; firstTurn: string }> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error('GEMINI_API_KEY is not set');
   const now = Date.now();
@@ -50,7 +51,7 @@ export async function mintLiveToken(character: CharacterSheet, level = 0, memory
   const res = await fetch(TOKEN_URL, {
     method: 'POST',
     headers: { 'x-goog-api-key': key, 'content-type': 'application/json' },
-    body: JSON.stringify({ uses: 1, expireTime: expiresAt, newSessionExpireTime: new Date(now + START_WITHIN_MS).toISOString(), bidiGenerateContentSetup: liveSetup(character, level, memory) }),
+    body: JSON.stringify({ uses: 1, expireTime: expiresAt, newSessionExpireTime: new Date(now + START_WITHIN_MS).toISOString(), bidiGenerateContentSetup: liveSetup(character, level, memory, system) }),
   });
   const json = (await res.json().catch(() => ({}))) as { name?: string; error?: { message?: string } };
   if (!res.ok || !json.name) throw new Error(`Gemini token request failed (${res.status}): ${json.error?.message ?? 'no token'}`);

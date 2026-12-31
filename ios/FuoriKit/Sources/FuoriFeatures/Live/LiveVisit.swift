@@ -28,6 +28,9 @@ public final class LiveVisit {
     public let visitId = UUID().uuidString.lowercased()
 
     private let api: APIClient
+    /// The Studio's prompt (Settings → the tester rows): the session is started from this text, not the place's own prompt, and nothing
+    /// about the conversation is sent to the server (no transcript, no cards, no memory). nil for a learner's visit
+    private let studioPrompt: String?
     private var socket: URLSessionWebSocketTask?
     private var receiver: Task<Void, Never>?
     private let engine = AVAudioEngine()
@@ -60,8 +63,9 @@ public final class LiveVisit {
     private var ending: APIClient.LiveSession.Ending?
     private var herTurns = 0
 
-    public init(city: City, place: Place, character: Character, speechLanguage: String, api: APIClient, onSaved: (@MainActor (String) -> Void)? = nil) {
+    public init(city: City, place: Place, character: Character, speechLanguage: String, api: APIClient, studioPrompt: String? = nil, onSaved: (@MainActor (String) -> Void)? = nil) {
         self.onSaved = onSaved
+        self.studioPrompt = studioPrompt
         self.speechLanguage = speechLanguage
         self.city = city
         self.place = place
@@ -78,7 +82,12 @@ public final class LiveVisit {
             return
         }
         do {
-            let live = try await api.liveSession(cityId: city.id, placeId: place.id)
+            let live: APIClient.LiveSession
+            if let studioPrompt {
+                live = try await api.studioLiveSession(cityId: city.id, placeId: place.id, prompt: studioPrompt)
+            } else {
+                live = try await api.liveSession(cityId: city.id, placeId: place.id)
+            }
             ending = live.ending
             try configureAudio()
             try open(live)
@@ -100,7 +109,7 @@ public final class LiveVisit {
     private var transcriptSent: Task<Bool, Never>?
 
     private func sendTranscript() {
-        guard !transcript.isEmpty else { return }
+        guard studioPrompt == nil, !transcript.isEmpty else { return }
         let lines = transcript.map { (who: $0.who == .character ? "character" : "learner", text: $0.text, at: $0.at) }
         let (api, visitId, cityId, placeId) = (api, visitId, city.id, place.id)
         let (endedBy, seconds) = (endRequested ? "end_visit" : "left", Date().timeIntervalSince(startedAt))
@@ -116,7 +125,7 @@ public final class LiveVisit {
     /// After each of her turns, what's been said so far goes to the server, which offers it to the card writers as /v1/turn does after every
     /// turn, so the cards are ready at the goodbye (2026-12-29). Nothing else happens on it; a failure is printed
     private func sendProgress() {
-        guard transcript.contains(where: { $0.who == .learner }) else { return }
+        guard studioPrompt == nil, transcript.contains(where: { $0.who == .learner }) else { return }
         let lines = transcript.map { (who: $0.who == .character ? "character" : "learner", text: $0.text, at: $0.at) }
         let (api, visitId, cityId, placeId, seconds) = (api, visitId, city.id, place.id, Date().timeIntervalSince(startedAt))
         Task {
@@ -169,6 +178,11 @@ public final class LiveVisit {
     private func fail(_ error: Error) {
         guard !closing else { return }
         stop()
+        // The Studio's tester is the one who has to fix it, so they get the server's own words and the request's code
+        if studioPrompt != nil, let refused = error as? APIError {
+            phase = .failed("\(refused.code.rawValue) (HTTP \(refused.status)): \(refused.message)\(refused.requestId.map { " [\($0)]" } ?? "")")
+            return
+        }
         phase = .failed("Couldn't start the visit. (\(error.localizedDescription))")
     }
 

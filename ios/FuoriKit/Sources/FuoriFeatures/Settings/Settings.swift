@@ -253,6 +253,8 @@ struct SettingsSheet: View {
                             // Beginner 0: the open Beginner spoken by Gemini Live, by voice, with no printed line (docs: Beginner 0 build plan)
                             Text("Live, Beginner 0").tag("live")
                         }
+                        // The Studio: pick a person, see and edit their prompt, talk, copy what was said (Josh, 2026-12-31)
+                        NavigationLink("Studio") { StudioView() }
                         // Word chips: a Beginner's level words pop over the portrait as they're said (test switch, Josh, 2026-12-07)
                         Toggle("Word chips (Beginner)", isOn: $wordChips)
                         // A phone left on a tree the picker no longer lists goes to Tree 13, so the picker never shows a choice it doesn't list
