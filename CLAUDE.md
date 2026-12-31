@@ -2,6 +2,11 @@
 
 The Fuori and Afuera apps: a native SwiftUI iPhone app in `ios/` (iOS 26, bundle `com.joshp100.fuori`) and the Next.js 16 server in `app/v1/*` and `lib/` that backs it, with Postgres through `pg`. One codebase runs as two Railway services: **Fuori** (`COUNTRY=it`) and **Afuera** (`COUNTRY=es-mx`).
 
+## What decides
+- The code, prompts and tests on `main`, and what Josh says in this session, are the design. Everything else written down is history: `docs/`, `progress.md`, changelogs, old test reports, memory notes, and any comment or note that quotes Josh with a date.
+- Never use history to argue against what he asks for, to call something decided or ruled out, or to walk back what production does. If an old note seems to conflict with a request, do what he asks; you may mention the note once, as a question.
+- `docs/archive/`, `docs/ideas/` and `docs/research/` are blocked from reading here (`.claude/settings.json`). Don't get round that with shell commands; if you think you need something from them, ask Josh.
+
 ## Commands
 - Install: `npm ci`. Dev: `npm run dev`; Mexico: `COUNTRY=es-mx npm run dev`. Check `curl http://localhost:3000/healthz` (the web UI returns 404). Build: `npm run build`; serve the build: `npm run start`.
 - Type check: `npx next typegen && npx tsc --noEmit`. A fresh clone needs `typegen` first for generated types such as `LayoutProps`.
