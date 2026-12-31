@@ -27,6 +27,8 @@ import { LIVE_MODEL, LIVE_FIRST_TURN } from '@/lib/live-session';
 import { liveVoiceFor } from '@/content';
 
 const PORT = Number(process.env.STUDIO_PORT || 3200);
+// 127.0.0.1 keeps it to this computer; STUDIO_HOST=0.0.0.0 lets a phone on the same Wi-Fi open it (anyone on that Wi-Fi can then spend the keys)
+const HOST = process.env.STUDIO_HOST || '127.0.0.1';
 const DRY = process.env.STUDIO_DRY === '1';
 /** Named prompts to load, one .txt file each (tests/experiments/studio-prompts/README.md); read each time the menu asks, so a git pull is enough */
 const PROMPTS = path.join(process.cwd(), 'tests/experiments/studio-prompts');
@@ -345,7 +347,7 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'POST' && (req.url === '/turn' || req.url === '/live-token')) {
       // Only this page may ask: a page on another site, open in the same browser, must not be able to spend the keys
       const origin = req.headers.origin;
-      if (origin && origin !== `http://127.0.0.1:${PORT}` && origin !== `http://localhost:${PORT}`) return json(403, { error: 'Not from the studio page' });
+      if (origin && origin !== `http://127.0.0.1:${PORT}` && origin !== `http://localhost:${PORT}` && !(HOST !== '127.0.0.1' && origin === `http://${req.headers.host}`)) return json(403, { error: 'Not from the studio page' });
       if (!(req.headers['content-type'] ?? '').includes('application/json')) return json(415, { error: 'JSON only' });
       let raw = '';
       for await (const chunk of req) { raw += chunk; if (raw.length > 400_000) return json(413, { error: 'Too long' }); }
@@ -365,7 +367,7 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(PORT, '127.0.0.1', () => {
-  console.log(`Fuori studio${DRY ? ' (dry: made-up replies, no paid calls)' : ''}: open http://127.0.0.1:${PORT}`);
+server.listen(PORT, HOST, () => {
+  console.log(`Fuori studio${DRY ? ' (dry: made-up replies, no paid calls)' : ''}: open http://127.0.0.1:${PORT}${HOST === '127.0.0.1' ? '' : ` (listening on ${HOST}: open it from a phone at this computer's Wi-Fi address)`}`);
   console.log(`Claude: ${TURN_MODEL}. Gemini Live: ${LIVE_MODEL}${VOICE ? '' : ' (no voice for this country: Live needs COUNTRY=es-mx or STUDIO_VOICE)'}.`);
 });
