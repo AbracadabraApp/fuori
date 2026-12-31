@@ -153,7 +153,7 @@ const PAGE = `<!doctype html>
   @media (max-width: 800px) { main { grid-template-columns: 1fr; grid-template-rows: 40vh 1fr; } }
   textarea#prompt { width: 100%; height: 100%; border: 0; border-right: 1px solid var(--line); padding: 12px; resize: none; font: 13px/1.5 ui-monospace, Menlo, monospace; background: transparent; color: inherit; outline: none; }
   #right { display: grid; grid-template-rows: 1fr auto; min-height: 0; }
-  #log { overflow: auto; padding: 12px; }
+  #log { overflow: auto; padding: 12px; user-select: text; -webkit-user-select: text; }
   .l { margin: 0 0 10px; white-space: pre-wrap; }
   .l b { font-weight: 600; }
   .you b { color: var(--you); } .her b { color: var(--her); }
@@ -172,6 +172,7 @@ const PAGE = `<!doctype html>
   <button id="new" type="button">New conversation</button>
   <button id="approach" type="button" title="What the app sends to open a Live visit">Send “__FIRST__”</button>
   <button id="talk" type="button" title="Speak with her through the microphone (Gemini Live)">Talk</button>
+  <button id="copy" type="button" title="Copy the model, the prompt and the conversation, to paste somewhere else">Copy</button>
   <span id="status"></span>
 </header>
 <main>
@@ -214,6 +215,18 @@ async function send(text) {
 }
 $('f').addEventListener('submit', (e) => { e.preventDefault(); const t = say.value; say.value = ''; send(t); });
 $('approach').addEventListener('click', () => send(__FIRSTJSON__));
+
+// Copy: the model, the prompt as it stands and what was said, as one block of plain text
+$('copy').addEventListener('click', async () => {
+  const lines = Array.from(log.querySelectorAll('p.l')).map((p) => p.textContent.trim()).filter(Boolean);
+  const text = ['Model: ' + model.options[model.selectedIndex].text + (voice ? ', by voice' : ''), '', 'Prompt:', prompt.value.trim(), '', 'Conversation:', lines.join('\n\n')].join('\n');
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch {
+    const t = document.createElement('textarea'); t.value = text; t.style.position = 'absolute'; t.style.left = '-9999px'; document.body.appendChild(t); t.select();
+    try { ok = document.execCommand('copy'); } catch {} t.remove();
+  }
+  status.textContent = ok ? 'Copied: model, prompt and ' + lines.length + ' lines' : 'Could not copy: select the conversation and copy it by hand';
+});
 
 // ---- Talk: the microphone to Gemini Live and her voice back, as the phone does it (16 kHz PCM up, 24 kHz PCM down)
 let voice = null, cur = null;
