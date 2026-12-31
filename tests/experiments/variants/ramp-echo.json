@@ -1,0 +1,14 @@
+{
+  "name": "ramp to an even echo: Level 3 one echoed sentence a turn, Level 4 every sentence echoed; Levels 0 to 2 as they are",
+  "levels": {
+    "3": {
+      "level": "They follow a short {language} sentence when its English comes right after it, and they want to hear a little more {language} each time.",
+      "scaffolding": "Talk in English. In every turn, say one short sentence in {language} and then say the same sentence in English."
+    },
+    "4": {
+      "level": "They follow short, simple {language} sentences and still need the English after each one.",
+      "scaffolding": "Say each sentence in simple {language}, then say the same sentence in English.",
+      "swap": [["Speak briefly, in only two short sentences, and take turns.", "Speak briefly and take turns: two short sentences in {language}, each followed by the same sentence in English."]]
+    }
+  }
+}
