@@ -1,5 +1,8 @@
 # open.md and open-levels.md changelog
 
+### 2026-12-30b (open-levels.md)
+Changed: the learner lines of Levels 3 and 4 now say what the person wants, as Levels 1 and 2 do since 2026-12-30a: Level 3 "want to keep going in it and hear it at a natural pace", Level 4 "want to follow and join in everyday talk without leaning on English". The rest of each line and all scaffolding lines are unchanged. Why: Josh, 2026-12-30: "we should add wants for 3 & 4 - you do it". The wording is Claude's; Josh edits. Not run: no test of the new lines yet.
+
 ### 2026-12-30a (open-levels.md)
 Changed: the learner lines of Levels 0, 1 and 2 now say what the person knows and wants, as Josh described three learners on 2026-12-30: Level 0 "interested in learning Spanish but doesn't speak yet", Level 1 "knows some phrases for basic situations but is interested in learning more", Level 2 "has been speaking some Spanish and wants to improve their listening and participation". The culture half of each line is unchanged. The scaffolding lines and Levels 3 and 4 are unchanged. Why: Josh's idea is that the model introduces Spanish according to the learner, so the learner lines should describe the learner. The wording is Claude's, from his descriptions; Josh edits. Not run: no Live or Claude test of the new lines yet. (The file's `version` read 2026-12-28e though the 2026-12-28f entry below changed it; this bump brings it back in step.)
 
