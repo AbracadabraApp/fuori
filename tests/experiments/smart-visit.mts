@@ -16,8 +16,10 @@
 //     --learner-level=same      the learner's own level, 0 to 4; default the visit's level
 //     --probes=3,5              the learner lines (counted from 1) that are the two fixed lines; "off" for none
 //     --variant=file.json       { "name": "...", "levels": { "1": { "level": "...", "scaffolding": "..." } }, "place": { "<character id>": "..." },
-//                                 "swap": [["text in the prompt", "what replaces it"]] }   ({language} is filled in; a level can have its own
+//                                 "placeBefore": "text the place line goes in front of (default: after the level lines)", "placeLead" / "placeTail": "said
+//                                 before / after every place line", "swap": [["text in the prompt", "what replaces it"]] }   ({language} is filled in; a level can have its own
 //                                 "swap" too; examples in variants/)
+//     --show-prompt             print each character's prompt at the first level, as this run would send it, and stop (no paid calls)
 //     --dry                     no paid calls: a canned character, learner and judges, to check the plumbing; writes to the temp folder
 //   -> results/smart-visit-<time>.json and .md (the table, then every visit with the learner's notes)
 //
@@ -57,7 +59,7 @@ const PROBES = arg('probes') === 'off' ? [] : (arg('probes') ?? '3,5').split(','
 const LEARNER_LINES = 7;
 const TURNS = LEARNER_LINES + 1;
 
-type Variant = { name?: string; levels?: Record<string, { level?: string; scaffolding?: string; swap?: [string, string][] }>; place?: Record<string, string>; swap?: [string, string][] };
+type Variant = { name?: string; levels?: Record<string, { level?: string; scaffolding?: string; swap?: [string, string][] }>; place?: Record<string, string>; placeBefore?: string; placeLead?: string; placeTail?: string; swap?: [string, string][] };
 const variant: Variant = arg('variant') ? JSON.parse(fs.readFileSync(arg('variant')!, 'utf8')) : {};
 
 // The two fixed lines, in the order of PROBES
@@ -110,9 +112,17 @@ function systemFor(person: Person, level: number): string {
   swap(base.scaffolding, v?.scaffolding);
   const place = variant.place?.[person.id];
   if (place) {
-    const after = v?.scaffolding?.replaceAll('{language}', L) ?? base.scaffolding;
-    if (!system.includes(after)) throw new Error('variant: no scaffolding line to put the place line after');
-    system = system.replace(after, () => `${after}\n${place.replaceAll('{language}', L)}`);
+    const line = [variant.placeLead, place, variant.placeTail].filter(Boolean).join(' ').replaceAll('{language}', L);
+    if (variant.placeBefore) {
+      // Its own line, in front of the prompt line that starts with this text (e.g. the turn-length line, to put it second)
+      const before = variant.placeBefore.replaceAll('{language}', L);
+      if (!system.includes(before)) throw new Error(`variant: no "${variant.placeBefore}" to put the place line before`);
+      system = system.replace(before, () => `${line}\n${before}`);
+    } else {
+      const after = v?.scaffolding?.replaceAll('{language}', L) ?? base.scaffolding;
+      if (!system.includes(after)) throw new Error('variant: no scaffolding line to put the place line after');
+      system = system.replace(after, () => `${after}\n${line}`);
+    }
   }
   for (const [find, to] of [...(variant.swap ?? []), ...(v?.swap ?? [])]) {
     const from = find.replaceAll('{language}', L);
@@ -304,6 +314,10 @@ type Row = { id: string; name: string; level: number; learnerLevel: number; visi
 const rows: Row[] = [];
 const jobs = picked.flatMap((x) => LEVELS.flatMap((level) => Array.from({ length: VISITS }, (_, visit) => ({ x, level, visit: visit + 1 }))));
 let next = 0;
+if (process.argv.includes('--show-prompt')) {
+  for (const x of picked) console.log(`===== ${x.person!.name}, Level ${LEVELS[0]}\n${systemFor(x.person!, LEVELS[0])}\n`);
+  process.exit(0);
+}
 await Promise.all(Array.from({ length: 3 }, async () => {
   while (next < jobs.length) {
     const { x, level, visit } = jobs[next++];
