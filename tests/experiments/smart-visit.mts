@@ -12,6 +12,7 @@
 //     --chars=id,id             character ids; default the six of levels-live.mts
 //     --visits=1                visits per character and level
 //     --temperament=plain       plain | hesitant | chatty
+//     --errand=own              own: the learner comes with a reason of their own (PURPOSES) | none: no errand, so the place has to carry the visit
 //     --learner-level=same      the learner's own level, 0 to 4; default the visit's level
 //     --probes=3,5              the learner lines (counted from 1) that are the two fixed lines; "off" for none
 //     --variant=file.json       { "name": "...", "levels": { "1": { "level": "...", "scaffolding": "..." } }, "place": { "<character id>": "..." },
@@ -49,6 +50,8 @@ const LEVELS = (arg('levels') ?? '0,1,2,3,4').split(',').map(Number);
 const IDS = (arg('chars') ?? 'nacho-taquero,itzel-guia-na-bolom,efren-monte-alban,mari-tendera,marisol-ceramista,ramon-mirador').split(',');
 const VISITS = Number(arg('visits') ?? 1);
 const TEMPERAMENT = arg('temperament') ?? 'plain';
+const ERRAND = arg('errand') ?? 'own';
+if (ERRAND !== 'own' && ERRAND !== 'none') throw new Error('errand: own, none');
 const LEARNER_LEVEL = arg('learner-level') ?? 'same';
 const PROBES = arg('probes') === 'off' ? [] : (arg('probes') ?? '3,5').split(',').map(Number);
 const LEARNER_LINES = 7;
@@ -154,7 +157,7 @@ function learnerSystem(x: Picked, learnerLevel: number): string {
     `You are playing a person in a rehearsal for a game where people learn ${L} by talking with locals. You have walked up to ${p.name}, ${p.role}, at ${x.v.place.name} in ${x.v.city.name}.`,
     TEMPERAMENTS[TEMPERAMENT],
     LEARNER_LEVELS[learnerLevel],
-    `Why you came: ${PURPOSES[p.id] ?? GENERAL_PURPOSE}`,
+    `Why you came: ${(ERRAND === 'own' && PURPOSES[p.id]) || GENERAL_PURPOSE}`,
     `How to play it:`,
     `- Be honest about what you followed. ${L} beyond what is described above, with no meaning given, went past you: react the way a real person would (ask, guess wrong, say you're lost). Never act on words you would not have understood.`,
     `- When they ask you something you understood, answer it.`,
@@ -391,13 +394,13 @@ const versions = { ...Object.fromEntries(['open.md', 'open-live.md', 'open-level
 const stamp = new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-');
 const dir = DRY ? `${fs.mkdtempSync(`${os.tmpdir()}/smart-visit-`)}/` : new URL('./results/', import.meta.url).pathname;
 fs.mkdirSync(dir, { recursive: true });
-const settings = { dry: DRY, levels: LEVELS, characters: IDS, visitsPerCell: VISITS, temperament: TEMPERAMENT, learnerLevel: LEARNER_LEVEL, probes: PROBES, probeLines: PROBE_LINES.slice(0, PROBES.length), variant, versions, learnerModel: TURN_MODEL, judgeModel: CLAUDE_MODEL };
+const settings = { dry: DRY, levels: LEVELS, characters: IDS, visitsPerCell: VISITS, temperament: TEMPERAMENT, errand: ERRAND, learnerLevel: LEARNER_LEVEL, probes: PROBES, probeLines: PROBE_LINES.slice(0, PROBES.length), variant, versions, learnerModel: TURN_MODEL, judgeModel: CLAUDE_MODEL };
 fs.writeFileSync(`${dir}smart-visit-${stamp}.json`, JSON.stringify({ settings, levelLines: LEVELS.map((l) => ({ n: l, ...openLevelText(l), variant: variant.levels?.[String(l)] })), stats: LEVELS.map((l) => ({ level: l, ...stat(l) })), rows }, null, 1));
 
 const md = [
   `# Smart visit test: Live at Levels ${LEVELS.join(', ')} (${stamp})${DRY ? ' (dry run, canned lines)' : ''}`, '',
   `Prompt versions: ${Object.entries(versions).map(([f, v]) => `${f} ${v}`).join(', ')}.${variant.name ? ` Variant: ${variant.name}.` : arg('variant') ? ' Variant: unnamed.' : ' No variant.'}`,
-  `Learner: played by ${TURN_MODEL}, ${TEMPERAMENT}, level ${LEARNER_LEVEL === 'same' ? "the visit's" : LEARNER_LEVEL}. ${VISITS} visit${VISITS === 1 ? '' : 's'} a cell, ${TURNS} character turns.`,
+  `Learner: played by ${TURN_MODEL}, ${TEMPERAMENT}, ${ERRAND === 'own' ? 'own errand' : 'no errand'}, level ${LEARNER_LEVEL === 'same' ? "the visit's" : LEARNER_LEVEL}. ${VISITS} visit${VISITS === 1 ? '' : 's'} a cell, ${TURNS} character turns.`,
   PROBES.length ? `Fixed lines: ${PROBES.map((n, i) => (PROBE_LINES[i] ? `learner line ${n} "${PROBE_LINES[i]}"` : '')).filter(Boolean).join('; ')}.` : 'No fixed lines.', '',
   `| Measure | ${LEVELS.map((l) => `L${l}`).join(' | ')} |`, `|---|${LEVELS.map(() => '---').join('|')}|`,
   ...COLUMNS.map(([key, label]) => `| ${label} | ${LEVELS.map((l) => cell(stat(l)[key])).join(' | ')} |`), '',
