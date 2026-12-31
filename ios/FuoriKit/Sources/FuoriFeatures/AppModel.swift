@@ -475,6 +475,18 @@ public final class AppModel {
         }
     }
 
+    /// The Studio (Settings → the tester rows): a Live conversation with this person from the prompt in the Studio's window. Nothing is saved
+    func studioVisit(city: City, place: Place, character: Character, prompt: String) -> LiveVisit? {
+        guard let api, let content else { return nil }
+        return LiveVisit(city: city, place: place, character: character, speechLanguage: content.language.speechLang, api: api, studioPrompt: prompt)
+    }
+
+    /// The prompt this person starts with in the Studio, from the server; nil when the app isn't signed in yet
+    func studioPrompt(city: City, place: Place) async throws -> String? {
+        guard let api else { return nil }
+        return try await api.studioPrompt(cityId: city.id, placeId: place.id)
+    }
+
     /// The level up for a saved Live visit, asked for as after any visit (`save`): shown at the goodbye when it's due. A failure is reported
     private func askLevelUp(conversationId id: String) {
         guard let api else { return }

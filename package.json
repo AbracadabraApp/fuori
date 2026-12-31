@@ -126,6 +126,7 @@
     "deploy:wait": "node scripts/deploy-wait.mjs",
     "release": "node scripts/release.mjs",
     "dev:sim": "zsh scripts/dev-sim.sh",
+    "test:studio": "tsx tests/check-studio.ts",
     "studio": "COUNTRY=${COUNTRY:-es-mx} tsx --env-file-if-exists=.env.local tests/experiments/studio.mts",
     "test:learn-card": "tsx tests/check-learn-card.ts",
     "test:learn-review": "tsx tests/check-learn-review.ts",

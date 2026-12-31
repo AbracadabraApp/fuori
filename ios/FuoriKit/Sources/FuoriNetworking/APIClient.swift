@@ -431,6 +431,22 @@ public actor APIClient {
         return try await send(post("v1/live", json: Body(cityId: cityId, placeId: placeId)), signedIn: true)
     }
 
+    /// POST /v1/studio/prompt: the prompt the person at this place starts with in the Studio (Settings → the tester rows). The server answers
+    /// only learners it names (STUDIO_LEARNERS); anyone else gets not_found
+    public func studioPrompt(cityId: String, placeId: String) async throws -> String {
+        struct Body: Encodable { let cityId: String; let placeId: String }
+        struct Reply: Decodable { let prompt: String }
+        let reply: Reply = try await send(post("v1/studio/prompt", json: Body(cityId: cityId, placeId: placeId)), signedIn: true)
+        return reply.prompt
+    }
+
+    /// POST /v1/studio/live: a Live session whose prompt is this text, with the voice of the person at this place. No ending notes, and
+    /// nothing is saved
+    public func studioLiveSession(cityId: String, placeId: String, prompt: String) async throws -> LiveSession {
+        struct Body: Encodable { let cityId: String; let placeId: String; let prompt: String }
+        return try await send(post("v1/studio/live", json: Body(cityId: cityId, placeId: placeId, prompt: prompt)), signedIn: true)
+    }
+
     /// POST /v1/live/transcript: a Live visit's transcript. `during` after each of her turns (the server offers it to the card writers, as /v1/turn
     /// does after every turn); once, without it, when the visit ends (the server saves the visit, its memory and its record, 2026-12-29)
     public func sendLiveTranscript(visitId: String, cityId: String, placeId: String, endedBy: String, seconds: Double, lines: [(who: String, text: String, at: Date)], during: Bool = false) async throws {
