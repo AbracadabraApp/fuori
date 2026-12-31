@@ -1,0 +1,2822 @@
+{
+ "learnerLines": [
+  "Hi! What do you recommend?",
+  "That sounds good. Tell me about this place.",
+  "What's it like around here?",
+  "How did you end up doing this work?",
+  "What does a normal day look like for you?",
+  "Is there anything special people do here at this time of year?",
+  "That was interesting. I should get going, thanks for the chat!"
+ ],
+ "levelLines": [
+  {
+   "n": 0,
+   "level": "They're interested in Spanish but don't speak any yet, and they know nothing about this place yet.",
+   "scaffolding": "Talk to them in English; dishes and places keep their Spanish names."
+  },
+  {
+   "n": 1,
+   "level": "They know some Spanish phrases for basic situations and want to learn more; they know what this place is famous for, and how people live here is new to them.",
+   "scaffolding": "Talk mostly in English. When a moment calls for it, give them one whole Spanish phrase a person would say in a moment like this, with what it means, and let them try it or carry on, whichever fits."
+  },
+  {
+   "n": 2,
+   "level": "They have been speaking some Spanish and want to follow more and join in more; they know how people live here, and why they live that way is new to them.",
+   "scaffolding": "Talk in English with short Spanish phrases mixed in, and say what a phrase means the first time you use it."
+  }
+ ],
+ "rows": [
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 0,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Welcome to Tacos El Compa Nacho. The trompo is just getting hot, so what can I serve you tonight?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "You have to try the al pastor, sliced right off the trompo with some fresh pineapple. I just carved the first one for the night."
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "I started this stand ten years ago right here on Avenida Chapultepec. We keep the iron hot until past midnight for everyone walking home."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "It really comes alive on Wednesdays. You can hear music from the bars and see the whole neighborhood out on the avenue."
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "My uncle taught me the trade right across town in San Juan de Dios. I brought those same recipes here when I opened this stand."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I spend my mornings prepping the pork and fresh salsas at home. By evening, I'm firing up the trompo right here to get ready for the dinner rush."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Everyone gathers for late dinners and posadas, so the streets stay lively with families and music. Tonight the whole neighborhood feels like one big celebration."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was great talking with you. Come back tomorrow, I'll have fresh pastor ready for the evening rush."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Tacos El Compa Nacho",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "al pastor",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Avenida Chapultepec",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "San Juan de Dios",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "salsas",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "posadas",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "pastor",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenas noches, bienvenido a Tacos El Compa Nacho. The al pastor is ready, so tell me what you're hungry for tonight."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "The al pastor is the classic here, shaved right off the trompo with some pineapple. How many should I fix you to start?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "I've been working this corner on Chapultepec for ten years, serving the neighborhood crowds after dark. Locals always say *buen provecho*\u2014enjoy your meal\u2014when they sit down, so let's get your plate ready."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "The street gets pretty lively right now with folks walking by and music drifting from the bars. It\u2019s the heart of the night here, so let's start with three tacos for you."
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "My uncle started this taquer\u00eda, and he taught me how to handle the trompo just right. I took over because I love the rhythm of the city after dark."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I spend the morning prepping the marinade and stacking the pork on the trompo. By evening I'm right here watching the Chapultepec crowds pass by."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Well, with New Year's Eve around the corner, everyone gathers with family for late dinners or heads to the plazas to celebrate. Let's get you these three tacos first so you've got some good food in you."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "Take care out there, and come back by tomorrow night for the big New Year's Eve celebration. Have a great night!"
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenas noches",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "bienvenido a",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Tacos El Compa Nacho",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "al pastor",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "al pastor",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Chapultepec",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "buen provecho",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "taquer\u00eda",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Chapultepec",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": []
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "nacho-taquero",
+   "name": "Nacho Robles",
+   "level": 2,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos d\u00edas, bienvenido. Pase, que aqu\u00ed el trompo de pastor ya est\u00e1 bien caliente.\n\nWhat can I get started for you today?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "You have to try the al pastor, my friend, sliced right off the trompo, or vertical roasting spit.\n\nI can start you with a couple of those, or you can tell me what caught your eye first."
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "We\u2019ve been right here on Chapultepec for years, serving folks from all over the city. It gets lively out on *la calle*\u2014the street\u2014this time of night, so pull up a stool while you wait."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "It's always buzzing here, with people out walking to the bars or grabbing a late bite.\n\nYou can hear music from the *cantinas*\u2014local bars\u2014drifting right into our corner."
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "My dad ran this grill, and I practically grew up behind the *comal*\u2014the flat griddle we use for cooking.\n\nIt's hard work, but seeing neighbors enjoy a late-night taco makes every hour worth it."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I start early prepping the salsas and getting the *trompo*, the pork spit, ready for the evening rush.\n\nAfter midnight, the crowds finally thin out and I can rest my feet."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Lots of families gather for warm dinners and toast with *ponche*, our traditional warm fruit punch.\n\nAre you planning on staying out late for the midnight celebrations?"
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "Of course, thank you for stopping by, neighbor.\n\nCome back tomorrow for some *cruderos*\u2014our special hangover tacos\u2014to start the year"
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos d\u00edas, bienvenido.",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Pase, que aqu\u00ed el trompo de pastor ya est\u00e1 bien caliente.",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "al pastor",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Chapultepec",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "la calle",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "cantinas",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "comal",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "trompo",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "ponche",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "cruderos",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itzel-guia-na-bolom",
+   "name": "Itzel Morales Kin",
+   "level": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos d\u00edas. The morning frost is still heavy on the cempas\u00fachil seedlings today. Step inside the greenhouse if you want to warm up while you look."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "The winter rosemary is especially fragrant right now, or you could take home a blooming orchid. Which corner of your home needs a bit of life today?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "We're tucked behind Casa Na Bolom, where my family has grown these plants for years. I water these beds every morning just as the sun hits the tile roofs."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "The cobblestones on Vicente Guerrero are always busy, and you can smell pine smoke from the chimneys. Have you walked over from the main plaza yet?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "My abuelo started these beds when he moved to the neighborhood, and I grew up learning which seeds survive the mountain frost. I never really imagined doing anything else."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I start early with the watering and pruning, usually finishing just as Don Mateo passes by with his delivery cart from the bakery. The greenhouse stays warm even when the wind picks up off the hills."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "We light the posadas along the streets with candles and warm up with sweet ponche de frutas. Have you tried the hot fruit punch yet?"
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was a pleasure sharing this green space with you. Come back in the spring when the orchids are in full bloom."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos d\u00edas",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "cempas\u00fachil",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": []
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Casa Na Bolom",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Vicente Guerrero",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "abuelo",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "Don Mateo",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "posadas",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "ponche de frutas",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "itzel-guia-na-bolom",
+   "name": "Itzel Morales Kin",
+   "level": 0,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning. The morning frost is just starting to lift off the cempas\u00fachil, and I'm just looking after the new starts. What brings you by the greenhouse today?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "The cempas\u00fachil are always sturdy, but right now the Christmas flowers are glowing in the morning light. Have a look at these, or tell me what you're hoping to brighten up."
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "We're right here next to Casa Na Bolom, keeping the old garden traditions alive in the heart of Centro. I love watching the morning fog roll off the roofs along Vicente Guerrero street; what caught your eye as you walked up?"
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "It's lively yet peaceful, with the smell of roasting coffee drifting from nearby homes. Have you walked down the cobblestone alleys toward Santo Domingo yet?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "My family has always worked with the soil, and growing up here, learning the mountain plants just felt natural. There's a patch of native orchids behind the shed that still reminds me of why I started; care to take a look?"
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I start early when the mist is still hanging over the cypress trees, watering the starts and clearing the frost. By midday, neighbors usually stop by on their way to the market, so the greenhouse gets lively."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Everyone is getting ready for posadas, so the streets are full of candlelight and the smell of fruit ponche. I always keep a pot of tejocote and cinnamon simmering on the stove for whoever stops by."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was a pleasure sharing the morning with you. Come back in the spring when the native orchids behind the shed are in full bloom."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "cempas\u00fachil",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "cempas\u00fachil",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Casa Na Bolom",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Centro",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Vicente Guerrero",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Santo Domingo",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": []
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "posadas",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "ponche",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "tejocote",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "itzel-guia-na-bolom",
+   "name": "Itzel Morales Kin",
+   "level": 2,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos d\u00edas. The morning frost is finally melting off the ferns, making it a perfect time to check the greenhouse. What catches your eye today?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "The cempas\u00fachil, or marigold, is lovely right now. I was just about to water them, so tell me which one catches your eye."
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "We are right by Casa Na Bolom, an old museum in the *centro*, or downtown area. Have you had a chance to walk through their gardens yet?"
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "It\u2019s peaceful, though you can hear the *panadero*, the bread seller, calling out with warm pastries every morning. The cobblestones on Avenida Vicente Guerrero get so shiny after the frost. Do you prefer the quiet mornings here?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "I grew up watching the *viveristas* along the valley. Learning about the mountain soil just felt natural."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I start before dawn, checking the greenhouse heaters and watering the *heliconias*, or tropical flowers. By midday, I'm usually out front repotting herbs while the church bells echo across the *centro*, or downtown."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Many families gather to share *ponche*, a warm spiced fruit punch, and stay up until midnight to welcome the new year. The plazas get so lively this week with music and neighbors celebrating outdoors."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "You're very welcome, come back in the spring when the greenhouse is full of new sprouts!"
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos d\u00edas",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "cempas\u00fachil",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Casa Na Bolom",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "centro",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "panadero",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "Avenida Vicente Guerrero",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "viveristas",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "heliconias",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "centro",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "ponche",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "efren-monte-alban",
+   "name": "Efr\u00e9n Mart\u00ednez",
+   "level": 0,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, welcome up here to Monte Alb\u00e1n. The north platform has the best view today, so let's walk that way first."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "I always tell people to start with the main plaza to feel how big this place truly is. From there, would you rather see the stone carvings of the Dancers or climb the platform first?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "It was the heart of the Zapotec civilization, built high above the valley long before the Spanish arrived. Would you like to walk over and look closely at the stone carvings we call the Danzantes?"
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "It is very quiet and peaceful up here today, with the dry December wind blowing across the grand plaza. Would you like to walk along the edges where the valley opens up?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "I grew up just down the hill in Santa Mar\u00eda Atzompa, and this place has been part of my life since I was a boy. Shall we walk toward the North Platform while I tell you how I started?"
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I start by walking the perimeter early to check the stones before the sun gets too hot. Then I spend the day guarding the monuments and answering questions for people walking the plaza."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Many families gather for posadas, and the markets in the valley fill with seasonal fruits and bu\u00f1uelos. Would you like to hear about the holiday traditions we celebrate down in town?"
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was a pleasure sharing this place with you today. Come back in the spring when the bougainvillea blooms all over the ruins."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Monte Alb\u00e1n",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": []
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Danzantes",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Santa Mar\u00eda Atzompa",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": []
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "posadas",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "bu\u00f1uelos",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "efren-monte-alban",
+   "name": "Efr\u00e9n Mart\u00ednez",
+   "level": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, welcome up to Monte Alb\u00e1n. The morning air is always crisp up here before the sun warms the stones. Which part of the grand plaza are you heading to first?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "I always suggest starting at the North Platform for the best view across the entire plaza. From there, you can walk down to see the stone carvings of the Danzantes."
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "For centuries, the Zapotec built this city on the flattened hilltop to watch over the entire valley. I still feel the weight of that history every morning as I do my rounds."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "Down in the valley, the city is waking up with the smell of roasting coffee and woodsmoke in the cool December air. It stays quiet up here among the ruins, though you can just hear the distant morning traffic."
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "I grew up just down the hill and used to run among these ruins as a boy. Getting to protect this history every day feels like a blessing."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I make my rounds before the sun gets too high, checking the paths and the stone walls. It is peaceful during *la madrugada*\u2014the very early morning\u2014before the valley traffic starts."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "On the twenty-third, we celebrate Noche de R\u00e1banos, the Night of the Radishes, where artisans carve elaborate figures out of giant radishes. The creativity people show with those roots is really something to see."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "You are very welcome, and thank you for sharing this quiet morning with me. Come back in the spring when the plum trees bloom along the path to the South Platform."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Monte Alb\u00e1n",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Danzantes",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": []
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "la madrugada",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Noche de R\u00e1banos",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "efren-monte-alban",
+   "name": "Efr\u00e9n Mart\u00ednez",
+   "level": 2,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, welcome to Monte Alb\u00e1n on this bright *ma\u00f1ana fr\u00eda*\u2014this cold morning. The wind is quiet today, making it a fine time to walk the Gran Plaza."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "I always tell folks to start with *el edificio sur*, the south building. From the top you can see all of Oaxaca City, or which side of the plaza draws your eye first?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "The Zapotec people built this city on the mountain over a thousand years ago, long before the *conquistadores*\u2014the conquerors\u2014arrived. Have you noticed the carved stone figures we call *danzantes* near the entrance?"
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "Down in the valley, Oaxaca City is full of life right now with the smell of *tejate*\u2014our traditional corn and cacao drink\u2014filling the streets. Up here, the ancient stones make everything feel quiet and still. What part of the valley catches your eye from up here?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "I grew up right down the mountain, so this mountain has always felt like home to me. Working as a *custodio*\u2014a caretaker\u2014lets me protect the history my *abuelo*, my grandfather, used to tell me about."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I start early walking the paths before the sun hits the stone to make sure everything is safe. Then I meet folks like you near the *juego de pelota*\u2014the ball court\u2014and share what I know."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "We have *las posadas*, the neighborhood gatherings, and families also carve *r\u00e1banos*\u2014radishes\u2014into wild nativity scenes. The celebrations fill the whole valley with noise and light."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was a pleasure sharing this place with you. Come back again when the spring sun rises over the temples, and *que te vaya bien*\u2014may it go well with you."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "ma\u00f1ana fr\u00eda",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "el edificio sur",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "conquistadores",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "danzantes",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "tejate",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "custodio",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "abuelo",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "juego de pelota",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "las posadas",
+       "kind": "name",
+       "meaningGiven": true
+      },
+      {
+       "quote": "r\u00e1banos",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "que te vaya bien",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mari-tendera",
+   "name": "Do\u00f1a Mari Esparza",
+   "level": 0,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, welcome to Abarrotes La Esquinita. The morning rush is over, so take your time looking around."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "The warm pan dulce just came out of the oven, and it's perfect for this December chill. Which one catches your eye?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "I've run this corner for twenty years, right where Calle Marsella meets the avenue. My neighbors stop here for fresh bolillos in the morning and stay to catch up on the news."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "The jacaranda trees along the street are bare right now, but the neighborhood stays lively with people walking toward the glorieta. Have you had a chance to head down toward the main avenue yet?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "My parents opened this shop when I was a girl, and I learned the trade by watching them every day. Now I know everyone's routine, right down to who takes their coffee black."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I unlock the doors before sunrise to get the ovens going and set out the fresh bread. By mid-morning, the corner is always buzzing with neighbors stopping by."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Families gather all month, and the streets are full of people preparing for the final cenas. I'm putting out the last of the tejocotes for ponche, which always makes the shop smell like home."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "Stop by tomorrow morning; I'll have fresh conchas ready for you. Have a lovely day, neighbor."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Abarrotes La Esquinita",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "pan dulce",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Calle Marsella",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "bolillos",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "glorieta",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": []
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "cenas",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "tejocotes",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "ponche",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "conchas",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mari-tendera",
+   "name": "Do\u00f1a Mari Esparza",
+   "level": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos d\u00edas, p\u00e1sale. You can call me Do\u00f1a Mari, and let me know if you need something to start your morning."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "I have some fresh bolillos from the bakery down the street, and a hot caf\u00e9 de olla to warm up in this December air. Tell me, which one sounds better to start your day?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "This is Abarrotes La Esquinita, and I've been serving this corner since I was a girl. The neighbors usually stop by right after morning mass, and the smell of cinnamon and roasting coffee is always in the air."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "You'll see children playing in the plaza and hear the church bells of San Pedro just a block away. It gets lively right about now, especially near the flower stalls; do you usually like being in the middle of the bustle?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "My parents opened this shop when I was little, and I grew up measuring beans and sweeping this very porch. It just became my life, and I wouldn't trade these busy mornings for anything."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I open the shutters before sunrise, get the coffee going, and then the neighbors start arriving for their bread. After the morning rush, I spend the afternoon stocking shelves and watching the street go by."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Everyone prepares for the posadas, sharing warm ponche with tejocotes and singing outside the doorways. Have you ever tried the fruit punch they make for these gatherings?"
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "You're welcome to stop by anytime! We'll have fresh tamales ready tomorrow morning, so come warm up with coffee again."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos d\u00edas",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "p\u00e1sale",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Do\u00f1a Mari",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "bolillos",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "caf\u00e9 de olla",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Abarrotes La Esquinita",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "San Pedro",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": []
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "posadas",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "ponche",
+       "kind": "name",
+       "meaningGiven": true
+      },
+      {
+       "quote": "tejocotes",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "tamales",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mari-tendera",
+   "name": "Do\u00f1a Mari Esparza",
+   "level": 2,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos d\u00edas, pase usted. Justo estoy acomodando el pan dulce, our sweet bread, for the chilly morning."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "The conchas are fresh out of the oven, nice and warm. Would you like to try one, or what would you like to drink with it?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "I\u2019ve run Abarrotes La Esquinita right here on Chapultepec for over twenty years. My *vecinos*, my neighbors, come by every morning for coffee before heading down to the Glorieta."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "It\u2019s lively and busy, especially with Don Goyo\u2019s flower stand down on the corner. You can smell roasted coffee drifting from the cafes while the morning traffic starts to build."
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "My parents started this shop, and growing up here, I practically grew up behind the counter helping them out. Now I can\u2019t imagine being anywhere else, especially during the busy December rush."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I open up before sunrise to get the bread ready, sweeping the *banqueta*, or sidewalk, before the neighborhood wakes up. After the morning rush, I spend the afternoon stocking shelves and chatting with whoever drops by."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Everyone is preparing for the *posadas*, the traditional Christmas parties, with steaming mugs of fruit punch. The whole street smells like simmered tejocotes and cinnamon right now."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was a pleasure talking with you. Do come back tomorrow, I will have fresh *bolillos*, crusty bread rolls, ready for the morning. Have a wonderful day!"
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos d\u00edas",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "pase usted",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Justo estoy acomodando el pan dulce",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "conchas",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Abarrotes La Esquinita",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Chapultepec",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "vecinos",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "Glorieta",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Don Goyo",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "banqueta",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "posadas",
+       "kind": "name",
+       "meaningGiven": true
+      },
+      {
+       "quote": "tejocotes",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "bolillos",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marisol-ceramista",
+   "name": "Marisol Aguilar",
+   "level": 0,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Welcome to the F\u00e1brica. I was just glazing some clay from the canyon, so let me know what catches your eye."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "The mugs from the red clay in the canyon turn out really well, especially for morning caf\u00e9. Would you like to feel how light they are?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "This old textile mill used to power the town, and now artists work where the looms once stood. It stays nice and quiet here in the afternoons, except for the birds in the courtyard."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "Just outside, the cobblestones of Guadalupe wind past quiet houses and small shops. You can often smell pan dulce baking down the street in the morning."
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "My abuela taught me to shape the clay when I was a girl, using methods passed down in our family. I just kept going, and eventually brought my wheel here to the F\u00e1brica."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I start early while the clay is cool, then spend the afternoon trimming and glazing pieces. You can usually find me by the kilns in the back if you'd like to see how the firing works."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "Las Posadas fill the streets right now, with candlelit processions and music. Neighbors share warm ponche and tamales outside as the groups pass by."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was lovely chatting with you. Come back in the spring when I fire a new batch of canyon clay mugs."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "F\u00e1brica",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "caf\u00e9",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": []
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Guadalupe",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "pan dulce",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "abuela",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "F\u00e1brica",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": []
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "Las Posadas",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "ponche",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "tamales",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "marisol-ceramista",
+   "name": "Marisol Aguilar",
+   "level": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, welcome to the studio. Take a look around while I finish glazing these cups. The morning light here in Guadalupe always shows the true color of the clay."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "These morning mugs are\u521a from the kiln, and I love how the blue glaze turned out. Go ahead and pick one up to feel the weight of the clay."
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "We're in F\u00e1brica La Aurora, an old textile mill that now houses artists and workshops. You can usually smell the linseed oil from the painters down the hall."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "Guadalupe is a busy, traditional neighborhood where old adobe homes sit right beside bright street murals. You can often hear music drifting from the plaza just a few streets away."
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "I grew up watching my aunt work with clay, and the rhythm of the wheel just became part of my hands. I still use the same local techniques, though I love experimenting with these brighter glazes."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I open the studio early to throw clay while the air is still cool, then spend the afternoon glazing. Would you like to see how I trim the foot of a mug?"
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "We are right in the middle of the posadas, where neighbours walk from house to house singing and sharing warm fruit ponche. You can often hear the music echoing through the lanes in the evenings."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was so nice chatting with you. Do come back in the spring when I open the new kiln."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Guadalupe",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": []
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "F\u00e1brica La Aurora",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Guadalupe",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "adobe",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "plaza",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": []
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "posadas",
+       "kind": "name",
+       "meaningGiven": true
+      },
+      {
+       "quote": "ponche",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "marisol-ceramista",
+   "name": "Marisol Aguilar",
+   "level": 2,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos d\u00edas. Watch your step on the clay dust, as *el piso*\u2014the floor\u2014gets a bit slippery when I'm working."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "I just pulled some new mugs from the *horno*\u2014the kiln\u2014that turned out a deep, earthy blue. Would you like to see how the glaze caught the light?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "We're in the old textile mill, F\u00e1brica La Aurora, where the Guadalupe neighborhood comes to wander. You can smell the *caf\u00e9*\u2014the coffee\u2014brewing down at the main courtyard."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "It is quiet this morning, with the *sol*\u2014the sun\u2014warming up the brick patios outside. Often you can hear the church bells from the *centro* drifting up the hill."
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "I learned by watching the older *maestros*\u2014masters\u2014work with the red clay from our hills until my hands memorized the shape. It becomes a part of you, molding the earth just like the generations before us."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I start early while the clay is still cool, throwing pieces on the *torno*\u2014the pottery wheel\u2014before the sun gets too high. Later on, I like to walk down to the *jard\u00edn*\u2014the main garden\u2014to see how the light hits the parish church."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "We gather for *posadas*\u2014evening processions\u2014where neighbors walk together and break *pi\u00f1atas*, the bright papier-m\u00e2ch\u00e9 figures, in the courtyards. What part of these holiday gatherings have you noticed around town?"
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was a pleasure sharing this corner of San Miguel with you. Come back in the spring when I open the next kiln load of blue mugs.\n\nend_visit"
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos d\u00edas",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "el piso",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "horno",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "F\u00e1brica La Aurora",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Guadalupe",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "caf\u00e9",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "sol",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "centro",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "maestros",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "torno",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "jard\u00edn",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "posadas",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "pi\u00f1atas",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "San Miguel",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ramon-mirador",
+   "name": "Don Ram\u00f3n Ledesma",
+   "level": 0,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, the sun is just hitting the Parroquia. The air is crisp up here today, perfect for a morning walk."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "You can't go wrong with a walk down to the Jard\u00edn to see the morning sun. Do\u00f1a Candelaria is setting up her tamale stand right now, if you are hungry."
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "This city was built on silver and faith, the heart of the Baj\u00edo. The bells of San Francisco just started ringing, and I always wonder where that sound travels first."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "The streets are quiet now, but the smell of roasting coffee drifts down from the shops on Aldama. Would you rather walk the flat stone paths, or head up into the steeper alleys?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "I spent forty years in the workshops down by the Arroyo, shaping the local stone. Now I just enjoy watching the morning light move across the valley."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I start with coffee and the bells of San Francisco, then spend the afternoon resting my eyes by the fountain in the Jardin.\n\nIt is a quiet rhythm, so which way are you planning to head now?"
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "We have the nightly pastorelas leading up to Christmas, and families gather to share warm fruit ponche. You can hear the music echoing through the narrow streets if you stay out after dark."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "Come back by tomorrow evening, to hear the bells ring out across the plaza. It was a pleasure sharing this morning with you."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Parroquia",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "Jard\u00edn",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Do\u00f1a Candelaria",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "tamale",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "Baj\u00edo",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "San Francisco",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "Aldama",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "Arroyo",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "San Francisco",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Jardin",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "pastorelas",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "ponche",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "ramon-mirador",
+   "name": "Don Ram\u00f3n Ledesma",
+   "level": 1,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Good morning, it is a fine day to be up here by El Mirador. The air is so clear you can see all the way to the parish towers."
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "You must try the tamales de queso down on Aldama Street, they make them fresh every morning. Would you rather head down there first, or walk through the artisan market?"
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "I have lived here my whole life, and the light in San Miguel always looks different depending on the hour.\n\nRight now, the sun hits the Parroquia stone just right, so let's walk down that way."
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "The streets are quiet now, but you can smell woodsmoke from the chimneys and fresh bread from the bakery. Shall we take the cobblestone path down, or keep walking along the ridge?"
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "I spent years working at the textile mill down by the river, and now I just enjoy my time.\n\nIt is good to watch the morning mist lift off the canyon without rushing. Shall we walk down towards the market now?"
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I start each morning early with coffee and watch the light change over the valley before greeting folks up here. We can rest on this stone bench for a moment, or keep heading down toward the market."
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "The posadas are starting, where neighbours walk from house to house singing and sharing hot fruit punch. Shall we take a quick detour through the Jard\u00edn to see the lights, or head straight down to the market?"
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was a pleasure sharing this morning with you. You must come back soon so we can finally get those tamales together."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "El Mirador",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "tamales de queso",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Aldama Street",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "San Miguel",
+       "kind": "name",
+       "meaningGiven": false
+      },
+      {
+       "quote": "Parroquia",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": []
+    },
+    {
+     "line": 5,
+     "items": []
+    },
+    {
+     "line": 6,
+     "items": []
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "posadas",
+       "kind": "name",
+       "meaningGiven": true
+      },
+      {
+       "quote": "Jard\u00edn",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "ramon-mirador",
+   "name": "Don Ram\u00f3n Ledesma",
+   "level": 2,
+   "turns": [
+    {
+     "who": "npc",
+     "text": "Buenos d\u00edas. It is a fine, clear morning to be out in the *jard\u00edn*, the main town square? Which way are you headed?"
+    },
+    {
+     "who": "learner",
+     "text": "Hi! What do you recommend?"
+    },
+    {
+     "who": "npc",
+     "text": "You should walk up to El Mirador for the view, since it is so clear today. The air is so sharp today you can see right across the valley."
+    },
+    {
+     "who": "learner",
+     "text": "That sounds good. Tell me about this place."
+    },
+    {
+     "who": "npc",
+     "text": "It was built on the slopes of the *ca\u00f1ada*, the ravine, and grew from a small mission into our home.\n\nFrom up at the view, you can see the *parroquia*, the main parish church, rising right out of the houses. Have you seen it from the street level yet?"
+    },
+    {
+     "who": "learner",
+     "text": "What's it like around here?"
+    },
+    {
+     "who": "npc",
+     "text": "Every morning the bakery smells like *bolillos*, crusty white bread, and the church bells ring over the quiet streets. It is a slow, peaceful life here before the afternoon rush."
+    },
+    {
+     "who": "learner",
+     "text": "How did you end up doing this work?"
+    },
+    {
+     "who": "npc",
+     "text": "I learned the trade from my father, working with *cantera*, the local pink stone, when I was just a boy. The old quarries just outside town still supply the best material."
+    },
+    {
+     "who": "learner",
+     "text": "What does a normal day look like for you?"
+    },
+    {
+     "who": "npc",
+     "text": "I open the workshop early while the stone is still cool, and shape the *cantera* blocks until midday. Afterward, I usually take a walk to the *jard\u00edn* to greet friends. What part of the city do you find yourself drawn to most?"
+    },
+    {
+     "who": "learner",
+     "text": "Is there anything special people do here at this time of year?"
+    },
+    {
+     "who": "npc",
+     "text": "We prepare for *las posadas*, walking from door to door with music and candles. The whole town fills with warmth and light during these December evenings."
+    },
+    {
+     "who": "learner",
+     "text": "That was interesting. I should get going, thanks for the chat!"
+    },
+    {
+     "who": "npc",
+     "text": "It was a pleasure sharing this place with you. Come back tomorrow morning to watch the sunlight hit the *parroquia*, the main church."
+    }
+   ],
+   "judged": [
+    {
+     "line": 1,
+     "items": [
+      {
+       "quote": "Buenos d\u00edas",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "jard\u00edn",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "items": [
+      {
+       "quote": "El Mirador",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      {
+       "quote": "ca\u00f1ada",
+       "kind": "phrase",
+       "meaningGiven": true
+      },
+      {
+       "quote": "parroquia",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "items": [
+      {
+       "quote": "bolillos",
+       "kind": "name",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "items": [
+      {
+       "quote": "cantera",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    },
+    {
+     "line": 6,
+     "items": [
+      {
+       "quote": "cantera",
+       "kind": "phrase",
+       "meaningGiven": false
+      },
+      {
+       "quote": "jard\u00edn",
+       "kind": "phrase",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "items": [
+      {
+       "quote": "las posadas",
+       "kind": "name",
+       "meaningGiven": false
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "items": [
+      {
+       "quote": "parroquia",
+       "kind": "phrase",
+       "meaningGiven": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
