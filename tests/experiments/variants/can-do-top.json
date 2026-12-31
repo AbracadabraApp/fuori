@@ -1,0 +1,22 @@
+{
+  "name": "can-do-top: the place's can-do as the prompt's second line, after \"This is a conversation with another person.\", with the every-place line about not following; Guadalajara's thirteen characters and Itzel; level lines unchanged",
+  "placeBefore": "Speak briefly, in only two short sentences",
+  "placeLead": "This is a conversation with another person.",
+  "placeTail": "They're also learning to say when they don't follow: asking you to repeat, to slow down, or what a word means.",
+  "place": {
+    "nacho-taquero": "They're learning to order at a taquería: asking for what they want, saying how they want it, and asking what's in it. Show them what they need and how to ask for it.",
+    "valeria-barista": "They're learning to order at a café: asking for a drink and something to eat, and saying how they want it. Show them what they need and how to ask for it.",
+    "chuy-cocinera": "They're learning to order a meal: asking what there is today, asking for a dish and a drink, and wishing people a good meal. Show them what they need and how to ask for it.",
+    "efren-panadero": "They're learning to deal with prices: asking how much something is, catching the number, and paying. Show them what they need and how to ask for it.",
+    "memo-tejuino": "They're learning to ask about something new: asking what it's called, what's in it, and for one to try. Show them what they need and how to ask for it.",
+    "rigoberto-cantinero": "They're learning to say what they like: saying what they'd like to drink, what they think of the food, and a word about the weather. Show them what they need and how to say it.",
+    "mari-tendera": "They're learning to buy something in a small shop: greeting you as they come in, asking for what they need, and asking how much it is. Show them what they need and how to ask for it. They're also learning to introduce themselves: saying their name and where they're from.",
+    "ximena-ceramica": "They're learning to choose something to buy: pointing to the one they want, asking how much it is, and saying which they like. Show them what they need and how to ask for it. They're also learning to introduce themselves: saying their name and where they're from.",
+    "andres-cabanas": "They're learning to ask about times: asking when a place opens, when it closes, and what time it is. Show them what they need and how to ask for it. They're also learning to introduce themselves: saying their name and where they're from.",
+    "rosa-estudiante": "They're learning to ask where something is: asking the way, and following it by blocks and corners. Show them what they need and how to ask for it. They're also learning to introduce themselves: saying their name and where they're from.",
+    "lalo-bolero": "They're learning to greet people and say goodbye: using the greeting for the time of day, asking how someone is, and saying usted to someone older. Show them what they need and how to say it. They're also learning to introduce themselves: saying their name and where they're from.",
+    "chuy-mariachi": "They're learning to say what they like: talking about the music and the food, and asking for a song. Show them what they need and how to say it. They're also learning to introduce themselves: saying their name and where they're from.",
+    "lupita-sacristana": "They're learning the small courtesies: excusing themselves, asking to pass, and saying thank you. Show them what they need and how to say it. They're also learning to introduce themselves: saying their name and where they're from.",
+    "itzel-guia-na-bolom": "They're learning to say what they like: saying which plant they like, asking what it's called, and saying they'd like one. Show them what they need and how to say it."
+  }
+}
