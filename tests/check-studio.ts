@@ -6,7 +6,7 @@ import { characterForVisit } from '@/lib/characters/for-visit';
 import { liveSetup } from '@/lib/live-session';
 import { liveSystemPrompt } from '@/lib/live-prompt';
 import { cultureSet } from '@/lib/culture';
-import { studioAllowed, studioPrompt } from '@/lib/studio';
+import { studioAllowed, studioFacts, studioPrompt } from '@/lib/studio';
 
 const failures: string[] = [];
 const check = (ok: boolean, what: string) => { if (!ok) failures.push(what); };
@@ -44,9 +44,16 @@ for (const v of visits) {
   check(/You know enough English to help them follow\./.test(prompt), `${tag} it has the English lines`);
   const here = v.city.characters?.find((p) => p.id === person.id)?.here;
   if (here) check(prompt.split('\n\n')[0]!.includes(here), `${tag} their place notes are in the first paragraph`);
-  const facts = cultureSet().filter((it) => it.cityId === v.city.id);
-  if (facts.length) check(facts.every((it) => prompt.includes(it.facts.trim())) && prompt.includes('Things you know from living here'), `${tag} what their city's culture items say is in it`);
-  else check(!prompt.includes('Things you know from living here'), `${tag} a city with no culture items adds no "Things you know" line`);
+  const city = cultureSet().filter((it) => it.cityId === v.city.id);
+  const facts = studioFacts(person.id, v.city.id);
+  if (facts.length) check(facts.every((f) => prompt.includes(f)) && prompt.includes('Things you know from living here'), `${tag} what they know of their city's culture is in it`);
+  else check(!prompt.includes('Things you know from living here'), `${tag} with nothing to know there is no "Things you know" line`);
+  // An item that speaks as its teller ("I sell it from my tricycle") is that teller's alone; one that doesn't is everyone's in the city
+  for (const it of city) {
+    const own = it.teller === person.id, asTeller = /\b(I|me|my)\b/.test(it.facts);
+    check(prompt.includes(it.facts.trim()) === (own || !asTeller), `${tag} ${it.id} is ${own || !asTeller ? 'in' : 'left out of'} their prompt`);
+  }
+  check(!/choice between two things/.test(prompt), `${tag} the prompt does not ask for a choice between two things`);
 
   // A session can lock in a sent prompt; a visit's own prompt is untouched
   if (seen <= 3) {

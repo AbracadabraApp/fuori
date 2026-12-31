@@ -1,4 +1,7 @@
 # studio.md changelog
 
+### 2026-12-31b
+Level: the sentence asking for a choice between two things when one is natural is removed; the questions line now says "what's in front of you both and what you're doing". Why: in Josh's first Studio visit (Don Chucho, by voice) every one of the person's questions was a choice between two things, about parks or streets, trees or houses, fruit for breakfast or dessert. He said "You always give two options" and "I've gotten tired of all the quizzing". The model took "when a choice is natural" as every time. Also (lib/studio.ts, not this file): another teller's culture item is left out of "Things you know" when it speaks as that teller, after the same visit's prompt told a shoe-shiner he sold tamales from a tricycle.
+
 ### 2026-12-31a
 New: the three blocks the Studio's starting prompt adds to production's dialogue prompt: what the person knows about their city (the culture items' facts), the two lines about English, and a speakable Beginner level paragraph (each sentence in the language, then in English; one question that follows; a choice between two things when one is natural; no questions about the learner's life). Why: Josh spent 2026-12-30 pasting prompts into Google's studio to hear them, and the version that sounded like the game was production's prompt made speakable, with the person's place notes. What prompted it: "Getting to voice is next most important step", then "it's better to invest in one path" (the app, not a web page). Not read by any learner's visit.
