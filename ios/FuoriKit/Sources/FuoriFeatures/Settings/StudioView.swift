@@ -8,21 +8,25 @@ import UIKit
 
 /// The Studio (Josh, 2026-12-31, from his mock-up): a tester's screen for playing a prompt by voice. Pick a city and a person, see the prompt
 /// they start with, edit it, talk, and copy the model, the prompt and what was said, to paste into a chat. Reached from Settings' hidden
-/// tester rows; the server answers only learners it names. Gemini Live only for now, on the app's own Live audio (LiveVisit); nothing about a
-/// Studio conversation is saved. A tester's tool, so it is plain system controls with none of the game's look.
+/// tester rows; the server answers only learners it names. Two models on the same prompt and person: Gemini Live on the app's own Live audio
+/// (LiveVisit), and Claude a turn at a time (StudioClaude). Nothing about a Studio conversation is saved. A tester's tool, so it is plain system controls with none of the game's look.
 struct StudioView: View {
     @Environment(AppModel.self) private var appModel
     @Environment(\.scenePhase) private var scenePhase
     /// The last city and person chosen, kept between openings
     @AppStorage("studio.city") private var cityId = ""
     @AppStorage("studio.place") private var placeId = ""
+    /// "live" (Gemini Live) or "claude"; the prompt in the window is the same for both
+    @AppStorage("studio.model") private var modelId = "live"
     /// The prompt in the window, and the one the server built for this person (to show "edited" and to reset to)
     @State private var prompt = ""
     @State private var built = ""
     @State private var loading = false
     /// What went wrong, in the server's or the phone's own words, shown on the screen and copied with the rest
     @State private var problem: String?
+    /// The conversation on screen: one of these, by the model it was started with
     @State private var visit: LiveVisit?
+    @State private var claude: StudioClaude?
     /// The prompt the conversation on screen was started with: the window can be edited afterwards
     @State private var ran = ""
     @State private var editing = false
@@ -38,12 +42,21 @@ struct StudioView: View {
     private var city: City? { cities.first { $0.id == cityId } }
     private var place: Place? { city.flatMap { c in people(in: c).first { $0.id == placeId } } }
     private var character: Character? { appModel.content?.character(place?.characterId) }
-    private var talking: Bool { visit.map { $0.phase == .connecting || $0.phase == .talking } ?? false }
+    private var talking: Bool { (visit.map { $0.phase == .connecting || $0.phase == .talking } ?? false) || (claude?.talking ?? false) }
     private var edited: Bool { !built.isEmpty && prompt != built }
-    private var lines: [LiveVisit.Line] { visit?.transcript ?? [] }
+    private var lines: [LiveVisit.Line] { claude?.transcript ?? visit?.transcript ?? [] }
     private var failure: String? {
         if case .failed(let message)? = visit?.phase { return message }
+        if case .failed(let message)? = claude?.phase { return message }
         return problem
+    }
+    /// What the running or last conversation says about itself (Live's audio counters, or Claude's step and timings)
+    private var statusLine: String? { claude?.status ?? visit?.status }
+    /// The model the conversation on screen ran on; before any, the one selected
+    private var ranModel: String {
+        if let claude { return "Claude (\(claude.model))" }
+        if visit != nil { return "Gemini Live" }
+        return modelId == "claude" ? "Claude" : "Gemini Live"
     }
 
     var body: some View {
@@ -57,7 +70,10 @@ struct StudioView: View {
                         Text("\(appModel.content?.character(p.characterId)?.name ?? p.name) · \(p.kind.replacingOccurrences(of: "-", with: " "))").tag(p.id)
                     }
                 }
-                LabeledContent("Model", value: "Gemini Live")
+                Picker("Model", selection: $modelId) {
+                    Text("Gemini Live").tag("live")
+                    Text("Claude").tag("claude")
+                }
             }
             .disabled(talking)
 
@@ -91,7 +107,7 @@ struct StudioView: View {
 
             Section {
                 if lines.isEmpty {
-                    Text(talking ? "Listening…" : "Press Talk and say something.")
+                    Text(talking ? "Starting…" : "Press Talk and say something.")
                         .foregroundStyle(.secondary)
                 }
                 ForEach(Array(lines.enumerated()), id: \.offset) { item in
@@ -105,8 +121,8 @@ struct StudioView: View {
                     }
                     .accessibilityElement(children: .combine)
                 }
-                if let visit {
-                    Text(visit.status)
+                if let statusLine {
+                    Text(statusLine)
                         .font(.system(.caption2, design: .monospaced))
                         .foregroundStyle(.secondary)
                         .textSelection(.enabled)
@@ -141,7 +157,18 @@ struct StudioView: View {
 
     private var controls: some View {
         HStack(spacing: 12) {
-            if talking {
+            if let claude, claude.talking {
+                // Claude can't hear while it speaks: the microphone opens after her line, and Send hands the tester's line over
+                Button { Task { await claude.send() } } label: {
+                    Label(claudeStep(claude.phase), systemImage: claude.phase == .listening ? "arrow.up.circle.fill" : "ellipsis").frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.borderedProminent)
+                .disabled(claude.phase != .listening)
+                Button(role: .destructive) { stop() } label: {
+                    Label("End", systemImage: "stop.fill")
+                }
+                .buttonStyle(.bordered)
+            } else if talking {
                 Button(role: .destructive) { stop() } label: {
                     Label("Stop", systemImage: "stop.fill").frame(maxWidth: .infinity)
                 }
@@ -165,17 +192,38 @@ struct StudioView: View {
         .background(.bar)
     }
 
+    private func claudeStep(_ phase: StudioClaude.Phase) -> String {
+        switch phase {
+        case .listening: "Send"
+        case .thinking: "Thinking…"
+        case .speaking: "Speaking…"
+        case .sending: "Sending…"
+        case .idle, .finished, .failed: "Talk"
+        }
+    }
+
     private func talk() {
         guard let city, let place, let character else { return }
-        guard let next = appModel.studioVisit(city: city, place: place, character: character, prompt: prompt) else {
-            problem = "The app isn't signed in to the server yet."
-            return
+        if modelId == "claude" {
+            guard let next = appModel.studioClaude(city: city, place: place, character: character, prompt: prompt) else {
+                problem = "The app isn't signed in to the server yet."
+                return
+            }
+            visit = nil
+            claude = next
+            Task { await next.start() }
+        } else {
+            guard let next = appModel.studioVisit(city: city, place: place, character: character, prompt: prompt) else {
+                problem = "The app isn't signed in to the server yet."
+                return
+            }
+            claude = nil
+            visit = next
+            Task { await next.start() }
         }
         problem = nil
         copied = false
         ran = prompt
-        visit = next
-        Task { await next.start() }
     }
 
     private func keepAwake(_ on: Bool) {
@@ -189,11 +237,12 @@ struct StudioView: View {
     private func stop() {
         guard talking else { return }
         visit?.leave()
+        claude?.leave()
     }
 
     /// The model, who and where, the prompt as it ran, what was said, and anything that went wrong: one block of plain text to paste into a chat
     private var record: String {
-        var out = ["Model: Gemini Live (Studio)"]
+        var out = ["Model: \(ranModel) (Studio)"]
         if let character, let place, let city { out.append("Person: \(character.name), \(character.role) · \(place.name), \(city.name)") }
         if let host = appModel.server?.host() { out.append("Server: \(host)") }
         let text = ran.isEmpty ? prompt : ran
@@ -207,9 +256,9 @@ struct StudioView: View {
             out.append("")
             out.append("Problem: \(failure)")
         }
-        if let visit {
+        if let statusLine {
             out.append("")
-            out.append("Status: \(visit.status)")
+            out.append("Status: \(statusLine)")
         }
         return out.joined(separator: "\n")
     }
