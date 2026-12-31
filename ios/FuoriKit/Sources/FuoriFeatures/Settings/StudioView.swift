@@ -70,7 +70,8 @@ struct StudioView: View {
                         .foregroundStyle(.secondary)
                         .lineLimit(5)
                     Button("Edit", systemImage: "square.and.pencil") { draft = prompt; editing = true }
-                    Button("Paste over it", systemImage: "doc.on.clipboard") { paste() }
+                    Button("Add the clipboard to the end", systemImage: "text.append") { paste(replacing: false) }
+                    Button("Replace with the clipboard", systemImage: "doc.on.clipboard") { paste(replacing: true) }
                     if edited { Button("Reset to this person's prompt", systemImage: "arrow.counterclockwise") { prompt = built } }
                 }
             } header: {
@@ -220,9 +221,13 @@ struct StudioView: View {
         #endif
     }
 
-    private func paste() {
+    /// The clipboard into the prompt: added after what is there, a blank line between (a line or two to try on this person), or in place of
+    /// all of it (a whole prompt). Josh's first try at adding lines replaced Don Chucho's whole prompt with them (2026-12-31)
+    private func paste(replacing: Bool) {
         #if canImport(UIKit)
-        if let text = UIPasteboard.general.string, !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { prompt = text }
+        guard let text = UIPasteboard.general.string?.trimmingCharacters(in: .whitespacesAndNewlines), !text.isEmpty else { return }
+        let kept = prompt.trimmingCharacters(in: .whitespacesAndNewlines)
+        prompt = replacing || kept.isEmpty ? text : kept + "\n\n" + text
         #endif
     }
 
