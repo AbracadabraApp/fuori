@@ -21,6 +21,17 @@ export function studioAllowed(learnerId: string): boolean {
 }
 
 /**
+ * What this person knows about their city: its culture items' facts. An item is written for the person who tells it, and a few speak
+ * as that person ("I sell it from my tricycle"); given to someone else, that reads as their own life. Josh's first Studio visit
+ * (2026-12-31) had a shoe-shiner told he sold tamales from a tricycle. So another teller's item is left out when it says I, me or my.
+ */
+export function studioFacts(characterId: string, cityId: string): string[] {
+  return cultureSet()
+    .filter((it) => it.cityId === cityId && (it.teller === characterId || !/\b(I|me|my)\b/.test(it.facts)))
+    .map((it) => it.facts.trim());
+}
+
+/**
  * The prompt a person starts with: production's dialogue prompt as a turn reads it (without the reply format), their place notes
  * after the first paragraph, what their city's culture items say, how they hear (Live's line, since this is by voice), and studio.md's
  * English and Level blocks.
@@ -34,7 +45,7 @@ export function studioPrompt(character: CharacterSheet, cityId: string, now?: Da
 
   // The person's own notes about their place: off in every engine today (lib/characters/for-place.ts → HERE_LINES), on here
   const person = allCities.find((c) => c.id === cityId)?.characters?.find((p) => p.id === character.id);
-  const facts = cultureSet().filter((it) => it.cityId === cityId).map((it) => it.facts.trim()).join(' ');
+  const facts = studioFacts(character.id, cityId).join(' ');
   const [first = '', ...rest] = system.split('\n\n');
   const opening = [person?.here && !first.includes(person.here) ? `${first} ${person.here}` : first, facts ? fill(studio.block('Knows'), { facts }) : ''].filter(Boolean);
   return [...opening, ...rest, studio.block('English'), fill(studio.block('Level'), { language: language.name })].join('\n\n');
