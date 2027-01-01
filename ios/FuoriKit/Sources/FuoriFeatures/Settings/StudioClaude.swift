@@ -96,7 +96,7 @@ final class StudioClaude {
         defer { try? FileManager.default.removeItem(at: url) }
         do {
             let audio = try Data(contentsOf: url)
-            let heard = try await api.transcribe(audio: audio, mode: .any).trimmingCharacters(in: .whitespacesAndNewlines)
+            let heard = try await api.transcribe(audio: audio, mode: .turn).trimmingCharacters(in: .whitespacesAndNewlines)
             guard mine == generation else { return }
             guard !heard.isEmpty else {
                 // Nothing understood: the microphone opens again for the same turn
